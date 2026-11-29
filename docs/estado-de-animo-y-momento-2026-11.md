@@ -131,12 +131,41 @@ Cinco palancas, de más barata a más cara:
 
 ## 6. Qué cambiar en el copy, concreto
 
+### 6.1 Qué dice el copy hoy
+
+Conteo en la portada (`index.html`, verificado hoy):
+
+| Término | Apariciones |
+|---|---|
+| «no subscription» | 16 |
+| «no tracking» | 6 |
+| «free» | 24 |
+| «celebrate» / «gratitude» | **0** |
+| «success» | 1 |
+
+El sitio está construido sobre **lo que no es**: sin suscripción, sin rastreo, sin cuenta.
+Es un discurso de defensa. Funciona con quien ya está harto de las suscripciones —dolor— y no
+con quien está ilusionado con empezar —deseo. La comunidad tiene la misma forma: rituales de
+intención y de resultado, sin un solo espacio para **lo que salió bien**.
+
+### 6.2 Qué se cambia
+
+Regla 50/50: cada objeción defensiva va acompañada de una promesa positiva. No se quita el «sin
+suscripción» —es un diferenciador real—, se equilibra.
+
 - Fuera el marco de urgencia y de carencia: «cura tu bloqueo», «desesperado», «urgente»,
   «no puedes más». No es solo ética: te ata a un techo de 4,99 $ y a cero reseñas.
 - Dentro el marco de oficio y de deseo: «qué vas a hacer esta luna», «el registro que vas a
   guardar», «el sigilo que vas a firmar». El mismo producto, otro comprador.
 - Una sola llamada por página, y que nombre la **acción** (abrir la app, descargar el
   protocolo), no el alivio.
+
+Ya aplicado (2026-11-29): ejemplos positivos en el generador de sigilos («apruebo el examen»,
+«firmo el contrato»), la puerta de sigilos de la home dice que sirve para lo bueno, y el
+calendario de Telegram añade post de sigilos positivos e hilo de celebración de fin de año.
+
+Lo que no se hace: segmentar por duelo, crisis o depresión; urgencia en momentos de pérdida;
+prometer que algo cambiará.
 
 ## 7. Orden de ejecución
 
@@ -147,7 +176,7 @@ Cinco palancas, de más barata a más cara:
 | M3 | Página de regalo del Codex (4,99 $) con dedicatoria y enlace directo | 1 sesión | ≥1 compra declarada como regalo |
 | M4 | Contador «te faltan N» en el hub de los 72 | 1 sesión | sesiones repetidas en el hub |
 | M5 | Calendario 2027 de 12 fechas generado por cálculo, no a mano | 1 sesión | 12 fechas publicadas y enlazadas |
-| M6 | Medir a 60 días: ticket medio, reseñas nuevas, recompra | 0 | ticket ≥ 10 $ y ≥5 reseñas nuevas |
+| M6 | Medir a 60 días: ticket medio, reseñas nuevas, recompra **y tasa de reembolso** (si sube con la conversión, el mensaje capta al cliente equivocado) | 0 | ticket ≥ 10 $, ≥5 reseñas nuevas y reembolsos ≤ hoy |
 
 ## 8. Lo que este análisis no prueba
 
