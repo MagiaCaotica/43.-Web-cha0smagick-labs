@@ -30,6 +30,7 @@ La empresa tiene producto y empieza a tener distribución. No tiene conversión.
 | Ingresos verificados 2026 | 9 ventas Hotmart · ≈70 USD · ticket medio 8,30 USD |
 | Embudo | 1,98 % sesión→clic de compra · 0,16 % sesión→venta |
 | Decisión | Subir el 1,98 % a 4 % en 90 días y multiplicar el tráfico útil, no el número de páginas |
+| **Ejecución** | **56 % de las tareas atómicas** (23 de 41, contando parciales como 0,5). **0 % de los KPI objetivo**: ninguno ha tenido aún ventana de medición. Casi todo lo pendiente depende de cuentas o de una ventana de 30 días |
 
 ---
 
@@ -189,10 +190,10 @@ Aceptación = cómo se comprueba, no cómo se siente.
 
 | # | Tarea | Resp. | Aceptación |
 |---|---|---|---|
-| 1.1 | Escalera de precios: Codex 4,99 $ como oferta de entrada en las páginas de sigilos; bundle como segundo paso | CRO | ≥3 ventas de Codex/mes |
+| 1.1 | **Parcial**: Codex 4,99 $ como entrada en la herramienta y bundle EN/ES en la home; falta en las fichas de app | CRO | ≥3 ventas de Codex/mes |
 | 1.2 | ~~Landing EN del bundle~~ **HECHO 2026-11-19**: `landing-pages/books-bundle-en.html` con las 7 portadas, precios, FAQ y aviso de moneda; la home EN ya no manda al checkout. Muestra de 4 páginas pendiente (requiere el PDF) | CONT | la home EN deja de mandar al checkout |
 | 1.3 | ~~Nota de moneda local~~ **HECHO 2026-11-19** en home, landing EN, landing ES y escalera de la herramienta | CRO | 0 páginas con precio sin aviso |
-| 1.4 | Módulo de oferta en las 3 páginas con más clics (guía, goetia, ghost hunting) | CRO | `purchase_click` por sesión ≥ 2 % en cada una |
+| 1.4 | ~~Módulo de oferta en las 3 páginas con más clics~~ **HECHO 2026-11-19**: banda en la guía, NOCTEM en ghost hunting, bundle en goetic | CRO | `purchase_click` por sesión ≥ 2 % en cada una |
 | 1.5 | **Preparado**: `pages/leave-a-review.html` con las 12 apps y sus enlaces. Falta enviarlo a compradores (lista de Hotmart) | ASO | de 23 a 35 reseñas |
 | 1.6 | Unificar el nombre comercial entre web y Play | ASO | mismo nombre en ficha, home y CTA |
 | 1.6b | **Diferido con motivo**: cambiar el H1 de `apps/chaos-sigil-generator.html` (pos 8,5 y 70 clics/28d) sin datos de prueba puede costar la página. Se hará cuando haya un test con muestra suficiente | SEO/ASO | decisión escrita |
@@ -226,8 +227,8 @@ Decisión y evidencia en `docs/posicionamiento-goetia-2026-11.md`. La app está 
 | G1 | ~~Hero y ficha vendiendo lo que la app entrega~~ **HECHO 2026-11-22**: home, barra fija y ficha de Arcana Goetia con comando, altar, hora planetaria y registro | CRO | clic de compra por sesión en `/apps/arcana-goetia.html` ≥ 4 % |
 | G2 | ~~10 páginas de espíritu~~ **HECHO 2026-11-22: las 72**. 67 nuevas + 5 previas, generadas desde `entities.json`: rango, legiones, correspondencias, comando, protocolo y CTA; hub agrupado por rango con los 72 enlaces | SEO/CONT | 72 URLs publicadas y enlazadas; medir indexación a 30 días |
 | G3 | **Liberar rastreo**: sacar del sitemap y marcar `noindex` las URLs con 0 clics y 0 impresiones en 90 días (`scripts/seo/zero-click-pages.py`) | SEO | 0 URLs muertas en sitemap; el hub de los 72 pasa a indexada |
-| G4 | **Protocolo de 7 días** en PDF + landing de captación, con la app como paso diario | CONT | 100 suscriptores y ≥ 1 venta atribuida |
-| G5 | Pedir reseña a compradores de Arcana Goetia (hoy 0 con 50+ instalaciones) usando `pages/leave-a-review.html` | ASO | ≥ 5 reseñas en 60 días |
+| G4 | ~~Protocolo de 7 días~~ **HECHO 2026-11-22**: PDF EN y ES, dos landings con captación y descarga directa, enlazado desde hub, ficha, círculo y banda | CONT | 100 suscriptores y ≥ 1 venta atribuida |
+| G5 | **Parcial**: `pages/leave-a-review.html` listo con las 12 apps; falta enviarlo a compradores | ASO | ≥ 5 reseñas en 60 días |
 | G6 | ~~Segunda campaña: Tarot con IA en el dispositivo~~ **PARCIAL 2026-11-22**: landing `landing-pages/tarot-on-device.html` con comparativa nube/local, límites y CTA; enlazada desde la ficha. Falta el A/B de hero | CRO | clics a Play desde la landing |
 
 ### Fase C — Pertenencia y comunidad (aplicada 2026-11-22)
@@ -239,12 +240,34 @@ La hipótesis: el visitante no compra una app, se afilia a una práctica. La com
 |---|---|---|---|
 | C1 | ~~Página `/community.html`~~ **HECHA**: qué es el círculo, tres salas, calendario compartido, reglas y rito de entrada | CRO | sesiones a `/community.html` > 0 y clics salientes a Telegram medidos |
 | C2 | ~~Banda de pertenencia en la home~~ **HECHA**: 1.998 / 717 / 72 + dos CTA (entrar, protocolo) | CRO | clic en la banda ≥ 3 % de las sesiones de home |
-| C3 | ~~Rito de entrada~~: el protocolo de 7 días es la puerta, no un PDF suelto | CONT | descargas del protocolo y paso al grupo |
-| C4 | ~~Correo de reseña~~ (`email-sequences/review-request.md`): a los 3 días, una sola vez, sin pedir 5 estrellas | ASO | ≥ 5 reseñas en 60 días |
-| C5 | Identidad visual esotérica: ornamento reutilizable y lenguaje de "círculo" en las páginas de producto | DIS/CRO | coherente en home, comunidad y fichas |
+| C3 | ~~Rito de entrada~~ **HECHO 2026-11-22**: el protocolo de 7 días enlazado desde la banda, el círculo y las landings | CONT | descargas del protocolo y paso al grupo |
+| C4 | **Parcial**: `email-sequences/review-request.md` escrito (a los 3 días, una vez, sin pedir 5 estrellas); falta enviarlo | ASO | ≥ 5 reseñas en 60 días |
+| C5 | **Parcial**: ornamento reutilizable y lenguaje de círculo en home, comunidad y banda; falta en las fichas de producto | DIS/CRO | coherente en home, comunidad y fichas |
 | C6 | ~~Estrategia de difusión en Telegram~~ **HECHA 2026-11-29**: `docs/telegram-playbook-2026-11.md` (análisis y roles canal/grupo) + `content-calendar/telegram-2026-12.json` (12 posts de canal y 12 consignas de coven, con UTM) | CRO/CONT | 40 clics desde canal y 15 desde grupo en 30 días |
 
 ---
+
+### Fase T — Telegram: cuatro salas (planificada 2026-11-29)
+
+Hay **cuatro** salas y cada una tiene una función. No son intercambiables y no se publica lo mismo en las cuatro.
+
+| Sala | Enlace | Tamaño | Función |
+|---|---|---|---|
+| Magia del Caos — canal | `t.me/magiacaotica` | 1.998 | Autoridad y calendario ritual |
+| Magia del Caos — grupo | `t.me/magiacaoticacoven` | 717 | Práctica, dudas y resultados |
+| Cha0smagick Labs — canal | `t.me/cha0smagicklabs` | 9 | Producto: changelog y novedades |
+| Cha0smagick Labs — grupo | `t.me/+krfQJgro4hBkNTE5` | 2 | Soporte y beta |
+
+Estrategia detallada en `docs/telegram-playbook-2026-11.md`. Calendario de diciembre en `content-calendar/telegram-2026-12.json`.
+
+| # | Tarea | Resp. | Aceptación |
+|---|---|---|---|
+| T1 | ~~Cuatro salas enlazadas en el sitio~~ **HECHO 2026-11-29**: 525 pies, banda inyectada, 72 fichas y landings | CRO | 4 enlaces en toda página con comunidad |
+| T2 | Aplicar la cadencia del playbook (canal 3/semana; grupo 1 consigna/día, sin producto) | CONT | 4 semanas sin romper la regla 60/30/10 |
+| T3 | Ejecutar el calendario de diciembre (12 posts + 12 consignas) | CONT | 24 publicaciones enviadas |
+| T4 | Artefacto compartible con marca de agua y UTM por miembro | CRO | ≥10 tarjetas compartidas fuera del canal |
+| T5 | Arranque en frío: 5 practicantes reales publican su primer registro | CONT | 5 hilos con resultado de un miembro |
+| T6 | Medir a 30 días: clics por sala y ventas atribuidas | DAT | 40 clics canal + 15 grupo; 1-2 ventas |
 
 ## 5. Backlog absorbido (de los planes eliminados)
 
