@@ -202,27 +202,18 @@ prometer que algo cambiará.
 
 ## 10. Auditoría del copy y cambios aplicados (2026-11-29)
 
-Conteo en la portada antes de tocar nada:
-
-| Término | Apariciones |
-|---|---|
-| «no subscription» | 16 |
-| «no tracking» | 6 |
-| «free» | 24 |
-| «success» | 1 |
-| «good» | 1 |
-| «celebrate» / «gratitude» | **0** |
-
-El sitio vendía por defensa: lo que no es, no lo que permite. Eso capta al que ya está harto y no al que está ilusionado.
-
-**Regla 50/50:** cada objeción defensiva va acompañada de una promesa positiva. No se quita el «sin suscripción» —es un diferenciador real—, se equilibra.
+Conteo en la portada antes de tocar nada: «no subscription» 16, «no tracking» 6, «free» 24,
+«success» 1, «good» 1, **«celebrate»/«gratitude» 0**. El sitio vendía por defensa: lo que no
+es, no lo que permite.
 
 Aplicado:
 
-1. **Generador de sigilos** (`tools/sigil-generator.html`): tres ejemplos positivos clicables —aprobar el examen, firmar el contrato, mudarse— que rellenan la frase y dibujan el sigilo. Verificado en navegador: el trazo cambia con cada ejemplo.
+1. **Generador de sigilos** (`tools/sigil-generator.html`): tres ejemplos positivos clicables
+   —aprobar el examen, firmar el contrato, mudarse— que rellenan la frase y dibujan el sigilo.
+   Verificado en navegador: el trazo cambia con cada ejemplo.
 2. **Selector de la home**: la puerta de sigilos dice que también sirve para lo bueno.
-3. **Calendario de Telegram**: post de canal sobre sigilos para lo bueno y **hilo de celebración** de fin de año en el coven.
+3. **Calendario de Telegram**: post de canal sobre sigilos para lo bueno y **hilo de
+   celebración** de fin de año en el coven.
 
-No se hace, por las razones de la sección 1: segmentar por duelo o crisis, usar urgencia en momentos de pérdida, ni prometer que algo cambiará.
-
-**Métrica de control:** si la conversión sube **y los reembolsos también**, el mensaje está captando al cliente equivocado. El objetivo es subir conversión y bajar reembolsos a la vez.
+**Métrica de control:** si la conversión sube **y los reembolsos también**, el mensaje está
+captando al cliente equivocado. El objetivo es subir conversión y bajar reembolsos a la vez.
