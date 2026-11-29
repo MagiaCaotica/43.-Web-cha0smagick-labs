@@ -1,0 +1,167 @@
+{
+  "generated": "2026-11-29",
+  "rules": {
+    "channel": "3 por semana: herramienta, caso y calendario. Nunca dos enlaces al mismo destino.",
+    "group": "1 consigna o hilo por dia laborable. Sin enlaces de producto. Respuesta del fundador en menos de 24 h.",
+    "mix": "60% util sin enlace, 30% resultados de miembros, 10% producto (solo canal, max 1/semana).",
+    "utm": "utm_source=telegram + utm_medium=channel|group + utm_campaign=ritual|tool|case|result|product"
+  },
+  "posts": [
+    {
+      "date": "2026-12-01",
+      "room": "channel",
+      "type": "tool",
+      "text": "El generador de sigilos ya no carga una herramienta de otro dominio: escribes la frase y el sigilo se dibuja en tu navegador. Gratis, sin cuenta y sin enviar nada a ningun servidor. Pruebalo y dime si el resultado te sirve.",
+      "link": "https://cha0smagicklabs.com/tools/sigil-generator.html?utm_source=telegram&utm_medium=channel&utm_campaign=tool&utm_content=w1_sigil"
+    },
+    {
+      "date": "2026-12-03",
+      "room": "channel",
+      "type": "case",
+      "text": "La pagina con los 72 espiritus llevaba meses publicada y Google no la habia rastreado ni una vez. Que hicimos: enlazarla desde la portada, sacarla del limbo con contenido unico por espiritu y dejar de publicar paginas sin intencion. No es magia, es rastreo. El catalogo completo, con rango, sello y hora planetaria de cada uno, esta aqui.",
+      "link": "https://cha0smagicklabs.com/blog/72-goetia-demons-complete-list.html?utm_source=telegram&utm_medium=channel&utm_campaign=case&utm_content=w1_72"
+    },
+    {
+      "date": "2026-12-05",
+      "room": "channel",
+      "type": "ritual",
+      "text": "Luna llena: es el momento de cerrar, no de abrir. Revisa lo que empezaste en luna nueva, anota que se cumplio y que no, y suelta lo que ya no sostienes. Si trabajas con sigilos, hoy se queman o se archivan, no se cargan.",
+      "link": "https://cha0smagicklabs.com/tools/lunar-phase.html?utm_source=telegram&utm_medium=channel&utm_campaign=ritual&utm_content=w1_full"
+    },
+    {
+      "date": "2026-12-08",
+      "room": "channel",
+      "type": "tool",
+      "text": "La hora planetaria no es un adorno: cambia a que hora del dia conviene hacer el trabajo. La calculadora usa tu ubicacion y el amanecer real, no una tabla fija.",
+      "link": "https://cha0smagicklabs.com/tools/planetary-hours-planner.html?utm_source=telegram&utm_medium=channel&utm_campaign=tool&utm_content=w2_hours"
+    },
+    {
+      "date": "2026-12-10",
+      "room": "channel",
+      "type": "case",
+      "text": "Siete dias, siete espiritus, una entrada de registro por dia. Al final tienes algo que casi nadie tiene: siete operaciones comparables. El protocolo es gratis y esta pensado para usarse con o sin la app.",
+      "link": "https://cha0smagicklabs.com/lead-magnet/goetia-7-day-protocol.html?utm_source=telegram&utm_medium=channel&utm_campaign=case&utm_content=w2_protocol"
+    },
+    {
+      "date": "2026-12-12",
+      "room": "channel",
+      "type": "product",
+      "text": "Arcana Goetia: los 72 espiritus con su sello, sus correspondencias, el comando de invocacion y la hora planetaria desde tu ubicacion. Ademas guarda cada trabajo en un registro para que puedas comparar despues. 3,99 $ una vez, sin cuenta y sin permiso de internet.",
+      "link": "https://cha0smagicklabs.com/apps/arcana-goetia.html?utm_source=telegram&utm_medium=channel&utm_campaign=product&utm_content=w2_goetia"
+    },
+    {
+      "date": "2026-12-15",
+      "room": "channel",
+      "type": "tool",
+      "text": "El tarot que lee en tu telefono: 78 cartas, seis tiradas y un modelo que corre en el dispositivo. Sin nube, sin cuenta y sin suscripcion. Si venias de pagar cada mes por una app de tarot, esta es la diferencia.",
+      "link": "https://cha0smagicklabs.com/landing-pages/tarot-on-device.html?utm_source=telegram&utm_medium=channel&utm_campaign=tool&utm_content=w3_tarot"
+    },
+    {
+      "date": "2026-12-17",
+      "room": "channel",
+      "type": "case",
+      "text": "Como saber si un sello goetico es el real: el del grimorio tiene una geometria concreta y se puede comparar con la fuente. Si una app inventa el sello, el trabajo empieza mal. En esta pagina esta el de Paimon con sus correspondencias y una advertencia sobre lo que no prometemos.",
+      "link": "https://cha0smagicklabs.com/blog/goetia-paimon.html?utm_source=telegram&utm_medium=channel&utm_campaign=case&utm_content=w3_paimon"
+    },
+    {
+      "date": "2026-12-19",
+      "room": "channel",
+      "type": "ritual",
+      "text": "Solsticio: el dia mas corto del ano. Tradicionalmente, un punto de quietud mas que de estreno. Anota que quieres dejar atras antes de que empiece el ciclo que sube.",
+      "link": "https://cha0smagicklabs.com/tools/moon-intention-planner.html?utm_source=telegram&utm_medium=channel&utm_campaign=ritual&utm_content=w3_solstice"
+    },
+    {
+      "date": "2026-12-22",
+      "room": "channel",
+      "type": "tool",
+      "text": "El I Ching sin monedas: tres monedas virtuales, hexagrama y lineas cambiantes. Util para una pregunta concreta, no para consultar cada hora.",
+      "link": "https://cha0smagicklabs.com/tools/iching.html?utm_source=telegram&utm_medium=channel&utm_campaign=tool&utm_content=w4_iching"
+    },
+    {
+      "date": "2026-12-24",
+      "room": "channel",
+      "type": "case",
+      "text": "Tres preguntas para saber si tu practica funciona: que objetivo escribiste antes, a que hora lo hiciste y que cambio que habrias hecho igualmente. La tercera es la que separa practica de autoengano.",
+      "link": "https://cha0smagicklabs.com/lead-magnet/goetia-7-day-protocol.html?utm_source=telegram&utm_medium=channel&utm_campaign=case&utm_content=w4_questions"
+    },
+    {
+      "date": "2026-12-26",
+      "room": "channel",
+      "type": "product",
+      "text": "Los siete libros en PDF por 29,99 $ en vez de 58,93 $. La teoria detras de las apps: servidores de 368 paginas, Codex, tarot del caos, goetia y trabajo onirico. Pago unico; Hotmart cobra en tu moneda local.",
+      "link": "https://cha0smagicklabs.com/landing-pages/books-bundle.html?utm_source=telegram&utm_medium=channel&utm_campaign=product&utm_content=w4_bundle"
+    },
+    {
+      "date": "2026-12-01",
+      "room": "group",
+      "type": "result",
+      "text": "Consigna de la semana: escribe en una frase, presente y contable, la intencion que vas a trabajar. Sin explicaciones y sin adornos. El viernes volvemos a este hilo para ver que paso."
+    },
+    {
+      "date": "2026-12-03",
+      "room": "group",
+      "type": "result",
+      "text": "Pregunta al circulo: si tuvieras que elegir una sola tecnica para el resto del ano, cual seria y por que. Respondo a las cinco primeras con lo que he visto funcionar."
+    },
+    {
+      "date": "2026-12-05",
+      "room": "group",
+      "type": "result",
+      "text": "Hilo de resultados: que funciono y que no esta semana. Formato corto: objetivo, dia, hora, que paso. Tambien vale «no paso nada»: es informacion."
+    },
+    {
+      "date": "2026-12-08",
+      "room": "group",
+      "type": "result",
+      "text": "Consigna: elige un espiritu de los 72 y lee solo sus correspondencias antes de decidir nada. ¿Cual te ha sorprendido y por que? El catalogo esta fijado en el grupo."
+    },
+    {
+      "date": "2026-12-10",
+      "room": "group",
+      "type": "result",
+      "text": "Duda frecuente: ¿hace falta creer para que funcione? Responded con vuestra experiencia, no con teoria. Yo contesto despues."
+    },
+    {
+      "date": "2026-12-12",
+      "room": "group",
+      "type": "result",
+      "text": "Hilo de resultados: ¿alguien probo el protocolo de siete dias? Contad en que dia se atascasteis; el atasco suele ser mas util que el exito."
+    },
+    {
+      "date": "2026-12-15",
+      "room": "group",
+      "type": "result",
+      "text": "Consigna: escribid la pregunta que le hariais a una tirada de tarot esta semana. Solo la pregunta. El miercoles vemos cuales se pueden responder y cuales no."
+    },
+    {
+      "date": "2026-12-17",
+      "room": "group",
+      "type": "result",
+      "text": "Pregunta al circulo: ¿que sello o simbolo llevais encima y por que ese? Sin fotos si no quereis; con descripcion basta."
+    },
+    {
+      "date": "2026-12-19",
+      "room": "group",
+      "type": "result",
+      "text": "Hilo de resultados: el solsticio como cierre. ¿Que dejais atras? Una linea por persona."
+    },
+    {
+      "date": "2026-12-22",
+      "room": "group",
+      "type": "result",
+      "text": "Consigna: una decision que estais evitando. No la resolvais; solo escribidla. En enero volvemos a mirar si se movio."
+    },
+    {
+      "date": "2026-12-24",
+      "room": "group",
+      "type": "result",
+      "text": "Hilo abierto: la mejor correccion que os ha dado la practica este ano. Lo que os hizo cambiar de metodo."
+    },
+    {
+      "date": "2026-12-26",
+      "room": "group",
+      "type": "result",
+      "text": "Cierre de mes: una cosa que sepais hacer ahora y no sabiais en enero. Eso es el balance real."
+    }
+  ]
+}

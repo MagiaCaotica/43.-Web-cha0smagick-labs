@@ -242,6 +242,7 @@ La hipótesis: el visitante no compra una app, se afilia a una práctica. La com
 | C3 | ~~Rito de entrada~~: el protocolo de 7 días es la puerta, no un PDF suelto | CONT | descargas del protocolo y paso al grupo |
 | C4 | ~~Correo de reseña~~ (`email-sequences/review-request.md`): a los 3 días, una sola vez, sin pedir 5 estrellas | ASO | ≥ 5 reseñas en 60 días |
 | C5 | Identidad visual esotérica: ornamento reutilizable y lenguaje de "círculo" en las páginas de producto | DIS/CRO | coherente en home, comunidad y fichas |
+| C6 | ~~Estrategia de difusión en Telegram~~ **HECHA 2026-11-29**: `docs/telegram-playbook-2026-11.md` (análisis y roles canal/grupo) + `content-calendar/telegram-2026-12.json` (12 posts de canal y 12 consignas de coven, con UTM) | CRO/CONT | 40 clics desde canal y 15 desde grupo en 30 días |
 
 ---
 
