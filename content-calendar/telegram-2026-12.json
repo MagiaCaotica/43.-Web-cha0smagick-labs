@@ -162,6 +162,19 @@
       "room": "group",
       "type": "result",
       "text": "Cierre de mes: una cosa que sepais hacer ahora y no sabiais en enero. Eso es el balance real."
+    },
+    {
+      "date": "2026-12-29",
+      "room": "channel",
+      "type": "tool",
+      "text": "Los sigilos no son solo para apagar incendios. Tambien sirven para lo bueno: aprobar un examen, firmar un contrato, mudarte, cobrar bien tu trabajo. Escribe la frase en presente y mira lo que sale.",
+      "link": "https://cha0smagicklabs.com/tools/sigil-generator.html?utm_source=telegram&utm_medium=channel&utm_campaign=tool&utm_content=w5_good"
+    },
+    {
+      "date": "2026-12-29",
+      "room": "group",
+      "type": "result",
+      "text": "Hilo de celebracion de fin de ano: una cosa que salio bien. No hace falta que sea magia; vale un trabajo, una mudanza, una decision que por fin tomaste. Empezamos nosotros: este ano el catalogo paso de 15 paginas rastreadas a mas de 1.000, y aprendimos por que no conviene vender desde el miedo."
     }
   ]
 }

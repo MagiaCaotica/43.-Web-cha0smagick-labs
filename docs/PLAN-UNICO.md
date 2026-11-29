@@ -30,7 +30,7 @@ La empresa tiene producto y empieza a tener distribución. No tiene conversión.
 | Ingresos verificados 2026 | 9 ventas Hotmart · ≈70 USD · ticket medio 8,30 USD |
 | Embudo | 1,98 % sesión→clic de compra · 0,16 % sesión→venta |
 | Decisión | Subir el 1,98 % a 4 % en 90 días y multiplicar el tráfico útil, no el número de páginas |
-| **Ejecución** | **56 % de las tareas atómicas** (23 de 41, contando parciales como 0,5). **0 % de los KPI objetivo**: ninguno ha tenido aún ventana de medición. Casi todo lo pendiente depende de cuentas o de una ventana de 30 días |
+| **Ejecución** | **49 % de las tareas atómicas** (23 de 47 desde la Fase M; eran 23 de 41 = 56 % antes de añadirla, así que el avance no retrocede: crece el plan). **0 % de los KPI objetivo**: ninguno ha tenido aún ventana de medición. Casi todo lo pendiente depende de cuentas o de una ventana de 30 días |
 
 ---
 
@@ -63,6 +63,7 @@ La empresa tiene producto y empieza a tener distribución. No tiene conversión.
 | El correo no existe como canal | 7 suscriptores con 607 sesiones/mes |
 | La app estrella tiene 23 reseñas; las otras 11, ninguna | fichas de Play |
 | El historial de git conserva los datos de clientes retirados | `git log -- projects/clientes` |
+| El 37 % de las sesiones medidas es automatización (Singapur, 1 página, ~7 s, 0 compras) | GA4, 90d: 963 de 2.584; `cro-weekly.py` ya muestra las dos cifras |
 
 ---
 
@@ -269,6 +270,33 @@ Estrategia detallada en `docs/telegram-playbook-2026-11.md`. Calendario de dicie
 | T5 | Arranque en frío: 5 practicantes reales publican su primer registro | CONT | 5 hilos con resultado de un miembro |
 | T6 | Medir a 30 días: clics por sala y ventas atribuidas | DAT | 40 clics canal + 15 grupo; 1-2 ventas |
 
+### Fase M — Momento de compra, no estado de ánimo (planificada 2026-11-29)
+
+Análisis y evidencia en `docs/estado-de-animo-y-momento-2026-11.md`. Tesis: no compran por
+tristeza, compran por intención con un paso siguiente; la tristeza trae búsquedas, no mercado.
+La palanca accionable es el **momento** (calendario, post-rito, regalo, progreso, cadencia).
+
+Datos propios que la sostienen (GA4, 12 meses, 116 `purchase_click`): miércoles 5,2 % y sábado
+4,7 % de clic de compra por sesión frente a 1,9 % del lunes; la home y las fichas hacen 60 de
+los 116 clics y el blog entero, 4. Contradicción anotada: las 9 ventas reales de Hotmart se
+reparten martes 4, sábado 2, lunes 2, domingo 1, y **cero** en miércoles, jueves y viernes.
+Dos métricas, dos historias, 9 casos: hay hipótesis, no ley.
+
+Corrección de medición descubierta aquí: **el 37 % de las sesiones de los últimos 90 días son
+automatización desde Singapur** (963 de 2.584; 1 página, ~7 s, 0 compras, jueves 05-07 h). Las
+sesiones reales son 1.621, así que el clic de compra real es ~3,2 %, no 1,98 %: el objetivo del
+4 % está más cerca de lo que decía la auditoría. `scripts/cro-weekly.py` ya imprime las dos
+cifras.
+
+| # | Tarea | Resp. | Aceptación |
+|---|---|---|---|
+| M1 | Publicar el hilo de resultados del viernes durante 4 semanas (ya previsto en Fase T, aquí con KPI propio) | CONT | 5 registros de miembros reales |
+| M2 | Medición limpia: excluir Singapur del denominador (hecho en `cro-weekly.py`) y comparar el martes contra el resto de la semana; identificar quién genera ese tráfico | DAT | informe con las dos cifras; 30 días de comparación |
+| M3 | Vía de regalo del Codex (4,99 $): página con dedicatoria y enlace directo | CRO | ≥1 compra declarada como regalo |
+| M4 | Contador de progreso «te faltan N» en el hub de los 72 espíritus | CRO/CONT | sesiones repetidas en el hub |
+| M5 | Calendario 2027 de 12 fechas generado por cálculo de fase, no escritas a mano | CONT | 12 fechas publicadas y enlazadas |
+| M6 | Medir el efecto a 60 días sobre ticket medio, reseñas y recompra | DAT | ticket ≥ 10 $ y ≥5 reseñas nuevas |
+
 ## 5. Backlog absorbido (de los planes eliminados)
 
 Estos puntos vienen de los planes anteriores y siguen vigentes, con su estado corregido:
@@ -340,6 +368,11 @@ Revisión semanal. Un cambio sin métrica asociada no se considera hecho.
 | Suscriptores de correo | 7 | 100 | 300 |
 | Ventas Hotmart/mes | 1 | 3 | 6 |
 
+> **Nota de medición (2026-11-29):** las cifras de sesiones de esta tabla incluyen el tráfico
+> automatizado de Singapur (37 % en los últimos 90 días). Sobre sesiones reales, el clic de
+> compra es ~3,2 % y no 1,98 %. Los objetivos de conversión se mantienen; el punto de partida
+> es mejor. Ver `docs/estado-de-animo-y-momento-2026-11.md` §1.3.
+
 ## 9. Reglas de ejecución
 
 1. Nada se declara hecho sin evidencia en producción (URL, commit o salida de comando).
@@ -356,3 +389,4 @@ Revisión semanal. Un cambio sin métrica asociada no se considera hecho.
 | 2026-10-01 | v1: plan único tras absorber el backlog de ventas, SEO, legal y Telegram |
 | 2026-11-07 | v2: se añaden los planes de contenido y de top-3 del cluster de sigilos |
 | 2026-11-19 | v3: mega-auditoría con datos frescos (GSC/GA4/Hotmart/Play), cierre de 6 puertas, corrección de estados obsoletos, plan 90 días orientado a conversión |
+| 2026-11-29 | v4: Fase T (cuatro salas de Telegram) y Fase M (momento de compra frente a estado de ánimo), con datos de GA4 por día de la semana |

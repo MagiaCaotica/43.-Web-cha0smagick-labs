@@ -94,6 +94,14 @@ def ga4():
                             "orderBys": [{"metric": {"metricName": "sessions"}, "desc": True}]}, hdr)
     total = sum(int(r["metricValues"][0]["value"]) for r in chan.get("rows", []))
     print(f"\n[GA4] {total} sesiones")
+    # Singapur: 26-37 % de las sesiones, 1 pagina, ~7 s y 0 compras, casi todo los jueves
+    # a las 05-06 h. Es automatizacion. Se publican las dos cifras; no se esconde ninguna.
+    sg = http_json(base, {"dateRanges": win, "metrics": [{"name": "sessions"}],
+                          "dimensionFilter": {"filter": {"fieldName": "country",
+                                                         "stringFilter": {"value": "Singapore"}}}}, hdr)
+    junk = sum(int(r["metricValues"][0]["value"]) for r in sg.get("rows", []))
+    if junk:
+        print(f"   sin Singapur: {total - junk}  ({junk} de automatizacion, 0 compras)")
     for r in chan.get("rows", [])[:5]:
         print(f"   {r['metricValues'][0]['value']:>5}  {r['dimensionValues'][0]['value']}")
 
