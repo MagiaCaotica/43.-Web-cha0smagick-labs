@@ -95,4 +95,4 @@ Archivo listo para copiar: `content-calendar/telegram-2026-12.json` (12 posts de
 
 ---
 
-**Mensaje de lanzamiento:** \email-sequences/telegram-offer-2026-11.md\ (una sola vez, y no se repite en 7 días).
+**Mensaje de lanzamiento:** `email-sequences/telegram-offer-2026-11.md` (una sola vez, y no se repite en 7 días).
