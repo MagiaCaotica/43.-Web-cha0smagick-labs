@@ -292,18 +292,6 @@
       "hotmart_id": "J106598345U"
     },
     {
-      "slug": "mind-the-gap-pdf",
-      "name": "Mind The Gap: Master the 0.3 Seconds That Define Your Life",
-      "language": "English / Spanish",
-      "page": "books/mind-the-gap-pdf.html",
-      "site_price": "9.99",
-      "bot_price": "9.99",
-      "bot_id": "mind-the-gap",
-      "bot_knows": true,
-      "checkout": "https://pay.hotmart.com/V106730857R?checkoutMode=2",
-      "hotmart_id": "V106730857R"
-    },
-    {
       "slug": "catholiconomicon-pdf",
       "name": "CATHOLICONOMICON — Chaos Magick for Catholic Practitioners",
       "language": "English / Spanish",

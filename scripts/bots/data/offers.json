@@ -366,26 +366,6 @@
       "image": null
     },
     {
-      "id": "mind-the-gap",
-      "name": "Mind The Gap",
-      "subtitle": "Master the 0.3 Seconds That Define Your Life",
-      "price": "$9.99 USD",
-      "url": "https://cha0smagicklabs.com/books/mind-the-gap-pdf.html",
-      "funnel": "https://cha0smagicklabs.com/books/mind-the-gap-pdf.html",
-      "checkoutUrl": "https://pay.hotmart.com/V106730857R?checkoutMode=2",
-      "hotmartProductId": "V106730857R",
-      "priceSource": "public book page (books/mind-the-gap-pdf.html)",
-      "checkoutStatus": "checkout_url_observed_in_page_sale_unverified",
-      "tags": [
-        "consciousness",
-        "psychonaut",
-        "altered-states",
-        "exploration"
-      ],
-      "shortDesc": "A practical guide to altered states for the modern psychonaut.",
-      "image": null
-    },
-    {
       "id": "catholiconomicon",
       "name": "CATHOLICONOMICON",
       "subtitle": "Chaos Magick for Catholic Practitioners",

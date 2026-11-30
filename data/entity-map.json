@@ -324,22 +324,6 @@
       "known_limitations": "Checkout URL read from the public book page; the sale itself is unverified. Each book page also cross-sells a bundle ID that is NOT this book's own checkout."
     },
     {
-      "entity_id": "book.mind-the-gap",
-      "entity_type": "book",
-      "name": "Mind The Gap",
-      "canonical_url": "https://cha0smagicklabs.com/books/mind-the-gap-pdf.html",
-      "source_url": "https://pay.hotmart.com/V106730857R?checkoutMode=2",
-      "owner": "Cha0smagick Labs",
-      "state": "unverified_external",
-      "external_state": "checkout_url_observed_in_page_sale_unverified",
-      "last_reviewed": "2026-10-03",
-      "price": "$9.99 USD",
-      "hotmart_product_id": "V106730857R",
-      "local_page": "books/mind-the-gap-pdf.html",
-      "canonical_page_exists": true,
-      "known_limitations": "Checkout URL read from the public book page; the sale itself is unverified. Each book page also cross-sells a bundle ID that is NOT this book's own checkout."
-    },
-    {
       "entity_id": "book.bundle-esoteric-books",
       "entity_type": "book",
       "name": "Esoteric Books Bundle",
