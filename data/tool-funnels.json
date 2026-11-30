@@ -126,14 +126,6 @@
         "language": "en"
       },
       {
-        "id": "mind-the-gap-pdf",
-        "name": "Mind The Gap: Master the 0.3 Seconds That Define Your Life",
-        "price": "$9.99",
-        "page": "../books/mind-the-gap-pdf.html",
-        "checkout": "https://pay.hotmart.com/V106730857R?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_mind_the_gap",
-        "language": "en"
-      },
-      {
         "id": "catholiconomicon-pdf",
         "name": "CATHOLICONOMICON — Chaos Magick for Catholic Practitioners",
         "price": "$9.99",
@@ -840,7 +832,6 @@
       "apps": [
         "psi-gym"
       ],
-      "book": "mind-the-gap-pdf",
       "related": [
         "sibilla-yes-no-oracle",
         "sibilla-yes-no-oracle",
@@ -1046,7 +1037,6 @@
         "dream-machine",
         "lucid-dream"
       ],
-      "book": "mind-the-gap-pdf",
       "related": [
         "reality-check-technique-coach",
         "dream-symbol-dictionary",
@@ -1060,7 +1050,6 @@
         "lucid-dream",
         "dream-machine"
       ],
-      "book": "mind-the-gap-pdf",
       "related": [
         "lucid-dream-training-planner",
         "dream-symbol-dictionary",
@@ -1073,7 +1062,6 @@
       "apps": [
         "dream-machine"
       ],
-      "book": "mind-the-gap-pdf",
       "related": [
         "lucid-dream-training-planner",
         "reality-check-technique-coach",
@@ -1086,7 +1074,6 @@
       "apps": [
         "lucid-dream"
       ],
-      "book": "mind-the-gap-pdf",
       "related": [
         "lucid-dream-training-planner",
         "reality-check-technique-coach",
@@ -1099,7 +1086,6 @@
       "apps": [
         "psi-gym"
       ],
-      "book": "mind-the-gap-pdf",
       "related": [
         "gnosis-timer",
         "zener-esp-trainer"
@@ -1109,7 +1095,6 @@
       "category": "Seguimiento",
       "lang": "es",
       "apps": [],
-      "book": "mind-the-gap-pdf",
       "related": [
         "results-tracking-dashboard",
         "results-tracking-dashboard"
@@ -1119,7 +1104,6 @@
       "category": "Seguimiento",
       "lang": "es",
       "apps": [],
-      "book": "mind-the-gap-pdf",
       "related": [
         "intention-achievement-tracker",
         "intention-achievement-tracker"
@@ -1284,7 +1268,6 @@
       "apps": [
         "psi-gym"
       ],
-      "book": "mind-the-gap-pdf",
       "related": [
         "iching",
         "iching-changing-lines",
@@ -1297,7 +1280,6 @@
       "apps": [
         "psi-gym"
       ],
-      "book": "mind-the-gap-pdf",
       "related": [
         "zener-esp-trainer",
         "meditation-focus-timer",
@@ -1403,7 +1385,6 @@
         "lucid-dream",
         "dream-machine"
       ],
-      "book": "mind-the-gap-pdf",
       "related": [
         "lucid-dream-training-planner",
         "reality-check-technique-coach",
@@ -1504,7 +1485,6 @@
       "apps": [
         "psi-gym"
       ],
-      "book": "mind-the-gap-pdf",
       "related": [
         "gnosis-timer",
         "meditation-focus-timer",
