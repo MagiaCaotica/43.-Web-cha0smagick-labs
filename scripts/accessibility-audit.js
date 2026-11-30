@@ -32,7 +32,6 @@ const PAGES = [
     'books/liber-lvpinux-pdf.html',
     'books/codex-chaoticus-pdf.html',
     'books/tarot-chaos-pdf.html',
-    'books/mind-the-gap-pdf.html',
     'blog/best-sigil-generator-app-onetime.html',
     'blog/zener-cards-esp-training-guide.html',
     'blog/chaos-magick-beginners-complete-guide.html',

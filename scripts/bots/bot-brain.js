@@ -261,7 +261,7 @@ const BRAIN = {
         return `📖 We have 9 esoteric PDF books:\n• Codex Chaoticus ($4.99)\n• Tarot Chaos ($9.99)\n• Magical Servitors Manual ($3.99)\n• And more!\nFull catalog: ${BRAIN.site.url}/books/\n🎁 Bundle (all 9 books) at 59% off: ${BRAIN.bundle.url}`;
       }
       if (q.includes('bundle') || q.includes('pack') || q.includes('oferta') || q.includes('descuento')) {
-        return `🎁 *Esoteric Books Bundle*\n9 books for only $24.99 USD (59% off!)\nIncludes: Codex Chaoticus, Tarot Chaos, Magical Servitors Manual, Treatise of Chaos Hunter Runes, Ouija Cazadora, Liber Lvpinux, Mind The Gap\n🔗 ${BRAIN.bundle.url}`;
+        return `🎁 *Esoteric Books Bundle*\n9 books for only $24.99 USD (59% off!)\nIncludes: Codex Chaoticus, Tarot Chaos, Magical Servitors Manual, Treatise of Chaos Hunter Runes, Ouija Cazadora, Liber Lvpinux, Urban Magick\n🔗 ${BRAIN.bundle.url}`;
       }
       if (q.includes('precio') || q.includes('price') || q.includes('cost') || q.includes('cuanto') || q.includes('subscription') || q.includes('suscripcion') || q.includes('mensual')) {
         return `💰 All our apps are $3.99-$14.99 USD. All books are $4.99-$9.99 USD.\n**One-time purchase. No subscriptions. No recurring fees.**\nYou buy once, you own it forever.`;

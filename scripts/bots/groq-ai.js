@@ -49,7 +49,7 @@ Usa la página pública para confirmar el enlace y el estado de cada app. No inv
 4. Treatise of Chaos Hunter Runes - $3.99 USD - Advanced rune system for chaos magick practitioners.
 5. Ouija Cazadora - $3.99 USD - Complete guide to spirit communication through the ouija board. (Spanish)
 6. Liber Lvpinux - $3.99 USD - The book of the wolf — werewolf occult philosophy and practice.
-7. Mind The Gap - $9.99 USD - A practical guide to altered states for the modern psychonaut.
+7. Urban Magick - $19.90 USD - Applied and theoretical urban magic, 33 chapters, both PDFs EN/ES.
 8. CATHOLICONOMICON - $9.99 USD - Chaos magick para practicantes catolicos.
 9. The Complete Practical Treatise on Magical Servitors - $9.99 USD - The complete grimoire on magical servitors.
 
