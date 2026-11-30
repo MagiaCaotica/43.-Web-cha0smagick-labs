@@ -28,6 +28,38 @@ const PAGES = [
       'pay.hotmart.com/W106595764X',
     ],
   },
+  {
+    file: 'blog/es-goetia-invocar.html',
+    title: /<title>Goetia para Principiantes: Primer Ritual Seguro \(2026\)<\/title>/,
+    cta: 1,
+    links: [
+      'play.google.com/store/apps/details?id=com.cha0smagick.sigilgeneratorfinal',
+      'pay.hotmart.com/V107097103W',
+    ],
+  },
+  {
+    file: 'blog/es-proyeccion-astral-principiantes.html',
+    title: null,
+    cta: 2,
+    links: [
+      'play.google.com/store/apps/details?id=com.cha0smagicklabs.astralchart',
+      'pay.hotmart.com/V107097103W',
+    ],
+  },
+  {
+    file: 'blog/astrology-apps-android-guide.html',
+    title: /<title>Astrology Apps for Android: How to Choose \(2026\)<\/title>/,
+    cta: 0,
+    links: [],
+  },
+  {
+    file: 'astrology-apps-compared.html',
+    title: /<title>Best Astrology Apps for Android in 2026: 12 Compared<\/title>/,
+    cta: 1,
+    links: [
+      'play.google.com/store/apps/details?id=com.cha0smagicklabs.astralchart',
+    ],
+  },
 ];
 
 // Fase 4: estas páginas deben enlazar a la comparativa de exactitud de cartas natales.
@@ -81,6 +113,24 @@ for (const p of PAGES) {
   for (const price of ['$3.99', '$4.99', '$29.99']) {
     if (html.includes(price) && !html.includes(`$${price.slice(1)}`)) bad(`${p.file}: precio raro ${price}`);
   }
+}
+
+// F1-F3: titulos de las paginas de dinero, <=62 caracteres y sin duplicarse.
+const TITLES = [
+  'blog/es-goetia-invocar.html',
+  'blog/es-proyeccion-astral-principiantes.html',
+  'blog/astrology-apps-android-guide.html',
+  'astrology-apps-compared.html',
+];
+const seenTitles = new Map();
+for (const rel of TITLES) {
+  const html = fs.readFileSync(path.join(ROOT, rel), 'utf8');
+  const t = (html.match(/<title>(.*?)<\/title>/) || [0, ''])[1];
+  if (!t) { bad(`${rel}: sin title`); continue; }
+  if (t.length > 62) bad(`${rel}: title de ${t.length} caracteres (max 62)`);
+  else ok(`${rel}: title ${t.length} caracteres`);
+  if (seenTitles.has(t)) bad(`${rel}: title duplicado con ${seenTitles.get(t)}`);
+  else seenTitles.set(t, rel);
 }
 
 // Fase 4: enlaces entrantes reales, y que el destino exista.

@@ -140,3 +140,67 @@ Dos conclusiones duras:
 - **El CTR del 3% es un supuesto estándar**, no una medición tuya.
 - **Media web sin datos**: tarot, runas, i ching, paranormal, libros, velas, católico y español. Cualquier conclusión sobre esos clusters está pendiente.
 - **Volúmenes redondeados por Google.** El 92% de la muestra está en el suelo de 50/mes; ahí no hay señal, hay ruido.
+
+---
+
+# Anexo — 30 nov 2026: la línea base que faltaba (Search Console)
+
+Este anexo cierra el límite declarado en la sección 7: "No verifiqué posiciones... Para eso hace falta Search Console". Ya está medido, con la API (`.gsc.cjs`, comando nuevo `inspect`).
+
+## Estado del sitio (1 ago – 29 nov 2026)
+
+| Métrica | Valor |
+|---|---|
+| Clics | 1.018 |
+| Impresiones | 42.531 |
+| CTR | 2,39% |
+| Clics/día | 8,5 |
+| Clics de las 10 primeras páginas | 642 (63%) |
+
+## Indexación de las 16 URLs de astral
+
+| Estado | URLs | Nombres |
+|---|---|---|
+| Indexada | 11 | for-beginners, techniques-rope-roll-out, safety-complete, safety-what-can-go-wrong, verification, vs-lucid-dreaming, beginners-30-day-program, changed-my-fear-of-death, astral-travel-for-healing, astral-lab-app-review, apps/astral-lab |
+| Rastreada, sin indexar | 2 | techniques-beginners (último rastreo 30 ago), astral-realms-navigating |
+| Descubierta, sin rastrear | 3 | astral-projection-app-guide, astral-lab-30-day-log, astral-lab-hypnagogia-to-projection |
+
+Las 16 están en `sitemap.xml` (verificado). Enlaces internos entrantes: mínimo 19, máximo 635. El problema no es falta de enlaces: es que 5 páginas nuevas aún no han pasado el filtro de indexación.
+
+## Posiciones reales de las keywords de dinero
+
+| Consulta | Impresiones | Posición | Clics |
+|---|---|---|---|
+| best astrology apps 2026 | 118 | 7,3 | 0 |
+| natal chart reading | 162 | 7,2 | 1 |
+| best astrology app | 196 | 69,3 | 0 |
+| goetic magic | 317 | 8,5 | 7 |
+| sigil maker | 584 | 11,8 | 20 |
+| proyección astral (ES) | 63 | 25,6 | 1 |
+| astral projection | — | fuera del top 100 | 0 |
+
+## Qué se cambió el 30 nov (y por qué)
+
+| Archivo | Cambio | Fase |
+|---|---|---|
+| `blog/es-goetia-invocar.html` | title 70→54 car., CTA Arcana Goetia $3.99 (Play, UTM) + pack $29.99 | F1 |
+| `blog/es-proyeccion-astral-principiantes.html` | CTA arriba y abajo, tabla de técnicas, 2 FAQ nuevas | F2 |
+| `blog/astrology-apps-android-guide.html` | title y H1 sin "best"; description y JSON-LD alineados; autor del schema corregido | F3 |
+| `astrology-apps-compared.html` | title 66→52, CTA Astral Lab con UTM | F3 |
+| `lucid-dreaming.html` | 5 enlaces nuevos a las páginas de astral atascadas | F0 |
+| `index.html` | enlace a astral para principiantes; anchor de astrología alineado al nuevo title | F0 |
+| `blog/chaos-magick-beginners-complete-guide.html` | enlace contextual a astral y goetia | F0 |
+| `.gsc.cjs` | comando `inspect` (URL Inspection API) | F0 |
+| `scripts/seo/verify-money-pages.mjs` | verifica las 4 páginas nuevas, títulos ≤62 y duplicados | F1-F3 |
+
+IndexNow: 200 OK, 23 URLs enviadas.
+
+## La medición de los 28 días (4 ene 2027)
+
+Repetir con `.gsc.cjs` y comparar contra esta tabla:
+
+- `query top-queries` + filtro de `proyección astral`, `goetia`, `astral projection`, `best astrology apps`.
+- `inspect` de las 5 URLs que hoy no están indexadas.
+- Clics en enlaces de Play con `utm_campaign` = `es_goetia_guide`, `es_astral_guide`, `es_astral_guide_bottom`, `astrology_compared` (requiere leer los UTM en el informe de la app o en GA4).
+
+Si a los 28 días las 5 siguen sin indexar, el problema es calidad o presupuesto de rastreo, no enlaces, y la decisión pasa a ser consolidar o retirar esas URLs.
