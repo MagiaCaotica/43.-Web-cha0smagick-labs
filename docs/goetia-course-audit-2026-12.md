@@ -56,7 +56,28 @@ También se corrigieron:
 5. **Reseñas.** 0. Sin prueba social, el afiliado no convierte.
 6. **Media.** 0 vídeos/audios. No es obligatorio para un curso de texto, pero el comprador de $97 lo espera.
 
-## 5. Criterio de “impecable”
+## 5. Deep dives y campaña (aplicado)
+
+Cada módulo tiene ahora un bloque **DEEP DIVE** con misión de 15 minutos, plantilla de log, self-check y una frase para compartir. Longitudes finales: **7.982 / 4.720 / 3.893 / 5.198 / 10.498 / 7.565** caracteres.
+
+El módulo 6 incluye la **campaña de 30 días**: cuatro semanas con misión diaria, fecha de inicio, fecha de revisión y un resultado que el alumno puede mostrar. Eso convierte el curso en un experimento con principio y final, no en una lectura.
+
+### Por qué está diseñado así
+
+- **Psicología del consumo:** misiones de 15 minutos (victoria pequeña), fechas de inicio y revisión (implementation intentions), logs que el alumno posee (efecto IKEA), self-checks (sesgo de finalización), cierre fuerte en el módulo 5 y revisión a 30 días (peak-end), y una promesa explícita de reembolso (reducción de riesgo).
+- **Antropología:** el curso reproduce un rito de paso: separación (módulo 3), liminalidad (módulo 4), incorporación (módulo 6). El círculo es una frontera simbólica; las 17 contraindicaciones son el tabú operativo; el log es el objeto que se lleva el iniciado.
+- **Sociología:** el alumno pasa de “lector” a “operador” (identidad y rol), con normas explícitas (no prometer resultados, etiquetar las afirmaciones), accountability (check-in y fechas públicas) y un grupo de referencia (la comunidad). El share prompt de cada módulo es la unidad mínima de prueba social.
+
+### El bucle viral
+
+1. Cada módulo termina con una frase compartible.
+2. La campaña de 30 días produce un resultado con fecha, no una opinión.
+3. El comprador publica el resultado; el afiliado lo amplifica con el cupón `GOETIA20`.
+4. La reseña en Hotmart cierra el círculo para el siguiente comprador.
+
+Sin reseñas y sin resultados publicados, no hay bucle. El curso ya da el material; el siguiente paso es que los primeros compradores lo ejecuten y lo cuenten.
+
+## 6. Criterio de “impecable”
 
 Para este producto, “profesional y científico” significa:
 
