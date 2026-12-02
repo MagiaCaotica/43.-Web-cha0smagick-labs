@@ -14,7 +14,7 @@ Hecho por API, verificado por lectura posterior:
 
 Pendiente y por qué:
 
-- **Reindexado del Market**: la ficha de afiliado de Codex y Chaos Tarot todavía muestra 0,1% y $0,01. La configuración ya está al 50%; el Market tiene su propia caché y aún no la ha refrescado. Comprobar en 24 h.
+- **Reindexado del Market**: la ficha de Codex y Chaos Tarot todavía muestra 0,1% y $0,01, y los libros que estaban sin programa aún no aparecen. La configuración ya está al 50%; el Market tiene su propia caché y la refresca por lotes. Codex salió de la lista al alternar `showOnMarket` para forzar el refresco; su programa sigue activo y volverá con el siguiente lote. Comprobar en 24 h.
 - **Order bump, upsell, categoría y Blueprint**: sus paneles son microfrontends que no cargan en este navegador (peticiones `remoteEntry.js` canceladas). Los cambios de dinero no se hacen a ciegas por API.
 
 ## 1. Lo que hay hoy en la cuenta
