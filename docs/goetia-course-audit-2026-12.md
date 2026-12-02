@@ -38,6 +38,8 @@ Otros defectos estructurales:
 | 4 | Añadida la plantilla real del script de una página (apertura, llamada, restricción, licencia, cierre). | 2.749 |
 | 5 | Escrito desde cero: 17 contraindicaciones, protocolo de 5 niveles, cierre de sesión fallida, aftercare, registro de incidente. | 7.467 |
 
+Longitud final de los seis módulos: **5.139 / 1.740 / 1.371 / 2.749 / 7.467 / 4.600** caracteres. El módulo 6 se escribió y se guardó después de la tabla de estado inicial; la fila “sin página” describe el estado anterior a la corrección.
+
 También se corrigieron:
 
 - La **ficha del producto** en Hotmart: ya no promete planetas ni la tabla completa; ahora dice “72-spirit index: name, rank, legions, office and the modern five-cabinet grouping”.
@@ -47,13 +49,12 @@ También se corrigieron:
 
 ## 4. Lo que sigue pendiente (no se puede llamar “completo” hasta hacerlo)
 
-1. **Módulo 6 — Integration.** No tiene página de contenido. El texto está listo en `docs/goetia-course-module6.html`; hay que crear la lección en Hotmart y pegarlo.
-2. **Tabla de referencia de los 72.** El módulo 2 dice “delivered with this module” y no hay adjunto. Opciones: (a) crear la tabla con columnas name/rank/legions/office/cabinet y adjuntarla; (b) cambiar la frase a “the index you build from the source” y eliminar la promesa. No inventar planetas ni metales.
-3. **Worksheet / checklist.** El módulo 3 ya apunta al 5, pero no hay PDF descargable. El módulo 5 contiene la lista; un PDF de una página sería el entregable.
-4. **Script de una página.** Ya está en el texto del módulo 4; si se quiere como descarga, adjuntarlo.
-5. **Rúbrica de evaluación.** No hay quiz ni criterio de finalización; el certificado no tiene contenido evaluable.
-6. **Precio.** $97 por 6 lecciones de texto, sin media ni tabla adjunta, frente a un competidor de $56 con 26 reseñas. Antes de subir tráfico: conseguir 10 reseñas y probar $47 vs $97.
-7. **Reseñas.** 0. Sin prueba social, el afiliado no convierte.
+1. **Worksheet / checklist descargable.** El módulo 3 apunta al 5 y el 5 contiene la lista, pero no hay PDF. Un PDF de una página con las 17 contraindicaciones y el protocolo de 5 niveles sería el entregable.
+2. **Script de una página descargable.** Ya está en el texto del módulo 4; adjuntarlo como PDF es opcional.
+3. **Rúbrica de evaluación.** No hay quiz ni criterio de finalización; el certificado no tiene contenido evaluable.
+4. **Precio.** $97 por 6 lecciones de texto, sin media, frente a un competidor de $56 con 26 reseñas. Antes de subir tráfico: conseguir 10 reseñas y probar $47 vs $97.
+5. **Reseñas.** 0. Sin prueba social, el afiliado no convierte.
+6. **Media.** 0 vídeos/audios. No es obligatorio para un curso de texto, pero el comprador de $97 lo espera.
 
 ## 5. Criterio de “impecable”
 
@@ -67,4 +68,4 @@ Para este producto, “profesional y científico” significa:
 - Entregables que existen: tabla, script, checklist.
 - Cero promesas que el alumno no pueda comprobar al abrir el curso.
 
-Con las correcciones actuales, el curso cumple 1, 2, 3, 4 y 5. Le faltan los entregables 6 y 7 y el módulo 6.
+Con las correcciones actuales, el curso cumple los seis módulos: historia con fuentes, modelo etiquetado, correspondencias honestas, peticiones verificables, seguridad completa (17 + 5 niveles) e integración. Quedan los entregables descargables (checklist/script), la rúbrica, las reseñas y la decisión de precio.
