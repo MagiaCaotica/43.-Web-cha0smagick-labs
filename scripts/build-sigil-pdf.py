@@ -2,6 +2,7 @@
 """Builds GOETIA-style editorial PDF for the Sigil course."""
 import json, os, re, html
 from weasyprint import HTML, CSS
+from markupsafe import escape as html_escape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "sigil-course", "content")
@@ -66,7 +67,7 @@ def figure(name, caption=""):
     if not os.path.exists(p):
         return ""
     cap = f'<p class="figcap">{html.escape(caption)}</p>' if caption else ""
-    return f'<figure class="fig"><img src="{rel(p)}" alt="">{cap}</figure>'
+    return f'<figure class="fig"><img src="{rel(p)}" alt="{html_escape(caption or name)}">{cap}</figure>'
 
 
 def box_class(body):
@@ -166,7 +167,7 @@ DOC = f"""<!DOCTYPE html>
 
 <section class="section">
 <h2>How to use this book</h2>
-<p class="lead">This is the printed companion to the course. The course has the videos, the demonstrations and the comments; this book has the method, the numbers and the record.</p>
+<p class="lead">This is the printed companion to the course. The course has the lessons and the missions; this book has the method, the numbers and the record.</p>
 <p>Work in order. Each lesson ends with a field mission of fifteen to twenty-five minutes and a self-check. Do the mission before the next lesson; the practice is the course, the reading is only the map.</p>
 <p>Every claim is labelled. That is not decoration: it is the difference between a practice you can keep for thirty years and a story you have to defend.</p>
 <table class="labels">
@@ -214,7 +215,7 @@ DOC = f"""<!DOCTYPE html>
 <tr><td>1</td><td>Behavioural</td><td></td><td></td><td></td><td></td></tr>
 <tr><td>2</td><td>Internal</td><td></td><td></td><td></td><td></td></tr>
 <tr><td>3</td><td>Outcome</td><td></td><td></td><td></td><td></td></tr>
-<tr><td>4</td><td>Control</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4</td><td>Control: same intention, no ritual</td><td></td><td></td><td></td><td></td></tr>
 </table>
 <h3>The Sunday review</h3>
 <ol>
@@ -226,7 +227,7 @@ DOC = f"""<!DOCTYPE html>
 <ol>
 <li>How many sigils did I make, and how many did I complete?</li>
 <li>How many met the pre-registered evidence?</li>
-<li>Did the control sigil perform the same as the others?</li>
+<li>Did the ritual-free block move at the same rate as the others?</li>
 <li>Which method produced the clearest logs?</li>
 <li>What will I stop doing?</li>
 </ol>
@@ -272,6 +273,52 @@ DOC = f"""<!DOCTYPE html>
 </table>
 </section>
 
+<section class="section" id="glossary">
+<h2>Glossary</h2>
+<p class="small">One line each. The first place to look when a term appears before its lesson.</p>
+<table class="gloss">
+<tr><th>Term</th><th>Meaning</th></tr>
+<tr><td>Sigil</td><td>A statement of intent compressed into a glyph, charged and released.</td></tr>
+<tr><td>Seal</td><td>A fixed symbol copied from a grimoire, not made by the operator.</td></tr>
+<tr><td>Talisman</td><td>A charged object kept rather than released.</td></tr>
+<tr><td>Statement</td><td>One sentence, one outcome, eight words or fewer.</td></tr>
+<tr><td>Glyph</td><td>The drawing: the statement turned into a shape that no longer reads as words.</td></tr>
+<tr><td>Charge</td><td>Holding the glyph once, at the peak of an altered state.</td></tr>
+<tr><td>Gnosis</td><td>An altered state used as the power supply of the working; an operational term.</td></tr>
+<tr><td>Inhibitory</td><td>Gnosis reached by reducing input: stillness, darkness, slow breath.</td></tr>
+<tr><td>Excitatory</td><td>Gnosis reached by increasing input: movement, drumming, fast rhythm.</td></tr>
+<tr><td>Release</td><td>One irreversible physical gesture that ends the working.</td></tr>
+<tr><td>Kamea</td><td>A magic square in which every row, column and diagonal has the same sum.</td></tr>
+<tr><td>Alphabet of desire</td><td>A personal set of shapes, one per letter, used to write a statement in private script.</td></tr>
+<tr><td>Rose</td><td>A disc of letters joined across the rim to generate a line figure.</td></tr>
+<tr><td>Pre-registration</td><td>Statement, evidence, disconfirmation and action, written before the ritual.</td></tr>
+<tr><td>Base rate</td><td>The probability the outcome would have had without the working.</td></tr>
+<tr><td>Disconfirmation</td><td>What you would have to see to conclude the working did nothing.</td></tr>
+<tr><td>Control working</td><td>The same intention and action plan, with the ritual removed.</td></tr>
+<tr><td>Intrusion</td><td>The thought returning after release; recorded, not interpreted.</td></tr>
+<tr><td>Surrogate</td><td>Doing a working on behalf of someone else; changes the operator, not the other person.</td></tr>
+<tr><td>Calibration</td><td>Whether your stated probabilities match how often things happen.</td></tr>
+</table>
+<p class="small">Standing terms in the tradition, used here with the meaning above: charge, banishing, licence to depart, book of results.</p>
+</section>
+
+<section class="section" id="models">
+<h2>Six model answers</h2>
+<p>One per module, short on purpose. Compare your own work against these; they are not the only right answer, but they show the standard.</p>
+<div class="model"><p class="notetitle">1 · THE BOUNDARY (MODULE 1)</p>
+<p>"I will not sigil for anyone's decision but my own. If a session goes past unease, I stop, open the door, and call Ana on +00 000 000 000. This working is closed."</p></div>
+<div class="model"><p class="notetitle">2 · THE STATEMENT (MODULE 2)</p>
+<p>"I send the proposal by the 15th." One verb, one object, eight words, dated, and the cause is mine. Evidence: the sent email. Disconfirmation: the 16th with nothing sent. Action: open the draft today.</p></div>
+<div class="model"><p class="notetitle">3 · THE GLYPH (MODULE 3)</p>
+<p>Statement in capitals, vowels out, repeats out, letters overlapped until the word disappears. The check is not beauty: squint, ask a stranger, hold it in one glance. If it still reads, it is not finished.</p></div>
+<div class="model"><p class="notetitle">4 · THE SESSION (MODULE 4)</p>
+<p>Text sent: "starting, back in twenty". Four in, six out, five minutes. Glyph picked up at minute five. Held once at minute seven. Looked away, exhaled, window open. Twenty minutes of washing up. Five lines in the log, same day.</p></div>
+<div class="model"><p class="notetitle">5 · THE LOG LINE (MODULE 5)</p>
+<p>12 Mar, 22:10. Base rate 40%. Evidence: proposal sent. Disconfirmation: nothing sent by the 16th. Verdict: yes, sent on the 14th. Interpretation: I wrote it on the 13th, the day after the session, which is what I said I would do.</p></div>
+<div class="model"><p class="notetitle">6 · THE REFUSAL (MODULE 6)</p>
+<p>"I can make a sigil with you, for an outcome you name, and I will tell you what it does and does not claim. I will not make one to change someone else's mind, and I will not do it instead of the medical or legal thing you need."</p></div>
+</section>
+
 <section class="section" id="sources">
 <h2>Sources and further reading</h2>
 <p><strong>Primary.</strong> Austin Osman Spare, <em>The Book of Pleasure (Self-Love): The Psychology of Ecstasy</em> (1913); <em>The Focus of Life</em> (1921). Ray Sherwin, <em>The Book of Results</em> (1978). Peter J. Carroll, <em>Liber Null</em> (1978); <em>Psychonaut</em> (1987). Jan Fries, <em>Visual Magick</em> (1992). Grant Morrison, <em>Pop Magic!</em> (in <em>Book of Lies</em>, 2002). Gordon White, <em>The Chaos Protocols</em> (2016).</p>
@@ -281,7 +328,7 @@ DOC = f"""<!DOCTYPE html>
 <p><strong>Safety.</strong> Hyperventilation and breathwork risk: standard resuscitation guidance on hypocapnia and syncope; drowning risk in water-based breathwork. Nothing in this book replaces clinical advice.</p>
 <div class="appbox">
 <h3>Continue in the course</h3>
-<p>27 lessons, the demonstrations, the 30-day campaign and the community. One-time payment, lifetime access.</p>
+<p>27 lessons, the 30-day campaign and the printable manual. One-time payment, lifetime access.</p>
 <p><a href="{COURSE}">{COURSE}</a></p>
 <h3>Companion app</h3>
 <p><strong>Sigil Generator</strong> — Android. Generate, store and record sigils offline.</p>
@@ -386,6 +433,10 @@ table.camp th:nth-child(2), table.camp td:nth-child(2) { width: 24mm; }
 .appbox p { font-size: 9pt; }
 table.trouble td { font-size: 8.4pt; }
 table.path td { font-size: 8.6pt; }
+table.gloss td { font-size: 8.4pt; }
+table.gloss td:first-child { width: 34mm; font-family: 'JetBrains Mono', monospace; font-size: 7.4pt; }
+.model { border-left: 2mm solid #b08d57; padding: 2mm 4mm; margin: 0 0 4mm; page-break-inside: avoid; }
+.model p { margin: 0; font-size: 9.4pt; }
 """
 
 os.makedirs(os.path.join(ROOT, "output"), exist_ok=True)
