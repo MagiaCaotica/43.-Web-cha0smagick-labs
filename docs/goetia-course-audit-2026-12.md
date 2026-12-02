@@ -77,7 +77,24 @@ El módulo 6 incluye la **campaña de 30 días**: cuatro semanas con misión dia
 
 Sin reseñas y sin resultados publicados, no hay bucle. El curso ya da el material; el siguiente paso es que los primeros compradores lo ejecuten y lo cuenten.
 
-## 6. Criterio de “impecable”
+## 6. Field Manual, quizzes y app
+
+Se ha producido el **GOETIA — Field Manual** (38 páginas, PDF) con:
+
+- portada generada, páginas de título, TOC con números de página, cabeceras y pies;
+- los seis módulos con misión, fallo común, self-check y espacio de notas;
+- la tabla de los 72 espíritus con rango, legiones, planeta por rango y oficio;
+- el apéndice de correspondencias (planeta por rango; elemento, metal, color e incienso derivados vía 777, etiquetados como derivados);
+- el script de una página, las 17 contraindicaciones, los cinco niveles y la campaña de 30 días;
+- **60 preguntas de quiz** (10 por módulo) con clave de respuestas;
+- página de la app de Goetia con QR a Google Play;
+- bibliografía y plantilla de log.
+
+El PDF está en `assets/downloads/GOETIA-Field-Manual.pdf` y se enlaza desde el módulo 1 y desde la landing. El generador reproducible es `scripts/build-goetia-manual.py`.
+
+La app promocionada es **Goetia: 72 Spirits Guide** (`com.cha0smagick.sigilgeneratorfinal`), con QR y enlace directo.
+
+## 7. Criterio de “impecable”
 
 Para este producto, “profesional y científico” significa:
 

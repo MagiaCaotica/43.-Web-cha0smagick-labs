@@ -1,0 +1,578 @@
+[
+ {
+  "n": 1,
+  "name": "Bael",
+  "rank": "King",
+  "legions": 66,
+  "office": "the first King, who appears as a cat, a toad, a man, or all three forms at once, and speaks with a hoarse voice; he teaches the art of invisibility.",
+  "planet": "Sun"
+ },
+ {
+  "n": 2,
+  "name": "Agares",
+  "rank": "Duke",
+  "legions": 31,
+  "office": "an old man riding a crocodile with a goshawk on his fist; he teaches languages, causes earthquakes, and makes those who stand still run and those who flee return.",
+  "planet": "Venus"
+ },
+ {
+  "n": 3,
+  "name": "Vassago",
+  "rank": "Prince",
+  "legions": 26,
+  "office": "whose nature is to declare things past and future and to discover all that is hidden or lost.",
+  "planet": "Jupiter"
+ },
+ {
+  "n": 4,
+  "name": "Samigina (Gamigin)",
+  "rank": "Marquis",
+  "legions": 30,
+  "office": "who appears as a small horse or ass, teaches the liberal sciences, and recounts the souls of those who died in sin.",
+  "planet": "Moon"
+ },
+ {
+  "n": 5,
+  "name": "Marbas",
+  "rank": "President",
+  "legions": 36,
+  "office": "a mighty lion who knows the mechanical arts, changes men into other shapes, and heals or causes diseases.",
+  "planet": "Mercury"
+ },
+ {
+  "n": 6,
+  "name": "Valefor",
+  "rank": "Duke",
+  "legions": 10,
+  "office": "a good familiar spirit with the head of a lion and that of an ass, who tempts his companions toward theft.",
+  "planet": "Venus"
+ },
+ {
+  "n": 7,
+  "name": "Amon",
+  "rank": "Marquis",
+  "legions": 40,
+  "office": "who appears as a wolf with a serpent's tail breathing fire, or as a man with the teeth of a dog; he knows past and future, procures love, and reconciles controversies.",
+  "planet": "Moon"
+ },
+ {
+  "n": 8,
+  "name": "Barbatos",
+  "rank": "Duke",
+  "legions": 30,
+  "office": "a bowman who, the text says, appears when the sun is in Sagittarius; he understands the singing of birds and the voices of other creatures, hunts out hidden treasures, and reconciles friends and rulers.",
+  "planet": "Venus"
+ },
+ {
+  "n": 9,
+  "name": "Paimon",
+  "rank": "King",
+  "legions": 200,
+  "office": "a King depicted as a crowned man riding a dromedary, attended by musicians whose instruments sound wherever he goes; he teaches all arts and sciences and can reveal the thoughts of others.",
+  "planet": "Sun"
+ },
+ {
+  "n": 10,
+  "name": "Buer",
+  "rank": "President",
+  "legions": 50,
+  "office": "who appears in the form of a wheel and teaches philosophy, both natural and moral, along with the virtues of herbs; he heals all infirmities.",
+  "planet": "Mercury"
+ },
+ {
+  "n": 11,
+  "name": "Gusion",
+  "rank": "Duke",
+  "legions": 40,
+  "office": "who shows the true meaning of all questions of past, present, and future, reconciles enemies, and dispenses honors and dignities.",
+  "planet": "Venus"
+ },
+ {
+  "n": 12,
+  "name": "Sitri",
+  "rank": "Prince",
+  "legions": 60,
+  "office": "with the head of a leopard and the wings of a griffin, who inflames men and women with love for one another.",
+  "planet": "Jupiter"
+ },
+ {
+  "n": 13,
+  "name": "Beleth",
+  "rank": "King",
+  "legions": 85,
+  "office": "a terrible and mighty King who commands eighty-five legions, and whose evocation, the text says, must be approached with courtesy and a hazel wand in hand.",
+  "planet": "Sun"
+ },
+ {
+  "n": 14,
+  "name": "Leraje (Leraie)",
+  "rank": "Marquis",
+  "legions": 30,
+  "office": "an archer in green attire who causes great battles and contests and aggravates wounds made by arrows.",
+  "planet": "Moon"
+ },
+ {
+  "n": 15,
+  "name": "Eligos",
+  "rank": "Duke",
+  "legions": 60,
+  "office": "a knightly figure bearing a lance, a banner, and a serpent, who discovers hidden things and knows the outcomes of wars.",
+  "planet": "Venus"
+ },
+ {
+  "n": 16,
+  "name": "Zepar",
+  "rank": "Duke",
+  "legions": 26,
+  "office": "a soldier in red attire who inflames women with love for men and, in the tradition, is associated with causing sterility.",
+  "planet": "Venus"
+ },
+ {
+  "n": 17,
+  "name": "Botis",
+  "rank": "President",
+  "legions": 60,
+  "office": "a President and Earl who appears as an ugly viper and then as a man with great teeth and horns; he reconciles friends and tells of past and future.",
+  "planet": "Mercury"
+ },
+ {
+  "n": 18,
+  "name": "Bathin",
+  "rank": "Duke",
+  "legions": 30,
+  "office": "a strong man with a serpent's tail riding a pale horse, who understands the virtues of herbs and precious stones and transports men swiftly between countries.",
+  "planet": "Venus"
+ },
+ {
+  "n": 19,
+  "name": "Sallos (Saleos)",
+  "rank": "Duke",
+  "legions": 30,
+  "office": "a gallant soldier riding a crocodile, whose office is to incite love between men and women.",
+  "planet": "Venus"
+ },
+ {
+  "n": 20,
+  "name": "Purson",
+  "rank": "King",
+  "legions": 22,
+  "office": "a King who appears as a lion-faced man riding a bear and carrying a vicious serpent; he knows hidden things, earthly treasures, and the affairs of past and future.",
+  "planet": "Sun"
+ },
+ {
+  "n": 21,
+  "name": "Marax (Morax)",
+  "rank": "President",
+  "legions": 36,
+  "office": "an Earl and President who teaches astronomy and the liberal sciences and provides wise and intelligent familiars.",
+  "planet": "Mercury"
+ },
+ {
+  "n": 22,
+  "name": "Ipos",
+  "rank": "Prince",
+  "legions": 36,
+  "office": "an Earl and Prince appearing as an angelic figure with the head of a lion, the feet of a goose, and the tail of a hare, who makes men bold and witty.",
+  "planet": "Jupiter"
+ },
+ {
+  "n": 23,
+  "name": "Aim (Aym)",
+  "rank": "Duke",
+  "legions": 26,
+  "office": "who sets cities, castles, and great places on fire, and appears with three heads: that of a serpent, a man bearing two stars on his forehead, and a calf.",
+  "planet": "Venus"
+ },
+ {
+  "n": 24,
+  "name": "Naberius (Naberus)",
+  "rank": "Marquis",
+  "legions": 19,
+  "office": "who appears as a black crane, restores lost honors and dignities, and makes men cunning in all arts and sciences.",
+  "planet": "Moon"
+ },
+ {
+  "n": 25,
+  "name": "Glasya",
+  "rank": "President/Earl",
+  "legions": 36,
+  "office": "Labolas — a President and Earl appearing as a dog with the wings of a griffin, who teaches the arts and sciences instantly, causes bloodshed, and foretells things to come.",
+  "planet": "Mercury"
+ },
+ {
+  "n": 26,
+  "name": "Bune (Bim)",
+  "rank": "Duke",
+  "legions": 30,
+  "office": "a dragon with three heads who raises the dead, changes their places at will, and makes men wise, eloquent, and rich.",
+  "planet": "Venus"
+ },
+ {
+  "n": 27,
+  "name": "Ronove (Ronové)",
+  "rank": "Marquis",
+  "legions": 19,
+  "office": "a Marquis and Earl who teaches the arts of languages and rhetoric and provides good servants acquainted with the tongues of men.",
+  "planet": "Moon"
+ },
+ {
+  "n": 28,
+  "name": "Berith",
+  "rank": "Duke",
+  "legions": 26,
+  "office": "a red soldier riding a red horse and wearing a golden crown, who turns all metals into gold and gives true answers of past, present, and to come.",
+  "planet": "Venus"
+ },
+ {
+  "n": 29,
+  "name": "Astaroth",
+  "rank": "Duke",
+  "legions": 40,
+  "office": "a great Duke appearing as an iniquitous angel riding a dragon-like beast and carrying a viper in his right hand; he knows past, present, and future and discloses the sciences and hidden treasures.",
+  "planet": "Venus"
+ },
+ {
+  "n": 30,
+  "name": "Forneus",
+  "rank": "Marquis",
+  "legions": 29,
+  "office": "who appears as a sea-monster, teaches rhetoric and the languages, and makes men beloved and renowned.",
+  "planet": "Moon"
+ },
+ {
+  "n": 31,
+  "name": "Foras (Forcas)",
+  "rank": "President",
+  "legions": 29,
+  "office": "who teaches logic and ethics, the virtues of herbs and precious stones, and makes men invisible, wise, eloquent, and long-lived.",
+  "planet": "Mercury"
+ },
+ {
+  "n": 32,
+  "name": "Asmoday (Asmodeus)",
+  "rank": "King",
+  "legions": 72,
+  "office": "a King with three heads, those of a bull, a man, and a ram, riding a dragon; he teaches arithmetic, geometry, and all handicrafts, and makes men invisible.",
+  "planet": "Sun"
+ },
+ {
+  "n": 33,
+  "name": "Gaap",
+  "rank": "Prince",
+  "legions": 66,
+  "office": "a President and Prince who teaches philosophy and the liberal sciences, transports men swiftly between countries, and governs amatory affairs.",
+  "planet": "Jupiter"
+ },
+ {
+  "n": 34,
+  "name": "Furfur",
+  "rank": "Earl",
+  "legions": 26,
+  "office": "a hart with a fiery tail who commands the winds and causes storms, but speaks only lies unless constrained within a triangle.",
+  "planet": "Mars"
+ },
+ {
+  "n": 35,
+  "name": "Marchosias",
+  "rank": "Marquis",
+  "legions": 30,
+  "office": "a wolf with the wings of a griffin and the tail of a serpent who breathes fire; the tradition says he hopes to return to heaven after twelve hundred years.",
+  "planet": "Moon"
+ },
+ {
+  "n": 36,
+  "name": "Stolas (Stolos)",
+  "rank": "Prince",
+  "legions": 26,
+  "office": "who appears as a raven or as a crowned man, and teaches astronomy, the virtues of herbs, and the values of precious stones.",
+  "planet": "Jupiter"
+ },
+ {
+  "n": 37,
+  "name": "Phenex (Phoenix)",
+  "rank": "Marquis",
+  "legions": 20,
+  "office": "who appears as the bird of that name with fiery-red plumage and a voice like a child; he likewise hopes, the text says, to return to heaven after twelve hundred years.",
+  "planet": "Moon"
+ },
+ {
+  "n": 38,
+  "name": "Halphas",
+  "rank": "Earl",
+  "legions": 26,
+  "office": "a stork who builds towers and cities and supplies them with weapons, and sends men-of-war to their appointed places.",
+  "planet": "Mars"
+ },
+ {
+  "n": 39,
+  "name": "Malphas",
+  "rank": "President",
+  "legions": 40,
+  "office": "who appears as a crow, builds high towers and palaces, reveals the desires of enemies, and, the text warns, receives sacrifices with deceit.",
+  "planet": "Mercury"
+ },
+ {
+  "n": 40,
+  "name": "Raum",
+  "rank": "Earl",
+  "legions": 30,
+  "office": "a crow who steals treasures from the houses of kings, carries them where commanded, and destroys the reputations of the great.",
+  "planet": "Mars"
+ },
+ {
+  "n": 41,
+  "name": "Focalor",
+  "rank": "Duke",
+  "legions": 30,
+  "office": "a man with the wings of a griffin who commands the winds and the seas and is said to drown men and sink the ships of war.",
+  "planet": "Venus"
+ },
+ {
+  "n": 42,
+  "name": "Vepar",
+  "rank": "Duke",
+  "legions": 29,
+  "office": "who appears in the form of a mermaid, guides the waters and the ships laden with arms, and is associated with putrefying wounds.",
+  "planet": "Venus"
+ },
+ {
+  "n": 43,
+  "name": "Sabnock (Sabnac)",
+  "rank": "Marquis",
+  "legions": 50,
+  "office": "an armed soldier with the head of a lion riding a pale horse, who builds high towers and camps and arms them with weapons.",
+  "planet": "Moon"
+ },
+ {
+  "n": 44,
+  "name": "Shax (Shaz)",
+  "rank": "Marquis",
+  "legions": 30,
+  "office": "who appears as a stock dove with a hoarse and subtle voice, who takes money from the houses of kings and, once commanded into the triangle, fetches treasures long lost.",
+  "planet": "Moon"
+ },
+ {
+  "n": 45,
+  "name": "Vine (Vinea)",
+  "rank": "King",
+  "legions": 36,
+  "office": "a King and Earl appearing as a lion mounted on a black horse and holding a viper; he destroys cities, uncovers witches and hidden things, and raises storms.",
+  "planet": "Sun"
+ },
+ {
+  "n": 46,
+  "name": "Bifrons",
+  "rank": "Earl",
+  "legions": 6,
+  "office": "who appears as a monster and then as a man; he teaches astrology, geometry, and the virtues of herbs and stones, and moves corpses to other places while lighting candles upon their graves.",
+  "planet": "Mars"
+ },
+ {
+  "n": 47,
+  "name": "Uvall (Vual)",
+  "rank": "Duke",
+  "legions": 37,
+  "office": "a mighty dromedary who procures the love of women and tells of things past, present, and to come.",
+  "planet": "Venus"
+ },
+ {
+  "n": 48,
+  "name": "Haagenti",
+  "rank": "President",
+  "legions": 33,
+  "office": "a bull with the wings of a griffin who transmutes all metals into gold and turns water into wine.",
+  "planet": "Mercury"
+ },
+ {
+  "n": 49,
+  "name": "Crocell (Crokel)",
+  "rank": "Duke",
+  "legions": 48,
+  "office": "an angelic figure who teaches geometry and the liberal sciences and is said to warm waters and discover baths.",
+  "planet": "Venus"
+ },
+ {
+  "n": 50,
+  "name": "Furcas",
+  "rank": "Knight",
+  "legions": 20,
+  "office": "the single Knight of the hierarchy, a cruel old man with a long beard and a hairy head riding a pale horse, who teaches philosophy, rhetoric, and the art of palmistry.",
+  "planet": "Saturn"
+ },
+ {
+  "n": 51,
+  "name": "Balam",
+  "rank": "King",
+  "legions": 40,
+  "office": "a King with three heads, bull, man, and ram, and the tail of a serpent, riding a bear; he gives true answers of past, present, and future, and makes men invisible and witty.",
+  "planet": "Sun"
+ },
+ {
+  "n": 52,
+  "name": "Alloces (Allocer)",
+  "rank": "Duke",
+  "legions": 36,
+  "office": "an armed soldier with the face of a lion riding a red horse, who teaches astronomy and the liberal sciences.",
+  "planet": "Venus"
+ },
+ {
+  "n": 53,
+  "name": "Caim (Camio)",
+  "rank": "President",
+  "legions": 30,
+  "office": "who first appears in the form of a bird called a thrush in the source text, and afterwards as a man carrying a sharp sword; he understands the voices of birds, cattle, and dogs, and gives true answers.",
+  "planet": "Mercury"
+ },
+ {
+  "n": 54,
+  "name": "Murmur (Murmus)",
+  "rank": "Duke",
+  "legions": 30,
+  "office": "a Duke and Earl appearing as a soldier riding a griffin and wearing a ducal crown, who teaches philosophy and constrains the souls of the dead.",
+  "planet": "Venus"
+ },
+ {
+  "n": 55,
+  "name": "Orobas",
+  "rank": "Prince",
+  "legions": 20,
+  "office": "who appears as a horse, gives true answers, procures dignities, and protects the magician from the malice of enemies.",
+  "planet": "Jupiter"
+ },
+ {
+  "n": 56,
+  "name": "Gremory (Gamori)",
+  "rank": "Duke",
+  "legions": 26,
+  "office": "a beautiful woman riding a camel, who shows treasures, tells of past, present, and future, and procures the love of women, especially of maidens.",
+  "planet": "Venus"
+ },
+ {
+  "n": 57,
+  "name": "Ose (Oso)",
+  "rank": "President",
+  "legions": 30,
+  "office": "a leopard who makes men witty or, when unbound, mad, and can transform the appearance of any man into that of another.",
+  "planet": "Mercury"
+ },
+ {
+  "n": 58,
+  "name": "Amy (Avnas)",
+  "rank": "President",
+  "legions": 36,
+  "office": "who appears as a flame of fire, teaches astrology and the liberal sciences, gives treasures, and hopes, the tradition says, to return to heaven after twelve hundred years.",
+  "planet": "Mercury"
+ },
+ {
+  "n": 59,
+  "name": "Orias (Oriax)",
+  "rank": "Marquis",
+  "legions": 30,
+  "office": "a lion riding a horse with a serpent's tail, who teaches the courses of the stars, transforms men, and distributes dignities and honors.",
+  "planet": "Moon"
+ },
+ {
+  "n": 60,
+  "name": "Vapula",
+  "rank": "Duke",
+  "legions": 36,
+  "office": "a lion with the wings of a griffin who teaches philosophy and the handicrafts.",
+  "planet": "Venus"
+ },
+ {
+  "n": 61,
+  "name": "Zagan",
+  "rank": "King",
+  "legions": 33,
+  "office": "a bull with the wings of a griffin who makes men witty, turns water into wine, blood into oil, and metal into the coin of that metal.",
+  "planet": "Sun"
+ },
+ {
+  "n": 62,
+  "name": "Valac (Volac)",
+  "rank": "President",
+  "legions": 30,
+  "office": "a small boy with the wings of an angel riding a two-headed dragon, who reveals serpents and finds hidden treasures.",
+  "planet": "Mercury"
+ },
+ {
+  "n": 63,
+  "name": "Andras",
+  "rank": "Marquis",
+  "legions": 30,
+  "office": "an angel with the head of a raven riding a black wolf and carrying a sharp sword, whose office is to sow discords and contentions.",
+  "planet": "Moon"
+ },
+ {
+  "n": 64,
+  "name": "Flauros (Haures)",
+  "rank": "Duke",
+  "legions": 20,
+  "office": "a terrible leopard who, when commanded, takes human form; he burns the magician's adversaries and tells of past, present, and future.",
+  "planet": "Venus"
+ },
+ {
+  "n": 65,
+  "name": "Andrealphus",
+  "rank": "Marquis",
+  "legions": 30,
+  "office": "who appears as a peacock with great noise, teaches geometry and astronomy, and can transform men into the likeness of birds.",
+  "planet": "Moon"
+ },
+ {
+  "n": 66,
+  "name": "Cimeies (Kimaris)",
+  "rank": "Marquis",
+  "legions": 20,
+  "office": "a valiant warrior riding a black horse, who teaches grammar, logic, and rhetoric, and discovers lost and hidden things.",
+  "planet": "Moon"
+ },
+ {
+  "n": 67,
+  "name": "Amdusias (Amdukias)",
+  "rank": "Duke",
+  "legions": 29,
+  "office": "who appears as a unicorn, causes trees to bend and fall, and gives musical harmonies whose instruments are heard but not seen.",
+  "planet": "Venus"
+ },
+ {
+  "n": 68,
+  "name": "Belial",
+  "rank": "King",
+  "legions": 80,
+  "office": "a King created next after Lucifer, who distributes senatorships and favors, and reconciles friends and enemies.",
+  "planet": "Sun"
+ },
+ {
+  "n": 69,
+  "name": "Decarabia",
+  "rank": "Marquis",
+  "legions": 30,
+  "office": "who appears as a star in a pentacle, knows the virtues of birds, and takes human form to serve as a familiar.",
+  "planet": "Moon"
+ },
+ {
+  "n": 70,
+  "name": "Seere (Seir)",
+  "rank": "Prince",
+  "legions": 26,
+  "office": "a beautiful man riding a winged horse, who travels with incredible swiftness across the earth and finds lost and hidden things.",
+  "planet": "Jupiter"
+ },
+ {
+  "n": 71,
+  "name": "Dantalion",
+  "rank": "Duke",
+  "legions": 36,
+  "office": "a man of many countenances, both of men and women, holding a book in his right hand; he knows all human thoughts and can change them at will.",
+  "planet": "Venus"
+ },
+ {
+  "n": 72,
+  "name": "Andromalius",
+  "rank": "Earl",
+  "legions": 36,
+  "office": "the last of the 72, a man holding a great serpent in his hand, whose office is to catch thieves, recover stolen goods, and punish all wickedness and deceit.",
+  "planet": "Mars"
+ }
+]
