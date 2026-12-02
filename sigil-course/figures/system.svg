@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <style>
+    .box { fill: none; stroke: #b08d57; stroke-width: 1.2; }
+    .t { font-family: Georgia, serif; font-size: 15px; fill: #1a1a1a; }
+    .s { font-family: monospace; font-size: 9px; fill: #777; letter-spacing: 1px; }
+    .arrow { stroke: #b08d57; stroke-width: 1.2; fill: none; }
+  </style>
+  <rect class="box" x="10" y="60" width="180" height="90" rx="2"/>
+  <text class="t" x="100" y="100" text-anchor="middle">Statement</text>
+  <text class="s" x="100" y="120" text-anchor="middle">ONE OUTCOME</text>
+  <rect class="box" x="240" y="60" width="180" height="90" rx="2"/>
+  <text class="t" x="330" y="100" text-anchor="middle">Glyph</text>
+  <text class="s" x="330" y="120" text-anchor="middle">UNREADABLE MARK</text>
+  <rect class="box" x="470" y="60" width="180" height="90" rx="2"/>
+  <text class="t" x="560" y="100" text-anchor="middle">Charge</text>
+  <text class="s" x="560" y="120" text-anchor="middle">ONE HOLD, AT PEAK</text>
+  <rect class="box" x="700" y="60" width="180" height="90" rx="2"/>
+  <text class="t" x="790" y="100" text-anchor="middle">Release</text>
+  <text class="s" x="790" y="120" text-anchor="middle">ONE GESTURE</text>
+  <path class="arrow" d="M190 105 H236" marker-end="url(#a)"/>
+  <path class="arrow" d="M420 105 H466" marker-end="url(#a)"/>
+  <path class="arrow" d="M650 105 H696" marker-end="url(#a)"/>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#b08d57"/>
+    </marker>
+  </defs>
+  <path class="arrow" d="M790 150 V200 H100 V150" marker-end="url(#a)" stroke-dasharray="3 3"/>
+  <text class="s" x="445" y="220" text-anchor="middle">RECORD: DATE · EVIDENCE · DISCONFIRMATION · ACTION</text>
+</svg>

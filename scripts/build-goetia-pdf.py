@@ -120,6 +120,10 @@ p { margin: 0 0 3mm; text-align: justify; hyphens: auto; }
 .toc ol { list-style: none; padding: 0; }
 .toc li { margin: 0 0 2.2mm; font-size: 10.2pt; }
 .toc a { color: #1a1a1a; text-decoration: none; }
+.coursebox { border: 1px solid #111; background: #fcfbf7; padding: 4mm 4.5mm; margin: 5mm 0 0; page-break-inside: avoid; }
+.coursebox .cbk { font-family: 'JetBrains Mono', monospace; font-size: 6.6pt; letter-spacing: 1.6px; color: #8a6d3b; margin: 0 0 2mm; }
+.coursebox p:last-child { margin: 0; }
+a { color: #7a5c2e; text-decoration: none; border-bottom: .4px solid #d8c9a0; }
 .toc a::after { content: leader('.') target-counter(attr(href), page); color: #8a6d3b; }
 """
 
@@ -179,6 +183,11 @@ DOC = f"""<!DOCTYPE html>
 <p><strong>Source hierarchy.</strong> The catalogue is a manuscript tradition. Weyer's <em>Pseudomonarchia Daemonum</em> (1563) is the closest textual ancestor; the Lemegeton is the seventeenth-century compilation; Mathers and Crowley printed the Goetia in 1904; Peterson's 2001 edition is the standard critical text. The seals reproduced here are public-domain line drawings from the Goetia tradition.</p>
 <p><strong>Safety.</strong> Read the protocol at the end before any session. If a session escalates, stop. The five-level protocol takes precedence over the ritual.</p>
 <p class="small">The descriptions are summaries, not a critical edition. Where an edition matters, cite the edition you are using.</p>
+<div class="coursebox">
+<p class="cbk">CONTINUE IN THE COURSE</p>
+<p>This catalogue is the companion to <strong>GOETIA: The 72 Spirits</strong>, the course. The lessons, the demonstrations and the field missions live there: <a href="https://hotmart.com/en/club/cha0smagick-labs-vip/products/9079189">open the Goetia course</a>.</p>
+<p>For the other half of the practice, building and testing your own sigils, the companion course is <strong>Sigil Magic: The Complete Method</strong>: <a href="https://hotmart.com/en/club/cha0smagick-labs-vip/products/9134929">open the Sigil Magic course</a>.</p>
+</div>
 </section>
 
 <nav class="toc">
@@ -225,7 +234,8 @@ DOC = f"""<!DOCTYPE html>
 <h2>Companion app</h2>
 <p><strong>Goetia: 72 Spirits Guide</strong> — Android. The 72 spirits, their seals and a structured ritual log in one app. One-time payment, offline, no subscription.</p>
 <img src="assets/images/goetia-app-qr.png" alt="QR code for the Goetia app on Google Play">
-<p class="url">https://play.google.com/store/apps/details?id=com.cha0smagick.sigilgeneratorfinal</p>
+<p class="url"><a href="https://play.google.com/store/apps/details?id=com.cha0smagick.sigilgeneratorfinal">https://play.google.com/store/apps/details?id=com.cha0smagick.sigilgeneratorfinal</a></p>
+<p class="small">Course: <a href="https://hotmart.com/en/club/cha0smagick-labs-vip/products/9079189">GOETIA, The 72 Spirits</a> · Public page: <a href="https://cha0smagicklabs.com/books/goetia-72-spirits-course.html">cha0smagicklabs.com/books/goetia-72-spirits-course.html</a></p>
 </section>
 
 <section class="section" id="sources">
@@ -236,6 +246,7 @@ DOC = f"""<!DOCTYPE html>
 <p><strong>Joseph H. Peterson, The Lesser Key of Solomon (Weiser, 2001).</strong> The standard critical edition; collates the Sloane manuscripts and prints all five books.</p>
 <p><strong>Skinner and Rankine, The Goetia of Dr Rudd.</strong> A manuscript-based edition with a different ritual layer.</p>
 <p><strong>Seals:</strong> public-domain line drawings from the Goetia tradition, via Wikimedia Commons.</p>
+<p class="small">Course and updates: <a href="https://hotmart.com/en/club/cha0smagick-labs-vip/products/9079189">GOETIA, The 72 Spirits</a> · <a href="https://cha0smagicklabs.com/books/goetia-72-spirits-course.html">public page</a></p>
 </section>
 
 <section class="section" id="log">

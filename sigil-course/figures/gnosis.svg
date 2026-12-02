@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+  <style>
+    .s { font-family: monospace; font-size: 9px; fill: #777; letter-spacing: 1px; }
+    .t { font-family: Georgia, serif; font-size: 13px; fill: #1a1a1a; }
+    .axis { stroke: #1a1a1a; stroke-width: 1; }
+    .tick { stroke: #b08d57; stroke-width: 1.4; }
+  </style>
+  <line class="axis" x1="60" y1="120" x2="840" y2="120"/>
+  <text class="t" x="60" y="105" text-anchor="middle">Inhibitory</text>
+  <text class="t" x="840" y="105" text-anchor="middle">Excitatory</text>
+  <text class="s" x="60" y="140" text-anchor="middle">REDUCE INPUT</text>
+  <text class="s" x="840" y="140" text-anchor="middle">INCREASE INPUT</text>
+
+  <line class="tick" x1="130" y1="112" x2="130" y2="128"/>
+  <text class="s" x="130" y="160" text-anchor="middle">DARKNESS</text>
+  <line class="tick" x1="260" y1="112" x2="260" y2="128"/>
+  <text class="s" x="260" y="160" text-anchor="middle">4–6 BREATH</text>
+  <line class="tick" x1="390" y1="112" x2="390" y2="128"/>
+  <text class="s" x="390" y="180" text-anchor="middle">MANTRA</text>
+  <line class="tick" x1="520" y1="112" x2="520" y2="128"/>
+  <text class="s" x="520" y="160" text-anchor="middle">DRUMMING</text>
+  <line class="tick" x1="650" y1="112" x2="650" y2="128"/>
+  <text class="s" x="650" y="180" text-anchor="middle">MOVEMENT</text>
+  <line class="tick" x1="770" y1="112" x2="770" y2="128"/>
+  <text class="s" x="770" y="160" text-anchor="middle">FAST BREATH*</text>
+  <text class="s" x="770" y="200" text-anchor="middle">*SEATED, LAND, 60 S MAX</text>
+</svg>
