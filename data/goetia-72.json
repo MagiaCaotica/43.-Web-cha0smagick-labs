@@ -5,7 +5,9 @@
   "rank": "King",
   "legions": 66,
   "office": "the first King, who appears as a cat, a toad, a man, or all three forms at once, and speaks with a hoarse voice; he teaches the art of invisibility.",
-  "planet": "Sun"
+  "planet": "Sun",
+  "description": "According to The Grand Grimoire, Bael (or Baal, Ba'al, Baell, Buel, Baël) is the head of the infernal powers. He is also the first demon listed in Wierus's Pseudomonarchia Daemonum. According to Wierus, Bael is the first King of Hell with estates in the east.",
+  "seal": "assets/goetia/seals/png/01-bael.png"
  },
  {
   "n": 2,
@@ -13,7 +15,9 @@
   "rank": "Duke",
   "legions": 31,
   "office": "an old man riding a crocodile with a goshawk on his fist; he teaches languages, causes earthquakes, and makes those who stand still run and those who flee return.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Agares (also Agreas) is a Duke of Hell, ruling 31 legions. He appears as an old man riding a crocodile with a goshawk on his fist; he teaches languages, causes earthquakes, and makes those who stand still run and those who flee return.",
+  "seal": "assets/goetia/seals/png/02-agares.png"
  },
  {
   "n": 3,
@@ -21,7 +25,9 @@
   "rank": "Prince",
   "legions": 26,
   "office": "whose nature is to declare things past and future and to discover all that is hidden or lost.",
-  "planet": "Jupiter"
+  "planet": "Jupiter",
+  "description": "Vassago (also Vasago, Usagoo) is a mighty Prince of Hell (see Hierarchy of demons), ruling over 26 legions of demons. He can be persuaded to tell the magician of events past and future, can discover hidden and lost things, and has a \"good\" nature. A partial description from The Lesser Key of Solomon is as follows: \"The Third Spirit is a Mighty Prince, being of the same nature as Agares.",
+  "seal": "assets/goetia/seals/png/03-vassago.png"
  },
  {
   "n": 4,
@@ -29,7 +35,9 @@
   "rank": "Marquis",
   "legions": 30,
   "office": "who appears as a small horse or ass, teaches the liberal sciences, and recounts the souls of those who died in sin.",
-  "planet": "Moon"
+  "planet": "Moon",
+  "description": "Gamigin (also Gamygin, Gamigm, Samigina, Gamygyn) is a Great Marquis of Hell, ruling over 30 legions of demons. He teaches all liberal sciences and gives an account of the souls of those who died in sin and who drowned in the sea, speaking with a rough voice. He also answers what is asked about, and stays with the conjurer until they are satisfied.",
+  "seal": "assets/goetia/seals/png/04-gamigin.png"
  },
  {
   "n": 5,
@@ -37,7 +45,9 @@
   "rank": "President",
   "legions": 36,
   "office": "a mighty lion who knows the mechanical arts, changes men into other shapes, and heals or causes diseases.",
-  "planet": "Mercury"
+  "planet": "Mercury",
+  "description": "Marbas (also Barbas) is a Great President of Hell, governing 36 legions of demons. He answers truly on hidden or secret things, causes and heals diseases, teaches mechanical arts, and changes men into other shapes. He is depicted as a great lion that, under the conjurer's request, changes shape into a man.",
+  "seal": "assets/goetia/seals/png/05-marbas.png"
  },
  {
   "n": 6,
@@ -45,7 +55,9 @@
   "rank": "Duke",
   "legions": 10,
   "office": "a good familiar spirit with the head of a lion and that of an ass, who tempts his companions toward theft.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Valefar (also Malaphar, Malephar, Valafar, Valefor) is a Duke of Hell, commanding 10 legions of demons. He tempts people to steal and is in charge of a good relationship among thieves. Valefar is considered a good familiar by his associates \"till they are caught in the trap.\" He is represented as a lion with the head of a man, or as a lion with the head of a donkey.",
+  "seal": "assets/goetia/seals/png/06-valefar.png"
  },
  {
   "n": 7,
@@ -53,7 +65,9 @@
   "rank": "Marquis",
   "legions": 40,
   "office": "who appears as a wolf with a serpent's tail breathing fire, or as a man with the teeth of a dog; he knows past and future, procures love, and reconciles controversies.",
-  "planet": "Moon"
+  "planet": "Moon",
+  "description": "Aamon (also Amon, ) is a Marquis of Hell, governing 40 infernal legions. He appears as a wolf with a serpent's tail who can breathe fire, or as a man with a raven's head, sometimes depicted with canine teeth. He tells of all things past and future.",
+  "seal": "assets/goetia/seals/png/07-aamon.png"
  },
  {
   "n": 8,
@@ -61,7 +75,9 @@
   "rank": "Duke",
   "legions": 30,
   "office": "a bowman who, the text says, appears when the sun is in Sagittarius; he understands the singing of birds and the voices of other creatures, hunts out hidden treasures, and reconciles friends and rulers.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "a bowman who, the text says, appears when the sun is in Sagittarius; he understands the singing of birds and the voices of other creatures, hunts out hidden treasures, and reconciles friends and rulers.",
+  "seal": "assets/goetia/seals/png/08-barbatos.png"
  },
  {
   "n": 9,
@@ -69,7 +85,9 @@
   "rank": "King",
   "legions": 200,
   "office": "a King depicted as a crowned man riding a dromedary, attended by musicians whose instruments sound wherever he goes; he teaches all arts and sciences and can reveal the thoughts of others.",
-  "planet": "Sun"
+  "planet": "Sun",
+  "description": "Paimon (also Paimonia, Paymon, Paymonia, Païmon, Bayemont, Baymon, Bayemon) is one of the Kings of Hell, more obedient to Lucifer than the other kings are, and has 200 legions of demons under his command. He has a great voice and roars as soon as he comes, speaking in this manner for a while until the conjurer compels him, and then he answers clearly the questions he is asked. When a conjurer invokes this demon, they must look towards the northwest, the direction of Paimon's house, and when Paimon appears, he must be allowed to ask the conjurer what they wish and be answered, in order to obtain the same from him.",
+  "seal": "assets/goetia/seals/png/09-paimon.png"
  },
  {
   "n": 10,
@@ -77,7 +95,9 @@
   "rank": "President",
   "legions": 50,
   "office": "who appears in the form of a wheel and teaches philosophy, both natural and moral, along with the virtues of herbs; he heals all infirmities.",
-  "planet": "Mercury"
+  "planet": "Mercury",
+  "description": "who appears in the form of a wheel and teaches philosophy, both natural and moral, along with the virtues of herbs; he heals all infirmities.",
+  "seal": "assets/goetia/seals/png/10-buer.png"
  },
  {
   "n": 11,
@@ -85,7 +105,9 @@
   "rank": "Duke",
   "legions": 40,
   "office": "who shows the true meaning of all questions of past, present, and future, reconciles enemies, and dispenses honors and dignities.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Gusion (also Gusoin, Gusoyn, Augusyon) is a strong Great Duke of Hell, ruling over 40 legions of demons. He tells all things past, present and future things, shows the meaning of all questions that are asked to him, reconciles friends, and gives honour and dignity. He is depicted as a baboon or according to some, in the form of a \"Xenopilus.\"",
+  "seal": "assets/goetia/seals/png/11-gusion.png"
  },
  {
   "n": 12,
@@ -93,7 +115,9 @@
   "rank": "Prince",
   "legions": 60,
   "office": "with the head of a leopard and the wings of a griffin, who inflames men and women with love for one another.",
-  "planet": "Jupiter"
+  "planet": "Jupiter",
+  "description": "Sitri (also Bitru, Sytry, Sytri) is a Great Prince of Hell, and reigns over 60 legions of demons. He causes men to love women and vice versa, and can make people bare themselves naked if desired. He is depicted with the face of a leopard and the wings of a griffin, but under the conjurer's request he changes into a very beautiful man.",
+  "seal": "assets/goetia/seals/png/12-sitri.png"
  },
  {
   "n": 13,
@@ -101,7 +125,9 @@
   "rank": "King",
   "legions": 85,
   "office": "a terrible and mighty King who commands eighty-five legions, and whose evocation, the text says, must be approached with courtesy and a hazel wand in hand.",
-  "planet": "Sun"
+  "planet": "Sun",
+  "description": "Beleth (also Bilet, Bileth, Byleth, Bilith) is a mighty and terrible King of Hell, having 85 legions of demons under his command. He rides a warhorse, and all kind of music is heard before him, according to most authors on demonology and the most known grimoires. According to Pseudomonarchia Daemonum, Ham, son of Noah, was the first in invoking him after the flood, and wrote a book on mathematics with his help.",
+  "seal": "assets/goetia/seals/png/13-beleth.png"
  },
  {
   "n": 14,
@@ -109,7 +135,9 @@
   "rank": "Marquis",
   "legions": 30,
   "office": "an archer in green attire who causes great battles and contests and aggravates wounds made by arrows.",
-  "planet": "Moon"
+  "planet": "Moon",
+  "description": "Leraje (also Leraie, Leraikha, Leraye, Loray, Oray) is a mighty Great Marquis of Hell, having 30 legions of demons under his power. He causes great battles and disputes, and makes gangrenous wounds caused by arrows. He is depicted as a gallant and handsome archer clad in green, carrying a bow and quiver.",
+  "seal": "assets/goetia/seals/png/14-leraje.png"
  },
  {
   "n": 15,
@@ -117,7 +145,9 @@
   "rank": "Duke",
   "legions": 60,
   "office": "a knightly figure bearing a lance, a banner, and a serpent, who discovers hidden things and knows the outcomes of wars.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Eligos (also Abigor, Eligor) is a Great Duke of Hell, ruling 60 legions of demons. He discovers hidden things and knows the future of wars and how soldiers should meet. He also attracts the favor of lords, knights and other important persons.",
+  "seal": "assets/goetia/seals/png/15-eligos.png"
  },
  {
   "n": 16,
@@ -125,7 +155,9 @@
   "rank": "Duke",
   "legions": 26,
   "office": "a soldier in red attire who inflames women with love for men and, in the tradition, is associated with causing sterility.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "a soldier in red attire who inflames women with love for men and, in the tradition, is associated with causing sterility.",
+  "seal": "assets/goetia/seals/png/16-zepar.png"
  },
  {
   "n": 17,
@@ -133,7 +165,9 @@
   "rank": "President",
   "legions": 60,
   "office": "a President and Earl who appears as an ugly viper and then as a man with great teeth and horns; he reconciles friends and tells of past and future.",
-  "planet": "Mercury"
+  "planet": "Mercury",
+  "description": "(President/Count) Botis (also Otis, Otius) is a President and Earl of Hell, commanding 60 legions of demons. He tells of all things past and future, and reconciles friends and foes. He is depicted as an ugly viper, but when he changes shape, he puts himself in human shape, with big teeth and two horns.",
+  "seal": "assets/goetia/seals/png/17-botis.png"
  },
  {
   "n": 18,
@@ -141,7 +175,9 @@
   "rank": "Duke",
   "legions": 30,
   "office": "a strong man with a serpent's tail riding a pale horse, who understands the virtues of herbs and precious stones and transports men swiftly between countries.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Bathin (also Bathym, Mathim, Marthim) is a Duke (Great Duke according to Pseudomonarchia Daemonum) of Hell, who has under his command 30 legions of demons. He knows the virtues of precious stones and herbs, and can bring men suddenly from one country to another. He helps one attain astral projection, and takes you wherever you want to go.",
+  "seal": "assets/goetia/seals/png/18-bathin.png"
  },
  {
   "n": 19,
@@ -149,7 +185,9 @@
   "rank": "Duke",
   "legions": 30,
   "office": "a gallant soldier riding a crocodile, whose office is to incite love between men and women.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Saleos (also Sallos, Zaleos) is a mighty Great Duke (a Great Earl according to Johann Weyer) of Hell, ruling 30 legions of demons, although Weyer does not mention anything concerning legions under his command. He is of a pacifist nature, and causes men to love women and women to love men. He is depicted as a gallant and handsome soldier, wearing a ducal crown, and riding a crocodile.",
+  "seal": "assets/goetia/seals/png/19-saleos.png"
  },
  {
   "n": 20,
@@ -157,7 +195,9 @@
   "rank": "King",
   "legions": 22,
   "office": "a King who appears as a lion-faced man riding a bear and carrying a vicious serpent; he knows hidden things, earthly treasures, and the affairs of past and future.",
-  "planet": "Sun"
+  "planet": "Sun",
+  "description": "Purson (also Curson, Pursan) is a Great King of Hell, being served and obeyed by 22 legions of demons.{{distinguish|Corson_(demon)Corson}} He knows of hidden things, can find treasures, and tells all things past, present and future. Taking a human or aerial body, he answers truly of all secret and divine things of Earth and the creation of the world. He also brings good familiars.",
+  "seal": "assets/goetia/seals/png/20-purson.png"
  },
  {
   "n": 21,
@@ -165,7 +205,9 @@
   "rank": "President",
   "legions": 36,
   "office": "an Earl and President who teaches astronomy and the liberal sciences and provides wise and intelligent familiars.",
-  "planet": "Mercury"
+  "planet": "Mercury",
+  "description": "(President/Count) Morax (also Foraii, Marax, Farax) is a President and Great Earl of Hell, having 36 legions of demons under his command. He teaches astronomy and all other liberal sciences, and gives good and wise familiars that know the virtues of all herbs and precious stones. He is depicted as a big bull with the face of a man, as well as a man with the face of a bull.",
+  "seal": "assets/goetia/seals/png/21-morax.png"
  },
  {
   "n": 22,
@@ -173,7 +215,9 @@
   "rank": "Prince",
   "legions": 36,
   "office": "an Earl and Prince appearing as an angelic figure with the head of a lion, the feet of a goose, and the tail of a hare, who makes men bold and witty.",
-  "planet": "Jupiter"
+  "planet": "Jupiter",
+  "description": "(Prince/Count) Ipos (also Aiperos, Ayperos, Ayporos, Ipes) is a Prince and powerful Earl of Hell (a Duke to some authors), having 36 legions of demons under his command. He knows and can reveal all things past, present, and future. He can make men witty and valiant.",
+  "seal": "assets/goetia/seals/png/22-ipos.png"
  },
  {
   "n": 23,
@@ -181,7 +225,9 @@
   "rank": "Duke",
   "legions": 26,
   "office": "who sets cities, castles, and great places on fire, and appears with three heads: that of a serpent, a man bearing two stars on his forehead, and a calf.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Aim (also Aym, Haborym) is a very strong Great Duke of Hell, ruling over 26 legions of demons. He sets cities, castles and great places on fire, makes men witty in all ways, and gives true answers concerning private matters. He is depicted as a man (handsome to some sources), but with three heads, one of a serpent, the second of a man, and the third of a cat to most authors, although some say of a calf, riding a viper, and carrying in his hand a lit firebrand with which he sets the requested things on fire.",
+  "seal": "assets/goetia/seals/png/23-aim.png"
  },
  {
   "n": 24,
@@ -189,7 +235,9 @@
   "rank": "Marquis",
   "legions": 19,
   "office": "who appears as a black crane, restores lost honors and dignities, and makes men cunning in all arts and sciences.",
-  "planet": "Moon"
+  "planet": "Moon",
+  "description": "The demon Naberius (also Naberus, Nebiros, Cerberus, Cerbere) was first mentioned by Johannes Wier in 1583. He is supposedly the most valiant Marquis of Hell, and has 19 legions of demons under his command. He makes men cunning in all arts, but especially in rhetoric, speaking with a hoarse voice.",
+  "seal": "assets/goetia/seals/png/24-naberius.png"
  },
  {
   "n": 25,
@@ -197,7 +245,9 @@
   "rank": "President/Earl",
   "legions": 36,
   "office": "Labolas — a President and Earl appearing as a dog with the wings of a griffin, who teaches the arts and sciences instantly, causes bloodshed, and foretells things to come.",
-  "planet": "Mercury"
+  "planet": "Mercury",
+  "description": "A President and Earl who appears as a dog with the wings of a griffin. He teaches all arts and sciences, incites bloodshed, tells of things past and future, and procures love.",
+  "seal": "assets/goetia/seals/png/25-glasya.png"
  },
  {
   "n": 26,
@@ -205,7 +255,9 @@
   "rank": "Duke",
   "legions": 30,
   "office": "a dragon with three heads who raises the dead, changes their places at will, and makes men wise, eloquent, and rich.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Buné is a mighty and strong Great Duke of Hell, having 30 legions of demons under his command. He changes the place of the dead and makes them demons that are under his power to gather together upon those sepulchres. Buné makes men eloquent and wise, and gives true answers to their demands and also richness.",
+  "seal": "assets/goetia/seals/png/26-bune.png"
  },
  {
   "n": 27,
@@ -213,7 +265,9 @@
   "rank": "Marquis",
   "legions": 19,
   "office": "a Marquis and Earl who teaches the arts of languages and rhetoric and provides good servants acquainted with the tongues of men.",
-  "planet": "Moon"
+  "planet": "Moon",
+  "description": "(Marquis/Count) Ronové (also Ronove, Roneve, Ronwe, Ronoweh) is a Marquis and Great Earl of Hell, commanding 19 legions of demons. He teaches rhetoric, languages, and gives good and loyal servants and the favour of friends and foes. He is described as a monster holding a staff, without detailing his appearance.'s Dictionnaire Infernal.]]",
+  "seal": "assets/goetia/seals/png/27-ronove.png"
  },
  {
   "n": 28,
@@ -221,7 +275,9 @@
   "rank": "Duke",
   "legions": 26,
   "office": "a red soldier riding a red horse and wearing a golden crown, who turns all metals into gold and gives true answers of past, present, and to come.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Berith (also Baal-berith, Baal Berith, Ba'al Berith, El Berith) is a powerful and terrible Great Duke of Hell, having 26 legions of demons under his command. He tells things of the past, present and future with true answers; he can also turn all metals into gold, give dignities to men and confirm them. He speaks with a clear and subtle voice, and as recounted in Aleister Crowley's Illustrated Goetia, he is a liar when not answering questions.",
+  "seal": "assets/goetia/seals/png/28-baalberith.png"
  },
  {
   "n": 29,
@@ -229,7 +285,9 @@
   "rank": "Duke",
   "legions": 40,
   "office": "a great Duke appearing as an iniquitous angel riding a dragon-like beast and carrying a viper in his right hand; he knows past, present, and future and discloses the sciences and hidden treasures.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Astaroth (also Ashtaroth, Astarot, Asteroth, Astetoth) is referred to in The Lesser Key of Solomon as a very powerful Great Duke of Hell who commands 40 legions of demons. .]] In art, in the Dictionnaire Infernal, Astaroth is depicted as a nude man with feathered wings, wearing a crown, holding a serpent in one hand, and riding a beast with dragon-like wings and a serpent-like tail. According to Sebastien Michaelis, he is a demon of the First Hierarchy, who seduces by means of laziness, vanity, and rationalized philosophies.",
+  "seal": "assets/goetia/seals/png/29-astaroth.png"
  },
  {
   "n": 30,
@@ -237,7 +295,9 @@
   "rank": "Marquis",
   "legions": 29,
   "office": "who appears as a sea-monster, teaches rhetoric and the languages, and makes men beloved and renowned.",
-  "planet": "Moon"
+  "planet": "Moon",
+  "description": "who appears as a sea-monster, teaches rhetoric and the languages, and makes men beloved and renowned.",
+  "seal": "assets/goetia/seals/png/30-forneus.png"
  },
  {
   "n": 31,
@@ -245,7 +305,9 @@
   "rank": "President",
   "legions": 29,
   "office": "who teaches logic and ethics, the virtues of herbs and precious stones, and makes men invisible, wise, eloquent, and long-lived.",
-  "planet": "Mercury"
+  "planet": "Mercury",
+  "description": "Foras (also Forcas, Forrasis) is a powerful President of Hell, being obeyed by 29 legions of demons. He teaches logic and ethics in all their branches, the virtues of all herbs and precious stones, can make a man witty, eloquent, invisible, and live long, and can discover treasures and recover lost things. He is depicted as a strong man.",
+  "seal": "assets/goetia/seals/png/31-foras.png"
  },
  {
   "n": 32,
@@ -253,7 +315,9 @@
   "rank": "King",
   "legions": 72,
   "office": "a King with three heads, those of a bull, a man, and a ram, riding a dragon; he teaches arithmetic, geometry, and all handicrafts, and makes men invisible.",
-  "planet": "Sun"
+  "planet": "Sun",
+  "description": "Asmodeus (also Ashmodai, Ashmedai, Asmoday, Asmodai) appears as the King 'Asmoday' in the Ars Goetia, where he is said to have a seal in gold and is listed as number thirty-two according to respective rank. He \"is strong, powerful and appears with three heads; the first is like a bull, the second like a man, and the third like a ram or a goat; the tail of a serpent, and from his mouth issue flames of fire.\" Also, he sits upon an infernal dragon, holds a lance with a banner, and amongst the legions of Amaymon, Asmoday governs 72 legions of inferior spirits.",
+  "seal": "assets/goetia/seals/png/32-asmodeus.png"
  },
  {
   "n": 33,
@@ -261,7 +325,9 @@
   "rank": "Prince",
   "legions": 66,
   "office": "a President and Prince who teaches philosophy and the liberal sciences, transports men swiftly between countries, and governs amatory affairs.",
-  "planet": "Jupiter"
+  "planet": "Jupiter",
+  "description": "(Prince/President) Gaap (also Goap, Tap, Taob, Coap) is a mighty Prince and Great President of Hell, commanding 66 legions of demons. He is, according to The Lesser Key of Solomon, the king and prince of the southern region of Hell and Earth, and according to the Pseudomonarchia Daemonum, the king of the western region and as mighty as Beleth, but for both he is the guide of the four kings (the others being Ziminiar, Corson and Amaymon, although some translations of The Lesser Key of Solomon consider Belial, Beleth, Asmodai and Gaap, not giving detail on the cardinal point they rule). He is said to be better conjured to appear when the Sun is in a southern zodiacal sign.",
+  "seal": "assets/goetia/seals/png/33-gaap.png"
  },
  {
   "n": 34,
@@ -269,7 +335,9 @@
   "rank": "Earl",
   "legions": 26,
   "office": "a hart with a fiery tail who commands the winds and causes storms, but speaks only lies unless constrained within a triangle.",
-  "planet": "Mars"
+  "planet": "Mars",
+  "description": "An Earl who appears as a hart with a fiery tail. He causes love between men and women, raises storms and thunder, and teaches hidden and divine things.",
+  "seal": "assets/goetia/seals/png/34-furfur.png"
  },
  {
   "n": 35,
@@ -277,7 +345,9 @@
   "rank": "Marquis",
   "legions": 30,
   "office": "a wolf with the wings of a griffin and the tail of a serpent who breathes fire; the tradition says he hopes to return to heaven after twelve hundred years.",
-  "planet": "Moon"
+  "planet": "Moon",
+  "description": "Marchosias (also Marchocias) is a powerful Great Marquis of Hell, commanding 30 legions of demons. He is a strong and excellent fighter and very reliable to the conjurer, giving true answers to all questions. Marchosias hoped after 1,200 years to return to heaven with the non-fallen angels, but he is deceived in that hope.",
+  "seal": "assets/goetia/seals/png/35-marchosias.png"
  },
  {
   "n": 36,
@@ -285,7 +355,9 @@
   "rank": "Prince",
   "legions": 26,
   "office": "who appears as a raven or as a crowned man, and teaches astronomy, the virtues of herbs, and the values of precious stones.",
-  "planet": "Jupiter"
+  "planet": "Jupiter",
+  "description": "Stolas",
+  "seal": "assets/goetia/seals/png/36-stolas.png"
  },
  {
   "n": 37,
@@ -293,7 +365,9 @@
   "rank": "Marquis",
   "legions": 20,
   "office": "who appears as the bird of that name with fiery-red plumage and a voice like a child; he likewise hopes, the text says, to return to heaven after twelve hundred years.",
-  "planet": "Moon"
+  "planet": "Moon",
+  "description": "Phenex (also Pheynix, Phoenix, Phoeniex) is a Great Marquis of Hell, having 20 legions of demons under his command. He teaches all wonderful sciences, is an excellent poet, and is very obedient to the conjuror. Phenex hopes to return to Heaven after 1,200 years, but he is deceived in this hope.",
+  "seal": "assets/goetia/seals/png/37-phenex.png"
  },
  {
   "n": 38,
@@ -301,7 +375,9 @@
   "rank": "Earl",
   "legions": 26,
   "office": "a stork who builds towers and cities and supplies them with weapons, and sends men-of-war to their appointed places.",
-  "planet": "Mars"
+  "planet": "Mars",
+  "description": "Halphas (also Malthus, Malthas, Malthous) is an Earl of Hell, commanding 26 legions of demons, who is said to have a rough voice when speaking. He is often depicted in the shape of a stork, though most manuscripts describe Malthus as a hoarse-voiced stock dove. Malthus builds towers and fills them with ammunition and weapons, an armorer of sorts.",
+  "seal": "assets/goetia/seals/png/38-halphas.png"
  },
  {
   "n": 39,
@@ -309,7 +385,9 @@
   "rank": "President",
   "legions": 40,
   "office": "who appears as a crow, builds high towers and palaces, reveals the desires of enemies, and, the text warns, receives sacrifices with deceit.",
-  "planet": "Mercury"
+  "planet": "Mercury",
+  "description": "who appears as a crow, builds high towers and palaces, reveals the desires of enemies, and, the text warns, receives sacrifices with deceit.",
+  "seal": "assets/goetia/seals/png/39-malphas.png"
  },
  {
   "n": 40,
@@ -317,7 +395,9 @@
   "rank": "Earl",
   "legions": 30,
   "office": "a crow who steals treasures from the houses of kings, carries them where commanded, and destroys the reputations of the great.",
-  "planet": "Mars"
+  "planet": "Mars",
+  "description": "Raum (also Raim, Raym, Räum) is a Great Earl of Hell, ruling 30 legions of demons. He is depicted as a crow which adopts a human form at the request of the conjurer. Raum steals treasures out of kings' houses, carrying them where he wishes, and destroys cities and dignities of men (He is said to have great dispraise for dignities).",
+  "seal": "assets/goetia/seals/png/40-raum.png"
  },
  {
   "n": 41,
@@ -325,7 +405,9 @@
   "rank": "Duke",
   "legions": 30,
   "office": "a man with the wings of a griffin who commands the winds and the seas and is said to drown men and sink the ships of war.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Focalor (also Forcalor, Furcalor; not to be confused with Focalors, a character in Genshin Impact) is a powerful Great Duke of Hell, commanding 30 legions of demons. Focalor is mentioned in The Lesser Key of Solomon as the 41st of the 72 goetic demons. According to the grimoire, Focalor appears in the form of a man with a griffin's wings, kills men, drowns them, and overthrows warships, but if commanded by the conjurer, he will not harm any man or thing.",
+  "seal": "assets/goetia/seals/png/41-focalor.png"
  },
  {
   "n": 42,
@@ -333,7 +415,9 @@
   "rank": "Duke",
   "legions": 29,
   "office": "who appears in the form of a mermaid, guides the waters and the ships laden with arms, and is associated with putrefying wounds.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Vepar (also Separ, Vephar) is a strong Great Duke of Hell, ruling over 29 legions of demons. He governs the waters and guides armoured ships laden with ammunition and weapons. He can also make, if requested, the sea rough and stormy, and to appear full of ships.",
+  "seal": "assets/goetia/seals/png/42-vepar.png"
  },
  {
   "n": 43,
@@ -341,7 +425,9 @@
   "rank": "Marquis",
   "legions": 50,
   "office": "an armed soldier with the head of a lion riding a pale horse, who builds high towers and camps and arms them with weapons.",
-  "planet": "Moon"
+  "planet": "Moon",
+  "description": "Sabnock (also Sab Nac, Sabnac, Sabnach, Sabnack, Sabnacke, Salmac, and Savnock) is a mighty Great Marquis of Hell, having 50 legions of demons under his command. He builds high towers, castles and cities, furnishing them with weapons, ammunition, etc., gives good familiars, and can afflict men for several days making their wounds and sores gangrenous or filling them with worms. Sabnock is depicted as a soldier with armor and weapons, the head of a lion, and riding a pale horse.",
+  "seal": "assets/goetia/seals/png/43-sabnock.png"
  },
  {
   "n": 44,
@@ -349,7 +435,9 @@
   "rank": "Marquis",
   "legions": 30,
   "office": "who appears as a stock dove with a hoarse and subtle voice, who takes money from the houses of kings and, once commanded into the triangle, fetches treasures long lost.",
-  "planet": "Moon"
+  "planet": "Moon",
+  "description": "Shax (also Chax, Shan, Shass, Shaz, Scox) is a Great Marquis of Hell, having power over 30 legions of demons on evil horses. He takes away the sight, hearing and understanding of any person under the conjurer's request, and steals money out of kings' houses, carrying it back to the people. He also steals horses and everything the conjurer asks.",
+  "seal": "assets/goetia/seals/png/44-shax.png"
  },
  {
   "n": 45,
@@ -357,7 +445,9 @@
   "rank": "King",
   "legions": 36,
   "office": "a King and Earl appearing as a lion mounted on a black horse and holding a viper; he destroys cities, uncovers witches and hidden things, and raises storms.",
-  "planet": "Sun"
+  "planet": "Sun",
+  "description": "(King/Count) Vine (also Viné, Vinea) is a King and Earl of Hell, commanding 36 legions of demons. He can tell all things present, past, and future, discover witches and hidden things, create storms and make the water rough by means of them, and also bring down walls and build towers. Vine is portrayed as a lion holding a snake in his hand and riding a black horse.",
+  "seal": "assets/goetia/seals/png/45-vine.png"
  },
  {
   "n": 46,
@@ -365,7 +455,9 @@
   "rank": "Earl",
   "legions": 6,
   "office": "who appears as a monster and then as a man; he teaches astrology, geometry, and the virtues of herbs and stones, and moves corpses to other places while lighting candles upon their graves.",
-  "planet": "Mars"
+  "planet": "Mars",
+  "description": "An Earl who appears first as a monster and then as a man. He teaches astrology, geometry, and the virtues of stones, woods and herbs; he changes corpses from one place to another, and gives familiar spirits.",
+  "seal": "assets/goetia/seals/png/46-bifrons.png"
  },
  {
   "n": 47,
@@ -373,7 +465,9 @@
   "rank": "Duke",
   "legions": 37,
   "office": "a mighty dromedary who procures the love of women and tells of things past, present, and to come.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Vual (also Uvall, Voval, Vreal, Wal, Wall) is a mighty Great Duke of Hell, commanding 37 legions of demons. He gives the love of women, causes friendship between friends and foes, and tells things past, present and to come. Vual is depicted as a dromedary that after a while changes shape into a man, and speaks the Egyptian language, but not perfectly, with a deep voice.",
+  "seal": "assets/goetia/seals/png/47-vual.png"
  },
  {
   "n": 48,
@@ -381,7 +475,9 @@
   "rank": "President",
   "legions": 33,
   "office": "a bull with the wings of a griffin who transmutes all metals into gold and turns water into wine.",
-  "planet": "Mercury"
+  "planet": "Mercury",
+  "description": "Haagenti (also Haage, Hage, Hgog) is a Great President of Hell, ruling over 33 legions of demons. He makes men wise by instructing them in every subject, transmutes all metals into gold, and changes wine into water and water into wine. Haagenti is depicted as a big bull with the wings of a griffin, changing into a man under request of the conjurer.'s Dictionnaire Infernal, 1863 edition.]]",
+  "seal": "assets/goetia/seals/png/48-haagenti.png"
  },
  {
   "n": 49,
@@ -389,7 +485,9 @@
   "rank": "Duke",
   "legions": 48,
   "office": "an angelic figure who teaches geometry and the liberal sciences and is said to warm waters and discover baths.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Crocell (also Crokel, Procell) is the 49th spirit of the Ars Goetia, manifesting as an angel with a tendency to speak in dark and mysterious ways. Once a member of the Powers, he is now a Duke of Hell who rules over 48 legions of demons. When summoned by a conjuror, he can teach geometry and other liberal sciences.",
+  "seal": "assets/goetia/seals/png/49-crocell.png"
  },
  {
   "n": 50,
@@ -397,7 +495,9 @@
   "rank": "Knight",
   "legions": 20,
   "office": "the single Knight of the hierarchy, a cruel old man with a long beard and a hairy head riding a pale horse, who teaches philosophy, rhetoric, and the art of palmistry.",
-  "planet": "Saturn"
+  "planet": "Saturn",
+  "description": "Furcas (also Forcas) is the sole Knight of Hell, ruling over 20 legions of demons. He teaches philosophy, astronomy, rhetoric, logic, chiromancy and pyromancy. Furcas is depicted as a strong old man with white hair and long white beard, who rides a horse while holding a sharp weapon (pitch fork).'s Dictionnaire Infernal.]] The etymology of his name may be derived from the Latin word furca, meaning fork, or from Greco-Roman also meaning a sepulchre (tomb).",
+  "seal": "assets/goetia/seals/png/50-furcas.png"
  },
  {
   "n": 51,
@@ -405,7 +505,9 @@
   "rank": "King",
   "legions": 40,
   "office": "a King with three heads, bull, man, and ram, and the tail of a serpent, riding a bear; he gives true answers of past, present, and future, and makes men invisible and witty.",
-  "planet": "Sun"
+  "planet": "Sun",
+  "description": "Balam (also Balaam, Balan) is a great and powerful King of Hell, commanding 40 legions of demons. He gives perfect answers on all things past, present, and future, and can also make men invisible and witty. Balam is depicted as being three-headed.",
+  "seal": "assets/goetia/seals/png/51-balam.png"
  },
  {
   "n": 52,
@@ -413,7 +515,9 @@
   "rank": "Duke",
   "legions": 36,
   "office": "an armed soldier with the face of a lion riding a red horse, who teaches astronomy and the liberal sciences.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Allocer (also Alocer, Alloces) is a Great Duke of Hell, having 36 legions of demons under his command. He induces people to immorality and teaches arts and all mysteries of the sky. He is described by Johann Weyer as appearing in the shape of a knight mounted on an enormous horse.",
+  "seal": "assets/goetia/seals/png/52-allocer.png"
  },
  {
   "n": 53,
@@ -421,7 +525,9 @@
   "rank": "President",
   "legions": 30,
   "office": "who first appears in the form of a bird called a thrush in the source text, and afterwards as a man carrying a sharp sword; he understands the voices of birds, cattle, and dogs, and gives true answers.",
-  "planet": "Mercury"
+  "planet": "Mercury",
+  "description": "Camio (also Caim, Caym) is a Great President of Hell, ruling over 30 legions of demons. Much detail is offered. He is a good disputer, gives men the understanding of the voices of birds, cattle, dogs, and other animals, and of the noise of the waters too, and gives true answers concerning things to come.",
+  "seal": "assets/goetia/seals/png/53-caim.png"
  },
  {
   "n": 54,
@@ -429,7 +535,9 @@
   "rank": "Duke",
   "legions": 30,
   "office": "a Duke and Earl appearing as a soldier riding a griffin and wearing a ducal crown, who teaches philosophy and constrains the souls of the dead.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "(Duke/Count) Murmur (also Murmus, Murmuur, Murmux) is a Great Duke and Earl of Hell, having 30 legions of demons under his command. He teaches philosophy, and can oblige the souls of the deceased to appear before the conjurer to answer every desired question. Murmur is depicted as a soldier riding a vulture or a griffin, and wearing a ducal crown.",
+  "seal": "assets/goetia/seals/png/54-murmur.png"
  },
  {
   "n": 55,
@@ -437,7 +545,9 @@
   "rank": "Prince",
   "legions": 20,
   "office": "who appears as a horse, gives true answers, procures dignities, and protects the magician from the malice of enemies.",
-  "planet": "Jupiter"
+  "planet": "Jupiter",
+  "description": "who appears as a horse, gives true answers, procures dignities, and protects the magician from the malice of enemies.",
+  "seal": "assets/goetia/seals/png/55-orobas.png"
  },
  {
   "n": 56,
@@ -445,7 +555,9 @@
   "rank": "Duke",
   "legions": 26,
   "office": "a beautiful woman riding a camel, who shows treasures, tells of past, present, and future, and procures the love of women, especially of maidens.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Gemory (also Gamory, Gremory, Gomory, Gamori, Gaeneron, Gemon, Gemyem) is a strong Duke of Hell, governing 26 legions of demons. He tells all things past, present and future, about hidden treasures, and procures the love of women, young and old, but especially maidens. He is depicted as appearing in the form of a beautiful woman with the crown of a duchess tied around her waist, and riding a camel.",
+  "seal": "assets/goetia/seals/png/56-gremory.png"
  },
  {
   "n": 57,
@@ -453,7 +565,9 @@
   "rank": "President",
   "legions": 30,
   "office": "a leopard who makes men witty or, when unbound, mad, and can transform the appearance of any man into that of another.",
-  "planet": "Mercury"
+  "planet": "Mercury",
+  "description": "Ose (also Osé, Oze, Oso, Voso) is a Great President of Hell, ruling 30 legions of demons. He makes men wise in all liberal sciences and gives true answers concerning divine and secret things; he also brings insanity to any person the conjurer wishes, making them believe that they are the creature or thing the magician desired, or makes that person think he is a king and wearing a crown, or a pope. Ose is depicted as a leopard that after a while changes into a man.",
+  "seal": "assets/goetia/seals/png/57-ose.png"
  },
  {
   "n": 58,
@@ -461,7 +575,9 @@
   "rank": "President",
   "legions": 36,
   "office": "who appears as a flame of fire, teaches astrology and the liberal sciences, gives treasures, and hopes, the tradition says, to return to heaven after twelve hundred years.",
-  "planet": "Mercury"
+  "planet": "Mercury",
+  "description": "Amy (also Avnas, Auns, Hanar, Hanni) is listed as the 58th spirit in the Ars Goetia. He is a President of Hell, governing 36 legions of demons.",
+  "seal": "assets/goetia/seals/png/58-amy.png"
  },
  {
   "n": 59,
@@ -469,7 +585,9 @@
   "rank": "Marquis",
   "legions": 30,
   "office": "a lion riding a horse with a serpent's tail, who teaches the courses of the stars, transforms men, and distributes dignities and honors.",
-  "planet": "Moon"
+  "planet": "Moon",
+  "description": "Orias (also Oriax) is a Great Marquis of Hell, having 30 legions of demons under his command. He knows and teaches the virtues of the stars and the mansions of the planets (the influence of each planet depending on the astrological sign in which it is in a specific moment and the influence of that sign on an individual depending on how the zodiac was configured at the moment of their birth or at the moment of asking a question to the astrologist); he also gives dignities, prelacies, and the favour of friends and foes, and can metamorphose a man into any shape. Orias is depicted as a lion riding upon a strong horse, with a serpent's tail, and carrying two hissing vipers in his right hand.",
+  "seal": "assets/goetia/seals/png/59-orias.png"
  },
  {
   "n": 60,
@@ -477,7 +595,9 @@
   "rank": "Duke",
   "legions": 36,
   "office": "a lion with the wings of a griffin who teaches philosophy and the handicrafts.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Vapula (also Naphula) is a powerful Great Duke of Hell, commanding 36 legions of demons. His office is to make men knowing in all handicrafts and professions. He teaches philosophy, mechanics , and sciences.",
+  "seal": "assets/goetia/seals/png/60-vapula.png"
  },
  {
   "n": 61,
@@ -485,7 +605,9 @@
   "rank": "King",
   "legions": 33,
   "office": "a bull with the wings of a griffin who makes men witty, turns water into wine, blood into oil, and metal into the coin of that metal.",
-  "planet": "Sun"
+  "planet": "Sun",
+  "description": "a bull with the wings of a griffin who makes men witty, turns water into wine, blood into oil, and metal into the coin of that metal.",
+  "seal": "assets/goetia/seals/png/61-zagan.png"
  },
  {
   "n": 62,
@@ -493,7 +615,9 @@
   "rank": "President",
   "legions": 30,
   "office": "a small boy with the wings of an angel riding a two-headed dragon, who reveals serpents and finds hidden treasures.",
-  "planet": "Mercury"
+  "planet": "Mercury",
+  "description": "Valac (also Ualac, Valak, Valax, Valu, Valic, Volac, Volach) is a mighty Great President of Hell, having 30 legions of demons under his command. Valac is said to give true answers about hidden treasures; he reveals where serpents can be seen, and delivers them harmless to the magician. He is said to appear as a small poor boy with angel wings riding on a two-headed dragon.",
+  "seal": "assets/goetia/seals/png/62-valac.png"
  },
  {
   "n": 63,
@@ -501,7 +625,9 @@
   "rank": "Marquis",
   "legions": 30,
   "office": "an angel with the head of a raven riding a black wolf and carrying a sharp sword, whose office is to sow discords and contentions.",
-  "planet": "Moon"
+  "planet": "Moon",
+  "description": "an angel with the head of a raven riding a black wolf and carrying a sharp sword, whose office is to sow discords and contentions.",
+  "seal": "assets/goetia/seals/png/63-andras.png"
  },
  {
   "n": 64,
@@ -509,7 +635,9 @@
   "rank": "Duke",
   "legions": 20,
   "office": "a terrible leopard who, when commanded, takes human form; he burns the magician's adversaries and tells of past, present, and future.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Flauros (also Flavros, Hauras, Haures, Havres) is a strong Great Duke of Hell, having 36 (20 according to Pseudomonarchia Daemonum) legions of demons under his rule. He gives true answers of all things past, present and future, but he must be first commanded to enter a magic triangle for if not he will lie, deceive the conjurer, and beguile him in other business. But if he enters the triangle he will answer truly, and gladly speak about divinity, the creation of the world, himself, and other fallen angels.",
+  "seal": "assets/goetia/seals/png/64-flauros.png"
  },
  {
   "n": 65,
@@ -517,7 +645,9 @@
   "rank": "Marquis",
   "legions": 30,
   "office": "who appears as a peacock with great noise, teaches geometry and astronomy, and can transform men into the likeness of birds.",
-  "planet": "Moon"
+  "planet": "Moon",
+  "description": "Andrealphus (also Androalphus) appears as the 54th demon in Johannes Wier's Pseudomonarchia Daemonum and is described as a Great Marquis with the appearance of a peacock who raises great noises and teaches cunning in astronomy, and when in human form also teaches geometry in a perfect manner. He is also described as ruling over 30 legions of demons and having the ability to turn any man into a bird. Andrealphus also appears as the 65th demon in the Ars Goetia, where he is described with similar traits, but also including the ability to make men subtle in all things pertaining to Mensuration, among other things.",
+  "seal": "assets/goetia/seals/png/65-andrealphus.png"
  },
  {
   "n": 66,
@@ -525,7 +655,9 @@
   "rank": "Marquis",
   "legions": 20,
   "office": "a valiant warrior riding a black horse, who teaches grammar, logic, and rhetoric, and discovers lost and hidden things.",
-  "planet": "Moon"
+  "planet": "Moon",
+  "description": "Kimaris (also Cimeies, Cimejes, Cimeries) is most widely known as the 66th demon of the first part of the Lemegeton (popularly known as the Ars Goetia). He is described as a warrior riding a goodly black horse, and possesses the abilities of locating lost or hidden treasures, teaching trivium (grammar, logic and rhetoric) and making a man into a warrior of his own likeness. He holds the rank of Marquis, and is served by 20 legions of demons.",
+  "seal": "assets/goetia/seals/png/66-kimaris.png"
  },
  {
   "n": 67,
@@ -533,7 +665,9 @@
   "rank": "Duke",
   "legions": 29,
   "office": "who appears as a unicorn, causes trees to bend and fall, and gives musical harmonies whose instruments are heard but not seen.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "Amdusias (also Amduscias, Amdukias, Ambduscias) is a Duke of Hell, having 29 legions of demons and spirits under his command. He is depicted as a human with clawed hands and feet, the head of a unicorn, and a trumpet to symbolize his powerful voice. In other sources, he is accompanied by the sound of trumpets when he comes, and will give concerts if commanded, but while all his types of musical instruments can be heard, they cannot be seen.",
+  "seal": "assets/goetia/seals/png/67-amdusias.png"
  },
  {
   "n": 68,
@@ -541,7 +675,9 @@
   "rank": "King",
   "legions": 80,
   "office": "a King created next after Lucifer, who distributes senatorships and favors, and reconciles friends and enemies.",
-  "planet": "Sun"
+  "planet": "Sun",
+  "description": "Belial (also Belhor, Baalial, Beliar, Beliall, Beliel, Belias) is listed as the 68th spirit of The Lesser Key of Solomon. He is a King of Hell with 80 legions of demons and 50 legions of spirits under his command. He was created as the first, after Lucifer.",
+  "seal": "assets/goetia/seals/png/68-belial.png"
  },
  {
   "n": 69,
@@ -549,7 +685,9 @@
   "rank": "Marquis",
   "legions": 30,
   "office": "who appears as a star in a pentacle, knows the virtues of birds, and takes human form to serve as a familiar.",
-  "planet": "Moon"
+  "planet": "Moon",
+  "description": "Decarabia (these were somehow left out of the English translation by Reginald Scot). He has 30 legions of demons under his command. Decarabia knows the virtues of all herbs and precious stones, and can change into all birds and sing and fly like them before the conjurer.",
+  "seal": "assets/goetia/seals/png/69-decarabia.png"
  },
  {
   "n": 70,
@@ -557,7 +695,9 @@
   "rank": "Prince",
   "legions": 26,
   "office": "a beautiful man riding a winged horse, who travels with incredible swiftness across the earth and finds lost and hidden things.",
-  "planet": "Jupiter"
+  "planet": "Jupiter",
+  "description": "Seir (also Seire, Seere, Sear) is a Prince of Hell, having 26 legions of demons under his command. He can go to any place on earth in a matter of seconds to accomplish the will of the conjurer, bring abundance, help in finding hidden treasures or in robbery, and is not a demon of evil but good nature, being mostly indifferent to evilness. He is depicted as a man riding a winged horse, and he is said to be beautiful.",
+  "seal": "assets/goetia/seals/png/70-seir.png"
  },
  {
   "n": 71,
@@ -565,7 +705,9 @@
   "rank": "Duke",
   "legions": 36,
   "office": "a man of many countenances, both of men and women, holding a book in his right hand; he knows all human thoughts and can change them at will.",
-  "planet": "Venus"
+  "planet": "Venus",
+  "description": "a man of many countenances, both of men and women, holding a book in his right hand; he knows all human thoughts and can change them at will.",
+  "seal": "assets/goetia/seals/png/71-dantalion.png"
  },
  {
   "n": 72,
@@ -573,6 +715,8 @@
   "rank": "Earl",
   "legions": 36,
   "office": "the last of the 72, a man holding a great serpent in his hand, whose office is to catch thieves, recover stolen goods, and punish all wickedness and deceit.",
-  "planet": "Mars"
+  "planet": "Mars",
+  "description": "the last of the 72, a man holding a great serpent in his hand, whose office is to catch thieves, recover stolen goods, and punish all wickedness and deceit.",
+  "seal": "assets/goetia/seals/png/72-andromalius.png"
  }
 ]
