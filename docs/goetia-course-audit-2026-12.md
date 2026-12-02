@@ -94,6 +94,16 @@ El PDF está en `assets/downloads/GOETIA-Field-Manual.pdf` y se enlaza desde el 
 
 La app promocionada es **Goetia: 72 Spirits Guide** (`com.cha0smagick.sigilgeneratorfinal`), con QR y enlace directo.
 
+### GOETIA — The 72 Spirits (82 páginas)
+
+El PDF principal se transformó en una Goetia completa:
+
+- **72 entradas**, una por espíritu, con su **sello** (line-art de dominio público, vía Wikimedia Commons), rango, legiones, planeta por rango, elemento, metal, color, incienso, oficio, descripción y nota de trabajo.
+- Apéndices: script de una página, 17 contraindicaciones, cinco niveles, app con QR, bibliografía y plantilla de log.
+- URL: `https://cha0smagicklabs.com/assets/downloads/GOETIA-The-72-Spirits.pdf` (verificado 200, 5,2 MB).
+- Generador: `scripts/build-goetia-pdf.py`; datos en `data/goetia-72.json`; sellos en `assets/goetia/seals/png/`.
+- Enlazado desde el módulo 1 y la landing.
+
 ## 7. Criterio de “impecable”
 
 Para este producto, “profesional y científico” significa:
