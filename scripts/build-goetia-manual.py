@@ -428,7 +428,7 @@ DOC = f"""<!DOCTYPE html>
 
 <section class="section app" id="app">
 <h2>Companion app</h2>
-<p>The 72 spirits, their seals and a structured ritual log in one Android app. One-time payment, offline, no subscription.</p>
+<p><strong>Goetia: 72 Spirits Guide</strong> — Android. The 72 spirits, their seals and a structured ritual log in one app. One-time payment, offline, no subscription.</p>
 <img src="assets/images/goetia-app-qr.png" alt="QR code for the Goetia app on Google Play">
 <p class="url">https://play.google.com/store/apps/details?id=com.cha0smagick.sigilgeneratorfinal</p>
 <p class="small">The app is a companion, not a replacement for the safety protocol. Use it to study the seals and keep the log; use this manual for the method.</p>
