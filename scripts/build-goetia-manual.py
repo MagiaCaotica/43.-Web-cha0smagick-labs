@@ -455,7 +455,7 @@ DOC = f"""<!DOCTYPE html>
 </section>
 </body></html>"""
 
-open(os.path.join(ROOT, "tmp_manual.html"), "w", encoding="utf-8").write(DOC)
+open(os.path.join(ROOT, "output", "GOETIA-Field-Manual.html"), "w", encoding="utf-8").write(DOC)
 HTML(string=DOC, base_url=ROOT).write_pdf(
     os.path.join(ROOT, "output/GOETIA-Field-Manual.pdf"),
     stylesheets=[CSS(string=CSS_TEXT)],
