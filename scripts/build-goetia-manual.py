@@ -65,7 +65,7 @@ QUIZZES = [
     ("Module 5 — When it goes wrong", [
         ("The correct order in a difficult session is…", ["Interpret, stop, record", "Stop, restore the room, restore the body, record", "Close the ritual, then call for help", "Continue and debrief later"], 1),
         ("The 17 contraindications are…", ["Permanent judgments", "Disqualifying for that day", "Suggestions", "Rank rules"], 1),
-        ("Level 2 action includes…", ["Light on, flame out, grounding", "Continue the conjuration", "Call emergency services", "Open the seal"], 1),
+        ("Level 2 action includes…", ["Light on, flame out, grounding", "Continue the conjuration", "Call emergency services", "Open the seal"], 0),
         ("Level 3 action includes…", ["Leave the boundary and call a trusted person", "Continue at lower volume", "Ignore it", "Repeat the session"], 0),
         ("Level 4 is…", ["Mild unease", "Danger to self or others", "Sensory overload", "Baseline"], 1),
         ("Level 5 means…", ["Call emergency services", "Rest", "Write the log", "Change the seal"], 0),

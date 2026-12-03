@@ -1,0 +1,398 @@
+[
+  {
+    "m": 1,
+    "name": "Quiz 1 - What a Sigil Is",
+    "questions": [
+      ["What are the four stages of a sigil?", [
+        "Statement, construction, charging, release.",
+        "Desire, construction, banishing, reflection.",
+        "Statement, drawing, meditation, disposal.",
+        "Intent, glyph, offering, gratitude."
+      ]],
+      ["What does the label OPERATIONAL MODEL mean in this course?", [
+        "A model that makes the practice work as a procedure, not a claim about how the universe works.",
+        "A model proven by peer-reviewed experiments.",
+        "A metaphor with no practical use.",
+        "A theory that explains how spirits deliver results."
+      ]],
+      ["Which claim has peer-reviewed support: that a sigil changes external events, or that it changes the operator's state and behaviour?", [
+        "The second: state, attention and behaviour.",
+        "The first: a sigil changes external events.",
+        "Neither claim has ever been studied.",
+        "Both are equally supported by controlled trials."
+      ]],
+      ["What is the title and year of Spare's book that first set out the modern sigil method?", [
+        "The Book of Pleasure (Self-Love): The Psychology of Ecstasy, 1913.",
+        "Liber Null, 1978.",
+        "The Book of Results, 1978.",
+        "The Book of the Law, 1904."
+      ]],
+      ["Which two books of 1978 made sigils central to chaos magic?", [
+        "Ray Sherwin's The Book of Results and Peter Carroll's Liber Null.",
+        "The Book of Pleasure and The Book of the Law.",
+        "Liber Null and The Book of Pleasure.",
+        "The Book of Results and The Book of the Law."
+      ]],
+      ["What is the difference between inhibitory and excitatory gnosis?", [
+        "Inhibitory reduces input (stillness, darkness, breath focus); excitatory increases it (dance, drumming, fast rhythm).",
+        "Inhibitory increases input; excitatory reduces it.",
+        "Inhibitory is for beginners; excitatory is for adepts.",
+        "Inhibitory uses drugs; excitatory uses breath."
+      ]],
+      ["Name three psychological mechanisms that explain most sigil results.", [
+        "Expectancy, ritual reducing anxiety, and implementation intentions.",
+        "Astral interference, lunar phases and karma.",
+        "Spirit intervention, fate and destiny.",
+        "Biofield resonance, morphic fields and quantum collapse."
+      ]],
+      ["What is the coercion test?", [
+        "If the outcome requires another person's will to change without their consent, discard the sigil.",
+        "If the statement has more than one verb, discard it.",
+        "If the result takes longer than 30 days, discard it.",
+        "If you feel tired after charging, discard it."
+      ]],
+      ["Why is absence of evidence not proof of impossibility, and why does that not rescue the claim?", [
+        "Because no trial has shown an external effect; the honest position is 'not demonstrated', not 'disproven' and not 'true'.",
+        "Because science cannot test the claim, so it must be true.",
+        "Because no study exists, which proves the claim false.",
+        "Because the claim is true for practitioners and false for sceptics."
+      ]],
+      ["What is the single most common cause of a sigil that produces no result?", [
+        "A statement that is vague, unverifiable or has no action attached.",
+        "Charging during a waning moon.",
+        "Holding the glyph for too long.",
+        "Drawing the sigil on plain paper."
+      ]]
+    ]
+  },
+  {
+    "m": 2,
+    "name": "Quiz 2 - The Statement",
+    "questions": [
+      ["What are the three tests of a usable statement?", [
+        "Pointing, witness, agency.",
+        "Length, rhyme, secrecy.",
+        "Belief, desire, repetition.",
+        "Clarity, emotion, urgency."
+      ]],
+      ["Why does the present tense matter operationally?", [
+        "A state is easier to hold and visualise than a future, and a present-tense statement is easier to check.",
+        "Because a future event cannot be visualised at all.",
+        "Because present tense makes the statement shorter.",
+        "Because the past tense is reserved for banishing."
+      ]],
+      ["What is wrong with 'I am not anxious'?", [
+        "It contains the word 'anxious'; the glyph is built from the words you give it. State the presence instead.",
+        "It is too short to make a glyph.",
+        "It uses the first person, which weakens the charge.",
+        "It lacks a deadline."
+      ]],
+      ["Name the five failure modes of a statement.", [
+        "Vague, negative, multiple, unverifiable, coercive.",
+        "Vague, poetic, secret, written, spoken.",
+        "Negative, future, literal, abstract, short.",
+        "Multiple, emotional, private, timed, signed."
+      ]],
+      ["What is the fix for a vague statement?", [
+        "Add a number and a date.",
+        "Add an emotion and a colour.",
+        "Make it shorter and repeat it.",
+        "Write it in the past tense."
+      ]],
+      ["Why split a statement that contains 'and'?", [
+        "Two intentions produce two half-sigils and one diluted charge.",
+        "Because two intentions cancel each other out completely.",
+        "Because the glyph becomes too symmetrical.",
+        "Because a compound statement cannot be written down."
+      ]],
+      ["What is the sixth, rarer failure described in the course?", [
+        "Sigilling an outcome you do not actually want, because someone else told you to want it.",
+        "Sigilling during a full moon.",
+        "Sigilling without a witness.",
+        "Sigilling a statement written in another language."
+      ]],
+      ["What is pre-registration, and what four lines does it contain?", [
+        "Writing the test before the ritual: statement, evidence, disconfirmation, action within 72 hours.",
+        "Recording the result after the ritual: date, mood, weather, witnesses.",
+        "Registering the sigil with a course tutor: name, module, date, signature.",
+        "Writing the statement twice: once in English and once encoded."
+      ]],
+      ["Why must the action be written before the ritual?", [
+        "Because the action is the mechanism; the ritual marks a decision already made, not a hope pending.",
+        "Because the action is optional and writing it fills space.",
+        "Because writing after the ritual would break the sigil.",
+        "Because the action replaces the sigil once it is written."
+      ]],
+      ["What is the one-question test at the close of the window?", [
+        "Did the pre-registered evidence happen, yes or no, written in one line?",
+        "Did the ritual feel powerful, yes or no?",
+        "Did the sigil look correct, yes or no?",
+        "Did anyone notice the working, yes or no?"
+      ]]
+    ]
+  },
+  {
+    "m": 3,
+    "name": "Quiz 3 - Construction",
+    "questions": [
+      ["In letter elimination, what is removed first and why?", [
+        "Vowels, because they carry most of the readability.",
+        "Consonants, because they carry most of the readability.",
+        "Repeated letters, because they carry most of the readability.",
+        "Spaces, because they carry most of the readability."
+      ]],
+      ["What happens to repeated letters?", [
+        "Keep the first occurrence, delete the rest.",
+        "Keep the last occurrence, delete the rest.",
+        "Delete all occurrences.",
+        "Double them for emphasis."
+      ]],
+      ["What are the three quality checks for a finished glyph?", [
+        "Squint test, stranger test, one-glance test.",
+        "Colour test, size test, symmetry test.",
+        "Read-aloud test, spelling test, rhythm test.",
+        "Paper test, ink test, scan test."
+      ]],
+      ["Why is a row of stylised letters not a sigil?", [
+        "It still reads as a word, so the verbal mind stays engaged.",
+        "It is too small to charge.",
+        "It uses too many vowels.",
+        "It cannot be drawn by hand."
+      ]],
+      ["What is Spare's alphabet of desire?", [
+        "A personal set of shapes, one per letter, used to write a statement in a script only the maker can read.",
+        "A public alphabet published in The Book of Pleasure.",
+        "A set of planetary symbols used in kamea squares.",
+        "A cipher based on the Hebrew alphabet."
+      ]],
+      ["What do you lose if you lose the alphabet key sheet?", [
+        "The ability to read your own older sigils.",
+        "The ability to charge new sigils.",
+        "The protection of the boundary.",
+        "The right to publish the method."
+      ]],
+      ["What is the sum of the 3x3, 4x4 and 5x5 kamea?", [
+        "15, 34 and 65.",
+        "13, 30 and 60.",
+        "15, 34 and 66.",
+        "12, 32 and 64."
+      ]],
+      ["How are letters reduced to numbers in the kamea method?", [
+        "A=1 to I=9, J=1 to R=9, S=1 to Z=8.",
+        "A=1 to Z=26, then reduced by digit sum.",
+        "A=0 to Z=25, then mod 9.",
+        "A=1 to Z=26, then divided by 3."
+      ]],
+      ["Why does a literal pictorial sigil fail where an abstract mark works?", [
+        "The literal drawing keeps attention on the object; the abstract mark keeps it on the intention.",
+        "The literal drawing is always uglier.",
+        "The abstract mark is easier to charge in water.",
+        "The literal drawing cannot be destroyed."
+      ]],
+      ["What are the five checks for a generated sigil?", [
+        "Readability, complexity, balance, reproducibility, ownership.",
+        "Readability, colour, size, symmetry, price.",
+        "Complexity, rarity, secrecy, tradition, age.",
+        "Balance, contrast, saturation, margin, font."
+      ]]
+    ]
+  },
+  {
+    "m": 4,
+    "name": "Quiz 4 - Gnosis and Charging",
+    "questions": [
+      ["What is gnosis in this course?", [
+        "An altered state of consciousness used as the power supply of a ritual; an operational term, not a scientific one.",
+        "A scientific term for a measurable brainwave pattern.",
+        "A state of possession by a spirit.",
+        "A synonym for meditation."
+      ]],
+      ["Which gnosis type uses reduction of input?", [
+        "Inhibitory.",
+        "Excitatory.",
+        "Both equally.",
+        "Neither; gnosis is always spontaneous."
+      ]],
+      ["What is the safest standard breath route?", [
+        "Four seconds in, six seconds out, through the nose, seated, for about five minutes.",
+        "One second in, one second out, through the mouth.",
+        "Hold the breath for two minutes, then exhale.",
+        "Breathe as fast as possible for five minutes."
+      ]],
+      ["Why is fast hyperventilation not a standard route?", [
+        "It causes dizziness, tingling, tetany and fainting, and has caused deaths in water.",
+        "It is too slow to reach gnosis.",
+        "It only works outdoors.",
+        "It requires equipment most people lack."
+      ]],
+      ["What is the rhythm rule?", [
+        "Pick one route and repeat it for the same kind of working, so the body learns the switch.",
+        "Change route every session to avoid boredom.",
+        "Match the rhythm to your heart rate.",
+        "Use a different route for each statement."
+      ]],
+      ["What happens at minute 7 of the fifteen-minute session?", [
+        "The peak: the glyph is held in one glance and the statement is said once, silently.",
+        "The glyph is burned.",
+        "The session ends and the record is written.",
+        "The statement is repeated for two minutes."
+      ]],
+      ["Why is the hold done only once?", [
+        "Because repeated holding is rumination, not charging.",
+        "Because the glyph wears out.",
+        "Because the peak cannot be reached twice.",
+        "Because a second hold cancels the first."
+      ]],
+      ["Why must you do something ordinary for twenty minutes after a session?", [
+        "To stop the session becoming a loop and to return to baseline.",
+        "To let the sigil charge fully.",
+        "To avoid talking to anyone.",
+        "To make the result arrive faster."
+      ]],
+      ["What are the two absolute prohibitions in a session?", [
+        "Never restrict the neck; never charge in water.",
+        "Never charge alone; never charge at night.",
+        "Never use fire; never use paper.",
+        "Never speak; never move."
+      ]],
+      ["Name three signs that should stop a session immediately.", [
+        "Dizziness, tingling in hands or face, tunnel vision.",
+        "Warmth, calm and slow breathing.",
+        "Laughter, hunger and thirst.",
+        "Sleepiness, boredom and yawning."
+      ]]
+    ]
+  },
+  {
+    "m": 5,
+    "name": "Quiz 5 - Release, Record, Evaluate",
+    "questions": [
+      ["What do the four release methods have in common?", [
+        "They are irreversible in the moment and they involve a physical gesture.",
+        "They all require fire.",
+        "They all require a witness.",
+        "They all take at least a week."
+      ]],
+      ["Why is a deleted file a weak release for many people?", [
+        "The body needs a gesture; deletion feels like nothing.",
+        "Files cannot be deleted during a ritual.",
+        "Deletion is too permanent.",
+        "The file keeps the sigil charged."
+      ]],
+      ["Why does thought suppression backfire?", [
+        "Wegner's white-bear effect: trying not to think about something increases its frequency.",
+        "Because suppression strengthens the emotional charge of the thought.",
+        "Because suppression is a form of excitatory gnosis.",
+        "Because the sigil is still visible."
+      ]],
+      ["What are the three conditions for a clean release?", [
+        "Specific statement, defined action, physical gesture.",
+        "Silence, darkness, and a witness.",
+        "Fire, water, and earth.",
+        "A date, a number, and a signature."
+      ]],
+      ["What should you do when the thought returns?", [
+        "Note it as an intrusion and return to what you were doing; do not recharge or interpret.",
+        "Recharge the sigil immediately.",
+        "Interpret it as a sign the working failed.",
+        "Write the thought down and burn it."
+      ]],
+      ["Which two log fields remove hindsight?", [
+        "Pre-registered evidence and pre-registered disconfirmation.",
+        "Date and mood.",
+        "Statement and route.",
+        "Result and interpretation."
+      ]],
+      ["Which log field is the actual mechanism?", [
+        "The action within 72 hours.",
+        "The statement.",
+        "The gnosis route.",
+        "The release method."
+      ]],
+      ["What is a control sigil and why does it matter?", [
+        "A sigil for something you do not care about, run with the same method and effort, to see whether 'success' is just the world's ordinary cooperativeness.",
+        "A sigil charged by a second person to cross-check the result.",
+        "A sigil destroyed without being charged.",
+        "A sigil repeated three times to confirm the effect."
+      ]],
+      ["Why is seven hits out of ten unimpressive?", [
+        "With a true chance of 50%, the probability of at least seven hits is about 17%; a coin does that regularly.",
+        "Because seven is a lucky number.",
+        "Because ten trials are too many.",
+        "Because hits must be counted in pairs."
+      ]],
+      ["What is the one day-30 question most people avoid?", [
+        "What will I stop doing?",
+        "What will I start doing?",
+        "Did the sigil work?",
+        "Who else noticed the change?"
+      ]]
+    ]
+  },
+  {
+    "m": 6,
+    "name": "Quiz 6 - Mastery",
+    "questions": [
+      ["What is the test for combining two intentions into one glyph?", [
+        "If one part succeeded and the other failed, would you still call the working a success?",
+        "If both parts rhyme, they can be combined.",
+        "If the glyph fits on one page, they can be combined.",
+        "If the two intentions share a colour, they can be combined."
+      ]],
+      ["What is a master sigil for, and what is its main risk?", [
+        "A long-term direction reviewed annually; the risk is hiding from specificity.",
+        "A daily sigil for small tasks; the risk is boredom.",
+        "A group sigil; the risk is disagreement.",
+        "A sigil for others; the risk is consent."
+      ]],
+      ["What is the consent rule for sigils for others?", [
+        "Explicit consent, an outcome the person has named, and no clinical treatment.",
+        "Silent consent, a general wish, and a clinical referral.",
+        "Written consent only for family members.",
+        "No consent needed if the intention is benevolent."
+      ]],
+      ["What is the surrogate problem?", [
+        "If the mechanism is psychological, the person who benefits must be the one whose attention and action change; a sigil charged by you for them changes you, not them.",
+        "A surrogate cannot hold a glyph for another person.",
+        "A surrogate working always doubles the charge.",
+        "A surrogate working requires two witnesses."
+      ]],
+      ["Name three things you never sigil for another person.", [
+        "Their feelings about you, their decisions, their body.",
+        "Their career, their studies, their hobbies.",
+        "Their home, their garden, their furniture.",
+        "Their language, their accent, their handwriting."
+      ]],
+      ["What are the three conditions for a group working?", [
+        "Everyone agrees to the same statement, the statement is specific, someone is responsible for closing.",
+        "Everyone brings a candle, the room is dark, someone records it.",
+        "Everyone charges separately, the statements differ, no one closes.",
+        "Everyone wears the same colour, the room is silent, the door is locked."
+      ]],
+      ["What is the difference between a public ritual and a private working?", [
+        "The public one optimises for shared meaning and spectacle; the private one optimises for a clean hold.",
+        "The public one is safer; the private one is stronger.",
+        "The public one needs no consent; the private one does.",
+        "The public one uses no gnosis; the private one does."
+      ]],
+      ["Which section of the grimoire do most people skip, and why is it the most useful?", [
+        "The failures section, because it is the only one that tells you what not to repeat.",
+        "The bibliography, because it proves the method.",
+        "The glossary, because it defines the terms.",
+        "The introduction, because it sets expectations."
+      ]],
+      ["What does the twelve-month path add in months 7 to 9?", [
+        "A control sigil in every campaign, and counting.",
+        "A second daily sigil.",
+        "A public performance.",
+        "A master sigil for money."
+      ]],
+      ["What is the troubleshooting fix for 'nothing happens, sometimes'?", [
+        "Define the 72-hour action before charging.",
+        "Charge twice as long.",
+        "Use a more complex glyph.",
+        "Wait for a better moon."
+      ]]
+    ]
+  }
+]

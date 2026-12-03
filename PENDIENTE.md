@@ -1,6 +1,6 @@
 # PENDIENTE — Cursos Hotmart (Sigilo + Goetia)
 
-Estado: 3 dic 2026. Ambos cursos **activos y vendibles**. Falta cerrar 3 cosas.
+Estado: 3 dic 2026. Ambos cursos **activos y vendibles**. Queda 1 cosa: el orden de módulos.
 
 ## IDs y URLs
 
@@ -32,6 +32,8 @@ Hoy: **1, 2, 3, 5, 4, 6**. Debe ser 1…6.
 
 Intentado y descartado: arrastre por coordenadas, teclado, menú del módulo (solo Edit/Duplicate/Delete), pestaña Tracks (no responde), API `api-club-content.cb.hotmart.com/v4/modules` (la petición desde la página no completa), duplicar módulos (el duplicado no persiste).
 
+Nuevo intento 3 dic: el `LI` sí lleva `draggable="true"`, pero `dragstart/dragenter/dragover/drop` sintéticos, `PointerEvents` con captura y foco en el handle + `Space`/flechas (dnd-kit) **no mueven nada**. La UI acepta el gesto pero no reordena ni persiste.
+
 **Opción A (recomendada): ticket a Hotmart.** Texto listo:
 
 > Asunto: Reordenar módulos del curso 9134929
@@ -39,22 +41,36 @@ Intentado y descartado: arrastre por coordenadas, teclado, menú del módulo (so
 
 **Opción B (destructiva):** borrar los 6 módulos y recrearlos en orden con sus 29 lecciones. El curso queda caído durante el proceso. No hacer sin aprobación explícita.
 
-## Tarea 2 — Quizzes nativos
+## Tarea 2 — Quizzes nativos — HECHO (3 dic)
 
-Ninguno creado. Las 60 preguntas están en la lección «Final Review» y en el PDF.
+Los 6 quizzes existen, con 10 preguntas × 4 opciones cada uno (60 preguntas, 240 opciones), y están **publicados**.
 
-Cómo: en la lista de módulos, `+` del módulo → **Quiz** → tipo *Exercise* → nombre → pestaña **Questions**.
-El editor es Quill (`.ql-editor`) con `data-placeholder="New question"` / `"New answer"`; la respuesta A viene marcada como correcta por defecto. Botones: `Add new answer`, `Add new question`, `Save`.
+| Módulo | Quiz | ID |
+|---|---|---|
+| 1 | Quiz 1 - What a Sigil Is | `m7Y5p81Q76` |
+| 2 | Quiz 2 - The Statement | `64lG026QOj` |
+| 3 | Quiz 3 - Construction | `K4kG02D54Y` |
+| 4 | Quiz 4 - Gnosis and Charging | `M7G52RwB4w` |
+| 5 | Quiz 5 - Release, Record, Evaluate | `Me1DPaJp4Y` |
+| 6 | Quiz 6 - Mastery | `37dq9p3XOL` |
 
-Cuidado: no dejar un quiz a medias; `Cancel` no guarda.
+Contenido fuente: `sigil-course/content/quiz-mc.json` (correcta en la posición 0 del JSON). En el editor la correcta está **rotada** A/B/C/D por pregunta, para que no haya patrón; verificado en el DOM que cada pregunta tiene exactamente una marcada. Los distractores salen de los errores típicos del propio curso: nada de relleno genérico.
 
-## Tarea 3 — Afiliados del curso de Sigilo
+Estado verificado en la lista de módulos: los 6 aparecen como *Published*; cada módulo suma 1 ítem (7/5/6/6/5/6).
 
-La página `/affiliates.html` ya lo anuncia y dice que el programa se está abriendo. Falta abrirlo en Hotmart (panel del producto → Affiliate program). La ruta que abre muestra solo la página informativa; probar el asistente de Hotmart Market o incluirlo en el ticket.
+Automatización usada (por si hay que repetirla): `+` del módulo → Quiz → *Exercise* → nombre → Next → rellenar Quill vía `container.__quill.setText()` → `Add new answer` ×3 → `Add new question` ×9 → marcar correcta → Save → Publish. Los editores tardan en montar: esperar `.rc-quiz-container.question` y `.ql-editor`, no un tiempo fijo.
 
-## Tarea 4 — Menor
+Pendiente menor: no se activó «Shuffle answers» (el switch no responde a `click()` programático); la rotación de posiciones cumple la misma función.
 
-4.1 conserva la subsección «The rule of one», duplicada de 4.3. Quitarla es una edición de una frase.
+## Tarea 3 — Afiliados del curso de Sigilo — HECHO (3 dic)
+
+Verificado en `app.hotmart.com/products/manage/9134929/affiliation-setup/settings`: programa **activo** (botón «Deactivate program»), 60 % de comisión, afiliación en 1 clic, último clic, atribución «Forever», «Display in the Market» con tags, email de soporte y presentación en dos idiomas.
+
+Corregido el 3 dic: la presentación decía «$19.90» y «pays about $35.40» (precio equivocado; el checkout en US muestra **$67.00**). Ahora dice «At $67 … at 60% it pays about $40 per sale before Hotmart fees». `affiliates.html` actualizado: programa vivo y 60 %, sin el «being opened».
+
+## Tarea 4 — Menor — HECHO (3 dic)
+
+«The rule of one» eliminada de la lección 4.1 en el editor de Hotmart y guardada. Comprobado tras recargar: la sección ya no está y 4.3 conserva el contenido.
 
 ## Verificación rápida
 
@@ -74,7 +90,7 @@ La página `/affiliates.html` ya lo anuncia y dice que el programa se está abri
 
 ## Hecho (no repetir)
 
-23 lecciones sincronizadas con las auditorías; «Start Here» creada y publicada; 5.4 con control válido; 4.4 con seguridad corregida; 3.3 con Aiq Bekar y cuadrado del Sol; certificados de ambos cursos activos; cupones; checkout; PDF de 63 páginas con glosario y respuestas modelo; ambos cursos integrados en home, biblioteca, afiliados, guías, llms.txt y sitemap.
+23 lecciones sincronizadas con las auditorías; «Start Here» creada y publicada; 5.4 con control válido; 4.4 con seguridad corregida; 3.3 con Aiq Bekar y cuadrado del Sol; certificados de ambos cursos activos; cupones; checkout; PDF de 63 páginas con glosario y respuestas modelo; ambos cursos integrados en home, biblioteca, afiliados, guías, llms.txt y sitemap. Programa de afiliados del curso de Sigilo activo. Duplicado «The rule of one» retirado de 4.1. Seis quizzes nativos de 10 preguntas creados y publicados.
 
 ## Archivos locales
 
