@@ -1,6 +1,6 @@
 # PENDIENTE — Cursos Hotmart (Sigilo + Goetia)
 
-Estado: 3 dic 2026. Ambos cursos **activos y vendibles**. Queda 1 cosa: el orden de módulos.
+Estado: 3 dic 2026. Ambos cursos **activos y vendibles**, con evaluación y entregables. Queda 1 cosa técnica: el orden de módulos de Sigilo. Goetia conserva pendientes de negocio (reseñas, precio, media).
 
 ## IDs y URLs
 
@@ -72,6 +72,38 @@ Corregido el 3 dic: la presentación decía «$19.90» y «pays about $35.40» (
 
 «The rule of one» eliminada de la lección 4.1 en el editor de Hotmart y guardada. Comprobado tras recargar: la sección ya no está y 4.3 conserva el contenido.
 
+## Tarea 5 — Goetia: evaluación y entregables — HECHO (3 dic)
+
+**Quizzes.** 6 quizzes nativos, 10 preguntas × 4 opciones (60 preguntas), publicados.
+
+| Módulo | Quiz | ID |
+|---|---|---|
+| 1 | Quiz 1 - What the Goetia actually is | `3eaVYpJn7g` |
+| 2 | Quiz 2 - The 72 spirits in working order | `R4jG9j2pea` |
+| 3 | Quiz 3 - Before you call anything | `LO0RVDzaeG` |
+| 4 | Quiz 4 - The invocation | `64lG02jbOj` |
+| 5 | Quiz 5 - When it goes wrong | `3eaVYpzq7g` |
+| 6 | Quiz 6 - Integration | `k45xy8NjOl` |
+
+Fuente: `data/goetia-quiz.json` (correcta rotada A/B/C/D; una sola marcada por pregunta, verificado en el DOM). Corregida una clave errónea del manual: «Level 2 action» apuntaba a «Continue the conjuration»; ahora apunta a «Light on, flame out, grounding». El Field Manual se regeneró con la clave corregida.
+
+**Entregables descargables.** Dos PDF de una página, generados con `scripts/build-goetia-deliverables.py` y enlazados desde las lecciones 4 y 5:
+
+- `https://cha0smagicklabs.com/assets/downloads/GOETIA-Preflight-Checklist.pdf` (17 contraindicaciones + protocolo de 5 niveles)
+- `https://cha0smagicklabs.com/assets/downloads/GOETIA-One-Page-Script.pdf` (script de 5 partes)
+
+Enlaces añadidos al final de las lecciones 4 (`3ea238kb7g`) y 5 (`oOD5GZ064P`) y guardados; verificados tras recargar. El Field Manual actualizado también está en `assets/downloads/`.
+
+Pendiente de negocio, no de panel: 0 reseñas, precio $97 sin prueba social, 0 media. La auditoría recomienda 10 reseñas y probar $47 vs $97 antes de subir tráfico.
+
+## Despliegue — HECHO (3 dic)
+
+Commit `b550dc41` en `main`; Pages reconstruyó (`c37f947`). Verificado en vivo:
+
+- `affiliates.html` → 200, dice 60 % y «The programme is live»; ya no dice «being opened».
+- Los dos PDF nuevos → 200 `application/pdf` (21.297 y 20.218 bytes).
+- `GOETIA-Field-Manual.pdf` → 200 (337.359 bytes).
+
 ## Verificación rápida
 
 - `https://cha0smagicklabs.com/books/sigil-magic-course.html` → 200, contiene `pay.hotmart.com/F108769804A` y `SIGIL20`.
@@ -90,7 +122,7 @@ Corregido el 3 dic: la presentación decía «$19.90» y «pays about $35.40» (
 
 ## Hecho (no repetir)
 
-23 lecciones sincronizadas con las auditorías; «Start Here» creada y publicada; 5.4 con control válido; 4.4 con seguridad corregida; 3.3 con Aiq Bekar y cuadrado del Sol; certificados de ambos cursos activos; cupones; checkout; PDF de 63 páginas con glosario y respuestas modelo; ambos cursos integrados en home, biblioteca, afiliados, guías, llms.txt y sitemap. Programa de afiliados del curso de Sigilo activo. Duplicado «The rule of one» retirado de 4.1. Seis quizzes nativos de 10 preguntas creados y publicados.
+23 lecciones sincronizadas con las auditorías; «Start Here» creada y publicada; 5.4 con control válido; 4.4 con seguridad corregida; 3.3 con Aiq Bekar y cuadrado del Sol; certificados de ambos cursos activos; cupones; checkout; PDF de 63 páginas con glosario y respuestas modelo; ambos cursos integrados en home, biblioteca, afiliados, guías, llms.txt y sitemap. Programa de afiliados del curso de Sigilo activo. Duplicado «The rule of one» retirado de 4.1. Seis quizzes nativos de 10 preguntas creados y publicados en Sigilo y otros seis en Goetia. Checklist y script imprimibles en Goetia, enlazados desde el curso. `affiliates.html` desplegado.
 
 ## Archivos locales
 
