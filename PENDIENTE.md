@@ -60,7 +60,7 @@ Estado verificado en la lista de módulos: los 6 aparecen como *Published*; cada
 
 Automatización usada (por si hay que repetirla): `+` del módulo → Quiz → *Exercise* → nombre → Next → rellenar Quill vía `container.__quill.setText()` → `Add new answer` ×3 → `Add new question` ×9 → marcar correcta → Save → Publish. Los editores tardan en montar: esperar `.rc-quiz-container.question` y `.ql-editor`, no un tiempo fijo.
 
-Pendiente menor: no se activó «Shuffle answers» (el switch no responde a `click()` programático); la rotación de posiciones cumple la misma función.
+Ajustes aplicados (3 dic, los 6): nota mínima **80 %**, reintento **sí**, respuestas mezcladas **sí**, orden de preguntas sin mezclar. «Mostrar respuestas tras el resultado» queda **NO**: el panel lo desactiva y bloquea mientras hay nota mínima; son excluyentes. Con nota mínima hay feedback de nota, no de respuesta correcta; la clave está en el PDF y en «Final Review».
 
 ## Tarea 3 — Afiliados del curso de Sigilo — HECHO (3 dic)
 
@@ -86,6 +86,8 @@ Corregido el 3 dic: la presentación decía «$19.90» y «pays about $35.40» (
 | 6 | Quiz 6 - Integration | `k45xy8NjOl` |
 
 Fuente: `data/goetia-quiz.json` (correcta rotada A/B/C/D; una sola marcada por pregunta, verificado en el DOM). Corregida una clave errónea del manual: «Level 2 action» apuntaba a «Continue the conjuration»; ahora apunta a «Light on, flame out, grounding». El Field Manual se regeneró con la clave corregida.
+
+Ajustes aplicados (3 dic, los 6): nota mínima **80 %**, reintento **sí**, respuestas mezcladas **sí**. «Mostrar respuestas» NO por la misma incompatibilidad con nota mínima.
 
 **Entregables descargables.** Dos PDF de una página, generados con `scripts/build-goetia-deliverables.py` y enlazados desde las lecciones 4 y 5:
 
