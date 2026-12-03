@@ -68,6 +68,8 @@ Verificado en `app.hotmart.com/products/manage/9134929/affiliation-setup/setting
 
 Corregido el 3 dic: la presentación decía «$19.90» y «pays about $35.40» (precio equivocado; el checkout en US muestra **$67.00**). Ahora dice «At $67 … at 60% it pays about $40 per sale before Hotmart fees». `affiliates.html` actualizado: programa vivo y 60 %, sin el «being opened».
 
+Afiliados de Goetia: panel confirma **50 %** activo y visible en Market. El sitio decía 45 % en `affiliates.html`, `books/goetia-72-spirits-course.html` e `index.html`; corregido a 50 % (el neto de $43.45 se mantiene).
+
 ## Tarea 4 — Menor — HECHO (3 dic)
 
 «The rule of one» eliminada de la lección 4.1 en el editor de Hotmart y guardada. Comprobado tras recargar: la sección ya no está y 4.3 conserva el contenido.
