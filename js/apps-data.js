@@ -927,41 +927,27 @@ const booksData = [
         `
     },
     {
-        id: "manual-activacion-servidores-magicos-pdf",
-        name: "Magical Servitors Manual",
+        id: "servitor-manual-pdf",
+        name: "Servitor Manual: Creation, Activation and Closing",
         author: "Frater Alek0s",
-        language: "Spanish",
-        languageFlag: "es",
-        price: "$3.99 USD (60% off)",
+        language: "English / Spanish",
+        languageFlag: "us,es",
+        price: "$9.99 USD",
         type: "book",
         status: "available",
-        image: "assets/images/servidores.png",
-        description: "Learn how to create and activate magical servitors with Chaos Magick. Practical guide by Frater Alekos.",
-        hotmartLink: "https://pay.hotmart.com/D104270399P?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_manual_servidores_magicos",
+        image: "assets/images/servitor-manual.png",
+        description: "Ten chapters on servitors: name, body, charge, interface and limit; five ways to build one; seven days of activation; maintenance and closing; ten diagnosed failures; a fillable thirty-day journal. 73 pages in Spanish, 74 in English.",
+        hotmartLink: "https://pay.hotmart.com/D104270399P?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_servitor_manual",
         seo: {
-            title: "Magical Servitors Manual: Activation and Design Guide | Chaos Magick PDF",
-            description: "Learn how to create and activate magical servitors with Chaos Magick. Practical guide by Frater Alekos to manifest real results. Download the PDF here. Buy esoteric books online.",
-            keywords: "magical servitors, chaos magick, thought forms, egregores, sigil magic, practical occultism, frater alekos, buy esoteric books, chaos magick pdf, digital grimoire"
+            title: "Servitor Manual: Creation, Activation and Closing (EN/ES) | Cha0smagick Labs",
+            description: "A working manual on servitors, 73 pages in Spanish and 74 in English, interactive with a fillable journal. US$9.99.",
+            keywords: "servitor manual, magical servitors, chaos magic, sigils, servidores magicos, PDF book"
         },
         detailedDescription: `
-            <h1>Magical Servitors: The Ultimate Manual for Creation and Activation</h1>
-            <p>Looking for an effective way to influence your reality without obsolete rituals? Chaos Magick offers the most powerful tool of modern esotericism: magical servitors. In this practical PDF manual, you will discover how to design custom "spiritual software" to achieve your personal goals.</p>
-            
-            <h2>What is a Magical Servitor and why do you need this Manual?</h2>
-            <p>A magical servitor is an entity created by the magician to execute a specific task: from attracting prosperity to providing protection. However, the most common mistake is not knowing how to activate them correctly.</p>
-            <p>This book by Frater Alekos focuses on activation technology, ensuring your creations have the necessary energy to function autonomously and safely.</p>
-            
-            <h2>Featured Content of the Magical Servitors PDF</h2>
-            <p>Key topics covered in this guide:</p>
-            <ul>
-                <li><strong>Sigil and Servitor Design:</strong> How to structure intention and physical form.</li>
-                <li><strong>Activation Methods in Gnosis:</strong> Techniques to charge your entities with pure will.</li>
-                <li><strong>Maintenance and Feeding:</strong> How to prevent a servitor from depleting or becoming unstable.</li>
-                <li><strong>Difference between Servitors and Egregores:</strong> Understand the hierarchy of thought forms.</li>
-            </ul>
-            
-            <h3>Advantages of Applied Chaos Magick</h3>
-            <p>Unlike other systems, Chaos Magick is pragmatic. This manual does not ask you to believe in external deities, but in the power of your own psyche. It is a direct guide, no filler, ideal for the modern practitioner who values their time and seeks tangible results.</p>
+            <h1>Servitor Manual</h1>
+            <p>A servitor is a tool you build: an intention with a name, a body and a job you can check.</p>
+            <h2>What it covers</h2>
+            <p>The five parts; five ways to build one; seven days of activation; operation; maintenance and closing; ten failures with their diagnosis; ethics; a thirty-day journal.</p>
         `
     },
     {
