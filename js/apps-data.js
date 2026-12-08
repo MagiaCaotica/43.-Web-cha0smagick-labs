@@ -806,6 +806,34 @@ const appsData = [
 
 const booksData = [
     {
+        id: "money-magick-pdf",
+        name: "MONEY MAGICK: Pricing Is the Ritual",
+        author: "Frater Alek0s",
+        language: "English / Spanish",
+        languageFlag: "us,es",
+        price: "$27.00 USD",
+        type: "book",
+        status: "available",
+        image: "assets/images/moneymagick.webp",
+        description: "26 chapters, 117 pages per edition. Twenty-one operations on naming, pricing and collecting, six rites with their historical sources, and the mechanics nobody teaches: three prices, the silence, the invoice, the tenth.",
+        hotmartLink: "https://pay.hotmart.com/K108848255Q?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_money_magick",
+        seo: {
+            title: "MONEY MAGICK: Pricing Is the Ritual (PDF, EN/ES) | Cha0smagick Labs",
+            description: "A 21-day chaos magic working on money: name the figure, say the price, hold it, invoice it, collect. 117 pages per edition, English and Spanish, interactive PDF with a fillable journal. $27.",
+            keywords: "money magick, chaos magic money, pricing ritual, prosperity magic, sigil for money, magical servitor, magia del dinero, PDF book"
+        },
+        detailedDescription: `
+            <h1>MONEY MAGICK: Pricing Is the Ritual</h1>
+            <p>Twenty-one operations on the only act that changes what you charge without asking anyone's permission.</p>
+            <h2>What it is</h2>
+            <p>26 chapters in five parts, 117 pages per edition. It starts from the sentence you said after the price and should not have said, and gives you twenty-one days to replace it. No income promises, no testimonials, no abundance vocabulary.</p>
+            <h2>What it covers</h2>
+            <p>Money as a promise with a number on it; the operator's six tools; three arcs of seven days; six rites with their historical sources; and the mechanics of pricing, asking, invoicing and collecting.</p>
+            <h2>What you get</h2>
+            <p>Both PDFs in one purchase, interactive: clickable contents, 21 fillable journal pages, twelve app links with QR codes. 30-day guarantee on Hotmart.</p>
+        `
+    },
+    {
         id: "technomancy-complete-treatise-pdf",
         name: "TECHNOMANCY: The Complete Treatise of Magic, Code and Machine",
         author: "Frater Alek0s",
