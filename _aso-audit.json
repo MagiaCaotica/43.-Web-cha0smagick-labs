@@ -1,0 +1,255 @@
+{
+  "rows": [
+    {
+      "pkg": "",
+      "lang": "en-US",
+      "title": "Goetia: 72 Spirits & Sigils",
+      "tLen": 27,
+      "sLen": 71,
+      "fLen": 1364,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "es-ES",
+      "title": "Goetia: 72 Espíritus y Sellos",
+      "tLen": 29,
+      "sLen": 64,
+      "fLen": 899,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "en-US",
+      "title": "ESP Test: Zener Cards & PSI",
+      "tLen": 27,
+      "sLen": 58,
+      "fLen": 1068,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "es-ES",
+      "title": "Test ESP: Cartas Zener y PSI",
+      "tLen": 28,
+      "sLen": 56,
+      "fLen": 1375,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "en-US",
+      "title": "Dream Machine: Lucid Dreams",
+      "tLen": 27,
+      "sLen": 54,
+      "fLen": 1249,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "es-ES",
+      "title": "Sueño Lúcido: Dream Machine",
+      "tLen": 27,
+      "sLen": 66,
+      "fLen": 976,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "en-US",
+      "title": "Natal Chart: Astrology Reader",
+      "tLen": 29,
+      "sLen": 60,
+      "fLen": 1051,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "es-ES",
+      "title": "Carta Natal: Lector Astral",
+      "tLen": 26,
+      "sLen": 61,
+      "fLen": 812,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "en-US",
+      "title": "Rider-Waite Tarot: Full Deck",
+      "tLen": 28,
+      "sLen": 62,
+      "fLen": 1120,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "zh-CN",
+      "title": "非官方莱德-韦特塔罗牌",
+      "tLen": 11,
+      "sLen": 52,
+      "fLen": 1253,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "es-ES",
+      "title": "Tarot Rider-Waite Completo",
+      "tLen": 26,
+      "sLen": 70,
+      "fLen": 792,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "en-US",
+      "title": "NOCTEM: Ghost Hunting Toolkit",
+      "tLen": 29,
+      "sLen": 74,
+      "fLen": 1278,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "es-ES",
+      "title": "NOCTEM: Kit Cazafantasmas",
+      "tLen": 25,
+      "sLen": 62,
+      "fLen": 680,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "en-US",
+      "title": "Eerie Roads: Paranormal Map",
+      "tLen": 27,
+      "sLen": 50,
+      "fLen": 1265,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "es-ES",
+      "title": "Eerie Roads: Mapa Paranormal",
+      "tLen": 28,
+      "sLen": 62,
+      "fLen": 695,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "en-US",
+      "title": "Chaos Sigil Maker & Generator",
+      "tLen": 29,
+      "sLen": 59,
+      "fLen": 1387,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "es-ES",
+      "title": "Creador de Sigilos Caóticos",
+      "tLen": 27,
+      "sLen": 66,
+      "fLen": 780,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "en-US",
+      "title": "Moon Phases & Lunar Calendar",
+      "tLen": 28,
+      "sLen": 62,
+      "fLen": 1132,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "es-ES",
+      "title": "Fases Lunares y Calendario",
+      "tLen": 26,
+      "sLen": 65,
+      "fLen": 760,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "_oracle",
+      "lang": "en-US",
+      "title": "VÖLVA — Viking Rune Oracle",
+      "tLen": 26,
+      "sLen": 66,
+      "fLen": 1082,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "_oracle",
+      "lang": "es-ES",
+      "title": "VÖLVA — Oráculo Rúnico Vikingo",
+      "tLen": 30,
+      "sLen": 60,
+      "fLen": 814,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "en-US",
+      "title": "I Ching: 64 Hexagrams",
+      "tLen": 21,
+      "sLen": 61,
+      "fLen": 1044,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "es-ES",
+      "title": "I Ching: 64 Hexagramas",
+      "tLen": 22,
+      "sLen": 65,
+      "fLen": 706,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "en-US",
+      "title": "Lucid Dream: Astral Projection",
+      "tLen": 30,
+      "sLen": 57,
+      "fLen": 1180,
+      "offline": "sí",
+      "problemas": "—"
+    },
+    {
+      "pkg": "",
+      "lang": "es-ES",
+      "title": "Lucid Dream: Proyección Astral",
+      "tLen": 30,
+      "sLen": 65,
+      "fLen": 753,
+      "offline": "sí",
+      "problemas": "—"
+    }
+  ],
+  "fails": []
+}
