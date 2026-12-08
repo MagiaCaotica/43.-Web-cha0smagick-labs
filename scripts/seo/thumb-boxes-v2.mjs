@@ -1,4 +1,4 @@
-/**
+﻿/**
  * thumb-boxes-v2.mjs — Rehace las cajas de miniaturas con rejilla que no desborda,
  * etiquetas a dos líneas y un ancla de precio (pack 8 libros) al final de la caja de libros.
  *
@@ -27,8 +27,8 @@ const card = (href, label, img, kind) => {
 };
 
 const bundle = `<a href="https://pay.hotmart.com/N108147778I" style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;padding:11px 13px;border:1px solid rgba(201,168,76,.45);border-radius:10px;background:rgba(201,168,76,.10);text-decoration:none;color:inherit;min-width:0;">
-<span style="min-width:0;font-size:.86rem;line-height:1.25;color:#f2ecdd;">All 8 books in one pack<span style="display:block;font-size:.72rem;color:#a9a396;">PDF · lifetime access</span></span>
-<span style="text-align:right;font-size:.86rem;color:#f2ecdd;white-space:nowrap;"><strong style="color:#e7c25a;">$29.99</strong><span style="display:block;font-size:.7rem;color:#8f8a80;text-decoration:line-through;">$68.92</span></span>
+<span style="min-width:0;font-size:.86rem;line-height:1.25;color:#f2ecdd;">All 9 books in one pack<span style="display:block;font-size:.72rem;color:#a9a396;">PDF · lifetime access</span></span>
+<span style="text-align:right;font-size:.86rem;color:#f2ecdd;white-space:nowrap;"><strong style="color:#e7c25a;">$29.99</strong><span style="display:block;font-size:.7rem;color:#8f8a80;text-decoration:line-through;">$105.83</span></span>
 </a>`;
 
 const box = (kind, title, inner, extra = '') => `<!-- thumbboxes:${kind}:start -->
