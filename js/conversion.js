@@ -1352,13 +1352,12 @@
       (lang ? '\u00A1Espera! Ll\u00E9vate la Gu\u00EDa Gratis' : 'Wait — Grab the Free Guide') + '</h3>\
     <p class="cm-popup-text">' +
       (lang
-        ? 'Gu\u00EDa R\u00E1pida de Magia del Caos: 10 p\u00E1ginas sobre sigilos, gnosis y servidores. Gratis, al instante.'
-        : 'Chaos Magick Quickstart: a 10-page PDF on sigils, gnosis states & servitors. Free, delivered instantly.') + '</p>\
+        ? 'Gu\u00EDa R\u00E1pida de Magia del Caos: 10 p\u00E1ginas sobre sigilos, gnosis y servidores. Deja tu email y te la env\u00EDo al instante.'
+        : 'Chaos Magick Quickstart: a 10-page PDF on sigils, gnosis states & servitors. Drop your email and I\'ll send it right away.') + '</p>\
     <div class="ml-embedded" data-form="' + formSlug + '"></div>\
-    <a class="cm-popup-download" href="' + pdfUrl + '" target="_blank" rel="noopener">' +
-      (lang ? 'Descargar la gu\u00EDa ahora' : 'Download the guide now') + '</a>\
     <p class="cm-popup-privacy">' +
-      (lang ? 'Sin spam. Cancela cuando quieras.' : 'No spam. Unsubscribe anytime.') + '</p>\
+      (lang ? 'Te llega al correo al instante. Sin spam, cancela cuando quieras.'
+            : 'It lands in your inbox instantly. No spam, unsubscribe anytime.') + '</p>\
   </div>\
 </div>';
 
