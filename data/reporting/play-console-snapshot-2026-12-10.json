@@ -1,0 +1,22 @@
+{
+  "$comment": "Lectura manual de Play Console (home, 'Últimos 28 días') el 2026-12-10 con BrowserOS. No hay API de ingresos con OAuth: Play solo entrega los informes financieros como CSV. Esta instantánea cubre 12 nov – 10 dic y sirve para comprobar que el ingreso no se ha hundido en los meses sin exportar. Las 2 apps que la consola no muestra en el resumen se asumen sin ingresos en la ventana.",
+  "captured_at": "2026-12-10",
+  "window_label": "últimos 28 días (12 nov – 10 dic 2026)",
+  "currency": "USD",
+  "metric": "Ingresos (netos de comisión de Google, según Play Console)",
+  "apps_visible": 10,
+  "apps_total": 12,
+  "total_usd": 102.58,
+  "rows": [
+    {"app": "NOCTEM: Ghost Hunting Toolkit", "revenue_usd": 16.9},
+    {"app": "Dream Machine: Lucid Dreams", "revenue_usd": 3.44},
+    {"app": "Moon Phases & Lunar Calendar", "revenue_usd": 4.25},
+    {"app": "Chaos Sigil Maker & Generator", "revenue_usd": 28.8},
+    {"app": "Rider-Waite Tarot: Full Deck", "revenue_usd": 10.7},
+    {"app": "Goetia: 72 Spirits & Sigils", "revenue_usd": 13.0},
+    {"app": "Natal Chart: Astrology Reader", "revenue_usd": 7.79},
+    {"app": "I Ching: 64 Hexagrams", "revenue_usd": 4.25},
+    {"app": "ESP Test: Zener Cards & PSI", "revenue_usd": 9.2},
+    {"app": "VÖLVA — Viking Rune Oracle", "revenue_usd": 4.25}
+  ]
+}
