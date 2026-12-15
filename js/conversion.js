@@ -52,9 +52,9 @@
     metaPixelId: 'PONER_META_PIXEL_ID_AQUI',
 
     // Email popup behaviour
-    popupDelayMs: 40000,      // (a) 40s dwell: let the reader reach the CTA first
-    popupScrollPct: 60,       // (a) or 60% scroll depth
-    popupPages: ['homepage', 'blog', 'apps', 'books', 'es-page']
+    popupDelayMs: 15000,      // (a) 40s dwell: let the reader reach the CTA first
+    popupScrollPct: 40,       // (a) or 60% scroll depth
+    popupPages: ['homepage', 'blog', 'apps', 'books', 'es-page', 'tools']
   };
 
   /* ============================================================
