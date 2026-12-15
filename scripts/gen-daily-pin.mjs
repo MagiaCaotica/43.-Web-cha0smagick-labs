@@ -128,7 +128,7 @@ const slugs = fs.readdirSync(path.join(root, 'tools'))
   .map(f => f.replace(/\.html$/, ''));
 if (!slugs.length) { console.error('no tools found'); process.exit(1); }
 
-const dayNumber = Math.floor(Date.now() / 86400000);
+const dayNumber = Math.floor((Date.now() - 5 * 3600 * 1000) / 86400000); // dia Colombia (UTC-5)
 
 // 2. Static server (tool pages need http for fetch of ../data/*.json)
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css', '.png': 'image/png', '.svg': 'image/svg+xml' };
@@ -197,7 +197,7 @@ const writePin = (key, pngB64, meta) => {
 
 if (batchMode) {
   const count = Math.max(1, parseInt(argOf('batch') || '3', 10));
-  const dateKey = new Date().toISOString().slice(0, 10).replace(/-/g, '');
+  const dateKey = new Date(Date.now() - 5 * 3600 * 1000).toISOString().slice(0, 10).replace(/-/g, '');
   const pool = CAMPAIGN.filter((it) => fs.existsSync(path.join(root, 'pins', 'campaign', 'art', it.art)));
   if (!pool.length) { console.error('no campaign art found'); process.exit(1); }
   let chosen;

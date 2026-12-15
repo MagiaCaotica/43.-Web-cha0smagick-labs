@@ -7,6 +7,7 @@ import http from 'node:http';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
+import { publishPinOnPage, sleep } from './pin-builder.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIR = path.join(ROOT, 'pins', 'output', 'daily');
@@ -21,7 +22,6 @@ const CANDIDATES = [...new Set(
 )];
 
 const log = (...a) => console.log('pin-browser:', ...a);
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 function cdpAlive(base) {
   return new Promise((resolve) => {
@@ -112,42 +112,7 @@ for (const file of pending.slice(0, LIMIT)) {
     await cdp.send('Emulation.setFocusEmulationEnabled', { enabled: true });
     await cdp.send('Page.bringToFront');
 
-    await page.goto(BUILDER, { waitUntil: 'domcontentloaded' });
-    await sleep(4500);
-
-    const onboarding = page.locator('button:has-text("Entendido")');
-    if (await onboarding.count()) await onboarding.first().click({ timeout: 2500 }).catch(() => {});
-
-    await page.locator('input[type=file]').first().setInputFiles(path.join(DIR, file));
-    await sleep(8000);
-
-    await page.fill('textarea[id^="pin-draft-title-"]', String(meta.title || base).slice(0, 100));
-    const desc = page.locator('[id^="pin-draft-description-"] [contenteditable="true"]').first();
-    if (await desc.count()) {
-      await desc.click();
-      await sleep(250);
-      await page.keyboard.press('Control+A').catch(() => {});
-      await page.keyboard.insertText(String(meta.description || meta.title || '').slice(0, 500));
-      await sleep(300);
-    }
-    await page.fill('textarea[id^="pin-draft-link-"]', meta.url || '');
-    await sleep(1200);
-
-    if (meta.board) {
-      await page.locator('[data-test-id="board-dropdown-select-button"]').first().click();
-      await sleep(900);
-      const row = page.locator(`[data-test-id="board-row-${meta.board}"]`).first();
-      await row.waitFor({ state: 'visible', timeout: 6000 });
-      await row.click();
-      await sleep(1000);
-    }
-
-    await page.locator('[data-test-id="board-dropdown-save-button"]').first().click();
-    const done = page.locator(
-      '[role=dialog]:has-text("Has creado un Pin"), [role=dialog]:has-text("created a Pin"), [role=dialog]:has-text("Pin creado")',
-    );
-    await done.first().waitFor({ state: 'visible', timeout: 30000 });
-
+    await publishPinOnPage(page, { meta, filePath: path.join(DIR, file), log });
     fs.writeFileSync(path.join(DIR, base + '.published'), new Date().toISOString());
     log('publicado', base, '-> tablero:', meta.board || '(por defecto)', '->', meta.url);
     await sleep(1200);
