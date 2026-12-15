@@ -119,7 +119,7 @@
       "reason": "PINTEREST_TOKEN returns 401 and the app is on Trial access (read-only tokens). The daily pipeline now publishes through the real pin builder in BrowserClaw (CDP 9111), 3 pins/day at 10:00, 15:00 and 20:00 local."
     }
   ],
-  "updated_at": "2026-12-15T11:01:54",
+  "updated_at": "2026-12-15T11:20:25",
   "seo_actions_2026_12_15": {
     "gsc_window": "90d ending 2026-12-14",
     "changes": [
@@ -160,9 +160,15 @@
       {
         "run": "https://github.com/MagiaCoetica/43.-Web-cha0smagick-labs/actions/runs/49582638302",
         "result": "success imagenes unicas; pin video 1126251819353291388 live; pin estatico viejo 1126251819353281848 eliminado"
+      },
+      {
+        "run": "https://github.com/MagiaCoetica/43-Web-cha0smagick-labs/actions/runs/49587122512",
+        "result": "success nueva mezcla; pin gratis live https://co.pinterest.com/pin/1126251819353292865/ (video 4s)"
       }
     ],
     "nvidia_status": "al 2026-12-15 la API NVIDIA FLUX esta devolviendo timeout desde local y desde GitHub Actions; el fallback de variantes unicas funciona y garantiza no repetir hashes. Cuando NVIDIA responda se usaran imagenes FLUX nuevas automaticamente.",
-    "local_task": "\\OpenCode\\Cha0smagick Pinterest 3x dia deshabilitada; tareas antiguas deshabilitadas"
+    "local_task": "\\OpenCode\\Cha0smagick Pinterest 3x dia deshabilitada; tareas antiguas deshabilitadas",
+    "mix": "2 pines gratis (generador de sigilos + guias gratis de sigilo/goetia/caos/servitore) + 1 biblioteca US$19.99 + 1 curso; rotacion diaria",
+    "attention": "ganchos directos tipo FREE / sin humo / desde cero; video 4s animado, texto fijo legible, movimiento por tema, imagenes unicas por hash"
   }
 }
