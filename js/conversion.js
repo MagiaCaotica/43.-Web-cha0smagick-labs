@@ -52,8 +52,9 @@
     metaPixelId: 'PONER_META_PIXEL_ID_AQUI',
 
     // Email popup behaviour
-    popupDelayMs: 15000,      // (a) 40s dwell: let the reader reach the CTA first
-    popupScrollPct: 40,       // (a) or 60% scroll depth
+    popupDelayMs: 30000,      // (a) 30s dwell: let the reader reach the CTA first
+    popupScrollPct: 60,       // (a) or 60% scroll depth
+    popupCooldownDays: 7,     // don't show again to the same browser for a week
     popupPages: ['homepage', 'blog', 'apps', 'books', 'es-page', 'tools']
   };
 
@@ -1343,6 +1344,9 @@
         <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.1776-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189z"/></svg>\
         <span>Discord</span>\
       </a>\
+      <a href="https://www.linkedin.com/company/147137987/" target="_blank" rel="noopener" class="cm-community-btn cm-community-linkedin" aria-label="Follow Cha0smagick Labs on LinkedIn">\
+        <span>LinkedIn</span>\
+      </a>\
     </div>\
   </div>\
 </section>';
@@ -1416,6 +1420,7 @@
    * ============================================================ */
 
   var SESSION_KEY = 'cm_popup_shown_v1';
+  var COOLDOWN_KEY = 'cm_popup_last_v1';
 
   function popupAlreadySeen() {
     try { return sessionStorage.getItem(SESSION_KEY) === '1'; } catch (e) { return false; }
@@ -1423,6 +1428,18 @@
 
   function markPopupSeen() {
     try { sessionStorage.setItem(SESSION_KEY, '1'); } catch (e) {}
+  }
+
+  function popupInCooldown() {
+    try {
+      var last = parseInt(localStorage.getItem(COOLDOWN_KEY) || '0', 10);
+      if (!last) return false;
+      return (Date.now() - last) < (CONFIG.popupCooldownDays || 7) * 86400000;
+    } catch (e) { return false; }
+  }
+
+  function markPopupShownAt() {
+    try { localStorage.setItem(COOLDOWN_KEY, String(Date.now())); } catch (e) {}
   }
 
   function isDesktop() {
@@ -1505,6 +1522,7 @@
     if (commentsInView()) return;
 
     markPopupSeen();
+    markPopupShownAt();
 
     // Build on first show; reuse the same host on any later call.
     var host = document.getElementById('cm-email-popup')
@@ -1521,9 +1539,15 @@
 
   function initEmailPopup() {
     if (window.__cmPopupBound) return;
-    if (CONFIG.popupPages.indexOf(getPageType()) === -1) return; // home/blog/tools only
-    if (popupAlreadySeen()) return;
+    var pageType = getPageType();
+    if (CONFIG.popupPages.indexOf(pageType) === -1) return; // home/blog/tools only
+    if (popupAlreadySeen() || popupInCooldown()) return;
     window.__cmPopupBound = true;
+
+    // Sales surfaces (/apps/): the page is the offer. Only a real exit intent
+    // (desktop pointer leaving through the top) opens the popup; dwell and
+    // scroll never interrupt someone reading a price or the Buy button.
+    var isSalesSurface = (pageType === 'apps');
 
     var fired = false;
     function fire(trigger) {
@@ -1532,10 +1556,10 @@
       showPopup(trigger);
     }
 
-    // (a1) dwell timer — never on the homepage: the hero *is* the offer, and a
-    // modal at 30s covers the CTA before the visitor has read it.
+    // (a1) dwell timer — never on the homepage (the hero *is* the offer) nor
+    // on sales surfaces.
     var timer = null;
-    if (getPageType() !== 'homepage') {
+    if (pageType !== 'homepage' && !isSalesSurface) {
       timer = setTimeout(function () { fire('timer_30s'); }, CONFIG.popupDelayMs);
     }
 
@@ -1547,10 +1571,10 @@
       var pct = (window.scrollY / scrollable) * 100;
       if (pct >= CONFIG.popupScrollPct) {
         window.removeEventListener('scroll', onScroll);
-        fire('scroll_50pct');
+        fire('scroll_60pct');
       }
     }
-    window.addEventListener('scroll', onScroll, { passive: true });
+    if (!isSalesSurface) window.addEventListener('scroll', onScroll, { passive: true });
 
     // (b) exit intent — desktop only
     if (isDesktop()) {
