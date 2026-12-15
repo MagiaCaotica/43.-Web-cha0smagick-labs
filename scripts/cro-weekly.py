@@ -65,15 +65,17 @@ def http_json(url, body=None, headers=None):
 # --- Search Console ---------------------------------------------------------
 def gsc():
     token = sa_token("https://www.googleapis.com/auth/webmasters")
-    body = {"startDate": start.isoformat(), "endDate": end.isoformat(),
-            "dimensions": ["page"], "rowLimit": 5}
     url = ("https://www.googleapis.com/webmasters/v3/sites/"
            + urllib.parse.quote(GSC_PROP, safe="") + "/searchAnalytics/query")
-    rows = http_json(url, body, {"Authorization": "Bearer " + token,
-                                 "Content-Type": "application/json"}).get("rows", [])
-    clicks = sum(r["clicks"] for r in rows)
-    impr = sum(r["impressions"] for r in rows)
-    print(f"\n[GSC] top5: {clicks:.0f} clics / {impr:.0f} impr")
+    hdr = {"Authorization": "Bearer " + token, "Content-Type": "application/json"}
+    # Totals need their own query: summing the top-5 page rows underreports the site.
+    totals = http_json(url, {"startDate": start.isoformat(), "endDate": end.isoformat()}, hdr).get("rows", [])
+    clicks = totals[0]["clicks"] if totals else 0
+    impr = totals[0]["impressions"] if totals else 0
+    body = {"startDate": start.isoformat(), "endDate": end.isoformat(),
+            "dimensions": ["page"], "rowLimit": 5}
+    rows = http_json(url, body, hdr).get("rows", [])
+    print(f"\n[GSC] total: {clicks:.0f} clics / {impr:.0f} impr")
     for r in rows:
         print(f"   {r['clicks']:>5.0f} clics  {r['position']:>5.1f} pos  {r['keys'][0].replace(SITE, '')}")
 

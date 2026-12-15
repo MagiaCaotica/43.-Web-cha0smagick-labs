@@ -86,22 +86,6 @@
         "language": "en"
       },
       {
-        "id": "tratado-runas-cazadoras-caos-pdf",
-        "name": "Treatise of Chaos Hunter Runes",
-        "price": "$3.99",
-        "page": "../books/tratado-runas-cazadoras-caos-pdf.html",
-        "checkout": "https://pay.hotmart.com/F104270966V?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_tratado_runas_cazadoras",
-        "language": "en"
-      },
-      {
-        "id": "ouija-cazadora-pdf",
-        "name": "Ouija Cazadora: Chaos Magic Guide",
-        "price": "$3.99",
-        "page": "../books/ouija-cazadora-pdf.html",
-        "checkout": "https://pay.hotmart.com/B104271332D?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_ouija_cazadora",
-        "language": "en"
-      },
-      {
         "id": "liber-lvpinux-pdf",
         "name": "Liber Lvpinux: Lycanthropic Path",
         "price": "$3.99",
@@ -819,7 +803,6 @@
       "apps": [
         "norse-rune-oracle"
       ],
-      "book": "ouija-cazadora-pdf",
       "related": [
         "pendulum-question-builder",
         "pendulum-question-builder",
@@ -844,7 +827,6 @@
       "apps": [
         "norse-rune-oracle"
       ],
-      "book": "tratado-runas-cazadoras-caos-pdf",
       "related": [
         "runic-name-translator",
         "ogham-oracle",
@@ -857,7 +839,6 @@
       "apps": [
         "norse-rune-oracle"
       ],
-      "book": "tratado-runas-cazadoras-caos-pdf",
       "related": [
         "elder-futhark-reference",
         "ogham-oracle",
@@ -870,7 +851,6 @@
       "apps": [
         "norse-rune-oracle"
       ],
-      "book": "tratado-runas-cazadoras-caos-pdf",
       "related": [
         "elder-futhark-reference",
         "runic-name-translator",
@@ -1397,7 +1377,6 @@
       "apps": [
         "norse-rune-oracle"
       ],
-      "book": "tratado-runas-cazadoras-caos-pdf",
       "related": [
         "viking-runes",
         "elder-futhark-reference",
@@ -1472,7 +1451,6 @@
       "apps": [
         "norse-rune-oracle"
       ],
-      "book": "tratado-runas-cazadoras-caos-pdf",
       "related": [
         "rune-drawer",
         "elder-futhark-reference",

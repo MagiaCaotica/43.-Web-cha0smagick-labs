@@ -306,46 +306,6 @@
       "image": null
     },
     {
-      "id": "treatise-chaos-hunter-runes",
-      "name": "Treatise of Chaos Hunter Runes",
-      "subtitle": "The Alphabet of Desire",
-      "price": "$3.99 USD",
-      "url": "https://cha0smagicklabs.com/books/tratado-runas-cazadoras-caos-pdf.html",
-      "funnel": "https://cha0smagicklabs.com/books/tratado-runas-cazadoras-caos-pdf.html",
-      "checkoutUrl": "https://pay.hotmart.com/F104270966V?checkoutMode=2",
-      "hotmartProductId": "F104270966V",
-      "priceSource": "public book page (books/tratado-runas-cazadoras-caos-pdf.html)",
-      "checkoutStatus": "checkout_url_observed_in_page_sale_unverified",
-      "tags": [
-        "runes",
-        "chaos-magick",
-        "hunting",
-        "symbols"
-      ],
-      "shortDesc": "Advanced rune system for chaos magick practitioners.",
-      "image": null
-    },
-    {
-      "id": "ouija-cazadora",
-      "name": "Ouija Cazadora",
-      "subtitle": "Chaos Magic Guide to the Oracular Manual",
-      "price": "$3.99 USD",
-      "url": "https://cha0smagicklabs.com/books/ouija-cazadora-pdf.html",
-      "funnel": "https://cha0smagicklabs.com/books/ouija-cazadora-pdf.html",
-      "checkoutUrl": "https://pay.hotmart.com/B104271332D?checkoutMode=2",
-      "hotmartProductId": "B104271332D",
-      "priceSource": "public book page (books/ouija-cazadora-pdf.html)",
-      "checkoutStatus": "checkout_url_observed_in_page_sale_unverified",
-      "tags": [
-        "ouija",
-        "spirits",
-        "communication",
-        "spanish"
-      ],
-      "shortDesc": "Complete guide to spirit communication through the ouija board. (Spanish)",
-      "image": null
-    },
-    {
       "id": "liber-lvpinux",
       "name": "Liber Lvpinux",
       "subtitle": "Lycanthropic Transformation and Chaos Magic",

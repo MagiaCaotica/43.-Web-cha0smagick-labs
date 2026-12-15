@@ -56,8 +56,6 @@ describe('groq-ai — Classifier + Prompt Building', () => {
         'Codex Chaoticus',
         'Tarot Chaos',
         'Magical Servitors Manual',
-        'Treatise of Chaos Hunter Runes',
-        'Ouija Cazadora',
         'Liber Lvpinux',
         'Mind The Gap',
         'CATHOLICONOMICON',

@@ -15,6 +15,11 @@
     mlAccount: '2539880',
     mlFormEN: 'UOlyYH',   // EN lead magnet form
     mlFormES: 'I95d94',   // ES lead magnet form
+    // Public MailerLite form POST endpoints (from the embedded form config).
+    // Used by the native form so dynamically injected popups/lead boxes submit
+    // without waiting for universal.js to mount them.
+    mlActionEN: 'https://assets.mailerlite.com/jsonp/2539880/forms/194257832689796115/subscribe',
+    mlActionES: 'https://assets.mailerlite.com/jsonp/2539880/forms/194257833015903279/subscribe',
 
     // Lead Magnet PDFs (direct download links for noscript)
     leadMagnetEN: 'https://drive.google.com/file/d/1grjtsbR9plJoQPtkoVhnsAgytCiXuPQb/view?usp=sharing',
@@ -47,8 +52,8 @@
     metaPixelId: 'PONER_META_PIXEL_ID_AQUI',
 
     // Email popup behaviour
-    popupDelayMs: 30000,      // (a) 30s dwell
-    popupScrollPct: 50,       // (a) or 50% scroll depth
+    popupDelayMs: 40000,      // (a) 40s dwell: let the reader reach the CTA first
+    popupScrollPct: 60,       // (a) or 60% scroll depth
     popupPages: ['homepage', 'blog', 'apps', 'books', 'es-page']
   };
 
@@ -538,7 +543,38 @@
    * INJECTORS
    * ============================================================ */
 
-  // --- Lead Magnet Email Form (MailerLite) ---
+  // --- Lead Magnet Email Form (native MailerLite POST) ---
+  // universal.js only auto-mounts .ml-embedded that exists when it loads; forms
+  // injected later (popup, article footer) rendered empty. This native form
+  // posts straight to the same MailerLite endpoint in a hidden iframe.
+  function ensureMlSink() {
+    if (document.querySelector('iframe[name="cm-ml-sink"]')) return;
+    var f = document.createElement('iframe');
+    f.name = 'cm-ml-sink';
+    f.style.display = 'none';
+    f.tabIndex = -1;
+    f.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(f);
+  }
+
+  function nativeLeadFormHtml(lang, placement) {
+    var action = lang ? CONFIG.mlActionES : CONFIG.mlActionEN;
+    var btn = lang ? 'Quiero el PDF gratis' : 'Get the free PDF';
+    var ph = lang ? 'tu@email.com' : 'you@email.com';
+    var pdf = lang ? '/lead-magnet/Guia-Rapida-Magia-Caos.pdf' : '/lead-magnet/Quickstart-Guide-Chaos-Magick.pdf';
+    var thanks = lang
+      ? 'Listo. Te llega al correo; puedes abrir la guía ahora: '
+      : 'Done. It is on its way; open the guide now: ';
+    var dltxt = lang ? 'Descargar el PDF →' : 'Download the PDF →';
+    return '<form class="cm-native-form" method="post" action="' + action + '" target="cm-ml-sink" data-placement="' + placement + '"' +
+      ' onsubmit="var f=this;setTimeout(function(){f.style.display=\'none\';var o=f.parentNode.querySelector(\'.cm-native-ok\');if(o)o.style.display=\'block\';},120);">' +
+      '<input class="cm-native-input" type="email" name="fields[email]" required placeholder="' + ph + '" aria-label="Email">' +
+      '<input type="hidden" name="ml-submit" value="1"><input type="hidden" name="anticsrf" value="true">' +
+      '<button type="submit" class="cm-native-btn">' + btn + '</button></form>' +
+      '<div class="cm-native-ok" style="display:none">' + thanks +
+      '<a href="' + pdf + '" target="_blank" rel="noopener"><strong>' + dltxt + '</strong></a></div>';
+  }
+
   function injectLeadMagnet(targetSelector, position) {
     position = position || 'after';
     var target = document.querySelector(targetSelector);
@@ -575,7 +611,7 @@
     <div class="cm-lead-content">\
       <h3 class="cm-lead-headline">' + headline + '</h3>\
       <p class="cm-lead-subtext">' + subtext + '</p>\
-      <div class="ml-embedded" data-form="' + formSlug + '"></div>\
+      ' + nativeLeadFormHtml(lang, 'article') + '\
       <p class="cm-lead-privacy">' + privacyText + '</p>\
     </div>\
   </div>\
@@ -1354,7 +1390,7 @@
       (lang
         ? 'Gu\u00EDa R\u00E1pida de Magia del Caos: 10 p\u00E1ginas sobre sigilos, gnosis y servidores. Deja tu email y te la env\u00EDo al instante.'
         : 'Chaos Magick Quickstart: a 10-page PDF on sigils, gnosis states & servitors. Drop your email and I\'ll send it right away.') + '</p>\
-    <div class="ml-embedded" data-form="' + formSlug + '"></div>\
+    ' + nativeLeadFormHtml(lang, 'popup') + '\
     <p class="cm-popup-privacy">' +
       (lang ? 'Te llega al correo al instante. Sin spam, cancela cuando quieras.'
             : 'It lands in your inbox instantly. No spam, unsubscribe anytime.') + '</p>\
@@ -1702,6 +1738,42 @@
   font-size: 0.75rem;\
   margin-top: 0.8rem;\
 }\
+.cm-native-form {\
+  display: flex;\
+  flex-wrap: wrap;\
+  gap: 8px;\
+  justify-content: center;\
+  align-items: center;\
+  margin: 0.2rem auto 0.4rem;\
+  max-width: 460px;\
+}\
+.cm-native-input {\
+  flex: 1 1 200px;\
+  min-width: 0;\
+  padding: 0.75rem 0.9rem;\
+  border-radius: 6px;\
+  border: 1px solid #5a4b2a;\
+  background: #0a0a0a;\
+  color: #f2ecdd;\
+  font-size: 0.95rem;\
+}\
+.cm-native-btn {\
+  flex: 0 0 auto;\
+  padding: 0.75rem 1.1rem;\
+  border: 0;\
+  border-radius: 6px;\
+  background: linear-gradient(135deg, #c0a060 0%, #a8843c 100%);\
+  color: #0a0a0a;\
+  font-weight: 700;\
+  cursor: pointer;\
+}\
+.cm-native-ok {\
+  color: #e7d9b0;\
+  font-size: 0.92rem;\
+  line-height: 1.5;\
+  margin: 0.4rem 0;\
+}\
+.cm-native-ok a { color: #ffd700; }\
 \
 /* Tool sales funnel: pitch -> book -> related */\
 .cm-funnel-step {\
@@ -2822,6 +2894,13 @@
   }
 
   function onReady() {
+    ensureMlSink();             // hidden target for native MailerLite forms
+    document.addEventListener('submit', function (e) {
+      var f = e.target;
+      if (f && f.classList && f.classList.contains('cm-native-form')) {
+        track('email_signup', { source: 'lead_magnet', placement: f.getAttribute('data-placement') || 'page' });
+      }
+    }, true);
     tagOutboundLinks(document); // UTM + affiliate on hard-coded HTML CTAs
     watchForNewLinks();         // ...and on anything injected later
     initShareArtifact();        // viral share bar on every tool page

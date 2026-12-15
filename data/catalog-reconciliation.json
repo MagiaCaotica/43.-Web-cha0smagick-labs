@@ -232,30 +232,6 @@
       "hotmart_id": "D104270399P"
     },
     {
-      "slug": "tratado-runas-cazadoras-caos-pdf",
-      "name": "Treatise of Chaos Hunter Runes",
-      "language": "Spanish",
-      "page": "books/tratado-runas-cazadoras-caos-pdf.html",
-      "site_price": "3.99",
-      "bot_price": "3.99",
-      "bot_id": "treatise-chaos-hunter-runes",
-      "bot_knows": true,
-      "checkout": "https://pay.hotmart.com/F104270966V?checkoutMode=2",
-      "hotmart_id": "F104270966V"
-    },
-    {
-      "slug": "ouija-cazadora-pdf",
-      "name": "Ouija Cazadora: Chaos Magic Guide",
-      "language": "Spanish",
-      "page": "books/ouija-cazadora-pdf.html",
-      "site_price": "3.99",
-      "bot_price": "3.99",
-      "bot_id": "ouija-cazadora",
-      "bot_knows": true,
-      "checkout": "https://pay.hotmart.com/B104271332D?checkoutMode=2",
-      "hotmart_id": "B104271332D"
-    },
-    {
       "slug": "liber-lvpinux-pdf",
       "name": "Liber Lvpinux: Lycanthropic Path",
       "language": "English / Spanish",

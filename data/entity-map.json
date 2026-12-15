@@ -276,38 +276,6 @@
       "known_limitations": "Checkout URL read from the public book page; the sale itself is unverified. Each book page also cross-sells a bundle ID that is NOT this book's own checkout."
     },
     {
-      "entity_id": "book.treatise-chaos-hunter-runes",
-      "entity_type": "book",
-      "name": "Treatise of Chaos Hunter Runes",
-      "canonical_url": "https://cha0smagicklabs.com/books/tratado-runas-cazadoras-caos-pdf.html",
-      "source_url": "https://pay.hotmart.com/F104270966V?checkoutMode=2",
-      "owner": "Cha0smagick Labs",
-      "state": "unverified_external",
-      "external_state": "checkout_url_observed_in_page_sale_unverified",
-      "last_reviewed": "2026-10-03",
-      "price": "$3.99 USD",
-      "hotmart_product_id": "F104270966V",
-      "local_page": "books/tratado-runas-cazadoras-caos-pdf.html",
-      "canonical_page_exists": true,
-      "known_limitations": "Checkout URL read from the public book page; the sale itself is unverified. Each book page also cross-sells a bundle ID that is NOT this book's own checkout."
-    },
-    {
-      "entity_id": "book.ouija-cazadora",
-      "entity_type": "book",
-      "name": "Ouija Cazadora",
-      "canonical_url": "https://cha0smagicklabs.com/books/ouija-cazadora-pdf.html",
-      "source_url": "https://pay.hotmart.com/B104271332D?checkoutMode=2",
-      "owner": "Cha0smagick Labs",
-      "state": "unverified_external",
-      "external_state": "checkout_url_observed_in_page_sale_unverified",
-      "last_reviewed": "2026-10-03",
-      "price": "$3.99 USD",
-      "hotmart_product_id": "B104271332D",
-      "local_page": "books/ouija-cazadora-pdf.html",
-      "canonical_page_exists": true,
-      "known_limitations": "Checkout URL read from the public book page; the sale itself is unverified. Each book page also cross-sells a bundle ID that is NOT this book's own checkout."
-    },
-    {
       "entity_id": "book.liber-lvpinux",
       "entity_type": "book",
       "name": "Liber Lvpinux",
