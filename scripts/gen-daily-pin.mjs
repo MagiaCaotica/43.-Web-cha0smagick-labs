@@ -10,7 +10,6 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
-import { renderPinCard } from './pin-card.mjs';
 import { renderPinGif } from './pin-gif.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -122,50 +121,6 @@ const CAMPAIGN = [
   },
 ];
 
-// Tanda rotativa de pin animado (GIF) como slot extra del dia (slot 3).
-const GIF_CAMPAIGN = [
-  {
-    key: 'gif-biblioteca', artA: 'biblioteca-01.jpg', artB: 'biblioteca-02.jpg', theme: 'gold', board: 'Esoteric Books',
-    url: 'https://cha0smagicklabs.com/landing-pages/books-bundle.html', utm: 'library_es_2026_12',
-    title: '10 grimorios en PDF por US$19.99',
-    description: 'Diez libros en español sobre magia del caos, goetia, tarot, sigilos y servidores, once PDF en total, por US$19.99. Los descargas al momento y los lees donde quieras. Un solo pago, sin suscripción ni letra pequeña.',
-    alt: 'Grimorios negros con detalles dorados entre humo morado y velas, animación suave',
-    card: { kicker: 'Cha0smagick Labs · Biblioteca en PDF', titleHtml: '10 grimorios<br>por <em>US$19.99</em>', badge: '11 PDF <small>descarga inmediata</small>', cta: 'Descarga la biblioteca', foot: 'Magia del caos, goetia, tarot, sigilos y servidores. Un pago, sin suscripción.' },
-  },
-  {
-    key: 'gif-goetia', artA: 'goetia-01.jpg', artB: 'goetia-03.jpg', theme: 'crimson', board: 'Occult Apps',
-    url: 'https://cha0smagicklabs.com/books/goetia-72-spirits-course.html', utm: 'course_goetia_2026_12',
-    title: 'Goetia: The 72 Spirits, step by step',
-    description: 'A course for people tired of piecing Goetia together from forums: the 72 spirits in order, their seals, the ritual protocol and a 38-page field manual. Use GOETIA20 for 20% off until Dec 31 ($77.60 instead of $97).',
-    alt: 'Círculo mágico dorado y libro con sigilo encendido, brasas subiendo en animación',
-    card: { kicker: 'Cha0smagick Labs · Online Course', titleHtml: 'Goetia, without<br>the <em>guesswork</em>', badge: '$77.60 <small>with GOETIA20</small>', cta: 'See the course', foot: 'Regular $97. Six modules: 72 spirits, seals, invocation, banishing, quizzes and a 38-page field manual.' },
-  },
-  {
-    key: 'gif-sigil', artA: 'sigil-01.jpg', artB: 'sigil-03.jpg', theme: 'purple', board: 'Sigil Magick',
-    url: 'https://cha0smagicklabs.com/books/sigil-magic-course.html', utm: 'course_sigil_2026_12',
-    title: 'Sigil Magic: The Complete Method',
-    description: 'A complete walk through the method: write a statement, draw the glyph, charge it, release it and keep a record without fooling yourself. Six modules and 28 lessons. $53.60 with SIGIL20 until Dec 31 (regular $67).',
-    alt: 'Mano dibujando un sigilo dorado que brilla y se transforma en un sigilo de sal, animación',
-    card: { kicker: 'Cha0smagick Labs · Online Course', titleHtml: 'Sigils that<br><em>actually</em> land', badge: '$53.60 <small>with SIGIL20</small>', cta: 'See the course', foot: 'Six modules, 28 lessons: statement, glyph, charge, release, record. Regular $67, lifetime access.' },
-  },
-  {
-    key: 'gif-tarot', artA: 'tarot-01.jpg', artB: 'tarot-02.jpg', theme: 'purple', board: 'Tarot',
-    url: 'https://cha0smagicklabs.com/landing-pages/books-bundle.html', utm: 'library_es_2026_12',
-    title: 'Lee el tarot a tu manera',
-    description: 'The Chaos Tarot te da una forma práctica de leer las 78 cartas sin repetir interpretaciones aprendidas: 289 páginas sobre usar el tarot como instrumento. Viene dentro de la biblioteca de diez libros en PDF por US$19.99.',
-    alt: 'Mapa estelar y mandala dorado en animación de luz morada',
-    card: { kicker: 'Biblioteca en PDF · Tarot', titleHtml: 'Lee el tarot<br>a tu <em>manera</em>', badge: 'Incluido <small>en la biblioteca de US$19.99</small>', cta: 'Ver la biblioteca', foot: 'El Tarot del Caos: 78 cartas y 289 páginas, dentro de los diez títulos en PDF.' },
-  },
-  {
-    key: 'gif-generador', artA: 'generator-01.jpg', artB: null, theme: 'pixel', board: 'Sigil Magick',
-    url: 'https://cha0smagicklabs.com/es/tools/sigil-generator.html', utm: 'sigil_tool_2026_12',
-    title: 'Generador de sigilos gratis',
-    description: 'Escribe una frase con lo que quieres y el sigilo se dibuja al momento en tu navegador. Gratis, sin cuenta y sin enviar nada a ningún servidor. Si luego quieres aprender el método completo, tienes el curso enlazado en la misma página.',
-    alt: 'Ordenador retro con sigilo de neón en pixel art, animación con parpadeo CRT',
-    card: { kicker: 'Cha0smagick Labs · Herramienta gratis', titleHtml: 'Tu sigilo<br>en 10 seg', badge: 'GRATIS <small>sin registro</small>', cta: 'Haz tu sigilo', foot: 'Escribes lo que quieres y se dibuja en tu navegador. Nada se sube a ningún sitio.' },
-  },
-];
-
 // 1. Source pool. Tools = tool pages on disk (source of truth). Posts = blog
 //    HTML files (title + og:image extracted). Deterministic rotation.
 const slugs = fs.readdirSync(path.join(root, 'tools'))
@@ -240,32 +195,59 @@ const writePin = (key, pngB64, meta) => {
   fs.writeFileSync(path.join(outDir, key + '.json'), JSON.stringify(meta, null, 2));
 };
 
+const ART_GROUPS = {
+  biblioteca: ['biblioteca-01.jpg', 'biblioteca-02.jpg', 'biblioteca-03.jpg'],
+  tarot: ['tarot-01.jpg', 'tarot-02.jpg'],
+  goetia: ['goetia-01.jpg', 'goetia-02.jpg', 'goetia-03.jpg'],
+  sigil: ['sigil-01.jpg', 'sigil-02.jpg', 'sigil-03.jpg'],
+  generator: ['generator-01.jpg'],
+};
+function animationOf(it) {
+  const grp = it.art.startsWith('biblioteca') ? 'biblioteca'
+    : it.art.startsWith('tarot') ? 'tarot'
+    : it.art.startsWith('goetia') ? 'goetia'
+    : it.art.startsWith('sigil') ? 'sigil' : 'generator';
+  const list = ART_GROUPS[grp];
+  const idx = Math.max(0, list.indexOf(it.art));
+  const artB = list.length > 1 ? list[(idx + 1) % list.length] : null;
+  const motion = grp === 'biblioteca' ? 'library' : grp === 'tarot' ? 'tarot' : grp === 'goetia' ? 'goetia' : grp === 'generator' ? 'pixel' : 'sigil';
+  return { artA: it.art, artB, motion };
+}
+
 if (batchMode) {
-  const count = Math.max(1, parseInt(argOf('batch') || '3', 10));
+  const count = Math.max(1, parseInt(argOf('batch') || '4', 10));
   const dateKey = new Date(Date.now() - 5 * 3600 * 1000).toISOString().slice(0, 10).replace(/-/g, '');
   const pool = CAMPAIGN.filter((it) => fs.existsSync(path.join(root, 'pins', 'campaign', 'art', it.art)));
   if (!pool.length) { console.error('no campaign art found'); process.exit(1); }
-  const staticCount = Math.min(count, 3);
+  const dailyCount = Math.min(count, 4);
   let chosen;
-  if (staticCount === 3) {
-    // Un libro/tarot, un curso de goetia y un curso/herramienta de sigilos cada dia.
+  if (dailyCount === 4) {
+    // 1 libro/tarot + 1 goetia + 1 sigilo/herramienta + 1 extra rotativo distinto
     const gLib = pool.filter((it) => /^(biblioteca|tarot)-/.test(it.key));
     const gGoe = pool.filter((it) => /^goetia-/.test(it.key));
     const gSig = pool.filter((it) => /^sigil-/.test(it.key));
-    chosen = [gLib[dayNumber % gLib.length], gGoe[dayNumber % gGoe.length], gSig[dayNumber % gSig.length]].filter(Boolean);
+    const first3 = [gLib[dayNumber % gLib.length], gGoe[dayNumber % gGoe.length], gSig[dayNumber % gSig.length]].filter(Boolean);
+    const used = new Set(first3.map((x) => x.key));
+    let extra = null;
+    for (let k = 0; k < pool.length; k++) {
+      const cand = pool[(dayNumber * 5 + 3 + k) % pool.length];
+      if (!used.has(cand.key)) { extra = cand; break; }
+    }
+    chosen = [...first3, extra].filter(Boolean);
   } else {
-    const start = (dayNumber * count) % pool.length;
+    const start = (dayNumber * dailyCount) % pool.length;
     chosen = [];
-    for (let k = 0; k < Math.min(count, pool.length); k++) chosen.push(pool[(start + k) % pool.length]);
+    for (let k = 0; k < Math.min(dailyCount, pool.length); k++) chosen.push(pool[(start + k) % pool.length]);
   }
 
-  // limpia PNG ignorados por git y marcadores de campana antigua (>48h); no toca JSON versionados
+  // limpia PNG/GIF/MP4 ignorados por git y marcadores de campana antigua (>48h); no toca JSON versionados
   for (const f of fs.readdirSync(outDir)) {
     if (!/\.(png|gif|mp4)$/.test(f) && !/^s\d{2}-\d{8}-.*\.published$/.test(f)) continue;
     const fp = path.join(outDir, f);
     try { if (Date.now() - fs.statSync(fp).mtimeMs > 48 * 3600 * 1000) fs.unlinkSync(fp); } catch { /* ignore */ }
   }
 
+  const gifDir = path.join(root, 'pins', 'output', 'gifs');
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1000, height: 1500 }, deviceScaleFactor: 1 });
   let ok = 0;
@@ -274,52 +256,31 @@ if (batchMode) {
     const key = 's' + String(i).padStart(2, '0') + '-' + dateKey + '-' + it.key;
     const ref = refOf(key);
     try {
-      const png = await renderPinCard(page, {
-        artPath: path.join(root, 'pins', 'campaign', 'art', it.art),
-        ...it.card, theme: it.theme,
+      const anim = animationOf(it);
+      const artPathA = path.join(root, 'pins', 'campaign', 'art', anim.artA);
+      const artPathB = anim.artB ? path.join(root, 'pins', 'campaign', 'art', anim.artB) : null;
+      const sizes = await renderPinGif(page, {
+        artPathA, artPathB, motion: anim.motion, ...it.card, theme: it.theme,
+        outPath: path.join(gifDir, key + '.gif'),
+        outMp4Path: path.join(outDir, key + '.mp4'),
+        frames: 40,
       });
       const sep = it.url.includes('?') ? '&' : '?';
       const url = `${it.url}${sep}utm_source=pinterest&utm_medium=pin&utm_campaign=${it.utm}&utm_content=daily_${dateKey}_s${String(i).padStart(2, '0')}`;
-      fs.writeFileSync(path.join(outDir, key + '.png'), png);
       fs.writeFileSync(path.join(outDir, key + '.json'), JSON.stringify({
-        slug: key, slot: i, type: 'campaign', url, title: it.title, description: it.description,
-        alt: it.alt, board: it.board, ref, generated: new Date().toISOString(),
+        slug: key, slot: i, type: 'video', motion: anim.motion, url,
+        title: it.title, description: it.description, alt: it.alt, board: it.board, ref,
+        generated: new Date().toISOString(),
       }, null, 2));
       ok++;
-      console.log('batch pin ok: ' + key);
+      console.log('batch animated ok: ' + key + ' [' + anim.motion + '] (gif ' + Math.round(sizes.gif / 1024) + ' KB, mp4 ' + Math.round(sizes.mp4 / 1024) + ' KB)');
     } catch (e) {
-      console.warn('batch pin FAILED: ' + key + ' — ' + (e && e.message ? e.message : e));
-    }
-  }
-  if (count >= 4) {
-    const gi = GIF_CAMPAIGN[dayNumber % GIF_CAMPAIGN.length];
-    const gkey = 's03-' + dateKey + '-' + gi.key;
-    const gref = refOf(gkey);
-    try {
-      const artA = path.join(root, 'pins', 'campaign', 'art', gi.artA);
-      const artB = gi.artB ? path.join(root, 'pins', 'campaign', 'art', gi.artB) : null;
-      const gifDir = path.join(root, 'pins', 'output', 'gifs');
-      const sizes = await renderPinGif(page, {
-        artPathA: artA, artPathB: artB, ...gi.card, theme: gi.theme,
-        outPath: path.join(gifDir, gkey + '.gif'),
-        outMp4Path: path.join(outDir, gkey + '.mp4'),
-        frames: 40,
-      });
-      const sep = gi.url.includes('?') ? '&' : '?';
-      const url = `${gi.url}${sep}utm_source=pinterest&utm_medium=pin&utm_campaign=${gi.utm}&utm_content=daily_${dateKey}_s03`;
-      fs.writeFileSync(path.join(outDir, gkey + '.json'), JSON.stringify({
-        slug: gkey, slot: 3, type: 'gif', url, title: gi.title, description: gi.description,
-        alt: gi.alt, board: gi.board, ref: gref, generated: new Date().toISOString(),
-      }, null, 2));
-      ok++;
-      console.log('batch gif ok: ' + gkey + ' (gif ' + Math.round(sizes.gif / 1024) + ' KB, mp4 ' + Math.round(sizes.mp4 / 1024) + ' KB)');
-    } catch (e) {
-      console.warn('batch gif FAILED: ' + gkey + ' — ' + (e && e.message ? e.message : e));
+      console.warn('batch animated FAILED: ' + key + ' — ' + (e && e.message ? e.message : e));
     }
   }
   await browser.close();
   server.close();
-  console.log(`batch done: ${ok}/${count} pins -> ${outDir}`);
+  console.log(`batch done: ${ok}/${chosen.length} pins animados -> ${outDir}`);
   process.exit(ok > 0 ? 0 : 1);
 }
 
