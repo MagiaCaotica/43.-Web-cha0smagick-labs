@@ -635,15 +635,27 @@
     if (document.getElementById('cm-cta-collection')) return;
 
     var lang = isSpanish();
+    var slug = (typeof pageSlug === 'function' ? pageSlug() : 'page').replace(/[^a-z0-9-]/gi, '') || 'page';
+    // Website checkout (Hotmart), not Play: this is the offer every article
+    // ends on, so it has to sell the product the site can actually own.
+    var href = lang
+      ? 'https://pay.hotmart.com/W108855590U?utm_source=cha0smagicklabs&utm_medium=web&utm_campaign=collection_cta_es&utm_content=' + slug
+      : 'https://pay.hotmart.com/N108147778I?utm_source=cha0smagicklabs&utm_medium=web&utm_campaign=collection_cta&utm_content=' + slug;
     var headline = lang
-      ? '✨ La Colección Completa de Magia del Caos'
-      : '✨ The Complete Occult Collection';
+      ? 'La biblioteca en español — US$19.99'
+      : 'The 9-book English PDF shelf — US$19.99';
     var text = lang
-      ? '12 Apps Android premium + 9 Libros PDF. Todo lo que necesitas para tu práctica de Magia del Caos, en un solo ecosistema. 100% offline, sin suscripciones.'
-      : '12 Android apps + 7 PDF books. Everything for your Chaos Magick practice in one complete ecosystem. 100% offline, no subscriptions.';
+      ? 'Diez títulos, once archivos PDF: todo el catálogo en español, descarga inmediata y acceso vitalicio. US$19.99 en pago único (antes US$174.66 por separado).'
+      : 'Nine complete books in PDF: chaos magick, servitors, tarot, technomancy and more. US$19.99 instead of US$105.83, one payment, instant download.';
     var cta = lang
-      ? 'Ver Todos los Productos →'
-      : 'Browse All Products →';
+      ? 'Ver la biblioteca — US$19.99 →'
+      : 'Get the 9 books — US$19.99 →';
+    var stat1 = lang ? '10' : '9';
+    var stat2 = lang ? '11 PDF' : '81%';
+    var stat3 = lang ? 'US$19.99' : 'US$19.99';
+    var lab1 = lang ? 'títulos' : 'PDF books';
+    var lab2 = lang ? 'archivos' : 'off';
+    var lab3 = lang ? 'pago único' : 'paid once';
 
     var html = '\
 <section id="cm-cta-collection" class="cm-section cm-collection-section">\
@@ -652,19 +664,19 @@
     <p class="cm-collection-text">' + text + '</p>\
     <div class="cm-collection-stats">\
       <div class="cm-stat">\
-        <span class="cm-stat-num">12</span>\
-        <span class="cm-stat-label">Android Apps</span>\
+        <span class="cm-stat-num">' + stat1 + '</span>\
+        <span class="cm-stat-label">' + lab1 + '</span>\
       </div>\
       <div class="cm-stat">\
-        <span class="cm-stat-num">7</span>\
-        <span class="cm-stat-label">PDF Books</span>\
+        <span class="cm-stat-num">' + stat2 + '</span>\
+        <span class="cm-stat-label">' + lab2 + '</span>\
       </div>\
       <div class="cm-stat">\
-        <span class="cm-stat-num">5.0 &#9733;</span>\
-        <span class="cm-stat-label">23 reviews</span>\
+        <span class="cm-stat-num">' + stat3 + '</span>\
+        <span class="cm-stat-label">' + lab3 + '</span>\
       </div>\
     </div>\
-    <a href="https://play.google.com/store/apps/dev?id=5224914033326414083" class="cm-collection-btn" target="_blank" rel="noopener">' + cta + '</a>\
+    <a href="' + href + '" class="cm-collection-btn" target="_blank" rel="noopener nofollow">' + cta + '</a>\
   </div>\
 </section>';
 
@@ -803,6 +815,10 @@
       </a>\
     </div>\
     <p class="cm-tool-price">' + (isSpanish() ? 'Solo ' : 'Just ') + appPrice + ' — ' + (isSpanish() ? 'pago único' : 'one-time payment') + '</p>\
+    <p style="margin:.55rem 0 0;font-size:.88rem"><a href="' + (isSpanish()
+      ? 'https://pay.hotmart.com/W108855590U?utm_source=cha0smagicklabs&utm_medium=web&utm_campaign=tool_bundle_es&utm_content=' + encodeURIComponent(location.pathname)
+      : 'https://pay.hotmart.com/N108147778I?utm_source=cha0smagicklabs&utm_medium=web&utm_campaign=tool_bundle&utm_content=' + encodeURIComponent(location.pathname)) + '" target="_blank" rel="noopener nofollow" style="color:#ffd700;text-decoration:underline">' +
+      (isSpanish() ? '¿Prefieres el método escrito? Biblioteca PDF — US$19.99 →' : 'Prefer the written method? 9-book PDF shelf — US$19.99 →') + '</a></p>\
   </div>\
 </section>';
 
