@@ -119,7 +119,7 @@
       "reason": "PINTEREST_TOKEN returns 401 and the app is on Trial access (read-only tokens). The daily pipeline now publishes through the real pin builder in BrowserClaw (CDP 9111), 3 pins/day at 10:00, 15:00 and 20:00 local."
     }
   ],
-  "updated_at": "2026-12-15T08:48:18",
+  "updated_at": "2026-12-15T09:16:13",
   "seo_actions_2026_12_15": {
     "gsc_window": "90d ending 2026-12-14",
     "changes": [
@@ -135,18 +135,13 @@
     ]
   },
   "pinterest_pipeline": {
-    "script": "scripts/pin-daily-run.mjs -> gen-daily-pin.mjs --batch 3 (pin-card.mjs) + pin-browser.mjs",
-    "scheduled_task": "\\OpenCode\\Cha0smagick Pinterest 3x dia (StartWhenAvailable, InteractiveToken)",
-    "triggers_local": [
-      "10:00",
-      "15:00",
-      "20:00"
-    ],
-    "campaign_covers": 12,
-    "art_source": "NVIDIA FLUX.2 Klein via script (no seed field); 832x1216 base + 1000x1500 HTML overlay",
-    "first_pins": [
-      "https://co.pinterest.com/pin/1126251819353281848/ (s00 biblioteca-mesa, Esoteric Books)"
-    ],
-    "note": "Old GitHub schedules pins-generate/pins-hourly/social-daily and local pinterest-buffer/social-daily tasks disabled to avoid duplicate/robotic posts."
+    "mode": "cloud (GitHub Actions), sin PC local",
+    "workflow": ".github/workflows/pins-cloud.yml",
+    "cron_utc": "0 1,15,20 * * * = 10:00, 15:00 y 20:00 hora Colombia (UTC-5)",
+    "script": "scripts/pin-cloud.mjs -> gen-daily-pin.mjs --batch 3 + pin-builder.mjs (Chromium headless con cookies)",
+    "state": "data/pinterest-state.json (slot 0-2 por dia, se commitea solo)",
+    "secret": "PINTEREST_STORAGE_STATE_B64 en GitHub Actions (cookies de Pinterest, caducan ~oct-2027)",
+    "verified_run": "https://github.com/MagiaCaotica/43.-Web-cha0smagick-labs/actions/runs/49560259305 (success; publico slot 2 s02-sigil-sal)",
+    "local_task": "\\OpenCode\\Cha0smagick Pinterest 3x dia deshabilitada para no duplicar; tareas antiguas pinterest-buffer y social-daily deshabilitadas y workflows viejos sin schedule"
   }
 }
