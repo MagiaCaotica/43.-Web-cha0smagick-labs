@@ -1347,6 +1347,9 @@
       <a href="https://www.linkedin.com/company/147137987/" target="_blank" rel="noopener" class="cm-community-btn cm-community-linkedin" aria-label="Follow Cha0smagick Labs on LinkedIn">\
         <span>LinkedIn</span>\
       </a>\
+      <a href="https://www.facebook.com/profile.php?id=61597691367903" target="_blank" rel="noopener" class="cm-community-btn cm-community-facebook" aria-label="Follow Cha0smagick Labs on Facebook">\
+        <span>Facebook</span>\
+      </a>\
     </div>\
   </div>\
 </section>';
