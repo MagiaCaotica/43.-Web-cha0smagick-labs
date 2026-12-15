@@ -119,7 +119,7 @@
       "reason": "PINTEREST_TOKEN returns 401 and the app is on Trial access (read-only tokens). The daily pipeline now publishes through the real pin builder in BrowserClaw (CDP 9111), 3 pins/day at 10:00, 15:00 and 20:00 local."
     }
   ],
-  "updated_at": "2026-12-15T10:07:21",
+  "updated_at": "2026-12-15T10:32:39",
   "seo_actions_2026_12_15": {
     "gsc_window": "90d ending 2026-12-14",
     "changes": [
@@ -138,22 +138,26 @@
     "mode": "cloud (GitHub Actions), sin PC local",
     "workflow": ".github/workflows/pins-cloud.yml",
     "cron_utc": "0 1,15,18,21 * * * = 10:00, 13:00, 16:00 y 20:00 hora Colombia (UTC-5)",
-    "slots": "0-2 estaticos PNG; slot 3 (20:00) pin animado rotativo (5 temas: biblioteca, goetia, sigil, tarot, generador pixel art)",
-    "animated_format": "MP4 4s 800x1200 (Pinterest aplana GIF a imagen fija y exige video >=4s); tambien se genera GIF 640x960 4s como archivo/asset",
-    "scripts": "scripts/pin-cloud.mjs -> gen-daily-pin.mjs --batch 4 -> pin-card.mjs/pin-gif.mjs + pin-builder.mjs",
+    "slots": "4 pines animados al dia: 1 libro/tarot + 1 Goetia + 1 sigilo/herramienta + 1 extra rotativo (12 temas)",
+    "animated_format": "MP4 4s 10fps 800x1200 para Pinterest (autoplay/loop; Pinterest aplana GIF a imagen fija y exige video >=4s); GIF 640x960 4s como asset",
+    "motions": "library=dust+crossfade; goetia=rayos giratorios+brasas; sigil=anillo giratorio+chispas; tarot=rayos+estrellas; pixel=glitch+scanline+pixel particles; texto quieto y legible; badge pulsa; brillo barre la pieza",
     "state": "data/pinterest-state.json (slots 0-3 por dia, se commitea solo)",
     "secret": "PINTEREST_STORAGE_STATE_B64 en GitHub Actions (cookies de Pinterest, caducan ~oct-2027)",
     "verified_runs": [
       {
-        "run": "https://github.com/MagiaCaotica/43.-Web-cha0smagick-labs/actions/runs/49560259305",
-        "result": "success slot 2 estatico"
+        "run": "https://github.com/MagiaCoetica/43.-Web-cha0smagick-labs/actions/runs/49560259305",
+        "result": "success slot 2"
       },
       {
         "run": "https://github.com/MagiaCaotica/43.-Web-cha0smagick-labs/actions/runs/49567369821",
-        "result": "success slot 3 video animado MP4 4s; pin vivo https://co.pinterest.com/pin/1126251819353286409/ (video 540x810, 4s, autoplay)"
+        "result": "success slot 3 video MP4 4s"
+      },
+      {
+        "run": "https://github.com/MagiaCaotica/43.-Web-cha0smagick-labs/actions/runs/49575826858",
+        "result": "success todos animados: run 4x MP4/GIF; pin video slot3 https://co.pinterest.com/pin/1126251819353289307/"
       }
     ],
-    "cleanup": "pin estatico duplicado del primer intento GIF (1126251819353285487) eliminado; GIF plano ya no se usa para publicar",
+    "note": "desde el siguiente batch (10:00 hora Colombia) los 4 slots son video animado; los 3 estaticos de hoy quedan como legado. Se conserva el pin video anterior del mismo curso como segundo angulo creativo.",
     "local_task": "\\OpenCode\\Cha0smagick Pinterest 3x dia deshabilitada; tareas antiguas deshabilitadas"
   }
 }
