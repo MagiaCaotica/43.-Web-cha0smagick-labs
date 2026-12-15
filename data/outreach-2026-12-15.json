@@ -119,7 +119,7 @@
       "reason": "PINTEREST_TOKEN returns 401 and the app is on Trial access (read-only tokens). The daily pipeline now publishes through the real pin builder in BrowserClaw (CDP 9111), 3 pins/day at 10:00, 15:00 and 20:00 local."
     }
   ],
-  "updated_at": "2026-12-15T10:32:39",
+  "updated_at": "2026-12-15T11:01:54",
   "seo_actions_2026_12_15": {
     "gsc_window": "90d ending 2026-12-14",
     "changes": [
@@ -138,26 +138,31 @@
     "mode": "cloud (GitHub Actions), sin PC local",
     "workflow": ".github/workflows/pins-cloud.yml",
     "cron_utc": "0 1,15,18,21 * * * = 10:00, 13:00, 16:00 y 20:00 hora Colombia (UTC-5)",
-    "slots": "4 pines animados al dia: 1 libro/tarot + 1 Goetia + 1 sigilo/herramienta + 1 extra rotativo (12 temas)",
-    "animated_format": "MP4 4s 10fps 800x1200 para Pinterest (autoplay/loop; Pinterest aplana GIF a imagen fija y exige video >=4s); GIF 640x960 4s como asset",
-    "motions": "library=dust+crossfade; goetia=rayos giratorios+brasas; sigil=anillo giratorio+chispas; tarot=rayos+estrellas; pixel=glitch+scanline+pixel particles; texto quieto y legible; badge pulsa; brillo barre la pieza",
-    "state": "data/pinterest-state.json (slots 0-3 por dia, se commitea solo)",
-    "secret": "PINTEREST_STORAGE_STATE_B64 en GitHub Actions (cookies de Pinterest, caducan ~oct-2027)",
+    "slots": "4 pines animados al dia (1 libro/tarot + 1 Goetia + 1 sigilo/herramienta + 1 extra rotativo)",
+    "uniqueness": "cada pin genera 2 imagenes nuevas (A/B) con NVIDIA FLUX; si NVIDIA falla se usa una variante local unica (crop+flip+color); data/pinterest-art-history.json guarda hashes SHA-256 y prohibe repetir cualquier imagen dentro del GIF o entre GIFs",
+    "animated_format": "MP4 4s 10fps 800x1200 autoplay en Pinterest + GIF 640x960 de archivo; Pinterest aplana GIF a imagen fija, por eso el pin lleva MP4",
+    "motions": "library=dust+crossfade; goetia=rayos+brasas; sigil=anillo+chispas; tarot=rayos+estrellas; pixel=glitch+scanline+pixeles; texto fijo y legible; badge pulsa; brillo barre",
+    "state": "data/pinterest-state.json (slots 0-3/dia) + data/pinterest-art-history.json, ambos commiteados por el workflow",
+    "secret": "PINTEREST_STORAGE_STATE_B64 y NVIDIA_API_KEY en GitHub Actions",
     "verified_runs": [
       {
         "run": "https://github.com/MagiaCoetica/43.-Web-cha0smagick-labs/actions/runs/49560259305",
-        "result": "success slot 2"
+        "result": "success"
       },
       {
         "run": "https://github.com/MagiaCaotica/43.-Web-cha0smagick-labs/actions/runs/49567369821",
-        "result": "success slot 3 video MP4 4s"
+        "result": "success video MP4"
       },
       {
-        "run": "https://github.com/MagiaCaotica/43.-Web-cha0smagick-labs/actions/runs/49575826858",
-        "result": "success todos animados: run 4x MP4/GIF; pin video slot3 https://co.pinterest.com/pin/1126251819353289307/"
+        "run": "https://github.com/MagiaCoetica/43.-Web-cha0smagick-labs/actions/runs/49575826858",
+        "result": "success 4 animados"
+      },
+      {
+        "run": "https://github.com/MagiaCoetica/43.-Web-cha0smagick-labs/actions/runs/49582638302",
+        "result": "success imagenes unicas; pin video 1126251819353291388 live; pin estatico viejo 1126251819353281848 eliminado"
       }
     ],
-    "note": "desde el siguiente batch (10:00 hora Colombia) los 4 slots son video animado; los 3 estaticos de hoy quedan como legado. Se conserva el pin video anterior del mismo curso como segundo angulo creativo.",
+    "nvidia_status": "al 2026-12-15 la API NVIDIA FLUX esta devolviendo timeout desde local y desde GitHub Actions; el fallback de variantes unicas funciona y garantiza no repetir hashes. Cuando NVIDIA responda se usaran imagenes FLUX nuevas automaticamente.",
     "local_task": "\\OpenCode\\Cha0smagick Pinterest 3x dia deshabilitada; tareas antiguas deshabilitadas"
   }
 }
