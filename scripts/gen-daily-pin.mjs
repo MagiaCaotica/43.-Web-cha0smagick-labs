@@ -121,6 +121,38 @@ const CAMPAIGN = [
     alt: 'Ordenador retro con pantalla CRT mostrando un sigilo de neon en pixel art',
     card: { kicker: 'Cha0smagick Labs · Herramienta gratis', titleHtml: 'Tu sigilo<br>en 10 seg', badge: 'GRATIS <small>sin registro</small>', cta: 'Haz tu sigilo', foot: 'Escribes lo que quieres y se dibuja en tu navegador. Nada se sube a ningún sitio.' },
   },
+  {
+    key: 'free-goetia-guide', art: 'goetia-01.jpg', theme: 'crimson', board: 'Occult Apps',
+    url: 'https://cha0smagicklabs.com/blog/goetic-magic-beginners-guide.html', utm: 'free_goetia_guide_2026_12',
+    title: "Goetia without the noise: free beginner's guide",
+    description: "A free guide to the 72 spirits of Solomon: what they are, how the seals work, the step-by-step invocation order and the safety rules to read before your first ritual. No signup.",
+    alt: 'Círculo mágico dorado con símbolos antiguos sobre piedra, velas y brasas',
+    card: { kicker: 'Cha0smagick Labs · Free guide', titleHtml: 'Goetia,<br>without the <em>noise</em>', badge: 'FREE <small>read online</small>', cta: 'Read the guide', foot: 'The 72 spirits, the seals and the ritual order. No signup, no upsell to start.' },
+  },
+  {
+    key: 'free-chaos-guide', art: 'biblioteca-02.jpg', theme: 'purple', board: 'Chaos Magick',
+    url: 'https://cha0smagicklabs.com/blog/chaos-magick-beginners-complete-guide.html', utm: 'free_chaos_guide_2026_12',
+    title: 'Chaos magic from zero: free complete guide',
+    description: 'What chaos magic is, how sigils and gnosis work, and a four-week practice plan you can start today. A free guide for beginners with no tools or lineage required.',
+    alt: 'Libro antiguo abierto del que salen símbolos dorados entre humo morado',
+    card: { kicker: 'Cha0smagick Labs · Free guide', titleHtml: 'Chaos magick,<br><em>from zero</em>', badge: 'FREE <small>no signup</small>', cta: 'Start reading', foot: 'What it is, how sigils and gnosis work, and a 4-week plan you can actually follow.' },
+  },
+  {
+    key: 'free-servitor-guide', art: 'biblioteca-02.jpg', theme: 'purple', board: 'Chaos Magick',
+    url: 'https://cha0smagicklabs.com/blog/how-to-create-magickal-servitor.html', utm: 'free_servitor_guide_2026_12',
+    title: 'How to create a servitor: free step-by-step guide',
+    description: 'Design, name, charge, feed and banish a thought form, with the safety rules most guides skip. A free, practical servitor guide for chaos magick beginners.',
+    alt: 'Libro antiguo abierto con símbolos dorados flotando entre humo morado',
+    card: { kicker: 'Cha0smagick Labs · Free guide', titleHtml: 'Your first<br><em>servitor</em>', badge: 'FREE <small>step by step</small>', cta: 'Learn the steps', foot: 'Design, name, charge and banish it cleanly, with the safety rules most guides leave out.' },
+  },
+  {
+    key: 'free-sigil-guide', art: 'sigil-02.jpg', theme: 'purple', board: 'Sigil Magick',
+    url: 'https://cha0smagicklabs.com/sigil-magic-complete-guide.html', utm: 'free_sigil_guide_2026_12',
+    title: 'Sigil magic: the free complete guide',
+    description: 'What a sigil really is, how to create and charge one, and the three mistakes that ruin most sigils. A free complete guide to sigil magic, from statement to release.',
+    alt: 'Sigilo luminoso morado y dorado flotando en un haz de luz entre libros viejos',
+    card: { kicker: 'Cha0smagick Labs · Free guide', titleHtml: 'Sigils that<br><em>make sense</em>', badge: 'FREE <small>read online</small>', cta: 'Read the method', foot: 'What a sigil is, how to charge it and the three mistakes that ruin most of them.' },
+  },
 ];
 
 // 1. Source pool. Tools = tool pages on disk (source of truth). Posts = blog
@@ -245,17 +277,16 @@ function motionOf(grp) {
 }
 
 function selectDaily(pool, day) {
-  const gLib = pool.filter((it) => /^(biblioteca|tarot)-/.test(it.key));
-  const gGoe = pool.filter((it) => /^goetia-/.test(it.key));
-  const gSig = pool.filter((it) => /^sigil-/.test(it.key));
-  const first3 = [gLib[day % gLib.length], gGoe[day % gGoe.length], gSig[day % gSig.length]].filter(Boolean);
-  const used = new Set(first3.map((x) => x.key));
-  let extra = null;
-  for (let k = 0; k < pool.length; k++) {
-    const cand = pool[(day * 5 + 3 + k) % pool.length];
-    if (!used.has(cand.key)) { extra = cand; break; }
-  }
-  return [...first3, extra].filter(Boolean);
+  // 2 pines de valor gratis (herramienta/guias) + 1 biblioteca 19.99 + 1 curso.
+  const free = pool.filter((it) => it.key === 'sigil-generador' || it.key.startsWith('free-'));
+  const lib = pool.filter((it) => /^(biblioteca|tarot)-/.test(it.key));
+  const course = pool.filter((it) => it.key.startsWith('goetia-') || (it.key.startsWith('sigil-') && it.key !== 'sigil-generador'));
+  const f1 = free[((day * 2) % free.length + free.length) % free.length];
+  let f2 = free[((day * 2 + 1) % free.length + free.length) % free.length];
+  if (f2 && f1 && f2.key === f1.key) f2 = free[(free.indexOf(f2) + 1) % free.length];
+  const libItem = lib[((day % lib.length) + lib.length) % lib.length];
+  const courseItem = course[((day % course.length) + course.length) % course.length];
+  return [f1, f2, libItem, courseItem].filter(Boolean);
 }
 
 if (batchMode) {
