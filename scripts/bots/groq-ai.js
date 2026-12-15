@@ -55,7 +55,7 @@ Usa la página pública para confirmar el enlace y el estado de cada app. No inv
 
 
 🎁 BUNDLE: Los 9 libros por $24.99 (59% de descuento - precio original $60.91)
-   URL observada: https://hotmart.com/es/marketplace/productos/bundle-todos-los-libros-esp/V107097103W
+   URL observada: https://pay.hotmart.com/W108855590U
    La venta externa sigue sin verificación primaria.
 
 ### 🔧 HERRAMIENTAS GRATUITAS (online, sin registro)

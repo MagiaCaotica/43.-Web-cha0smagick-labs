@@ -173,7 +173,7 @@ describe('bot-brain — Catalog Integrity', () => {
     });
 
     it('bundle URL should point to the observed Hotmart checkout', () => {
-      expect(BRAIN.bundle.url).toBe('https://hotmart.com/es/marketplace/productos/bundle-todos-los-libros-esp/V107097103W');
+      expect(BRAIN.bundle.url).toBe('https://pay.hotmart.com/W108855590U');
     });
   });
 
