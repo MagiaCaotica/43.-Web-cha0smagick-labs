@@ -29,7 +29,7 @@ function buildPictureHtml(src, alt, className, loading = 'lazy', width = '', hei
 // SEO alt text mapping for app images
 const appAltText = {
     'psi-gym': 'PSI GYM Zener Cards & ESP Training — buy chaos magick app for psychic development',
-    'arcana-goetia': 'Arcana Goetia Ritual & Sigils — goetic grimoire app with 72 Solomon seals',
+    'arcana-goetia': 'Goetia: 72 Spirits & Sigils — goetic grimoire app with 72 Solomon seals',
     'norse-rune-oracle': 'Norse Rune Oracle — Elder Futhark divination app with 12+ spreads',
     'lunar-phase-calculator': 'Lunar Phase Calculator — moon phases for magic, gardening & wellness Android app',
     'iching-oracle': 'I Ching Oracle — Book of Changes divination app with authentic three-coin method',

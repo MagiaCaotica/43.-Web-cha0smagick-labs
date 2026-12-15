@@ -707,7 +707,7 @@
     r.rows.push({ label: 'Método', value: met });
     r.rows.push({ label: 'Límite', value: v.boundary });
     r.blocks.push({ h: 'Pasos', p: steps });
-    r.tips.push('La app Arcana Goetia incluye rituales de cierre y lista de espíritus.');
+    r.tips.push('La app Goetia: 72 Spirits & Sigils incluye rituales de cierre y lista de espíritus.');
     return r;
   };
 

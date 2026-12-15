@@ -69,15 +69,15 @@ const appsData = [
     },
     {
         id: "arcana-goetia",
-        name: "Arcana Goetia: Ritual & Sigils",
+        name: "Goetia: 72 Spirits & Sigils",
         price: "$3.99 USD",
         url: "https://play.google.com/store/apps/details?id=com.cha0smagick.sigilgeneratorfinal&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=app_arcana_goetia",
         status: "available",
         description: "Command the 72 spirits of Solomon with precision sigils, lore, and guided rituals—all offline. 🗝️",
         image: "assets/images/GSG.webp",
         seo: {
-            title: "Arcana Goetia: Ritual & Sigils | Goetic Grimoire & 72 Spirits Sigil Generator App for Android",
-            description: "Download Arcana Goetia — the complete Goetic grimoire and sigil generator app for Android. Command the 72 spirits of Solomon with precision sigils, Lemegeton lore, planetary correspondences, and guided invocation. All offline, no subscriptions. Buy now.",
+            title: "Goetia: 72 Spirits & Sigils | Goetic Grimoire & 72 Spirits Sigil Generator App for Android",
+            description: "Download Goetia: 72 Spirits & Sigils — the complete Goetic grimoire and sigil generator app for Android. Command the 72 spirits of Solomon with precision sigils, Lemegeton lore, planetary correspondences, and guided invocation. All offline, no subscriptions. Buy now.",
             keywords: "goetia app, solomon sigils, lemegeton grimoire, goetic magic, sigil generator, occult app, chaos magic, invocation, 72 spirits, ritual tool, buy esoteric, android occult app, chaos magick app, digital sigil, goetic grimoire, planetary magic, solomonic tradition"
         },
         screenshots: [
@@ -87,10 +87,10 @@ const appsData = [
         ],
         detailedDescription: `
             <h3>What If You Could Command the 72 Spirits of Solomon from Your Pocket?</h3>
-            <p>Every occult practitioner knows the frustration: grimoires buried in archaic language, sigils that take hours to draw by hand, and no reliable way to access the wisdom of the Goetia when you need it most. <strong>Arcana Goetia</strong> shatters those barriers. It is the first digital grimoire that puts the complete Lemegeton—sigils, hierarchies, planetary correspondences, and invocation guides—directly into your hands, ready to use at the speed of thought.</p>
+            <p>Every occult practitioner knows the frustration: grimoires buried in archaic language, sigils that take hours to draw by hand, and no reliable way to access the wisdom of the Goetia when you need it most. <strong>Goetia: 72 Spirits & Sigils</strong> shatters those barriers. It is the first digital grimoire that puts the complete Lemegeton—sigils, hierarchies, planetary correspondences, and invocation guides—directly into your hands, ready to use at the speed of thought.</p>
             <p>Whether you are a seasoned chaos magician or an initiate taking your first steps into Solomonic tradition, this app is your ritual engine. No internet required. No clutter. Just pure, focused power.</p>
             
-            <h4>🔮 Key Features That Set Arcana Goetia Apart</h4>
+            <h4>🔮 Key Features That Set Goetia: 72 Spirits & Sigils Apart</h4>
             <ul>
                 <li><strong>Goetic Sigil Generator:</strong> Generate razor-sharp, customizable sigils for all 72 spirits of Solomon in seconds. Each sigil is mathematically precise and ready for charging, banishing, or integrating into talismanic work.</li>
                 <li><strong>Complete Lore Grimoire:</strong> Explore an exhaustive database of each spirit—rank, planetary hour, elemental correspondence, Psalm verses for evocation, and historical context sourced directly from the Lesser Key of Solomon.</li>
@@ -99,7 +99,7 @@ const appsData = [
                 <li><strong>100% Offline:</strong> Your entire digital grimoire travels with you—no Wi-Fi, no data, no excuses. Perfect for remote ritual work or travel.</li>
             </ul>
             
-            <h4>📖 Who Is Arcana Goetia For?</h4>
+            <h4>📖 Who Is Goetia: 72 Spirits & Sigils For?</h4>
             <ul>
                 <li><strong>Chaos Magicians</strong> who want rapid, aesthetic sigil tools that bridge technology with traditional practice.</li>
                 <li><strong>Solomonic Practitioners</strong> seeking a portable, accurate reference to the 72 spirits, their seals, and their correspondences.</li>
@@ -111,7 +111,7 @@ const appsData = [
             <p><strong>Does it require an internet connection?</strong><br>No. All content—sigil generator, grimoire, and guides—works completely offline. Your practice stays private.</p>
             <p><strong>Are the sigils historically accurate?</strong><br>Absolutely. Every seal is sourced from the most authoritative Solomonic texts and rendered with precision for ritual use.</p>
             
-            <h4>🌟 Why Arcana Goetia Is the Goetic App You Need</h4>
+            <h4>🌟 Why Goetia: 72 Spirits & Sigils Is the Goetic App You Need</h4>
             <ul>
                 <li><strong>Historical Fidelity:</strong> Every correspondence, rank, and seal is verified against canonical Solomonic grimoires—no fluff, no invention.</li>
                 <li><strong>Built for Modern Practice:</strong> Rapid sigil generation and intuitive navigation mean you spend less time searching and more time doing.</li>
@@ -120,7 +120,7 @@ const appsData = [
             </ul>
             
             <h3>Your Digital Gateway to the Goetia Awaits.</h3>
-            <p>Stop wrestling with PDFs and faded photocopies. Download <strong>Arcana Goetia</strong> now and transform your phone into a temple of ancient wisdom. 🗝️</p>
+            <p>Stop wrestling with PDFs and faded photocopies. Download <strong>Goetia: 72 Spirits & Sigils</strong> now and transform your phone into a temple of ancient wisdom. 🗝️</p>
         `
     },
     {
