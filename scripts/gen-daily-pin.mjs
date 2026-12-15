@@ -7,16 +7,18 @@
 // Run: node scripts/gen-daily-pin.mjs [--slug <tool-slug>] [--batch 11]
 import http from 'node:http';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
 import { renderPinGif } from './pin-gif.mjs';
+import { generateUniqueImage, loadArtHistory, saveArtHistory } from './pin-art.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
 const argOf = (name) => { const i = args.indexOf('--' + name); return i >= 0 ? args[i + 1] : null; };
 const forceSlug = argOf('slug');
-const batchMode = args.includes('--batch');
+const batchMode = args.includes('--batch') || args.includes('--slot');
 const outDir = path.join(root, 'pins', 'output', 'daily');
 fs.mkdirSync(outDir, { recursive: true });
 
@@ -195,49 +197,82 @@ const writePin = (key, pngB64, meta) => {
   fs.writeFileSync(path.join(outDir, key + '.json'), JSON.stringify(meta, null, 2));
 };
 
-const ART_GROUPS = {
+// Prompts base por tema. Cada pin genera imagenes NUEVAS con NVIDIA FLUX
+// (nunca reutiliza los JPG de pins/campaign/art) y un historial de hashes
+// impide que se repita ninguna imagen dentro del GIF ni entre GIFs.
+const ART_PROMPTS = {
+  biblioteca: [
+    'A floating stack of ornate black leather grimoires with gold filigree covers, dark altar, purple and amber smoke, glowing sigils, candlelight, deep black background, cinematic, premium mystical art, no text',
+    'An open ancient grimoire on a black altar, pages lifting into the air turning into glowing golden symbols, purple smoke, candlelight, deep black background, cinematic, no text',
+    'An overhead flat lay of old occult books, black candles, crystals and gold amulets on dark wood, moody candlelight, rich purple and gold tones, editorial photo, no text',
+  ],
+  tarot: [
+    'A glowing star map inside an ornate golden circle frame, purple light, dark background, cinematic, sharp detail, no text',
+    'A glowing golden geometric mandala floating over dark purple smoke, rich colors, cinematic lighting, detailed, no text',
+  ],
+  goetia: [
+    'An ornate golden occult sigil circle with concentric seal marks glowing on black stone, crimson embers, ritual candles, dark smoky temple, dramatic chiaroscuro, hyper detailed, no text',
+    'A bronze horned demon mask medallion floating in dark smoke, glowing gold runes around it, red embers, black background, ritual atmosphere, cinematic, no text',
+    'An ancient sealed bronze book with a glowing golden sigil on its cover, dark altar, smoke, red candles, cinematic, no text',
+  ],
+  sigil: [
+    'Close-up of a hand drawing a glowing golden sigil with a black quill on dark parchment, luminous geometric lines, ink droplets, candlelit desk, black and gold, cinematic detail, no text',
+    'A luminous purple and gold sigil floating in a beam of light inside a dark occult library, dust in the air, old books, cinematic, mystical, high detail, no text',
+    'A glowing golden sigil drawn in salt on a dark stone floor, candlelight, purple smoke, cinematic, no text',
+  ],
+  generator: [
+    'Pixel art of a retro computer terminal conjuring a glowing cyan and magenta chaos sigil from sparks, dark room, CRT glow, occult symbols, 16-bit aesthetic, no text',
+  ],
+};
+
+const ART_FILES = {
   biblioteca: ['biblioteca-01.jpg', 'biblioteca-02.jpg', 'biblioteca-03.jpg'],
   tarot: ['tarot-01.jpg', 'tarot-02.jpg'],
   goetia: ['goetia-01.jpg', 'goetia-02.jpg', 'goetia-03.jpg'],
   sigil: ['sigil-01.jpg', 'sigil-02.jpg', 'sigil-03.jpg'],
   generator: ['generator-01.jpg'],
 };
-function animationOf(it) {
-  const grp = it.art.startsWith('biblioteca') ? 'biblioteca'
+
+function groupOf(it) {
+  return it.art.startsWith('biblioteca') ? 'biblioteca'
     : it.art.startsWith('tarot') ? 'tarot'
     : it.art.startsWith('goetia') ? 'goetia'
     : it.art.startsWith('sigil') ? 'sigil' : 'generator';
-  const list = ART_GROUPS[grp];
-  const idx = Math.max(0, list.indexOf(it.art));
-  const artB = list.length > 1 ? list[(idx + 1) % list.length] : null;
-  const motion = grp === 'biblioteca' ? 'library' : grp === 'tarot' ? 'tarot' : grp === 'goetia' ? 'goetia' : grp === 'generator' ? 'pixel' : 'sigil';
-  return { artA: it.art, artB, motion };
+}
+
+function motionOf(grp) {
+  return grp === 'biblioteca' ? 'library' : grp === 'tarot' ? 'tarot' : grp === 'goetia' ? 'goetia' : grp === 'generator' ? 'pixel' : 'sigil';
+}
+
+function selectDaily(pool, day) {
+  const gLib = pool.filter((it) => /^(biblioteca|tarot)-/.test(it.key));
+  const gGoe = pool.filter((it) => /^goetia-/.test(it.key));
+  const gSig = pool.filter((it) => /^sigil-/.test(it.key));
+  const first3 = [gLib[day % gLib.length], gGoe[day % gGoe.length], gSig[day % gSig.length]].filter(Boolean);
+  const used = new Set(first3.map((x) => x.key));
+  let extra = null;
+  for (let k = 0; k < pool.length; k++) {
+    const cand = pool[(day * 5 + 3 + k) % pool.length];
+    if (!used.has(cand.key)) { extra = cand; break; }
+  }
+  return [...first3, extra].filter(Boolean);
 }
 
 if (batchMode) {
-  const count = Math.max(1, parseInt(argOf('batch') || '4', 10));
   const dateKey = new Date(Date.now() - 5 * 3600 * 1000).toISOString().slice(0, 10).replace(/-/g, '');
   const pool = CAMPAIGN.filter((it) => fs.existsSync(path.join(root, 'pins', 'campaign', 'art', it.art)));
   if (!pool.length) { console.error('no campaign art found'); process.exit(1); }
-  const dailyCount = Math.min(count, 4);
-  let chosen;
-  if (dailyCount === 4) {
-    // 1 libro/tarot + 1 goetia + 1 sigilo/herramienta + 1 extra rotativo distinto
-    const gLib = pool.filter((it) => /^(biblioteca|tarot)-/.test(it.key));
-    const gGoe = pool.filter((it) => /^goetia-/.test(it.key));
-    const gSig = pool.filter((it) => /^sigil-/.test(it.key));
-    const first3 = [gLib[dayNumber % gLib.length], gGoe[dayNumber % gGoe.length], gSig[dayNumber % gSig.length]].filter(Boolean);
-    const used = new Set(first3.map((x) => x.key));
-    let extra = null;
-    for (let k = 0; k < pool.length; k++) {
-      const cand = pool[(dayNumber * 5 + 3 + k) % pool.length];
-      if (!used.has(cand.key)) { extra = cand; break; }
-    }
-    chosen = [...first3, extra].filter(Boolean);
+  const daily = selectDaily(pool, dayNumber);
+
+  const slotArg = argOf('slot');
+  let targets;
+  if (slotArg !== null) {
+    const s = parseInt(slotArg, 10);
+    if (!Number.isInteger(s) || s < 0 || s > 3 || !daily[s]) { console.error('slot invalido: ' + slotArg); process.exit(1); }
+    targets = [{ item: daily[s], slot: s }];
   } else {
-    const start = (dayNumber * dailyCount) % pool.length;
-    chosen = [];
-    for (let k = 0; k < Math.min(dailyCount, pool.length); k++) chosen.push(pool[(start + k) % pool.length]);
+    const n = Math.min(Math.max(1, parseInt(argOf('batch') || '4', 10)), daily.length);
+    targets = daily.slice(0, n).map((item, slot) => ({ item, slot }));
   }
 
   // limpia PNG/GIF/MP4 ignorados por git y marcadores de campana antigua (>48h); no toca JSON versionados
@@ -247,40 +282,63 @@ if (batchMode) {
     try { if (Date.now() - fs.statSync(fp).mtimeMs > 48 * 3600 * 1000) fs.unlinkSync(fp); } catch { /* ignore */ }
   }
 
+  const historyFile = path.join(root, 'data', 'pinterest-art-history.json');
+  const history = loadArtHistory(historyFile);
   const gifDir = path.join(root, 'pins', 'output', 'gifs');
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'pin-art-'));
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1000, height: 1500 }, deviceScaleFactor: 1 });
   let ok = 0;
-  for (let i = 0; i < chosen.length; i++) {
-    const it = chosen[i];
-    const key = 's' + String(i).padStart(2, '0') + '-' + dateKey + '-' + it.key;
+  for (const { item: it, slot } of targets) {
+    const key = 's' + String(slot).padStart(2, '0') + '-' + dateKey + '-' + it.key;
     const ref = refOf(key);
     try {
-      const anim = animationOf(it);
-      const artPathA = path.join(root, 'pins', 'campaign', 'art', anim.artA);
-      const artPathB = anim.artB ? path.join(root, 'pins', 'campaign', 'art', anim.artB) : null;
+      const grp = groupOf(it);
+      const motion = motionOf(grp);
+      const prompts = ART_PROMPTS[grp];
+      const baseIdx = ((dayNumber + slot) % prompts.length + prompts.length) % prompts.length;
+      const promptA = prompts[baseIdx];
+      const hasB = motion !== 'pixel' && prompts.length > 1;
+      const promptB = hasB ? prompts[(baseIdx + 1) % prompts.length] : null;
+
+      const files = ART_FILES[grp];
+      const fallbackA = path.join(root, 'pins', 'campaign', 'art', files[baseIdx % files.length]);
+      const fallbackB = hasB ? path.join(root, 'pins', 'campaign', 'art', files[(baseIdx + 1) % files.length]) : null;
+
+      const artA = path.join(tmp, key + '-a.jpg');
+      const imgA = await generateUniqueImage({ prompt: promptA, outPath: artA, history, fallbackArtPath: fallbackA, label: key + 'A' });
+      saveArtHistory(historyFile, history.hashes);
+      let artB = null, imgB = null;
+      if (hasB) {
+        artB = path.join(tmp, key + '-b.jpg');
+        imgB = await generateUniqueImage({ prompt: promptB, outPath: artB, history, fallbackArtPath: fallbackB, label: key + 'B' });
+        saveArtHistory(historyFile, history.hashes);
+      }
+
       const sizes = await renderPinGif(page, {
-        artPathA, artPathB, motion: anim.motion, ...it.card, theme: it.theme,
+        artPathA: artA, artPathB: artB, motion, ...it.card, theme: it.theme,
         outPath: path.join(gifDir, key + '.gif'),
         outMp4Path: path.join(outDir, key + '.mp4'),
         frames: 40,
       });
       const sep = it.url.includes('?') ? '&' : '?';
-      const url = `${it.url}${sep}utm_source=pinterest&utm_medium=pin&utm_campaign=${it.utm}&utm_content=daily_${dateKey}_s${String(i).padStart(2, '0')}`;
+      const url = `${it.url}${sep}utm_source=pinterest&utm_medium=pin&utm_campaign=${it.utm}&utm_content=daily_${dateKey}_s${String(slot).padStart(2, '0')}`;
       fs.writeFileSync(path.join(outDir, key + '.json'), JSON.stringify({
-        slug: key, slot: i, type: 'video', motion: anim.motion, url,
+        slug: key, slot, type: 'video', motion, url,
         title: it.title, description: it.description, alt: it.alt, board: it.board, ref,
+        artHashes: [imgA.hash, imgB && imgB.hash].filter(Boolean),
         generated: new Date().toISOString(),
       }, null, 2));
       ok++;
-      console.log('batch animated ok: ' + key + ' [' + anim.motion + '] (gif ' + Math.round(sizes.gif / 1024) + ' KB, mp4 ' + Math.round(sizes.mp4 / 1024) + ' KB)');
+      console.log('pin OK ' + key + ' [' + motion + '] imagenes nuevas A=' + imgA.hash.slice(0, 10) + '(' + imgA.source + ')' + (imgB ? ' B=' + imgB.hash.slice(0, 10) + '(' + imgB.source + ')' : '') + ' gif=' + Math.round(sizes.gif / 1024) + 'KB mp4=' + Math.round(sizes.mp4 / 1024) + 'KB');
     } catch (e) {
-      console.warn('batch animated FAILED: ' + key + ' — ' + (e && e.message ? e.message : e));
+      console.warn('pin FAILED ' + key + ' - ' + (e && e.message ? e.message : e));
     }
   }
   await browser.close();
   server.close();
-  console.log(`batch done: ${ok}/${chosen.length} pins animados -> ${outDir}`);
+  fs.rmSync(tmp, { recursive: true, force: true });
+  console.log(`batch done: ${ok}/${targets.length} pins animados -> ${outDir}`);
   process.exit(ok > 0 ? 0 : 1);
 }
 

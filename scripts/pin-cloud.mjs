@@ -26,7 +26,7 @@ if (published.length >= SLOTS.length) {
 const slot = SLOTS.find((n) => !published.includes(n));
 console.log(`pin-cloud: date=${dateKey} slot=${slot} publicados=${published.join(',') || '-'}`);
 
-const gen = spawnSync(process.execPath, [path.join(ROOT, 'scripts', 'gen-daily-pin.mjs'), '--batch', '4'], {
+const gen = spawnSync(process.execPath, [path.join(ROOT, 'scripts', 'gen-daily-pin.mjs'), '--slot', String(slot)], {
   cwd: ROOT, stdio: 'inherit', timeout: 10 * 60 * 1000,
 });
 if (gen.status !== 0) {

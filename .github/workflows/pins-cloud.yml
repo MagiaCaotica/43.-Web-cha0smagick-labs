@@ -38,13 +38,14 @@ jobs:
       - name: Publish next pin
         env:
           PINTEREST_STORAGE_STATE_B64: ${{ secrets.PINTEREST_STORAGE_STATE_B64 }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
         run: node scripts/pin-cloud.mjs
 
       - name: Commit state
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/pinterest-state.json
+          git add data/pinterest-state.json data/pinterest-art-history.json
           git diff --staged --quiet || git commit -m 'pins: cloud state'
           for i in 1 2 3; do
             if git pull --rebase origin main && git push; then
