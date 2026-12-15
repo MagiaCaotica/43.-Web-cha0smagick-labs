@@ -24,12 +24,12 @@ function run(label, args, extraEnv = {}) {
 }
 
 const pending = fs.existsSync(DIR)
-  ? fs.readdirSync(DIR).filter((f) => f.endsWith('.png') && !f.startsWith('_') && !fs.existsSync(path.join(DIR, f.replace(/\.png$/, '.published'))))
+  ? fs.readdirSync(DIR).filter((f) => /\.(png|gif)$/.test(f) && !f.startsWith('_') && !fs.existsSync(path.join(DIR, f.replace(/\.(png|gif)$/, '.published'))))
   : [];
 
 let ok = true;
 if (!pending.length) {
-  ok = run('generar tanda diaria', ['scripts/gen-daily-pin.mjs', '--batch', '3']) === 0;
+  ok = run('generar tanda diaria', ['scripts/gen-daily-pin.mjs', '--batch', '4']) === 0;
 }
 if (ok) {
   run('publicar 1 pin', ['scripts/pin-browser.mjs'], {

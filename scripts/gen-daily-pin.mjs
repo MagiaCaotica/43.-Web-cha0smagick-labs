@@ -11,6 +11,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
 import { renderPinCard } from './pin-card.mjs';
+import { renderPinGif } from './pin-gif.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -121,6 +122,50 @@ const CAMPAIGN = [
   },
 ];
 
+// Tanda rotativa de pin animado (GIF) como slot extra del dia (slot 3).
+const GIF_CAMPAIGN = [
+  {
+    key: 'gif-biblioteca', artA: 'biblioteca-01.jpg', artB: 'biblioteca-02.jpg', theme: 'gold', board: 'Esoteric Books',
+    url: 'https://cha0smagicklabs.com/landing-pages/books-bundle.html', utm: 'library_es_2026_12',
+    title: '10 grimorios en PDF por US$19.99',
+    description: 'Diez libros en español sobre magia del caos, goetia, tarot, sigilos y servidores, once PDF en total, por US$19.99. Los descargas al momento y los lees donde quieras. Un solo pago, sin suscripción ni letra pequeña.',
+    alt: 'Grimorios negros con detalles dorados entre humo morado y velas, animación suave',
+    card: { kicker: 'Cha0smagick Labs · Biblioteca en PDF', titleHtml: '10 grimorios<br>por <em>US$19.99</em>', badge: '11 PDF <small>descarga inmediata</small>', cta: 'Descarga la biblioteca', foot: 'Magia del caos, goetia, tarot, sigilos y servidores. Un pago, sin suscripción.' },
+  },
+  {
+    key: 'gif-goetia', artA: 'goetia-01.jpg', artB: 'goetia-03.jpg', theme: 'crimson', board: 'Occult Apps',
+    url: 'https://cha0smagicklabs.com/books/goetia-72-spirits-course.html', utm: 'course_goetia_2026_12',
+    title: 'Goetia: The 72 Spirits, step by step',
+    description: 'A course for people tired of piecing Goetia together from forums: the 72 spirits in order, their seals, the ritual protocol and a 38-page field manual. Use GOETIA20 for 20% off until Dec 31 ($77.60 instead of $97).',
+    alt: 'Círculo mágico dorado y libro con sigilo encendido, brasas subiendo en animación',
+    card: { kicker: 'Cha0smagick Labs · Online Course', titleHtml: 'Goetia, without<br>the <em>guesswork</em>', badge: '$77.60 <small>with GOETIA20</small>', cta: 'See the course', foot: 'Regular $97. Six modules: 72 spirits, seals, invocation, banishing, quizzes and a 38-page field manual.' },
+  },
+  {
+    key: 'gif-sigil', artA: 'sigil-01.jpg', artB: 'sigil-03.jpg', theme: 'purple', board: 'Sigil Magick',
+    url: 'https://cha0smagicklabs.com/books/sigil-magic-course.html', utm: 'course_sigil_2026_12',
+    title: 'Sigil Magic: The Complete Method',
+    description: 'A complete walk through the method: write a statement, draw the glyph, charge it, release it and keep a record without fooling yourself. Six modules and 28 lessons. $53.60 with SIGIL20 until Dec 31 (regular $67).',
+    alt: 'Mano dibujando un sigilo dorado que brilla y se transforma en un sigilo de sal, animación',
+    card: { kicker: 'Cha0smagick Labs · Online Course', titleHtml: 'Sigils that<br><em>actually</em> land', badge: '$53.60 <small>with SIGIL20</small>', cta: 'See the course', foot: 'Six modules, 28 lessons: statement, glyph, charge, release, record. Regular $67, lifetime access.' },
+  },
+  {
+    key: 'gif-tarot', artA: 'tarot-01.jpg', artB: 'tarot-02.jpg', theme: 'purple', board: 'Tarot',
+    url: 'https://cha0smagicklabs.com/landing-pages/books-bundle.html', utm: 'library_es_2026_12',
+    title: 'Lee el tarot a tu manera',
+    description: 'The Chaos Tarot te da una forma práctica de leer las 78 cartas sin repetir interpretaciones aprendidas: 289 páginas sobre usar el tarot como instrumento. Viene dentro de la biblioteca de diez libros en PDF por US$19.99.',
+    alt: 'Mapa estelar y mandala dorado en animación de luz morada',
+    card: { kicker: 'Biblioteca en PDF · Tarot', titleHtml: 'Lee el tarot<br>a tu <em>manera</em>', badge: 'Incluido <small>en la biblioteca de US$19.99</small>', cta: 'Ver la biblioteca', foot: 'El Tarot del Caos: 78 cartas y 289 páginas, dentro de los diez títulos en PDF.' },
+  },
+  {
+    key: 'gif-generador', artA: 'generator-01.jpg', artB: null, theme: 'pixel', board: 'Sigil Magick',
+    url: 'https://cha0smagicklabs.com/es/tools/sigil-generator.html', utm: 'sigil_tool_2026_12',
+    title: 'Generador de sigilos gratis',
+    description: 'Escribe una frase con lo que quieres y el sigilo se dibuja al momento en tu navegador. Gratis, sin cuenta y sin enviar nada a ningún servidor. Si luego quieres aprender el método completo, tienes el curso enlazado en la misma página.',
+    alt: 'Ordenador retro con sigilo de neón en pixel art, animación con parpadeo CRT',
+    card: { kicker: 'Cha0smagick Labs · Herramienta gratis', titleHtml: 'Tu sigilo<br>en 10 seg', badge: 'GRATIS <small>sin registro</small>', cta: 'Haz tu sigilo', foot: 'Escribes lo que quieres y se dibuja en tu navegador. Nada se sube a ningún sitio.' },
+  },
+];
+
 // 1. Source pool. Tools = tool pages on disk (source of truth). Posts = blog
 //    HTML files (title + og:image extracted). Deterministic rotation.
 const slugs = fs.readdirSync(path.join(root, 'tools'))
@@ -200,8 +245,9 @@ if (batchMode) {
   const dateKey = new Date(Date.now() - 5 * 3600 * 1000).toISOString().slice(0, 10).replace(/-/g, '');
   const pool = CAMPAIGN.filter((it) => fs.existsSync(path.join(root, 'pins', 'campaign', 'art', it.art)));
   if (!pool.length) { console.error('no campaign art found'); process.exit(1); }
+  const staticCount = Math.min(count, 3);
   let chosen;
-  if (count === 3) {
+  if (staticCount === 3) {
     // Un libro/tarot, un curso de goetia y un curso/herramienta de sigilos cada dia.
     const gLib = pool.filter((it) => /^(biblioteca|tarot)-/.test(it.key));
     const gGoe = pool.filter((it) => /^goetia-/.test(it.key));
@@ -215,7 +261,7 @@ if (batchMode) {
 
   // limpia PNG ignorados por git y marcadores de campana antigua (>48h); no toca JSON versionados
   for (const f of fs.readdirSync(outDir)) {
-    if (!f.endsWith('.png') && !/^s\d{2}-\d{8}-.*\.published$/.test(f)) continue;
+    if (!/\.(png|gif)$/.test(f) && !/^s\d{2}-\d{8}-.*\.published$/.test(f)) continue;
     const fp = path.join(outDir, f);
     try { if (Date.now() - fs.statSync(fp).mtimeMs > 48 * 3600 * 1000) fs.unlinkSync(fp); } catch { /* ignore */ }
   }
@@ -245,9 +291,32 @@ if (batchMode) {
       console.warn('batch pin FAILED: ' + key + ' — ' + (e && e.message ? e.message : e));
     }
   }
+  if (count >= 4) {
+    const gi = GIF_CAMPAIGN[dayNumber % GIF_CAMPAIGN.length];
+    const gkey = 's03-' + dateKey + '-' + gi.key;
+    const gref = refOf(gkey);
+    try {
+      const artA = path.join(root, 'pins', 'campaign', 'art', gi.artA);
+      const artB = gi.artB ? path.join(root, 'pins', 'campaign', 'art', gi.artB) : null;
+      const size = await renderPinGif(page, {
+        artPathA: artA, artPathB: artB, ...gi.card, theme: gi.theme,
+        outPath: path.join(outDir, gkey + '.gif'), frames: 20,
+      });
+      const sep = gi.url.includes('?') ? '&' : '?';
+      const url = `${gi.url}${sep}utm_source=pinterest&utm_medium=pin&utm_campaign=${gi.utm}&utm_content=daily_${dateKey}_s03`;
+      fs.writeFileSync(path.join(outDir, gkey + '.json'), JSON.stringify({
+        slug: gkey, slot: 3, type: 'gif', url, title: gi.title, description: gi.description,
+        alt: gi.alt, board: gi.board, ref: gref, generated: new Date().toISOString(),
+      }, null, 2));
+      ok++;
+      console.log('batch gif ok: ' + gkey + ' (' + Math.round(size / 1024) + ' KB)');
+    } catch (e) {
+      console.warn('batch gif FAILED: ' + gkey + ' — ' + (e && e.message ? e.message : e));
+    }
+  }
   await browser.close();
   server.close();
-  console.log(`batch done: ${ok}/${chosen.length} pins -> ${outDir}`);
+  console.log(`batch done: ${ok}/${count} pins -> ${outDir}`);
   process.exit(ok > 0 ? 0 : 1);
 }
 

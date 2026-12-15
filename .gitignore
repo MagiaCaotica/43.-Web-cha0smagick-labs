@@ -121,6 +121,7 @@ data/social-performance.json
 # Los archivos siguen en disco: solo salen del repositorio.
 # ---------------------------------------------------------------------------
 pins/output/daily/*.png
+pins/output/daily/*.gif
 pins/output/daily/s??-????????-*.json
 pins/output/daily/s??-????????-*.published
 /projects/

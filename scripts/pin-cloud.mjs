@@ -12,7 +12,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIR = path.join(ROOT, 'pins', 'output', 'daily');
 const STATE_FILE = path.join(ROOT, 'data', 'pinterest-state.json');
 const TZ_OFFSET_MS = 5 * 3600 * 1000; // Colombia UTC-5
-const SLOTS = [0, 1, 2];
+const SLOTS = [0, 1, 2, 3];
 
 const dateKey = new Date(Date.now() - TZ_OFFSET_MS).toISOString().slice(0, 10).replace(/-/g, '');
 let state = {};
@@ -26,7 +26,7 @@ if (published.length >= SLOTS.length) {
 const slot = SLOTS.find((n) => !published.includes(n));
 console.log(`pin-cloud: date=${dateKey} slot=${slot} publicados=${published.join(',') || '-'}`);
 
-const gen = spawnSync(process.execPath, [path.join(ROOT, 'scripts', 'gen-daily-pin.mjs'), '--batch', '3'], {
+const gen = spawnSync(process.execPath, [path.join(ROOT, 'scripts', 'gen-daily-pin.mjs'), '--batch', '4'], {
   cwd: ROOT, stdio: 'inherit', timeout: 10 * 60 * 1000,
 });
 if (gen.status !== 0) {
@@ -35,12 +35,12 @@ if (gen.status !== 0) {
 }
 
 const prefix = `s0${slot}-${dateKey}-`;
-const png = fs.readdirSync(DIR).find((f) => f.startsWith(prefix) && f.endsWith('.png'));
-if (!png) {
-  console.error(`pin-cloud: no encuentro PNG para ${prefix}*`);
+const file = fs.readdirSync(DIR).find((f) => f.startsWith(prefix) && /\.(png|gif)$/.test(f));
+if (!file) {
+  console.error(`pin-cloud: no encuentro PNG/GIF para ${prefix}*`);
   process.exit(1);
 }
-const base = png.replace(/\.png$/, '');
+const base = file.replace(/\.(png|gif)$/, '');
 const meta = JSON.parse(fs.readFileSync(path.join(DIR, base + '.json'), 'utf8'));
 
 const b64 = process.env.PINTEREST_STORAGE_STATE_B64 || '';
@@ -64,7 +64,7 @@ try {
   const page = await context.newPage();
   await publishPinOnPage(page, {
     meta: { ...meta, slug: base },
-    filePath: path.join(DIR, png),
+    filePath: path.join(DIR, file),
     log: (...a) => console.log('pin-cloud:', ...a),
   });
   fs.writeFileSync(STATE_FILE, JSON.stringify({ date: dateKey, published: [...published, slot].sort() }, null, 2) + '\n');

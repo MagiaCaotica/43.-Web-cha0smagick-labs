@@ -68,8 +68,8 @@ async function ensureBrowser() {
 }
 
 const pending = fs.readdirSync(DIR)
-  .filter((f) => f.endsWith('.png') && !f.startsWith('_'))
-  .filter((f) => !fs.existsSync(path.join(DIR, f.replace(/\.png$/, '.published'))))
+  .filter((f) => /\.(png|gif)$/.test(f) && !f.startsWith('_'))
+  .filter((f) => !fs.existsSync(path.join(DIR, f.replace(/\.(png|gif)$/, '.published'))))
   .filter((f) => !only || f.startsWith(only))
   .sort();
 
@@ -98,7 +98,7 @@ const page = await context.newPage();
 let failed = 0;
 
 for (const file of pending.slice(0, LIMIT)) {
-  const base = file.replace(/\.png$/, '');
+  const base = file.replace(/\.(png|gif)$/, '');
   let meta;
   try {
     meta = JSON.parse(fs.readFileSync(path.join(DIR, base + '.json'), 'utf8'));
