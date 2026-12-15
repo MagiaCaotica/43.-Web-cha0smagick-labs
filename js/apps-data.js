@@ -254,7 +254,7 @@ const appsData = [
     },
     {
         id: "iching-oracle",
-        name: "I Ching: 64 Hexagrams",
+        name: "I Ching Oracle: 64 Hexagrams",
         price: "$3.99 USD",
         url: "https://play.google.com/store/apps/details?id=com.app.ichingoracle&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=app_iching_oracle",
         onlineUrl: "https://www.magiadelcaospractica.com/2024/09/software-de-i-ching-gratuito-online.html",
@@ -262,8 +262,8 @@ const appsData = [
         description: "Cast the I Ching with an authentic three-coin algorithm. 64 hexagrams, multilingual, and totally private. 📜",
         image: "assets/images/iching.webp",
         seo: {
-            title: "I Ching: 64 Hexagrams: Book of Changes & Chinese Divination App | 64 Hexagrams for Android",
-            description: "Download I Ching: 64 Hexagrams — the most authentic Book of Changes app for Android. Cast with the traditional three-coin method, explore all 64 hexagrams with full interpretations, track reading history. 5 languages, offline, private. One-time purchase. Buy now.",
+            title: "I Ching Oracle: 64 Hexagrams: Book of Changes & Chinese Divination App | 64 Hexagrams for Android",
+            description: "Download I Ching Oracle: 64 Hexagrams — the most authentic Book of Changes app for Android. Cast with the traditional three-coin method, explore all 64 hexagrams with full interpretations, track reading history. 5 languages, offline, private. One-time purchase. Buy now.",
             keywords: "i ching, book of changes, i ching app, chinese oracle, hexagram, divination app, taoist philosophy, three coin method, digital oracle, buy esoteric, android occult app, chaos magick, i ching hexagrams, yin yang oracle"
         },
         screenshots: [
@@ -273,10 +273,10 @@ const appsData = [
             "../assets/images/ching4.webp"
         ],
         detailedDescription: `
-            <h2>What Is I Ching: 64 Hexagrams? The Ancient Book of Changes Reimagined for Android</h2>
-            <p>For over three millennia, the <strong>I Ching (Book of Changes)</strong> has been the definitive oracle of Chinese philosophy — a system of wisdom consulted by emperors, strategists, and seekers facing life's deepest questions. Every hexagram is a constellation of wisdom, revealing where you are, where you are heading, and how to navigate the change that is always present. <strong>I Ching: 64 Hexagrams</strong> brings this ancient Chinese divination system to life with a state-of-the-art simulation of the traditional three-coin method, a complete library of all 64 hexagrams, and a beautiful, distraction-free interface built with Jetpack Compose.</p>
+            <h2>What Is I Ching Oracle: 64 Hexagrams? The Ancient Book of Changes Reimagined for Android</h2>
+            <p>For over three millennia, the <strong>I Ching (Book of Changes)</strong> has been the definitive oracle of Chinese philosophy — a system of wisdom consulted by emperors, strategists, and seekers facing life's deepest questions. Every hexagram is a constellation of wisdom, revealing where you are, where you are heading, and how to navigate the change that is always present. <strong>I Ching Oracle: 64 Hexagrams</strong> brings this ancient Chinese divination system to life with a state-of-the-art simulation of the traditional three-coin method, a complete library of all 64 hexagrams, and a beautiful, distraction-free interface built with Jetpack Compose.</p>
             
-            <h2>How the I Ching: 64 Hexagrams Works</h2>
+            <h2>How the I Ching Oracle: 64 Hexagrams Works</h2>
             <p>Cast your question and our advanced logic engine simulates the three-coin method exactly as it has been practiced for millennia. Each of the six lines is calculated as Yin or Yang, old or young, building your Original Hexagram line by line. If changing lines appear, the app automatically generates the Transformed Hexagram — showing you not only your current situation but the direction of change itself. No guesswork. No ambiguity. Just the ancient oracle, faithfully rendered in code.</p>
             
             <h2>Key Features</h2>
@@ -289,7 +289,7 @@ const appsData = [
                 <li><strong>Total Privacy:</strong> Every query stays on your device. No accounts, no cloud, no tracking.</li>
             </ul>
             
-            <h2>Who Is the I Ching: 64 Hexagrams For?</h2>
+            <h2>Who Is the I Ching Oracle: 64 Hexagrams For?</h2>
             <ul>
                 <li><strong>Spiritual Seekers</strong> looking for daily guidance and deeper connection to Taoist philosophy.</li>
                 <li><strong>Divination Practitioners</strong> who need an accurate, traditional casting method in digital form.</li>
@@ -314,7 +314,7 @@ const appsData = [
             <p><strong>Does the app work offline?</strong><br>Yes. All features work without an internet connection. Your practice stays private and always accessible.</p>
             
             <h2>One-Time Purchase. Lifetime Access.</h2>
-            <p>Download <strong>I Ching: 64 Hexagrams</strong> now for a single payment of <strong>$3.99 USD</strong>. No subscriptions, no in-app purchases, no recurring fees. The answer is already within you — let the I Ching reveal it.</p>
+            <p>Download <strong>I Ching Oracle: 64 Hexagrams</strong> now for a single payment of <strong>$3.99 USD</strong>. No subscriptions, no in-app purchases, no recurring fees. The answer is already within you — let the I Ching reveal it.</p>
         `
     },
     {
