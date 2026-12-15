@@ -101,21 +101,25 @@
       "utm": "utm_source=pinterest&utm_medium=pin&utm_campaign=library_es_2026_12&utm_content=browser_pin_library",
       "destination": "https://cha0smagicklabs.com/landing-pages/books-bundle.html",
       "status": "published via browser"
+    },
+    {
+      "channel": "pinterest",
+      "room": "Pinterest pipeline diario (BrowserClaw)",
+      "pin_url": "https://co.pinterest.com/pin/1126251819353281848/",
+      "utm": "utm_source=pinterest&utm_medium=pin&utm_campaign=library_es_2026_12&utm_content=daily_20261215_s00",
+      "destination": "https://cha0smagicklabs.com/landing-pages/books-bundle.html",
+      "board": "Esoteric Books",
+      "status": "published via pin-browser.mjs; 3/dia 10:00/15:00/20:00"
     }
   ],
   "blocked": [
     {
-      "channel": "telegram",
-      "room": "@magiacaotica (channel, 2024 members)",
-      "reason": "Retried 2026-12-15: sendMessage to @magiacaotica (id -1002194234224, title \"Magia Ca?tica: Magia del Caos Practica (Biblioteca)\") still returns 403 Forbidden: bot is not a member of the channel chat. getChatAdministrators returns 400 member list is inaccessible. Bot username is @cha0smagick_bot (id 8795547021). Add this exact bot as admin of that channel; coven @magiacaoticacoven works."
-    },
-    {
       "channel": "pinterest_api",
       "room": "scheduled pin pipeline",
-      "reason": "PINTEREST_TOKEN still returns 401 Authentication failed. Manual pins published via browser: 1126251819353278570 and 1126251819353279807. Needs new token."
+      "reason": "PINTEREST_TOKEN returns 401 and the app is on Trial access (read-only tokens). The daily pipeline now publishes through the real pin builder in BrowserClaw (CDP 9111), 3 pins/day at 10:00, 15:00 and 20:00 local."
     }
   ],
-  "updated_at": "2026-12-15T08:21:20",
+  "updated_at": "2026-12-15T08:48:18",
   "seo_actions_2026_12_15": {
     "gsc_window": "90d ending 2026-12-14",
     "changes": [
@@ -129,5 +133,20 @@
       "Sigil generator: title -> Free Sigil Maker & Generator — Make a Sigil Online (No Signup); visible FAQ matching FAQPage schema",
       "Astrology calculator: H1 -> Astrology Calculator — Sun, Moon & Rising Sign; related links to full birth chart and best astrology apps guide"
     ]
+  },
+  "pinterest_pipeline": {
+    "script": "scripts/pin-daily-run.mjs -> gen-daily-pin.mjs --batch 3 (pin-card.mjs) + pin-browser.mjs",
+    "scheduled_task": "\\OpenCode\\Cha0smagick Pinterest 3x dia (StartWhenAvailable, InteractiveToken)",
+    "triggers_local": [
+      "10:00",
+      "15:00",
+      "20:00"
+    ],
+    "campaign_covers": 12,
+    "art_source": "NVIDIA FLUX.2 Klein via script (no seed field); 832x1216 base + 1000x1500 HTML overlay",
+    "first_pins": [
+      "https://co.pinterest.com/pin/1126251819353281848/ (s00 biblioteca-mesa, Esoteric Books)"
+    ],
+    "note": "Old GitHub schedules pins-generate/pins-hourly/social-daily and local pinterest-buffer/social-daily tasks disabled to avoid duplicate/robotic posts."
   }
 }

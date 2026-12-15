@@ -1,8 +1,6 @@
 name: Social Daily (Telegram + 1 pin)
 
 on:
-  schedule:
-    - cron: '0 13 * * *'
   workflow_dispatch:
 
 permissions:
