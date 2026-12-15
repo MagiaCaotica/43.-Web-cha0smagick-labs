@@ -22,7 +22,7 @@ const appsData = [
         image: "assets/images/zener.webp",
         seo: {
             title: "ESP Test: Zener Cards & PSI Training App | Intuition Trainer & Statistical ESP Testing for Android",
-            description: "Download PSI GYM — the professional Zener card ESP training app for Android. Train your intuition with the classic 25-card deck, advanced statistical tracking, and multiple testing modes. The ultimate extrasensory perception trainer. Buy now — one-time purchase, no subscriptions.",
+            description: "Download ESP Test — the professional Zener card ESP training app for Android. Train your intuition with the classic 25-card deck, advanced statistical tracking, and multiple testing modes. The ultimate extrasensory perception trainer. Buy now — one-time purchase, no subscriptions.",
             keywords: "zener cards, esp training, psychic trainer, intuition app, extrasensory perception, parapsychology tool, psi training, remote viewing, clairvoyance practice, buy esoteric app, chaos magick app, psychic abilities, telepathy trainer, statistical ESP testing, zener card deck app"
         },
         screenshots: [
@@ -32,8 +32,8 @@ const appsData = [
         ],
         detailedDescription: `
             <h3>Can You Predict the Unknown? Unlock Your Latent Psychic Potential.</h3>
-            <p>We all have gut feelings, but few know how to sharpen them into a reliable tool. <strong>PSI GYM</strong> is a professional-grade ESP (Extrasensory Perception) training environment designed to take intuition out of the realm of "luck" and into the realm of skill. Using the world-standard Zener card system—Circle, Cross, Waves, Square, and Star—this app provides a rigorous, distraction-free laboratory for your mind.</p>
-            <p>Whether you are a student of parapsychology, a chaos magician working on gnosis, or simply curious about the limits of your consciousness, PSI GYM offers the data and the discipline you need to grow.</p>
+            <p>We all have gut feelings, but few know how to sharpen them into a reliable tool. <strong>ESP Test</strong> is a professional-grade ESP (Extrasensory Perception) training environment designed to take intuition out of the realm of "luck" and into the realm of skill. Using the world-standard Zener card system—Circle, Cross, Waves, Square, and Star—this app provides a rigorous, distraction-free laboratory for your mind.</p>
+            <p>Whether you are a student of parapsychology, a chaos magician working on gnosis, or simply curious about the limits of your consciousness, ESP Test offers the data and the discipline you need to grow.</p>
             
             <h4>👁️ Professional ESP Training Features</h4>
             <ul>
@@ -44,7 +44,7 @@ const appsData = [
                 <li><strong>100% Offline & Private:</strong> Your training data and results stay on your device. No cloud tracking, no accounts—just you and the cards.</li>
             </ul>
             
-            <h4>📖 Who Is PSI GYM For?</h4>
+            <h4>📖 Who Is ESP Test For?</h4>
             <ul>
                 <li><strong>Psychic Seekers</strong> who want a structured way to practice clairvoyance and precognition.</li>
                 <li><strong>Chaos Magicians</strong> using Zener cards as a tool for achieving and verifying altered states of consciousness (Gnosis).</li>
@@ -54,9 +54,9 @@ const appsData = [
             <h4>❓ Frequently Asked Questions</h4>
             <p><strong>Are Zener cards effective for training intuition?</strong><br>Yes. By isolating symbols and providing immediate feedback, Zener cards help you recognize the "feeling" of a correct intuitive hit versus a logical guess.</p>
             <p><strong>How does the statistical tracking work?</strong><br>The app compares your actual results against the mathematical probability of chance (20%). This allows you to see if you are performing consistently above the average.</p>
-            <p><strong>Is this app suitable for beginners?</strong><br>Absolutely. PSI GYM is designed to be intuitive and easy to use, providing a professional environment for both beginners and advanced practitioners.</p>
+            <p><strong>Is this app suitable for beginners?</strong><br>Absolutely. ESP Test is designed to be intuitive and easy to use, providing a professional environment for both beginners and advanced practitioners.</p>
             
-            <h4>🌟 Why PSI GYM Is Your Essential Intuition Lab</h4>
+            <h4>🌟 Why ESP Test Is Your Essential Intuition Lab</h4>
             <ul>
                 <li><strong>Scientific Foundation:</strong> Based on the proven methodology developed by Karl Zener and J.B. Rhine.</li>
                 <li><strong>Mobile Laboratory:</strong> Turn any moment into a training session—commutes, breaks, or dedicated ritual time.</li>
@@ -64,7 +64,7 @@ const appsData = [
             </ul>
             
             <h3>The Portal to Your Intuition Is Open. Are You Ready to Enter?</h3>
-            <p>Stop wondering if you have "the gift" and start training it. Download <strong>PSI GYM</strong> now and see what your mind is truly capable of. 👁️⚡</p>
+            <p>Stop wondering if you have "the gift" and start training it. Download <strong>ESP Test</strong> now and see what your mind is truly capable of. 👁️⚡</p>
         `
     },
     {
@@ -517,19 +517,19 @@ const appsData = [
         image: "assets/images/astrallab.png",
         seo: {
             title: "Natal Chart: Astrology Reader App | VSOP87 Precision, Offline & Private for Android",
-            description: "Download Astral Lab — the professional offline natal chart and astrology app for Android. VSOP87/ELP-2000 precision, real-time transits, advanced aspect grids, unlimited profiles. 100% offline, zero tracking, one-time purchase. Buy now.",
+            description: "Download Natal Chart: Astrology Reader — the professional offline natal chart and astrology app for Android. VSOP87/ELP-2000 precision, real-time transits, advanced aspect grids, unlimited profiles. 100% offline, zero tracking, one-time purchase. Buy now.",
             keywords: "natal chart app, astrology app android, birth chart calculator, astral lab, horoscope app, transit tracker, aspect grid, offline astrology, private astrology, VSOP87, ELP-2000, professional astrology tool, natal chart generator, buy astrology app, chaos magick astrology"
         },
         screenshots: [],
         detailedDescription: `
-            <h2>What Is Astral Lab? The Professional Offline Natal Chart & Astrology App</h2>
-            <p><strong>Astral Lab</strong> is a powerful natal chart and astrology tool designed for professional astrologers and serious enthusiasts who refuse to compromise on precision. Unlike other astrology apps, Astral Lab runs <strong>100% offline</strong> — all complex mathematical calculations are performed directly on your device using scientific-grade VSOP87 and ELP-2000 algorithms, ensuring your data never leaves your phone.</p>
+            <h2>What Is Natal Chart: Astrology Reader? The Professional Offline Natal Chart & Astrology App</h2>
+            <p><strong>Natal Chart: Astrology Reader</strong> is a powerful natal chart and astrology tool designed for professional astrologers and serious enthusiasts who refuse to compromise on precision. Unlike other astrology apps, Natal Chart: Astrology Reader runs <strong>100% offline</strong> — all complex mathematical calculations are performed directly on your device using scientific-grade VSOP87 and ELP-2000 algorithms, ensuring your data never leaves your phone.</p>
             
-            <h2>Why Choose Astral Lab?</h2>
+            <h2>Why Choose Natal Chart: Astrology Reader?</h2>
             <ul>
                 <li><strong>Absolute Privacy (Offline):</strong> The app requires zero internet permission. Your birth data, location, and saved profiles never leave your phone. No tracking, no telemetry, no external servers.</li>
                 <li><strong>Scientific Precision:</strong> Powered by high-accuracy VSOP87 and ELP-2000 algorithms. Planetary positions match NASA ephemerides perfectly.</li>
-                <li><strong>One-Time Purchase:</strong> No monthly subscriptions. Astral Lab is a single purchase, completely ad-free, with all premium features unlocked from day one.</li>
+                <li><strong>One-Time Purchase:</strong> No monthly subscriptions. Natal Chart: Astrology Reader is a single purchase, completely ad-free, with all premium features unlocked from day one.</li>
                 <li><strong>Modern Material 3 Interface:</strong> Premium, fluid user experience with smooth navigation, dynamic dark mode, and crisp visual aspect grids.</li>
             </ul>
             
@@ -542,7 +542,7 @@ const appsData = [
                 <li><strong>Custom Profile Management:</strong> Save and manage unlimited natal charts for family, friends, or clients.</li>
             </ul>
             
-            <h2>Who Is Astral Lab For?</h2>
+            <h2>Who Is Natal Chart: Astrology Reader For?</h2>
             <ul>
                 <li><strong>Professional Astrologers</strong> who need reliable, accurate chart calculations for client consultations.</li>
                 <li><strong>Astrology Enthusiasts</strong> who want deep chart analysis without monthly subscription fees.</li>
@@ -563,13 +563,13 @@ const appsData = [
             </ul>
             
             <h2>Frequently Asked Questions</h2>
-            <p><strong>Does Astral Lab require an internet connection?</strong><br>No. Astral Lab is designed to work 100% offline. The app requires zero internet permissions. All calculations happen on your device.</p>
-            <p><strong>How accurate are the planetary positions?</strong><br>Astral Lab uses the same VSOP87 and ELP-2000 algorithms used by professional ephemeris software. Positions match NASA data perfectly.</p>
-            <p><strong>Is there a subscription fee?</strong><br>No. Astral Lab is a one-time purchase at $6.99 USD. All features are unlocked permanently. No subscriptions, no in-app purchases.</p>
-            <p><strong>Can I save charts for multiple people?</strong><br>Yes. Astral Lab supports unlimited profiles. Save charts for family, friends, or clients and switch between them instantly.</p>
+            <p><strong>Does Natal Chart: Astrology Reader require an internet connection?</strong><br>No. Natal Chart: Astrology Reader is designed to work 100% offline. The app requires zero internet permissions. All calculations happen on your device.</p>
+            <p><strong>How accurate are the planetary positions?</strong><br>Natal Chart: Astrology Reader uses the same VSOP87 and ELP-2000 algorithms used by professional ephemeris software. Positions match NASA data perfectly.</p>
+            <p><strong>Is there a subscription fee?</strong><br>No. Natal Chart: Astrology Reader is a one-time purchase at $6.99 USD. All features are unlocked permanently. No subscriptions, no in-app purchases.</p>
+            <p><strong>Can I save charts for multiple people?</strong><br>Yes. Natal Chart: Astrology Reader supports unlimited profiles. Save charts for family, friends, or clients and switch between them instantly.</p>
             
             <h2>One-Time Purchase. Lifetime Access.</h2>
-            <p>Download <strong>Astral Lab</strong> now for a single payment of <strong>$6.99 USD</strong>. No subscriptions, no hidden fees. Take full control of your astrological work with a professional tool that respects your privacy.</p>
+            <p>Download <strong>Natal Chart: Astrology Reader</strong> now for a single payment of <strong>$6.99 USD</strong>. No subscriptions, no hidden fees. Take full control of your astrological work with a professional tool that respects your privacy.</p>
         `
     },
     {
