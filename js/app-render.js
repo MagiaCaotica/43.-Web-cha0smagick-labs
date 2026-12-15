@@ -28,16 +28,16 @@ function buildPictureHtml(src, alt, className, loading = 'lazy', width = '', hei
 
 // SEO alt text mapping for app images
 const appAltText = {
-    'psi-gym': 'PSI GYM Zener Cards & ESP Training — buy chaos magick app for psychic development',
+    'psi-gym': 'ESP Test: Zener Cards & PSI — buy chaos magick app for psychic development',
     'arcana-goetia': 'Goetia: 72 Spirits & Sigils — goetic grimoire app with 72 Solomon seals',
-    'norse-rune-oracle': 'Norse Rune Oracle — Elder Futhark divination app with 12+ spreads',
-    'lunar-phase-calculator': 'Lunar Phase Calculator — moon phases for magic, gardening & wellness Android app',
-    'iching-oracle': 'I Ching Oracle — Book of Changes divination app with authentic three-coin method',
-    'chaos-sigil-generator': 'Magick Chaos Sigil Generator — cryptographic sigil tool with ancient alphabets',
-    'unofficial-rider-waite-tarot': 'Unofficial Rider Waite Tarot — complete offline tarot deck for Android',
-    'dream-machine': 'Dream Machine Lucid Dreaming — induction, journal & reality checks app',
-    'astral-lab': 'Astral Lab Natal Chart & Astrology — natal chart generator for Android',
-    'eerieroads': 'Eerie Roads Mysterious Paths — intention manifestation map & chaos GPS for Android',
+    'norse-rune-oracle': 'VÖLVA — Viking Rune Oracle — Elder Futhark divination app with 12+ spreads',
+    'lunar-phase-calculator': 'Moon Phases & Lunar Calendar — moon phases for magic, gardening & wellness Android app',
+    'iching-oracle': 'I Ching: 64 Hexagrams — Book of Changes divination app with authentic three-coin method',
+    'chaos-sigil-generator': 'Chaos Sigil Maker & Generator — cryptographic sigil tool with ancient alphabets',
+    'unofficial-rider-waite-tarot': 'Rider-Waite Tarot: Full Deck — complete offline tarot deck for Android',
+    'dream-machine': 'Dream Machine: Lucid Dreams — induction, journal & reality checks app',
+    'astral-lab': 'Natal Chart: Astrology Reader — natal chart generator for Android',
+    'eerieroads': 'Eerie Roads: Paranormal Map — intention manifestation map & chaos GPS for Android',
     'lucid-dream': 'Lucid Dream Astral Projection — binaural beats, dream journal & astral projection app for Android',
     'noctem-tools': 'NOCTEM Suite Profesional para la Investigación Paranormal — SLS camera, EVP recorder & ghost hunting app for Android'
 };

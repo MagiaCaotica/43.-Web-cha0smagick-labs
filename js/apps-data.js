@@ -14,14 +14,14 @@
 const appsData = [
     {
         id: "psi-gym",
-        name: "PSI GYM: Zener Cards & ESP",
+        name: "ESP Test: Zener Cards & PSI",
         price: "$2.99 USD",
         url: "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.zenercards&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=app_psi_gym",
         status: "available",
         description: "Train your intuition and extrasensory perception with professional Zener cards and advanced statistical tracking. 👁️",
         image: "assets/images/zener.webp",
         seo: {
-            title: "PSI GYM: Zener Cards & ESP Training App | Intuition Trainer & Statistical ESP Testing for Android",
+            title: "ESP Test: Zener Cards & PSI Training App | Intuition Trainer & Statistical ESP Testing for Android",
             description: "Download PSI GYM — the professional Zener card ESP training app for Android. Train your intuition with the classic 25-card deck, advanced statistical tracking, and multiple testing modes. The ultimate extrasensory perception trainer. Buy now — one-time purchase, no subscriptions.",
             keywords: "zener cards, esp training, psychic trainer, intuition app, extrasensory perception, parapsychology tool, psi training, remote viewing, clairvoyance practice, buy esoteric app, chaos magick app, psychic abilities, telepathy trainer, statistical ESP testing, zener card deck app"
         },
@@ -125,7 +125,7 @@ const appsData = [
     },
     {
         id: "norse-rune-oracle",
-        name: "Norse Rune Oracle",
+        name: "VÖLVA — Viking Rune Oracle",
         price: "$3.99 USD",
         url: "https://play.google.com/store/apps/details?id=com.japps.norse_oracle&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=app_norse_rune_oracle",
         onlineUrl: "https://www.magiadelcaospractica.com/2024/09/Descubre%20el%20Oraculo%20Runico%20Vikingo%20Online%20Gratis.html",
@@ -133,8 +133,8 @@ const appsData = [
         description: "Unlock Viking wisdom with 12+ rune spreads for love, wealth, protection, and daily guidance. 🔮",
         image: "assets/images/norse-rune.webp",
         seo: {
-            title: "Norse Rune Oracle: Elder Futhark Rune Reading & Divination App | 12+ Spreads for Android",
-            description: "Download Norse Rune Oracle — accurate Elder Futhark rune readings on Android. 12+ spreads for love, wealth, protection & daily guidance. Authentic Viking divination app with complete rune library. Offline, private, one-time purchase. Buy now.",
+            title: "VÖLVA — Viking Rune Oracle: Elder Futhark Rune Reading & Divination App | 12+ Spreads for Android",
+            description: "Download VÖLVA — Viking Rune Oracle — accurate Elder Futhark rune readings on Android. 12+ spreads for love, wealth, protection & daily guidance. Authentic Viking divination app with complete rune library. Offline, private, one-time purchase. Buy now.",
             keywords: "norse runes, viking runes, rune reading app, elder futhark, divination, rune oracle, viking wisdom, spiritual guidance, norse divination, buy esoteric, chaos magick app, android occult app, rune casting, futhark readings"
         },
         screenshots: [
@@ -144,8 +144,8 @@ const appsData = [
             "../assets/images/nr4.webp"
         ],
         detailedDescription: `
-            <h2>What Is Norse Rune Oracle? The Elder Futhark Divination App for Android</h2>
-            <p>Every day you face decisions — about love, money, career, your path forward. The <strong>Norse Rune Oracle</strong> puts a thousand years of Viking wisdom in your hand, delivering clarity in seconds. Whether you are a seasoned rune reader or picking up a rune stone for the first time, this app transforms your phone into a living oracle powered by the 24 Elder Futhark runes. Thousands of users already get daily guidance.</p>
+            <h2>What Is VÖLVA — Viking Rune Oracle? The Elder Futhark Divination App for Android</h2>
+            <p>Every day you face decisions — about love, money, career, your path forward. The <strong>VÖLVA — Viking Rune Oracle</strong> puts a thousand years of Viking wisdom in your hand, delivering clarity in seconds. Whether you are a seasoned rune reader or picking up a rune stone for the first time, this app transforms your phone into a living oracle powered by the 24 Elder Futhark runes. Thousands of users already get daily guidance.</p>
             
             <h2>Key Features for Real Guidance</h2>
             <ul>
@@ -156,7 +156,7 @@ const appsData = [
                 <li><strong>Immersive Norse Atmosphere:</strong> Elegant animations, dark mystical interface, and atmospheric sound design that transports you to a Viking-age grove.</li>
             </ul>
             
-            <h2>Who Is the Norse Rune Oracle For?</h2>
+            <h2>Who Is the VÖLVA — Viking Rune Oracle For?</h2>
             <ul>
                 <li><strong>Beginners</strong> who want a guided, intuitive introduction to rune divination.</li>
                 <li><strong>Experienced Readers</strong> looking for a portable, feature-rich casting tool with multiple spreads.</li>
@@ -181,20 +181,20 @@ const appsData = [
             <p><strong>Does the app work offline?</strong><br>Yes. All features work without an internet connection. Your practice stays private and always accessible.</p>
             
             <h2>One-Time Purchase. Lifetime Access.</h2>
-            <p>Download <strong>Norse Rune Oracle</strong> now for a single payment of <strong>$3.99 USD</strong>. No subscriptions, no in-app purchases. The runes are calling. Will you answer?</p>
+            <p>Download <strong>VÖLVA — Viking Rune Oracle</strong> now for a single payment of <strong>$3.99 USD</strong>. No subscriptions, no in-app purchases. The runes are calling. Will you answer?</p>
         `
     },
     {
         id: "lunar-phase-calculator",
-        name: "Lunar Phase Calculator",
+        name: "Moon Phases & Lunar Calendar",
         price: "$3.99 USD",
         url: "https://play.google.com/store/apps/details?id=com.lunarapp.app&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=app_lunar_phase_calculator",
         status: "available",
         description: "Track moon phases for magic, wellness, and biodynamic gardening with stunning real-time visuals. 🌕",
         image: "assets/images/lunar-phase.webp",
         seo: {
-            title: "Lunar Phase Calculator: Moon Phases for Magic, Gardening & Wellness | Android Moon App",
-            description: "Download Lunar Phase Calculator — the complete moon phase app for Android. Track lunar cycles for magic rituals, biodynamic gardening, wellness timing, and astronomy. Precision data, guided rituals, stunning live visualization. Offline, private, one-time purchase. Buy now.",
+            title: "Moon Phases & Lunar Calendar: Moon Phases for Magic, Gardening & Wellness | Android Moon App",
+            description: "Download Moon Phases & Lunar Calendar — the complete moon phase app for Android. Track lunar cycles for magic rituals, biodynamic gardening, wellness timing, and astronomy. Precision data, guided rituals, stunning live visualization. Offline, private, one-time purchase. Buy now.",
             keywords: "lunar phase calculator, moon phases, moon magic, biodynamic gardening, moon calendar, astrology app, wellness, ritual timing, lunar data, lunar magic app, buy esoteric, android occult app, moon tracker, lunar cycle app"
         },
         screenshots: [
@@ -204,8 +204,8 @@ const appsData = [
         ],
         detailedDescription: `
             <h2>Are You Living in Sync with the Moon? Start Today.</h2>
-            <p>The <strong>Lunar Phase Calculator</strong> is the only Android app that seamlessly integrates <strong>astronomical precision, biodynamic gardening, wellness timing, and lunar magic</strong> in one stunning, precision-crafted tool. Whether you are planning a ritual, planting a garden, scheduling a haircut, or simply wanting to feel more connected to the cosmos, this app gives you the exact data and guidance you need—when you need it.</p>
-            <p>Powered by Jetpack Compose for a silky-smooth experience, the Lunar Phase Calculator delivers real-time lunar data with breathtaking visuals. Join thousands of users who have already aligned their lives with the moon.</p>
+            <p>The <strong>Moon Phases & Lunar Calendar</strong> is the only Android app that seamlessly integrates <strong>astronomical precision, biodynamic gardening, wellness timing, and lunar magic</strong> in one stunning, precision-crafted tool. Whether you are planning a ritual, planting a garden, scheduling a haircut, or simply wanting to feel more connected to the cosmos, this app gives you the exact data and guidance you need—when you need it.</p>
+            <p>Powered by Jetpack Compose for a silky-smooth experience, the Moon Phases & Lunar Calendar delivers real-time lunar data with breathtaking visuals. Join thousands of users who have already aligned their lives with the moon.</p>
             
             <h2>Key Features</h2>
             <ul>
@@ -216,7 +216,7 @@ const appsData = [
                 <li><strong>Live Visualization:</strong> Watch the current phase animate in real time with a clean, modern Jetpack Compose interface.</li>
             </ul>
             
-            <h2>Who Needs the Lunar Phase Calculator?</h2>
+            <h2>Who Needs the Moon Phases & Lunar Calendar?</h2>
             <ul>
                 <li><strong>Witches & Magical Practitioners</strong> who time rituals and spellwork to lunar phases for maximum energetic alignment.</li>
                 <li><strong>Biodynamic Gardeners</strong> who follow lunar principles for healthier, more abundant crops.</li>
@@ -240,7 +240,7 @@ const appsData = [
             <p><strong>Is it suitable for magical practice?</strong><br>Yes. The Lunar Magic section includes phase meanings and guided rituals for manifestation, reflection, and energetic release.</p>
             <p><strong>Does it work offline?</strong><br>Yes. All data is calculated locally on your device. No internet connection required.</p>
             
-            <h2>Why Lunar Phase Calculator Is the Moon App You Will Keep</h2>
+            <h2>Why Moon Phases & Lunar Calendar Is the Moon App You Will Keep</h2>
             <ul>
                 <li><strong>All-in-One:</strong> Astronomy, wellness, gardening, and magic—no need for four separate apps.</li>
                 <li><strong>Beautiful & Fast:</strong> Modern Compose UI with smooth animations and real-time visualization.</li>
@@ -249,12 +249,12 @@ const appsData = [
             </ul>
             
             <h2>One-Time Purchase. Lifetime Access.</h2>
-            <p>Download the <strong>Lunar Phase Calculator</strong> now for a single payment of <strong>$3.99 USD</strong>. No subscriptions, no in-app purchases. Start living in harmony with the cosmos today.</p>
+            <p>Download the <strong>Moon Phases & Lunar Calendar</strong> now for a single payment of <strong>$3.99 USD</strong>. No subscriptions, no in-app purchases. Start living in harmony with the cosmos today.</p>
         `
     },
     {
         id: "iching-oracle",
-        name: "I Ching Oracle",
+        name: "I Ching: 64 Hexagrams",
         price: "$3.99 USD",
         url: "https://play.google.com/store/apps/details?id=com.app.ichingoracle&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=app_iching_oracle",
         onlineUrl: "https://www.magiadelcaospractica.com/2024/09/software-de-i-ching-gratuito-online.html",
@@ -262,8 +262,8 @@ const appsData = [
         description: "Cast the I Ching with an authentic three-coin algorithm. 64 hexagrams, multilingual, and totally private. 📜",
         image: "assets/images/iching.webp",
         seo: {
-            title: "I Ching Oracle: Book of Changes & Chinese Divination App | 64 Hexagrams for Android",
-            description: "Download I Ching Oracle — the most authentic Book of Changes app for Android. Cast with the traditional three-coin method, explore all 64 hexagrams with full interpretations, track reading history. 5 languages, offline, private. One-time purchase. Buy now.",
+            title: "I Ching: 64 Hexagrams: Book of Changes & Chinese Divination App | 64 Hexagrams for Android",
+            description: "Download I Ching: 64 Hexagrams — the most authentic Book of Changes app for Android. Cast with the traditional three-coin method, explore all 64 hexagrams with full interpretations, track reading history. 5 languages, offline, private. One-time purchase. Buy now.",
             keywords: "i ching, book of changes, i ching app, chinese oracle, hexagram, divination app, taoist philosophy, three coin method, digital oracle, buy esoteric, android occult app, chaos magick, i ching hexagrams, yin yang oracle"
         },
         screenshots: [
@@ -273,10 +273,10 @@ const appsData = [
             "../assets/images/ching4.webp"
         ],
         detailedDescription: `
-            <h2>What Is I Ching Oracle? The Ancient Book of Changes Reimagined for Android</h2>
-            <p>For over three millennia, the <strong>I Ching (Book of Changes)</strong> has been the definitive oracle of Chinese philosophy — a system of wisdom consulted by emperors, strategists, and seekers facing life's deepest questions. Every hexagram is a constellation of wisdom, revealing where you are, where you are heading, and how to navigate the change that is always present. <strong>I Ching Oracle</strong> brings this ancient Chinese divination system to life with a state-of-the-art simulation of the traditional three-coin method, a complete library of all 64 hexagrams, and a beautiful, distraction-free interface built with Jetpack Compose.</p>
+            <h2>What Is I Ching: 64 Hexagrams? The Ancient Book of Changes Reimagined for Android</h2>
+            <p>For over three millennia, the <strong>I Ching (Book of Changes)</strong> has been the definitive oracle of Chinese philosophy — a system of wisdom consulted by emperors, strategists, and seekers facing life's deepest questions. Every hexagram is a constellation of wisdom, revealing where you are, where you are heading, and how to navigate the change that is always present. <strong>I Ching: 64 Hexagrams</strong> brings this ancient Chinese divination system to life with a state-of-the-art simulation of the traditional three-coin method, a complete library of all 64 hexagrams, and a beautiful, distraction-free interface built with Jetpack Compose.</p>
             
-            <h2>How the I Ching Oracle Works</h2>
+            <h2>How the I Ching: 64 Hexagrams Works</h2>
             <p>Cast your question and our advanced logic engine simulates the three-coin method exactly as it has been practiced for millennia. Each of the six lines is calculated as Yin or Yang, old or young, building your Original Hexagram line by line. If changing lines appear, the app automatically generates the Transformed Hexagram — showing you not only your current situation but the direction of change itself. No guesswork. No ambiguity. Just the ancient oracle, faithfully rendered in code.</p>
             
             <h2>Key Features</h2>
@@ -289,7 +289,7 @@ const appsData = [
                 <li><strong>Total Privacy:</strong> Every query stays on your device. No accounts, no cloud, no tracking.</li>
             </ul>
             
-            <h2>Who Is the I Ching Oracle For?</h2>
+            <h2>Who Is the I Ching: 64 Hexagrams For?</h2>
             <ul>
                 <li><strong>Spiritual Seekers</strong> looking for daily guidance and deeper connection to Taoist philosophy.</li>
                 <li><strong>Divination Practitioners</strong> who need an accurate, traditional casting method in digital form.</li>
@@ -314,12 +314,12 @@ const appsData = [
             <p><strong>Does the app work offline?</strong><br>Yes. All features work without an internet connection. Your practice stays private and always accessible.</p>
             
             <h2>One-Time Purchase. Lifetime Access.</h2>
-            <p>Download <strong>I Ching Oracle</strong> now for a single payment of <strong>$3.99 USD</strong>. No subscriptions, no in-app purchases, no recurring fees. The answer is already within you — let the I Ching reveal it.</p>
+            <p>Download <strong>I Ching: 64 Hexagrams</strong> now for a single payment of <strong>$3.99 USD</strong>. No subscriptions, no in-app purchases, no recurring fees. The answer is already within you — let the I Ching reveal it.</p>
         `
     },
     {
         id: "chaos-sigil-generator",
-        name: "Magick Chaos Sigil Generator",
+        name: "Chaos Sigil Maker & Generator",
         price: "$3.99 USD",
         url: "https://play.google.com/store/apps/details?id=com.app.goetiansealsgeneratorapp&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=app_chaos_sigil_generator",
         onlineUrl: "https://www.magiadelcaospractica.com/2024/09/Generador%20de%20Sigilos%20Goeticos%20Online%20Gratuito.html",
@@ -327,8 +327,8 @@ const appsData = [
         description: "Encode your Will into unique cryptographic sigils using ancient alphabets and planetary magic squares. ⚡",
         image: "assets/images/chaos-sigil.webp",
         seo: {
-            title: "Magick Chaos Sigil Generator: Cryptographic Sigil Tool | 6 Alphabets & Planetary Kameas for Android",
-            description: "Download Magick Chaos Sigil Generator — the ultimate chaos magick sigil app for Android. Create unique cryptographic sigils with 6 ancient alphabets (Runic, Egyptian, Hebrew, Arabic, Greek, Cyrillic) and 7 Planetary Kameas. Offline, private, one-time purchase. Buy now.",
+            title: "Chaos Sigil Maker & Generator: Cryptographic Sigil Tool | 6 Alphabets & Planetary Kameas for Android",
+            description: "Download Chaos Sigil Maker & Generator — the ultimate chaos magick sigil app for Android. Create unique cryptographic sigils with 6 ancient alphabets (Runic, Egyptian, Hebrew, Arabic, Greek, Cyrillic) and 7 Planetary Kameas. Offline, private, one-time purchase. Buy now.",
             keywords: "chaos magick, sigil generator, austin osman spare, sigilization, cybermancy, cryptographic sigil, planetary kameas, occult app, technomancy, sigil maker, digital sigil generator, buy esoteric, android occult app, chaos magick app, sigil engine"
         },
         screenshots: [
@@ -338,11 +338,11 @@ const appsData = [
             "../assets/images/msg4.webp"
         ],
         detailedDescription: `
-            <h2>What Is Magick Chaos Sigil Generator? The Ultimate Digital Sigil Engine</h2>
-            <p>Every act of magick begins with a single step: encoding your desire into a symbol so potent that the universe has no choice but to respond. The <strong>Magick Chaos Sigil Generator</strong> (also known as Chaos Sigilizer) is the most advanced digital sigil engine ever created — a cybernetic ritual tool that fuses the esoteric techniques of <strong>Austin Osman Spare</strong> with cryptographic entropy and ancient occult alphabets. Your phone becomes a black mirror. The code becomes your spell. The result is pure magick. This is not a drawing app. This is a ritual engine.</p>
+            <h2>What Is Chaos Sigil Maker & Generator? The Ultimate Digital Sigil Engine</h2>
+            <p>Every act of magick begins with a single step: encoding your desire into a symbol so potent that the universe has no choice but to respond. The <strong>Chaos Sigil Maker & Generator</strong> (also known as Chaos Sigilizer) is the most advanced digital sigil engine ever created — a cybernetic ritual tool that fuses the esoteric techniques of <strong>Austin Osman Spare</strong> with cryptographic entropy and ancient occult alphabets. Your phone becomes a black mirror. The code becomes your spell. The result is pure magick. This is not a drawing app. This is a ritual engine.</p>
             
             <h2>What Makes This Sigil Generator Different?</h2>
-            <p>Unlike basic sigil makers, the Chaos Sigil Generator uses cryptographic entropy derived from your own written intention to generate unique sacred geometries. Because true randomness is sourced from your input, every sigil created is a mathematical anomaly — a one-of-a-kind manifestation of your Will that can never be replicated. Combined with support for 6 ancient alphabets and 7 Planetary Kameas, this is the most powerful mobile sigil tool available on Android.</p>
+            <p>Unlike basic sigil makers, the Chaos Sigil Maker & Generator uses cryptographic entropy derived from your own written intention to generate unique sacred geometries. Because true randomness is sourced from your input, every sigil created is a mathematical anomaly — a one-of-a-kind manifestation of your Will that can never be replicated. Combined with support for 6 ancient alphabets and 7 Planetary Kameas, this is the most powerful mobile sigil tool available on Android.</p>
             
             <h2>Key Features for the Modern Occultist</h2>
             <ul>
@@ -380,20 +380,20 @@ const appsData = [
             <p><strong>Is this suitable for beginners?</strong><br>Absolutely. The interface is intuitive and tutorials are included in multiple languages.</p>
             
             <h2>One-Time Purchase. Lifetime Access.</h2>
-            <p>Download the <strong>Magick Chaos Sigil Generator</strong> now for a single payment of <strong>$3.99 USD</strong>. No subscriptions, no in-app purchases. Encode your Will into reality today. Your screen is the canvas. The code is the spell. The result is magick.</p>
+            <p>Download the <strong>Chaos Sigil Maker & Generator</strong> now for a single payment of <strong>$3.99 USD</strong>. No subscriptions, no in-app purchases. Encode your Will into reality today. Your screen is the canvas. The code is the spell. The result is magick.</p>
         `
     },
     {
         id: "unofficial-rider-waite-tarot",
-        name: "Unofficial Rider Waite Tarot",
+        name: "Rider-Waite Tarot: Full Deck",
         price: "$9.99 USD",
         url: "https://play.google.com/store/apps/details?id=com.cha0smagick.unofficialraiderwaite&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=app_rider_waite_tarot",
         status: "available",
         description: "Full Rider-Waite deck offline with 6 spreads, encyclopedia, and 7-language support. Your pocket tarot teacher. 🃏",
         image: "assets/images/tarotbutton.webp",
         seo: {
-            title: "Unofficial Rider Waite Tarot: Offline Tarot Reader & Encyclopedia | 78 Cards, 6 Spreads, 7 Languages",
-            description: "Download Unofficial Rider Waite Tarot — the complete offline tarot reader app for Android. Full 78-card Rider-Waite deck, 6 spreads, upright & reversed meanings, searchable encyclopedia, 7 languages. Private, no ads, one-time purchase. Buy now.",
+            title: "Rider-Waite Tarot: Full Deck: Offline Tarot Reader & Encyclopedia | 78 Cards, 6 Spreads, 7 Languages",
+            description: "Download Rider-Waite Tarot: Full Deck — the complete offline tarot reader app for Android. Full 78-card Rider-Waite deck, 6 spreads, upright & reversed meanings, searchable encyclopedia, 7 languages. Private, no ads, one-time purchase. Buy now.",
             keywords: "rider waite tarot, tarot app, offline tarot, tarot reader, tarot encyclopedia, tarot spreads, celtic cross, divination app, tarot learning, tarot reading app, buy esoteric, android occult app, 78 cards, major arcana"
         },
         screenshots: [
@@ -402,8 +402,8 @@ const appsData = [
             "../assets/images/ta3.webp"
         ],
         detailedDescription: `
-            <h2>What Is Unofficial Rider Waite Tarot? Your Complete Offline Tarot Companion</h2>
-            <p>The Rider-Waite deck is the most iconic tarot system in the world — a visual language of archetypes that has guided readers for over a century. The <strong>Unofficial Rider Waite Tarot</strong> brings every card, every symbol, and every spread to your device in a premium, offline experience designed for deep contemplation. No ads. No subscriptions. No internet required. Just you, the cards, and the wisdom they hold.</p>
+            <h2>What Is Rider-Waite Tarot: Full Deck? Your Complete Offline Tarot Companion</h2>
+            <p>The Rider-Waite deck is the most iconic tarot system in the world — a visual language of archetypes that has guided readers for over a century. The <strong>Rider-Waite Tarot: Full Deck</strong> brings every card, every symbol, and every spread to your device in a premium, offline experience designed for deep contemplation. No ads. No subscriptions. No internet required. Just you, the cards, and the wisdom they hold.</p>
             
             <h2>Complete Deck, Complete Wisdom</h2>
             <ul>
@@ -443,26 +443,26 @@ const appsData = [
             <p><strong>Is this the official Rider-Waite deck?</strong><br>This is an unofficial tribute featuring high-quality illustrations inspired by the Rider-Waite tradition.</p>
             
             <h2>One-Time Purchase. Lifetime Access.</h2>
-            <p>Download the <strong>Unofficial Rider Waite Tarot</strong> now for a single payment of <strong>$9.99 USD</strong>. No subscriptions, no in-app purchases. The cards are ready. Are you?</p>
+            <p>Download the <strong>Rider-Waite Tarot: Full Deck</strong> now for a single payment of <strong>$9.99 USD</strong>. No subscriptions, no in-app purchases. The cards are ready. Are you?</p>
         `
     },
     {
         id: "dream-machine",
-        name: "Dream Machine: Lucid Dreaming",
+        name: "Dream Machine: Lucid Dreams",
         price: "$3.99 USD",
         url: "https://play.google.com/store/apps/details?id=com.cha0smagick.dreammachine&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=app_dream_machine",
         status: "available",
         description: "Master the art of lucid dreaming with induction protocols, dream journal, reality checks, and binaural beats. 🌙",
         image: "assets/images/lucid.png",
         seo: {
-            title: "Dream Machine: Lucid Dreaming App | Induction, Journal & Binaural Beats for Android",
+            title: "Dream Machine: Lucid Dreams App | Induction, Journal & Binaural Beats for Android",
             description: "Download Dream Machine — the complete lucid dreaming training app for Android. Dream journal, reality checks, binaural beats, MILD/WILD induction protocols, and dream analytics. Offline, private, one-time purchase. Train your mind to wake within the dream. Buy now.",
             keywords: "lucid dreaming, dream machine, lucid dream app, dream journal, reality checks, binaural beats, dream induction, MILD technique, WILD technique, astral projection, oneironautics, dream recall, buy esoteric, chaos magick app, android occult app, cybermancy, dream magic"
         },
         screenshots: [],
         detailedDescription: `
             <h2>What Is Dream Machine? Your Complete Lucid Dreaming Training System</h2>
-            <p>Every night, your mind builds entire universes while you sleep — worlds where you can fly, talk to archetypal beings, rehearse real-life skills, and explore the architecture of your own subconscious. Most people experience these wonders as passive observers. <strong>Dream Machine: Lucid Dreaming</strong> gives you the keys to the cockpit. This is a complete lucid dreaming training system designed to take you from zero to fully conscious dreamer using evidence-based induction protocols, intelligent dream journaling, and precision reality-check drills. Built for oneironauts, chaos magicians, and consciousness hackers.</p>
+            <p>Every night, your mind builds entire universes while you sleep — worlds where you can fly, talk to archetypal beings, rehearse real-life skills, and explore the architecture of your own subconscious. Most people experience these wonders as passive observers. <strong>Dream Machine: Lucid Dreams</strong> gives you the keys to the cockpit. This is a complete lucid dreaming training system designed to take you from zero to fully conscious dreamer using evidence-based induction protocols, intelligent dream journaling, and precision reality-check drills. Built for oneironauts, chaos magicians, and consciousness hackers.</p>
             
             <h2>Key Features for the Conscious Dreamer</h2>
             <ul>
@@ -504,19 +504,19 @@ const appsData = [
             <p><strong>Can I use this for astral projection?</strong><br>Many practitioners use the same induction protocols (WILD, WBTB) as gateways for out-of-body experiences.</p>
             
             <h2>One-Time Purchase. Lifetime Access.</h2>
-            <p>Download <strong>Dream Machine: Lucid Dreaming</strong> now for a single payment of <strong>$3.99 USD</strong>. No subscriptions, no in-app purchases. The gates of sleep are yours to command.</p>
+            <p>Download <strong>Dream Machine: Lucid Dreams</strong> now for a single payment of <strong>$3.99 USD</strong>. No subscriptions, no in-app purchases. The gates of sleep are yours to command.</p>
         `
     },
     {
         id: "astral-lab",
-        name: "Astral Lab: Natal Chart & Astrology",
+        name: "Natal Chart: Astrology Reader",
         price: "$6.99 USD",
         url: "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.astralchart&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=app_astral_lab",
         status: "available",
         description: "Professional natal charts, real-time transits & aspect grids — 100% offline with scientific-grade VSOP87/ELP-2000 precision. 🔮",
         image: "assets/images/astrallab.png",
         seo: {
-            title: "Astral Lab: Natal Chart & Astrology App | VSOP87 Precision, Offline & Private for Android",
+            title: "Natal Chart: Astrology Reader App | VSOP87 Precision, Offline & Private for Android",
             description: "Download Astral Lab — the professional offline natal chart and astrology app for Android. VSOP87/ELP-2000 precision, real-time transits, advanced aspect grids, unlimited profiles. 100% offline, zero tracking, one-time purchase. Buy now.",
             keywords: "natal chart app, astrology app android, birth chart calculator, astral lab, horoscope app, transit tracker, aspect grid, offline astrology, private astrology, VSOP87, ELP-2000, professional astrology tool, natal chart generator, buy astrology app, chaos magick astrology"
         },
@@ -574,7 +574,7 @@ const appsData = [
     },
     {
         id: "eerieroads",
-        name: "Eerie Roads: Mysterious Paths",
+        name: "Eerie Roads: Paranormal Map",
         price: "$9.99 USD",
         url: "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.eerieroads&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=app_eerie_roads",
         status: "available",
@@ -754,14 +754,14 @@ const appsData = [
     },
     {
         id: "noctem-tools",
-        name: "NOCTEM: Professional Paranormal Investigation Suite",
+        name: "NOCTEM: Ghost Hunting Toolkit",
         price: "$14.99 USD",
         url: "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.noctemapp&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=app_noctem_tools",
         status: "available",
-        description: "NOCTEM: Professional Paranormal Investigation Suite. Take your paranormal research to the professional level with SLS camera, EVP recorder, and sensor suite. 👻",
+        description: "NOCTEM: Ghost Hunting Toolkit. Take your paranormal research to the professional level with SLS camera, EVP recorder, and sensor suite. 👻",
         image: "assets/images/noctemnobg.png",
         seo: {
-            title: "NOCTEM: Professional Paranormal Investigation Suite | SLS Camera & EVP Recorder App for Android",
+            title: "NOCTEM: Ghost Hunting Toolkit | SLS Camera & EVP Recorder App for Android",
             description: "Download NOCTEM — the professional paranormal investigation suite for Android. SLS camera with ML Kit skeleton tracking, high-fidelity EVP recorder, environmental monitoring, compass, and evidence management. One-time purchase, no subscriptions. Take your paranormal research to the next level.",
             keywords: "paranormal investigation app, noctem, sls camera app, evp recorder, ghost hunting app, paranormal research tool, spirit box, ghost detector, android paranormal app, ghost hunting, paranormal investigation, emf detector, ml kit skeleton tracking, buy esoteric app, cha0smagick labs, urban exploration app"
         },
