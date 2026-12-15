@@ -575,10 +575,10 @@ const appsData = [
     {
         id: "eerieroads",
         name: "Eerie Roads: Paranormal Map",
-        price: "$9.99 USD",
+        price: "$4.99 USD",
         url: "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.eerieroads&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=app_eerie_roads",
         status: "available",
-        description: "Manifest your intentions on a real-world map. Generate chaos GPS coordinates, explore the unknown, and decode synchronicities. The #1 intention manifestation app for Android. 🗺️✨",
+        description: "Turn a walk into a synchronicity hunt: chaos GPS coordinates, an intention map and an offline log. 🗺️✨",
         image: "assets/images/eerieroads.png",
         seo: {
             title: "Eerie Roads: Intention Manifestation Map App | Chaos GPS Coordinates & Synchronicity Explorer for Android",
