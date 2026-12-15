@@ -67,34 +67,67 @@
       "utm": "utm_source=pinterest&utm_medium=pin&utm_campaign=technomancy_2026_12&utm_content=browser_pin",
       "destination": "https://cha0smagicklabs.com/books/technomancy-complete-treatise-pdf.html",
       "status": "published via browser (API token returned 401)"
+    },
+    {
+      "channel": "telegram",
+      "room": "@magiacaoticacoven (group)",
+      "account": "cha0smagick_bot",
+      "message_id": 94842,
+      "utm": "utm_source=telegram&utm_medium=group&utm_campaign=consigna_2026_12&utm_content=coven_sigil_free",
+      "destination": "https://cha0smagicklabs.com/tools/sigil-generator.html",
+      "status": "published"
+    },
+    {
+      "channel": "x",
+      "room": "@Cha0smagickLABS / home timeline",
+      "utm": "utm_source=x&utm_medium=social&utm_campaign=library_en_2026_12&utm_content=organic_post_1",
+      "destination": "https://cha0smagicklabs.com/landing-pages/books-bundle-en.html",
+      "status": "published"
+    },
+    {
+      "channel": "reddit",
+      "room": "r/chaosmagick - Looking for help with some spells",
+      "account": "u/Cha0smagick",
+      "post_url": "https://old.reddit.com/r/chaosmagick/comments/1yl6uma/looking_for_help_with_some_spells/",
+      "utm": "utm_source=reddit&utm_medium=comment&utm_campaign=chaosmagick_help_2026_12&utm_content=spells_thread",
+      "destination": "https://cha0smagicklabs.com/tools/sigil-generator.html",
+      "status": "published (value comment, affiliation disclosed)"
+    },
+    {
+      "channel": "pinterest",
+      "room": "Cha0smagick Labs / board Dark Fantasy Art (library pin)",
+      "pin_url": "https://co.pinterest.com/pin/1126251819353279807/",
+      "pin_id": "1126251819353279807",
+      "utm": "utm_source=pinterest&utm_medium=pin&utm_campaign=library_es_2026_12&utm_content=browser_pin_library",
+      "destination": "https://cha0smagicklabs.com/landing-pages/books-bundle.html",
+      "status": "published via browser"
     }
   ],
   "blocked": [
     {
       "channel": "telegram",
       "room": "@magiacaotica (channel, 2024 members)",
-      "reason": "Bot is not a member/admin; error: Forbidden: bot is not a member of the channel chat. BrowserOS Telegram Web requires QR login (human scan requested, pending)."
-    },
-    {
-      "channel": "telegram",
-      "room": "@magiacaoticacoven (group, 718 members)",
-      "reason": "Bot status=left; cannot post. BrowserOS Telegram Web requires QR login."
-    },
-    {
-      "channel": "x",
-      "room": "@Cha0smagickLABS",
-      "reason": "BrowserOS X session is logged out; Google OAuth popup did not open. No X API credentials in .env."
+      "reason": "Retried 2026-12-15: sendMessage to @magiacaotica (id -1002194234224, title \"Magia Ca?tica: Magia del Caos Practica (Biblioteca)\") still returns 403 Forbidden: bot is not a member of the channel chat. getChatAdministrators returns 400 member list is inaccessible. Bot username is @cha0smagick_bot (id 8795547021). Add this exact bot as admin of that channel; coven @magiacaoticacoven works."
     },
     {
       "channel": "pinterest_api",
       "room": "scheduled pin pipeline",
-      "reason": "PINTEREST_TOKEN returns 401 Authentication failed (expired). Scheduled pins stalled since 13 Oct; one manual pin published via logged-in browser."
-    },
-    {
-      "channel": "reddit",
-      "room": "r/occult etc.",
-      "reason": "Per docs/ecosistema-telegram-2026-10.md account is banned in several subs and profile not logged in; posting skipped."
+      "reason": "PINTEREST_TOKEN still returns 401 Authentication failed. Manual pins published via browser: 1126251819353278570 and 1126251819353279807. Needs new token."
     }
   ],
-  "updated_at": "2026-12-15T08:01:38"
+  "updated_at": "2026-12-15T08:21:20",
+  "seo_actions_2026_12_15": {
+    "gsc_window": "90d ending 2026-12-14",
+    "changes": [
+      "Astrology apps: title/H1/description -> Best Astrology Apps for Android (2026): 12 Tested & Compared; root astrology-apps-compared canonical consolidated to blog/astrology-apps-android-guide.html",
+      "Ghost hunting: title/H1/description -> Best Ghost Hunting Apps for Android (2026): Tested & Ranked",
+      "Sigil binding: title/H1/description -> Sigil Binding & Unbinding: How to Bind and Unbind a Sigil (2026); H2 unbinding step by step",
+      "Servitor guide: title/H1/description -> How to Create a Magickal Servitor: Step-by-Step Guide (2026)",
+      "Chaos magic beginners: title/H1 -> Chaos Magic for Beginners: Complete Guide (2026)",
+      "Goetic magic: title -> Goetic Magic: 72 Spirits, Seals & Ritual Protocol (2026)",
+      "Best chaos magic books: title/H1 -> Best Chaos Magic Books (2026): Essential Reading List",
+      "Sigil generator: title -> Free Sigil Maker & Generator — Make a Sigil Online (No Signup); visible FAQ matching FAQPage schema",
+      "Astrology calculator: H1 -> Astrology Calculator — Sun, Moon & Rising Sign; related links to full birth chart and best astrology apps guide"
+    ]
+  }
 }
