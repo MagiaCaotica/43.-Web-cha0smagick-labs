@@ -809,45 +809,45 @@ const booksData = [
         id: "money-magick-pdf",
         name: "MONEY MAGICK: Pricing Is the Ritual",
         author: "Frater Alek0s",
-        language: "English / Spanish",
-        languageFlag: "us,es",
+        language: "English",
+        languageFlag: "us",
         price: "$27.00 USD",
         type: "book",
         status: "available",
         image: "assets/images/moneymagick.webp",
-        description: "26 chapters, 117 pages per edition. Twenty-one operations on naming, pricing and collecting, six rites with their historical sources, and the mechanics nobody teaches: three prices, the silence, the invoice, the tenth.",
-        hotmartLink: "https://pay.hotmart.com/K108848255Q?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_money_magick",
+        description: "26 chapters, 117 pages. Twenty-one operations on naming, pricing and collecting, six rites with their historical sources, and the mechanics nobody teaches: three prices, the silence, the invoice, the tenth.",
+        hotmartLink: "https://pay.hotmart.com/L108958004K?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_money_magick",
         seo: {
-            title: "MONEY MAGICK: Pricing Is the Ritual (PDF, EN/ES) | Cha0smagick Labs",
-            description: "A 21-day chaos magic working on money: name the figure, say the price, hold it, invoice it, collect. 117 pages per edition, English and Spanish, interactive PDF with a fillable journal. $27.",
+            title: "MONEY MAGICK: Pricing Is the Ritual (PDF, English Edition) | Cha0smagick Labs",
+            description: "A 21-day chaos magic working on money: name the figure, say the price, hold it, invoice it, collect. 117 pages, English edition, interactive PDF with a fillable journal. $27.",
             keywords: "money magick, chaos magic money, pricing ritual, prosperity magic, sigil for money, magical servitor, magia del dinero, PDF book"
         },
         detailedDescription: `
             <h1>MONEY MAGICK: Pricing Is the Ritual</h1>
             <p>Twenty-one operations on the only act that changes what you charge without asking anyone's permission.</p>
             <h2>What it is</h2>
-            <p>26 chapters in five parts, 117 pages per edition. It starts from the sentence you said after the price and should not have said, and gives you twenty-one days to replace it. No income promises, no testimonials, no abundance vocabulary.</p>
+            <p>26 chapters in five parts, 117 pages. It starts from the sentence you said after the price and should not have said, and gives you twenty-one days to replace it. No income promises, no testimonials, no abundance vocabulary.</p>
             <h2>What it covers</h2>
             <p>Money as a promise with a number on it; the operator's six tools; three arcs of seven days; six rites with their historical sources; and the mechanics of pricing, asking, invoicing and collecting.</p>
             <h2>What you get</h2>
-            <p>Both PDFs in one purchase, interactive: clickable contents, 21 fillable journal pages, twelve app links with QR codes. 30-day guarantee on Hotmart.</p>
+            <p>English PDF, interactive: clickable contents, 21 fillable journal pages, twelve app links with QR codes. The Spanish edition is sold separately. 30-day guarantee on Hotmart.</p>
         `
     },
     {
         id: "technomancy-complete-treatise-pdf",
         name: "TECHNOMANCY: The Complete Treatise of Magic, Code and Machine",
         author: "Frater Alek0s",
-        language: "English / Spanish",
-        languageFlag: "us,es",
+        language: "English",
+        languageFlag: "us",
         price: "$9.99 USD",
         type: "book",
         status: "available",
         image: "assets/images/technomancy.webp",
         description: "399 pages, 45 chapters, 7 parts: magic operated with technology and technology read as magic. Every claim carries an evidence mark; six complete projects with code that runs.",
-        hotmartLink: "https://pay.hotmart.com/V108625258J?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_technomancy",
+        hotmartLink: "https://pay.hotmart.com/S108952276W?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_technomancy",
         seo: {
             title: "TECHNOMANCY: The Complete Treatise of Magic, Code and Machine | PDF",
-            description: "A 399-page treatise, 45 chapters in 7 parts, on operating magic with technology. Every factual claim carries an evidence mark. Six complete projects with working code, bilingual edition. PDF, $9.99.",
+            description: "A 399-page treatise, 45 chapters in 7 parts, on operating magic with technology. Every factual claim carries an evidence mark. Six complete projects with working code. PDF, $9.99.",
             keywords: "technomancy, technomancy book, magic and code, sigil generator python, iching rust, arduino talisman, chaos magick, cybermagic, statistical journal, PDF book"
         },
         detailedDescription: `
@@ -870,7 +870,7 @@ const booksData = [
 
             <h2>What you get</h2>
             <ul>
-                <li>Both editions in one purchase: Spanish PDF (391 pages) and English PDF (399 pages).</li>
+                <li>English edition: single PDF, 399 pages. The Spanish edition is sold separately.</li>
                 <li>Fully hyperlinked, dark high-contrast screen edition, 170x240 mm.</li>
                 <li>An analytical index of more than 500 entries.</li>
                 <li>Every source verified against an external registry, and every code listing with its real output.</li>
@@ -884,14 +884,14 @@ const booksData = [
         id: "chaos-magick-for-absolute-beginners-pdf",
         name: "Chaos Magick for Absolute Beginners",
         author: "Frater Alek0s",
-        language: "English / Spanish",
-        languageFlag: "us,es",
+        language: "English",
+        languageFlag: "us",
         price: "$9.99 USD",
         type: "book",
         status: "available",
         image: "assets/images/chaosmagick-beginners.webp",
         description: "The Practitioner's Manual: 176 pages, 20 chapters and a 15-minute field mission at the end of each one. Sigils, gnosis, servitors, banishing and timing.",
-        hotmartLink: "https://pay.hotmart.com/T108463145B?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_chaos_magick_absolute_beginners",
+        hotmartLink: "https://pay.hotmart.com/X108957839N?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_chaos_magick_absolute_beginners",
         seo: {
             title: "Chaos Magick for Absolute Beginners: The Practitioner's Manual | PDF",
             description: "A 176-page manual for the person who has never cast a circle: the Spare sigil method, six gates to gnosis, servitors, banishing and grounding, lunar and planetary timing, a 60+ term glossary and six ritual scripts. PDF, $9.99.",
@@ -922,7 +922,7 @@ const booksData = [
             <h3>Who it is for</h3>
             <p>Absolute beginners, lapsed occultists who want a system instead of a vibe, and practitioners who want a repeatable protocol they can test and drop when it stops working.</p>
 
-            <p><strong>Format:</strong> A5 PDF, 176 pages, set for print and for screen. English edition; the official listing is bilingual (EN/ES) and states the Spanish edition is also available.</p>
+            <p><strong>Format:</strong> A5 PDF, 176 pages, set for print and for screen. English edition; the Spanish edition is sold separately.</p>
             <p>One-time purchase. Lifetime access. Instant download.</p>
         `
     },
@@ -930,17 +930,17 @@ const booksData = [
         id: "servitor-manual-pdf",
         name: "Servitor Manual: Creation, Activation and Closing",
         author: "Frater Alek0s",
-        language: "English / Spanish",
-        languageFlag: "us,es",
+        language: "English",
+        languageFlag: "us",
         price: "$9.99 USD",
         type: "book",
         status: "available",
         image: "assets/images/servitor-manual.png",
-        description: "Ten chapters on servitors: name, body, charge, interface and limit; five ways to build one; seven days of activation; maintenance and closing; ten diagnosed failures; a fillable thirty-day journal. 73 pages in Spanish, 74 in English.",
-        hotmartLink: "https://pay.hotmart.com/D104270399P?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_servitor_manual",
+        description: "Ten chapters on servitors: name, body, charge, interface and limit; five ways to build one; seven days of activation; maintenance and closing; ten diagnosed failures; a fillable thirty-day journal. 74 pages, English edition.",
+        hotmartLink: "https://pay.hotmart.com/A108958155O?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_servitor_manual",
         seo: {
-            title: "Servitor Manual: Creation, Activation and Closing (EN/ES) | Cha0smagick Labs",
-            description: "A working manual on servitors, 73 pages in Spanish and 74 in English, interactive with a fillable journal. US$9.99.",
+            title: "Servitor Manual: Creation, Activation and Closing (English Edition) | Cha0smagick Labs",
+            description: "A working manual on servitors, 74 pages, English edition, interactive with a fillable journal. US$9.99.",
             keywords: "servitor manual, magical servitors, chaos magic, sigils, servidores magicos, PDF book"
         },
         detailedDescription: `
@@ -1080,14 +1080,14 @@ const booksData = [
         id: "codex-chaoticus-pdf",
         name: "Codex Chaoticus: Complete Treatise on Chaos Magick",
         author: "Frater Alek0s",
-        language: "English / Spanish",
-        languageFlag: "us,es",
+        language: "English",
+        languageFlag: "us",
         price: "$4.99 USD",
         type: "book",
         status: "available",
         image: "assets/images/codexchaoticus.png",
         description: "The most comprehensive digital grimoire ever written on Chaos Magick. 27,000+ words, 15 APA tables, 5 sigil methods, servitor creation, and more.",
-        hotmartLink: "https://pay.hotmart.com/W106595764X?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_codex_chaoticus",
+        hotmartLink: "https://pay.hotmart.com/J108957193S?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_codex_chaoticus",
         seo: {
             title: "CODEX CHAOTICUS — Complete Treatise on Chaos Magick | PDF",
             description: "The most comprehensive digital grimoire on Chaos Magick. 27,000+ words, 15 APA tables, 5 sigil methods, servitor creation, egregores & more. Buy the PDF now.",
@@ -1136,14 +1136,14 @@ const booksData = [
         id: "tarot-chaos-pdf",
         name: "Tarot Chaos: Chaos Magick Applied to the Tarot",
         author: "Frater Alek0s",
-        language: "English / Spanish",
-        languageFlag: "us,es",
+        language: "English",
+        languageFlag: "us",
         price: "$9.99 USD",
         type: "book",
         status: "available",
         image: "images/tarotchaos.PNG",
         description: "Master the Tarot from the perspective of Chaos Magick. A digital grimoire that fuses the arcana with sigils, gnosis, and magical servitors.",
-        hotmartLink: "https://pay.hotmart.com/J106598345U?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_tarot_chaos",
+        hotmartLink: "https://pay.hotmart.com/Q108958295Y?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_tarot_chaos",
         seo: {
             title: "Tarot Chaos: Chaos Magick Applied to the Tarot | PDF",
             description: "Master the Tarot from the perspective of Chaos Magick. Learn to use the arcana as tools for sigilization, gnosis, and manifestation. Download the PDF now.",
@@ -1196,22 +1196,22 @@ const booksData = [
         id: "urban-magick-pdf",
         name: "URBAN MAGICK: The Complete Treatise of Applied and Theoretical Urban Magic",
         author: "Frater Alek0s",
-        language: "English / Spanish",
-        languageFlag: "us,es",
+        language: "English",
+        languageFlag: "us",
         price: "$19.90 USD",
         type: "book",
         status: "available",
         image: "assets/images/urbanmagick.png",
-        description: "A complete treatise on applied and theoretical urban magic: 33 chapters, 7 appendices, 211 pages in English and 212 in Spanish, both PDFs in one purchase.",
-        hotmartLink: "https://pay.hotmart.com/Y108686800A?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_urban_magick",
+        description: "A complete treatise on applied and theoretical urban magic: 33 chapters, 7 appendices, 211 pages, English edition.",
+        hotmartLink: "https://pay.hotmart.com/S108957115B?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_urban_magick",
         seo: {
-            title: "URBAN MAGICK: Applied and Theoretical Urban Magic | PDF EN/ES",
-            description: "Two editions, one city. 33 chapters and 7 appendices on urban magic: psychogeography, sigils and graffiti, the Linking Sigil, servitors, rave ritual and a measurable method. Both PDFs, $19.90.",
+            title: "URBAN MAGICK: Applied and Theoretical Urban Magic | PDF English Edition",
+            description: "One city, one method. 33 chapters and 7 appendices on urban magic: psychogeography, sigils and graffiti, the Linking Sigil, servitors, rave ritual and a measurable method. English edition, $19.90.",
             keywords: "urban magick, urban magic, psychogeography, linking sigil, graffiti sigil, city magic, servitors, egregore, chaos magick, ritual, PDF book"
         },
         detailedDescription: `
             <h1>URBAN MAGICK: The Complete Treatise of Applied and Theoretical Urban Magic</h1>
-            <p><strong>Two editions, one city.</strong> 33 chapters, 7 appendices and more than 200 pages in each language. You receive both PDFs: the English edition (211 pages) and the Spanish edition (212 pages).</p>
+            <p><strong>One city, one method.</strong> 33 chapters, 7 appendices and 211 pages. English edition.</p>
 
             <p>This is not a collection of spells. It is a method: declare a checkable intention, execute the procedure, close it with an explicit gesture and record the result before interpreting it.</p>
 
@@ -1233,7 +1233,7 @@ const booksData = [
 
             <h2>What You Get</h2>
             <ul>
-                <li>English PDF, 211 pages, and Spanish PDF, 212 pages, in one purchase.</li>
+                <li>English PDF, 211 pages, single PDF. The Spanish edition is sold separately.</li>
                 <li>Fully hyperlinked, with internal navigation and an analytical index.</li>
                 <li>Glossary, worksheets and safety protocols.</li>
                 <li>12 app cards with QR codes, plus the books, the bundles and the developer page.</li>
@@ -1248,17 +1248,17 @@ const booksData = [
       id: "catholiconomicon-pdf",
       name: "CATHOLICONOMICON — Chaos Magick for Catholic Practitioners",
       author: "Frater Alek0s",
-      language: "English / Spanish",
-      languageFlag: "us,es",
+      language: "English",
+      languageFlag: "us",
       price: "$9.99 USD",
       type: "book",
       status: "available",
       image: "assets/images/catholiconomicon.png",
       description: "A digital grimoire of Catholic chaos magick: sigils built from the Roman Rite, a working table of saint correspondences, pentacle workings, servitor design, and complete rituals.",
-      hotmartLink: "https://pay.hotmart.com/A107900946S?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_catholiconomicon",
+      hotmartLink: "https://pay.hotmart.com/G108957590O?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_catholiconomicon",
       seo: {
         title: "CATHOLICONOMICON — Chaos Magick for Catholic Practitioners | PDF",
-        description: "Digital grimoire of Catholic chaos magick: Roman Rite sigils, saint correspondences, pentacle workings, servitors and full rites. EN and ES. Buy the PDF.",
+        description: "Digital grimoire of Catholic chaos magick: Roman Rite sigils, saint correspondences, pentacle workings, servitors and full rites. English edition. Buy the PDF.",
         keywords: "catholic chaos magick, catholic grimoire, roman rite sigils, saint correspondences, pentacle ritual, catholic servitors, chaos magic for catholics, spanish grimoire, latin ritual magic, sigils, ceremonial magic, PDF book"
       },
       detailedDescription: `<h1>CATHOLICONOMICON — Chaos Magick for Catholic Practitioners</h1>
@@ -1273,19 +1273,19 @@ const booksData = [
             </ul>
             <h3>100% RISK-FREE 7-DAY GUARANTEE</h3>
             <p>Read it. If it does not give you a working method you can actually use, get a full, unconditional refund via Hotmart. No questions asked.</p>
-            <p>One-time purchase. Lifetime access. Instant download. English and Spanish.</p>    `    },
+            <p>One-time purchase. Lifetime access. Instant download. English edition.</p>    `    },
     {
       id: "complete-practical-treatise-magical-servitors-pdf",
       name: "The Complete Practical Treatise on Magical Servitors",
       author: "Frater Alek0s",
-      language: "English / Spanish",
-      languageFlag: "us,es",
+      language: "English",
+      languageFlag: "us",
       price: "$9.99 USD",
       type: "book",
       status: "available",
       image: "assets/images/covertps.webp",
       description: "368-page operational treatise on the creation, maintenance and banishing of magical servitors. 8 parts, 35 chapters, 211 figures, 227 verified sources. Every claim labelled.",
-      hotmartLink: "https://pay.hotmart.com/U108075109V?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_servitors_treatise",
+      hotmartLink: "https://pay.hotmart.com/L108959155D?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_servitors_treatise",
       seo: {
         title: "The Complete Practical Treatise on Magical Servitors | PDF",
         description: "A 368-page treatise on creating, maintaining and banishing magical servitors. 35 chapters, 211 figures, 227 verified sources, and every claim labelled. Buy the PDF.",
@@ -1308,10 +1308,10 @@ const booksData = [
                 <li>Contrast verified by a rendered-pixel census of the actual PDF</li>
                 <li>368 pages &middot; 211 figures &middot; 6 appendices</li>
                 <li>Second edition &middot; Volume I of the Chaos Magic Trilogy</li>
-                <li>English and Spanish included</li>
+                <li>English edition, single PDF; the Spanish edition is sold separately</li>
             </ul>
             <h3>Who This Is For</h3>
             <p>Practitioners who already work with servitors and want the lifecycle in one place, readers who want mechanism separated from interpretation, and anyone who needs a protocol instead of improvisation when a working goes wrong. It is a technical manual and deliberately non-hierarchical.</p>
-            <p>One-time purchase. Lifetime access. Instant download. English and Spanish.</p>    `
+            <p>One-time purchase. Lifetime access. Instant download. English edition.</p>    `
     }
 ];
