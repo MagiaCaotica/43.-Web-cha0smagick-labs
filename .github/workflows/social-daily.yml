@@ -1,6 +1,9 @@
 name: Social Daily (Telegram + 1 pin)
 
 on:
+  schedule:
+    # 3 veces al dia: 07:00, 12:00 y 17:00 hora Colombia (UTC-5) = 12:00, 17:00 y 22:00 UTC
+    - cron: '0 12,17,22 * * *'
   workflow_dispatch:
 
 permissions:
