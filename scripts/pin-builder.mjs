@@ -10,8 +10,9 @@ export async function publishPinOnPage(page, { meta, filePath, log = () => {} })
   const onboarding = page.locator('button:has-text("Entendido")');
   if (await onboarding.count()) await onboarding.first().click({ timeout: 2500 }).catch(() => {});
 
+  const isVideo = /\.mp4$/i.test(filePath);
   await page.locator('input[type=file]').first().setInputFiles(filePath);
-  await sleep(8000);
+  await sleep(isVideo ? 15000 : 8000);
 
   await page.fill('textarea[id^="pin-draft-title-"]', String(meta.title || '').slice(0, 100));
   const desc = page.locator('[id^="pin-draft-description-"] [contenteditable="true"]').first();
@@ -38,6 +39,6 @@ export async function publishPinOnPage(page, { meta, filePath, log = () => {} })
   const done = page.locator(
     '[role=dialog]:has-text("Has creado un Pin"), [role=dialog]:has-text("created a Pin"), [role=dialog]:has-text("Pin creado")',
   );
-  await done.first().waitFor({ state: 'visible', timeout: 30000 });
+  await done.first().waitFor({ state: 'visible', timeout: isVideo ? 60000 : 30000 });
   log('publicado', meta.slug || meta.title, '-> tablero:', meta.board || '(por defecto)');
 }

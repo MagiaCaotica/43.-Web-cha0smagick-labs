@@ -261,7 +261,7 @@ if (batchMode) {
 
   // limpia PNG ignorados por git y marcadores de campana antigua (>48h); no toca JSON versionados
   for (const f of fs.readdirSync(outDir)) {
-    if (!/\.(png|gif)$/.test(f) && !/^s\d{2}-\d{8}-.*\.published$/.test(f)) continue;
+    if (!/\.(png|gif|mp4)$/.test(f) && !/^s\d{2}-\d{8}-.*\.published$/.test(f)) continue;
     const fp = path.join(outDir, f);
     try { if (Date.now() - fs.statSync(fp).mtimeMs > 48 * 3600 * 1000) fs.unlinkSync(fp); } catch { /* ignore */ }
   }
@@ -298,9 +298,12 @@ if (batchMode) {
     try {
       const artA = path.join(root, 'pins', 'campaign', 'art', gi.artA);
       const artB = gi.artB ? path.join(root, 'pins', 'campaign', 'art', gi.artB) : null;
-      const size = await renderPinGif(page, {
+      const gifDir = path.join(root, 'pins', 'output', 'gifs');
+      const sizes = await renderPinGif(page, {
         artPathA: artA, artPathB: artB, ...gi.card, theme: gi.theme,
-        outPath: path.join(outDir, gkey + '.gif'), frames: 20,
+        outPath: path.join(gifDir, gkey + '.gif'),
+        outMp4Path: path.join(outDir, gkey + '.mp4'),
+        frames: 40,
       });
       const sep = gi.url.includes('?') ? '&' : '?';
       const url = `${gi.url}${sep}utm_source=pinterest&utm_medium=pin&utm_campaign=${gi.utm}&utm_content=daily_${dateKey}_s03`;
@@ -309,7 +312,7 @@ if (batchMode) {
         alt: gi.alt, board: gi.board, ref: gref, generated: new Date().toISOString(),
       }, null, 2));
       ok++;
-      console.log('batch gif ok: ' + gkey + ' (' + Math.round(size / 1024) + ' KB)');
+      console.log('batch gif ok: ' + gkey + ' (gif ' + Math.round(sizes.gif / 1024) + ' KB, mp4 ' + Math.round(sizes.mp4 / 1024) + ' KB)');
     } catch (e) {
       console.warn('batch gif FAILED: ' + gkey + ' — ' + (e && e.message ? e.message : e));
     }

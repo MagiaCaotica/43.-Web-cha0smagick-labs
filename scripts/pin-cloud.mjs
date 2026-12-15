@@ -35,12 +35,15 @@ if (gen.status !== 0) {
 }
 
 const prefix = `s0${slot}-${dateKey}-`;
-const file = fs.readdirSync(DIR).find((f) => f.startsWith(prefix) && /\.(png|gif)$/.test(f));
+const candidates = fs.readdirSync(DIR).filter((f) => f.startsWith(prefix));
+const file = candidates.find((f) => f.endsWith('.mp4'))
+  || candidates.find((f) => f.endsWith('.png'))
+  || candidates.find((f) => f.endsWith('.gif'));
 if (!file) {
-  console.error(`pin-cloud: no encuentro PNG/GIF para ${prefix}*`);
+  console.error(`pin-cloud: no encuentro MP4/PNG/GIF para ${prefix}*`);
   process.exit(1);
 }
-const base = file.replace(/\.(png|gif)$/, '');
+const base = file.replace(/\.(png|gif|mp4)$/, '');
 const meta = JSON.parse(fs.readFileSync(path.join(DIR, base + '.json'), 'utf8'));
 
 const b64 = process.env.PINTEREST_STORAGE_STATE_B64 || '';

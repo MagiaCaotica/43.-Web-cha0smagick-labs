@@ -24,7 +24,7 @@ function run(label, args, extraEnv = {}) {
 }
 
 const pending = fs.existsSync(DIR)
-  ? fs.readdirSync(DIR).filter((f) => /\.(png|gif)$/.test(f) && !f.startsWith('_') && !fs.existsSync(path.join(DIR, f.replace(/\.(png|gif)$/, '.published'))))
+  ? fs.readdirSync(DIR).filter((f) => /\.(png|gif|mp4)$/.test(f) && !f.startsWith('_') && !fs.existsSync(path.join(DIR, f.replace(/\.(png|gif|mp4)$/, '.published'))))
   : [];
 
 let ok = true;

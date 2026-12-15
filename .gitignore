@@ -122,6 +122,8 @@ data/social-performance.json
 # ---------------------------------------------------------------------------
 pins/output/daily/*.png
 pins/output/daily/*.gif
+pins/output/daily/*.mp4
 pins/output/daily/s??-????????-*.json
 pins/output/daily/s??-????????-*.published
+pins/output/gifs/
 /projects/
