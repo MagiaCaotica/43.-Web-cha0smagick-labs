@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-15",
+  "goal": "External traffic to website with real UTM attribution; website revenue share target >50%",
+  "posts": [
+    {
+      "channel": "telegram",
+      "room": "@cha0smagicklabs (channel)",
+      "account": "cha0smagick_bot",
+      "message_id": 340,
+      "utm": "utm_source=telegram&utm_medium=channel&utm_campaign=library_en_2026_12&utm_content=labs_library",
+      "destination": "https://cha0smagicklabs.com/landing-pages/books-bundle-en.html",
+      "status": "published"
+    },
+    {
+      "channel": "discord",
+      "room": "Cha0smagick Labs / resources",
+      "guild_id": "1511033959486853120",
+      "channel_id": "1511033960363458573",
+      "message_id": "1582380167391875215",
+      "utm": "utm_source=discord&utm_medium=community&utm_campaign=library_en_2026_12&utm_content=labs_discord_products",
+      "destination": "https://cha0smagicklabs.com/landing-pages/books-bundle-en.html",
+      "status": "published"
+    },
+    {
+      "channel": "linkedin",
+      "room": "Alejandro Quintero Ruiz profile",
+      "profile": "https://www.linkedin.com/in/alejandroquinteroruiz/",
+      "utm": "utm_source=linkedin&utm_medium=social&utm_campaign=library_es_2026_12&utm_content=alejandro_post",
+      "destination": "https://cha0smagicklabs.com/landing-pages/books-bundle.html",
+      "status": "published"
+    },
+    {
+      "channel": "facebook",
+      "room": "Alejo Chaosmagick profile",
+      "profile": "https://www.facebook.com/alejo.chaosmagick",
+      "utm": "utm_source=facebook&utm_medium=profile&utm_campaign=library_es_2026_12&utm_content=alejo_profile",
+      "destination": "https://cha0smagicklabs.com/landing-pages/books-bundle.html",
+      "status": "published"
+    },
+    {
+      "channel": "facebook",
+      "room": "Chaos Magic (group 62873153619, 8.4k members)",
+      "post_url": "https://www.facebook.com/groups/62873153619/posts/10165350076498620/",
+      "post_id": "10165350076498620",
+      "comment_id": "10165350077613620",
+      "utm_primary": "utm_source=facebook&utm_medium=group&utm_campaign=sigil_log_value_2026_12&utm_content=chaos_magic_group",
+      "utm_secondary": "utm_source=facebook&utm_medium=group&utm_campaign=sigil_log_value_2026_12&utm_content=chaos_magic_group_bundle",
+      "destination": "https://cha0smagicklabs.com/tools/sigil-generator.html + https://cha0smagicklabs.com/landing-pages/books-bundle-en.html",
+      "status": "published (value post + link comment)"
+    },
+    {
+      "channel": "facebook",
+      "room": "Goetia and Ritual Magick Experiences (group 848166159181672, 20.3k members)",
+      "post_url": "https://www.facebook.com/groups/848166159181672/posts/2123992274932381/",
+      "post_id": "2123992274932381",
+      "comment_id": "2123992778265664",
+      "utm_course": "utm_source=facebook&utm_medium=group&utm_campaign=goetia_course_2026_12&utm_content=goetia_group_comment",
+      "utm_free": "utm_source=facebook&utm_medium=group&utm_campaign=goetia_course_2026_12&utm_content=goetia_group_free",
+      "destination": "https://cha0smagicklabs.com/books/goetia-72-spirits-course.html + https://cha0smagicklabs.com/lead-magnet/goetia-7-day-protocol.html",
+      "status": "published (value post + link comment)"
+    },
+    {
+      "channel": "pinterest",
+      "room": "Cha0smagick Labs / board Dark Fantasy Art",
+      "pin_url": "https://co.pinterest.com/pin/1126251819353278570/",
+      "pin_id": "1126251819353278570",
+      "utm": "utm_source=pinterest&utm_medium=pin&utm_campaign=technomancy_2026_12&utm_content=browser_pin",
+      "destination": "https://cha0smagicklabs.com/books/technomancy-complete-treatise-pdf.html",
+      "status": "published via browser (API token returned 401)"
+    }
+  ],
+  "blocked": [
+    {
+      "channel": "telegram",
+      "room": "@magiacaotica (channel, 2024 members)",
+      "reason": "Bot is not a member/admin; error: Forbidden: bot is not a member of the channel chat. BrowserOS Telegram Web requires QR login (human scan requested, pending)."
+    },
+    {
+      "channel": "telegram",
+      "room": "@magiacaoticacoven (group, 718 members)",
+      "reason": "Bot status=left; cannot post. BrowserOS Telegram Web requires QR login."
+    },
+    {
+      "channel": "x",
+      "room": "@Cha0smagickLABS",
+      "reason": "BrowserOS X session is logged out; Google OAuth popup did not open. No X API credentials in .env."
+    },
+    {
+      "channel": "pinterest_api",
+      "room": "scheduled pin pipeline",
+      "reason": "PINTEREST_TOKEN returns 401 Authentication failed (expired). Scheduled pins stalled since 13 Oct; one manual pin published via logged-in browser."
+    },
+    {
+      "channel": "reddit",
+      "room": "r/occult etc.",
+      "reason": "Per docs/ecosistema-telegram-2026-10.md account is banned in several subs and profile not logged in; posting skipped."
+    }
+  ],
+  "updated_at": "2026-12-15T08:01:38"
+}
