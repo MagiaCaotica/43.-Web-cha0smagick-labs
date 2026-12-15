@@ -215,6 +215,53 @@
     return p.split('/').pop().replace(/[^a-zA-Z0-9_\-]/g, '_').slice(0, 40) || 'home';
   }
 
+  /* --- Inbound UTM propagation ------------------------------------------
+   * External posts land with utm_source/medium/campaign/content. Those are
+   * stored for the session and written onto outbound Hotmart / Play links,
+   * replacing the site's generic attribution so the actual channel survives
+   * through checkout. Also adds Hotmart's `src` parameter.
+   * ---------------------------------------------------------------------- */
+  var ATTR_KEY = 'cm_inbound_attr';
+  function captureInboundAttr() {
+    try {
+      var q = new URLSearchParams(window.location.search || '');
+      var source = q.get('utm_source');
+      if (!source) return;
+      var obj = {
+        source: source.slice(0, 60),
+        medium: (q.get('utm_medium') || '').slice(0, 60),
+        campaign: (q.get('utm_campaign') || '').slice(0, 80),
+        content: (q.get('utm_content') || '').slice(0, 80),
+        ts: Date.now()
+      };
+      sessionStorage.setItem(ATTR_KEY, JSON.stringify(obj));
+    } catch (e) { /* storage or URL unavailable */ }
+  }
+  function readInboundAttr() {
+    try {
+      var raw = sessionStorage.getItem(ATTR_KEY);
+      if (!raw) return null;
+      var obj = JSON.parse(raw);
+      if (!obj || !obj.source) return null;
+      if (obj.ts && Date.now() - obj.ts > 30 * 86400000) return null;
+      return obj;
+    } catch (e) { return null; }
+  }
+  function applyInboundAttr(href, attr, slug) {
+    if (!attr || !attr.source || !href) return href;
+    try {
+      var u = new URL(href, window.location.href);
+      if (!/hotmart\.com$|hotmart\.com\.br$|play\.google\.com$/i.test(u.hostname)) return href;
+      var isHotmart = /hotmart\./i.test(u.hostname);
+      u.searchParams.set('utm_source', attr.source);
+      if (attr.medium) u.searchParams.set('utm_medium', attr.medium);
+      if (attr.campaign) u.searchParams.set('utm_campaign', attr.campaign);
+      u.searchParams.set('utm_content', (attr.content ? attr.content + '__' : '') + slug);
+      if (isHotmart) u.searchParams.set('src', attr.source + (attr.campaign ? '_' + attr.campaign : ''));
+      return u.toString();
+    } catch (e) { return href; }
+  }
+
   /* --- Attribute every outbound Play Store / Hotmart link ----------------
    * Covers links hard-coded in the HTML as well as anything injected later
    * (MutationObserver), so no CTA can ship without attribution.
@@ -230,12 +277,14 @@
       if (a.getAttribute('data-cm-tagged') === '1') return;
       a.setAttribute('data-cm-tagged', '1');
 
-      var href = a.getAttribute('href') || '';
-      if (!href || href.charAt(0) === '#') return;
+      var origHref = a.getAttribute('href') || '';
+      if (!origHref || origHref.charAt(0) === '#') return;
 
       var campaign = pageSlug() + '_cta';
+      var slug = pageSlug();
+      var href = applyInboundAttr(origHref, readInboundAttr(), slug);
       var tagged = addUTM(href, campaign);
-      if (tagged !== href) a.setAttribute('href', tagged);
+      if (tagged !== origHref) a.setAttribute('href', tagged);
 
       // Opt the link into the affiliate ?ref= system (shared.js listener).
       if (!a.hasAttribute('data-affiliate')) a.setAttribute('data-affiliate', 'true');
@@ -2910,6 +2959,7 @@
   }
 
   function onReady() {
+    captureInboundAttr();       // keep external channel UTM through checkout
     ensureMlSink();             // hidden target for native MailerLite forms
     document.addEventListener('submit', function (e) {
       var f = e.target;
