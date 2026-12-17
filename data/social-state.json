@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRun": "2026-12-17T02:01:55.006Z",
+  "lastRun": "2026-12-17T17:36:21.710Z",
   "seeded": true,
   "published": {
     "social/2026-10-12": "2026-10-12T21:32:19.588Z",
@@ -252,6 +252,9 @@
     "blog/sigil-backfire-myth-psychology-or-real.html": "2026-12-17T02:01:55.006Z",
     "blog/sigil-binding-unbinding-techniques-complete-guide.html": "2026-12-17T02:01:55.006Z",
     "blog/sigil-creator-online-free-vs-premium.html": "2026-12-17T02:01:55.006Z",
-    "social/2026-12-17": "2026-12-17T02:01:55.006Z"
+    "social/2026-12-17": "2026-12-17T02:01:55.006Z",
+    "blog/sigil-failure-common-mistakes-practitioners-make.html": "2026-12-17T17:36:21.710Z",
+    "blog/sigil-engine-cryptographic-guide.html": "2026-12-17T17:36:21.710Z",
+    "blog/servitor-revolution-specification-became-writable.html": "2026-12-17T17:36:21.710Z"
   }
 }
