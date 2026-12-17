@@ -250,7 +250,14 @@ cmInitMetaPixel();
         setTimeout(function () {
             var banner = document.getElementById('cookie-consent-banner');
             if (!banner) banner = cmBuildBanner();
-            if (banner) banner.style.display = 'block';
+            if (banner) {
+                banner.classList.add('is-visible');
+                banner.style.removeProperty('display');
+                if (document.body) document.body.classList.add('cm-cookie-open');
+                requestAnimationFrame(function () {
+                    document.documentElement.style.setProperty('--cm-cookie-h', banner.offsetHeight + 'px');
+                });
+            }
         }, 0);
     }
     if (document.readyState === 'loading') {
@@ -267,12 +274,11 @@ cmInitMetaPixel();
 function cmBuildBanner() {
     var el = document.createElement('div');
     el.id = 'cookie-consent-banner';
-    el.setAttribute('style', 'display:none;position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;padding:14px 18px;background:#131A3A;color:#F5F7FF;border:1px solid rgba(255,255,255,.14);border-radius:10px;font:14px/1.5 Helvetica,Arial,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.45)');
     el.innerHTML =
-        '<p style="margin:0 0 10px;color:inherit">This site uses cookies for analytics and to improve your experience. <a href="/privacy-policy.html" style="color:#FFB03A">Review our Privacy Policy</a></p>' +
-        '<div style="display:flex;gap:10px">' +
-        '<button type="button" onclick="acceptCookies()" style="padding:8px 18px;border:0;border-radius:6px;background:#FFB03A;color:#0B1026;font-weight:700;cursor:pointer">Accept</button>' +
-        '<button type="button" onclick="declineCookies()" style="padding:8px 18px;border:1px solid rgba(255,255,255,.25);border-radius:6px;background:transparent;color:#F5F7FF;cursor:pointer">Decline</button>' +
+        '<p>This site uses cookies for analytics and to improve your experience. <a href="/privacy-policy.html">Review our Privacy Policy</a></p>' +
+        '<div class="cookie-buttons">' +
+        '<button type="button" class="cookie-btn-accept" onclick="acceptCookies()">Accept</button>' +
+        '<button type="button" class="cookie-btn-decline" onclick="declineCookies()">Decline</button>' +
         '</div>';
     document.body.appendChild(el);
     return el;
@@ -281,7 +287,12 @@ function cmBuildBanner() {
 function acceptCookies() {
     document.cookie = "cookie_consent=accepted; max-age=31536000; path=/; SameSite=Lax";
     var banner = document.getElementById('cookie-consent-banner');
-    if (banner) banner.style.display = 'none';
+    if (banner) {
+        banner.classList.remove('is-visible');
+        banner.style.display = 'none';
+    }
+    if (document.body) document.body.classList.remove('cm-cookie-open');
+    document.documentElement.style.removeProperty('--cm-cookie-h');
     if (typeof gtag === 'function') {
         gtag('consent', 'update', {
             'analytics_storage': 'granted',
@@ -295,7 +306,12 @@ function acceptCookies() {
 function declineCookies() {
     document.cookie = "cookie_consent=declined; max-age=31536000; path=/; SameSite=Lax";
     var banner = document.getElementById('cookie-consent-banner');
-    if (banner) banner.style.display = 'none';
+    if (banner) {
+        banner.classList.remove('is-visible');
+        banner.style.display = 'none';
+    }
+    if (document.body) document.body.classList.remove('cm-cookie-open');
+    document.documentElement.style.removeProperty('--cm-cookie-h');
     if (typeof gtag === 'function') {
         gtag('consent', 'update', {
             'analytics_storage': 'denied',
@@ -497,3 +513,11 @@ function loadLeaflet(callback) {
         }).observe({ type: 'event', durationThreshold: 40, buffered: true });
     } catch (e) {}
 })();
+
+// Keep the sticky bars clear of the cookie consent card on resize (2026-12-17)
+window.addEventListener('resize', function () {
+    var b = document.getElementById('cookie-consent-banner');
+    if (b && b.classList.contains('is-visible')) {
+        document.documentElement.style.setProperty('--cm-cookie-h', b.offsetHeight + 'px');
+    }
+});
