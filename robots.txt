@@ -17,8 +17,11 @@ Sitemap: https://cha0smagicklabs.com/sitemap.xml
 # llms.txt is the curated entry point; llms-full.txt lists all 852 articles.
 # These are not listed in sitemap.xml because they are not HTML pages.
 User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
 User-agent: ClaudeBot
 User-agent: PerplexityBot
+User-agent: Perplexity-User
 User-agent: Google-Extended
 User-agent: CCBot
 User-agent: anthropic-ai

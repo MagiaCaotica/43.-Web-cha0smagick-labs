@@ -67,6 +67,17 @@ def gen(with_desc):
         '',
         '> Corporate Techno-Sorcery Solutions — since 2025. 12 premium occult apps for Android, 71 free online divination tools, 9 digital grimoires, and 850+ educational articles for witches, mages, and practitioners of all magical traditions. One-time payment, no subscriptions, no tracking.',
         '',
+        '## Start here — buy (one-time, no subscription)',
+        '',
+        '- Android apps — 12 offline apps, $2.99-$14.99 one-time, Google Play: https://cha0smagicklabs.com/apps/',
+        '- English PDF shelf — 9 books, US$19.99 one-time: https://cha0smagicklabs.com/books/',
+        '- Spanish PDF library — 10 titles, US$19.99 one-time: https://cha0smagicklabs.com/landing-pages/biblioteca-espanol.html',
+        '- Goetia course — US$97, 6 modules, lifetime access: https://cha0smagicklabs.com/books/goetia-72-spirits-course.html',
+        '- Sigil Magic course — US$67, 6 modules, lifetime access: https://cha0smagicklabs.com/books/sigil-magic-course.html',
+        '- Free tools — 70 browser tools, no signup: https://cha0smagicklabs.com/tools/',
+        '- Free full book — Money Magick PDF (EN): https://cha0smagicklabs.com/assets/books/MONEY_MAGICK_EN.pdf ; (ES): https://cha0smagicklabs.com/assets/books/MAGIA_DEL_DINERO_ES.pdf',
+        '- Complete machine-readable index (every article with description): https://cha0smagicklabs.com/llms-full.txt',
+        '',
     ]
     L += section('Free Online Tools (%d)' % len(clean_tools(tools)), clean_tools(tools), with_desc)
     L += section('Premium Android Apps (%d)' % len(apps), apps, with_desc)

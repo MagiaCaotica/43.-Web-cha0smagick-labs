@@ -4,7 +4,7 @@
  * v1.1.0
  */
 
-const CACHE_NAME = 'cha0smagick-v8';
+const CACHE_NAME = 'cha0smagick-v9';
 
 const PRECACHE_URLS = [
   '/',
