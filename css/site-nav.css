@@ -1,0 +1,90 @@
+/* ==========================================================================
+   Cha0smagick Labs — Unified main navigation (2026-12-17)
+   Self-contained: every page that has a main menu links this file.
+   ========================================================================== */
+nav.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(5, 5, 5, 0.96);
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+  border-bottom: 1px solid #1a1a1a;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+nav.site-nav .site-nav-list {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0 0.75rem;
+  max-width: 1200px;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 0;
+}
+nav.site-nav .site-nav-list li {
+  margin: 0;
+  padding: 0;
+  flex: 0 0 auto;
+  display: flex;
+}
+nav.site-nav .site-nav-list a {
+  display: inline-flex;
+  align-items: center;
+  padding: 1rem 0.85rem;
+  color: #9a9a9a;
+  font-family: 'JetBrains Mono', 'Consolas', monospace;
+  font-size: 0.74rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+nav.site-nav .site-nav-list a:hover,
+nav.site-nav .site-nav-list a:focus-visible {
+  color: #ffffff;
+  background: #0a0a0a;
+  border-bottom-color: #555555;
+  outline: none;
+}
+nav.site-nav .site-nav-list a[aria-current="page"] {
+  color: #ffffff;
+  border-bottom-color: #c9a84c;
+}
+nav.site-nav .site-nav-list a[aria-current="page"]:hover {
+  border-bottom-color: #ffd700;
+}
+nav.site-nav .site-nav-list a::before {
+  content: none !important;
+}
+@media (max-width: 1024px) {
+  nav.site-nav .site-nav-list {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding: 0 0.4rem;
+  }
+  nav.site-nav .site-nav-list::-webkit-scrollbar { display: none; }
+  nav.site-nav .site-nav-list a {
+    padding: 0.8rem 0.65rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
+  }
+}
+@media print {
+  nav.site-nav { display: none !important; }
+}
