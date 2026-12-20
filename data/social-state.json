@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRun": "2026-12-19T20:01:33.630Z",
+  "lastRun": "2026-12-20T00:25:10.971Z",
   "seeded": true,
   "published": {
     "social/2026-10-12": "2026-10-12T21:32:19.588Z",
@@ -272,6 +272,10 @@
     "blog/servitor-offerings.html": "2026-12-19T16:28:38.054Z",
     "blog/servitor-creation-complete-lifecycle.html": "2026-12-19T20:01:33.630Z",
     "blog/servitor-ethics-and-consent.html": "2026-12-19T20:01:33.630Z",
-    "blog/servitor-for-creativity.html": "2026-12-19T20:01:33.630Z"
+    "blog/servitor-for-creativity.html": "2026-12-19T20:01:33.630Z",
+    "blog/servitor-for-habit-change.html": "2026-12-20T00:25:10.971Z",
+    "blog/servitor-craft-and-management-how-to-create-a-magical-3.html": "2026-12-20T00:25:10.971Z",
+    "blog/servitor-craft-and-management-how-to-create-a-magical-6.html": "2026-12-20T00:25:10.971Z",
+    "social/2026-12-20": "2026-12-20T00:25:10.971Z"
   }
 }
