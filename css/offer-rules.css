@@ -1,0 +1,25 @@
+/* Offer rules — rational-buyer blocks (game theory: dominance, credit, costly signal)
+   Used by books product pages, books index, bundle landings and both home pages. 2026-12-23 */
+.cm-rule{--cmr-gold:var(--accent-gold,#c9a84c);--cmr-ink:var(--text-primary,#f2efe6);--cmr-mut:var(--text-secondary,#b8b2a6);--cmr-card:var(--bg-card,#0c0c0e);--cmr-line:var(--border-card,#2a2a2a);--cmr-mono:var(--font-mono,'JetBrains Mono',ui-monospace,SFMono-Regular,monospace);border:1px solid var(--cmr-gold);border-radius:10px;padding:16px 18px;margin:14px 0;background:linear-gradient(180deg,rgba(201,168,76,.10),rgba(201,168,76,.02));color:var(--cmr-ink);line-height:1.6;text-align:left}
+.cm-rule .cmr-k{font-family:var(--cmr-mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cmr-gold);margin:0 0 6px;font-weight:400}
+.cm-rule p{margin:0 0 8px;font-size:.92rem;color:var(--cmr-mut)}
+.cm-rule p strong{color:var(--cmr-ink)}
+.cm-rule p a{color:var(--cmr-gold)}
+.cm-rule .cmr-cta{display:inline-block;background:var(--cmr-gold);color:#0b0b0d;font-family:var(--cmr-mono);font-weight:700;font-size:.82rem;line-height:1.35;padding:11px 18px;border-radius:6px;text-decoration:none;margin:6px 0 6px;border:1px solid var(--cmr-gold)}
+.cm-rule .cmr-cta:hover{filter:brightness(1.08)}
+.cm-rule .cmr-alt{margin:6px 0 0;font-size:.8rem;color:var(--cmr-mut)}
+.cm-rule .cmr-alt a{color:var(--cmr-gold);text-decoration:underline}
+.cm-rule .cmr-fine{font-size:.74rem;color:var(--cmr-mut);margin:8px 0 0;opacity:.92}
+.cm-rule--mini{padding:12px 15px;border-color:rgba(201,168,76,.6)}
+.cm-rule--mini p{font-size:.86rem;margin:0 0 4px}
+.cm-rule--mini .cmr-cta{padding:8px 14px;font-size:.76rem;margin:4px 0 4px}
+.cm-rule--mini .cmr-fine{margin-top:2px}
+.cm-rule-table{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:.88rem}
+.cm-rule-table th,.cm-rule-table td{text-align:left;padding:10px;border-bottom:1px solid var(--border-subtle,#2a2a2a);vertical-align:top}
+.cm-rule-table th{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-gold,#c9a84c);font-weight:400}
+.cm-rule-table td{color:var(--text-secondary,#b8b2a6)}
+.cm-rule-table td:first-child{color:var(--text-primary,#f2efe6)}
+.cm-rule-table a{color:var(--accent-gold,#c9a84c)}
+.cm-rule-credit{border-left:3px solid var(--accent-gold,#c9a84c);padding:10px 14px;margin:14px 0 0;background:rgba(201,168,76,.06);font-size:.84rem;color:var(--text-secondary,#b8b2a6);line-height:1.6}
+.cm-rule-credit strong{color:var(--text-primary,#f2efe6)}
+@media(max-width:640px){.cm-rule{padding:13px 14px}.cm-rule-table thead{display:none}.cm-rule-table tr{display:block;padding:8px 0;border-bottom:1px solid var(--border-subtle,#2a2a2a)}.cm-rule-table td{display:block;border:0;padding:2px 0}}
