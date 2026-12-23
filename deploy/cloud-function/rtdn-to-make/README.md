@@ -18,7 +18,7 @@ Make.com webhook  →  Google Sheets  →  Telegram admin / MailerLite
 ## Cobertura
 
 RTDN cubre **suscripciones** (purchased, renewed, canceled, expired, revoked, on_hold...) y
-**compras anuladas** (voided purchases). Las ventas **one-time** de apps ($3.99–$14.99) NO llegan
+**compras anuladas** (voided purchases). Las ventas **one-time** de apps ($3.99–$9.99) NO llegan
 por RTDN → para esas usar el fetch diario **2.4.8** (`scripts/play-sales-report.py`).
 
 ## Setup (activación — requiere cuenta GCP)

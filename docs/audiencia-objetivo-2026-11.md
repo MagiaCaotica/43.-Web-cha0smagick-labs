@@ -59,7 +59,7 @@
 - **Valores:** utilidad de campo, medición, que no sea un juguete.
 - **Trabajo a realizar:** documentar una investigación con instrumentos que registren.
 - **Dónde está:** YouTube de investigaciones, Reddit (`r/Paranormal`, `r/GhostHunting`), foros.
-- **Qué le vendes:** NOCTEM 14,99 $ — el ticket más alto por unidad.
+- **Qué le vendes:** NOCTEM 9,99 $ — el ticket más alto por unidad.
 
 ---
 
@@ -83,7 +83,7 @@
 | Sigilos | «Una frase, un sigilo, sesenta segundos» | generador real + 5,0★ | Probar gratis |
 | Goetia | «El sello, el comando y la hora, en un sitio» | 72 entidades, registro | 3,99 $ |
 | Tarot | «La tirada se lee en tu teléfono, no en su nube» | IA local, 7 idiomas | 9,99 $ |
-| Paranormal | «Instrumentos que registran, no un juguete» | EVP, EMF, spirit box | 14,99 $ |
+| Paranormal | «Instrumentos que registran, no un juguete» | EVP, EMF, spirit box | 9,99 $ |
 
 ---
 

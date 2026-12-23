@@ -73,7 +73,7 @@ Cada dominio termina con un veredicto. La evidencia manda; las hipótesis van ma
 
 ### 2.1 Producto y catálogo
 
-- 12 apps de pago único, 2,99–14,99 $. **Solo Sigil Maker tiene valoraciones** (5,0 · 23 · 100+ instalaciones). El resto: 0–50 instalaciones y ninguna opinión.
+- 12 apps de pago único, 2,99–9,99 $. **Solo Sigil Maker tiene valoraciones** (5,0 · 23 · 100+ instalaciones). El resto: 0–50 instalaciones y ninguna opinión.
 - 7 libros, 3,99–9,99 $, bundle a 29,99 $ (suma 58,93 $). El bundle es la única compra conjunta posible: Play prohíbe empaquetar apps.
 - La app estrella y la herramienta gratuita **no hacen lo mismo**, y el sitio no lo dice hasta la mitad de la página.
 
@@ -122,7 +122,7 @@ Tres fugas verificadas y ya corregidas esta semana (testimonio inventado, 4,7/12
 
 - Sigil Maker: nombre comercial distinto al del sitio («Sigil Maker: Chaos Magick» vs «Magick Chaos Sigil Generator»). Rompe el reconocimiento y la atribución.
 - 11 fichas sin reseñas: Play ordena por instalaciones y valoraciones; sin ninguna, no aparecen.
-- Precios entre 2,99 y 14,99 $: coherentes con el sitio; NOCTEM es la más cara y la de mayor margen por unidad.
+- Precios entre 2,99 y 9,99 $: coherentes con el sitio; NOCTEM es la más cara y la de mayor margen por unidad.
 
 Detalle por app en docs/aso-12-apps.md.
 

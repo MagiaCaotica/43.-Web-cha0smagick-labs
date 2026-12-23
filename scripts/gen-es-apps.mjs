@@ -49,7 +49,7 @@ const APPS = [
   {
     slug: 'noctem-kit-cazafantasmas', en: 'noctem-tools.html', pkg: 'com.cha0smagicklabs.noctemapp',
     title: 'NOCTEM: Kit Cazafantasmas', meta: 'Cámara SLS, grabadora EVP, EMF y registro de campo en una sola app para investigar lo paranormal. Sin conexión, pago único.',
-    price: '9.99', installs: '10+', rating: null, img: 'noctemnobg.png', offer: '33 % de descuento hasta el 18 dic (antes $14.99)',
+    price: '9.99', installs: '10+', rating: null, img: 'noctemnobg.png', offer: '33 % de descuento hasta el 18 dic (antes $9.99)',
     lede: 'Un kit de campo, no un juguete.',
     hook: 'NOCTEM reúne en una sola suite las herramientas que usa una investigación real: detector de figuras al estilo SLS, grabadora y analizador EVP, instrumentos de EMF y temperatura, un protocolo escrito y un registro de cada sesión.',
     how: ['Abre el kit y ejecuta los instrumentos en el orden que marca el protocolo.', 'Graba audio y marca los eventos según ocurren.', 'Cierra la sesión con un registro escrito que puedas revisar después.'],

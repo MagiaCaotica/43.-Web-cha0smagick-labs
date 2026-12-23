@@ -2,7 +2,7 @@
 
 Orden, no volumen. Criterio, en este orden:
 
-1. **Activo que cobra.** ¿Hay app (de $2.99 a $14.99) o libro ($3.99 a $9.99) que resuelva exactamente esa búsqueda?
+1. **Activo que cobra.** ¿Hay app (de $2.99 a $9.99) o libro ($3.99 a $9.99) que resuelva exactamente esa búsqueda?
 2. **Autoridad ya construida.** Peso del cluster en tus 949 posts y 71 herramientas.
 3. **Intención.** Transaccional > herramienta > informacional.
 4. **Ganabilidad.** Long tail concreta > término genérico que se pelean YouTube y Reddit.
@@ -69,7 +69,7 @@ Autoridad fuerte y producto detrás, pero la búsqueda suele ser informativa.
 | 45 | rune app | Intención de app directa |
 | 46 | norse rune oracle | Nombre exacto del producto |
 | 47 | i ching app | I Ching Oracle $3.99 |
-| 48 | ghost hunting app | NOCTEM $14.99, tu app más cara |
+| 48 | ghost hunting app | NOCTEM $9.99, tu app más cara |
 | 49 | paranormal investigation app | Ídem, nombre de categoría del producto |
 | 50 | haunted places map | Eerie Roads $9.99 |
 | 51 | moon phase today | Volumen alto, alimenta la app |

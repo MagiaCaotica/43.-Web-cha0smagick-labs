@@ -270,7 +270,7 @@ Estado de las fichas en Play: **no verificado**. El catálogo marca las
 
 ---
 
-## 11. NOCTEM — Professional Paranormal Investigation Suite ($14.99)
+## 11. NOCTEM — Professional Paranormal Investigation Suite ($9.99)
 **ES**
 - **Título:** NOCTEM — Suite Profesional de Investigación Paranormal
 - **Desc. corta:** Kit profesional de investigación paranormal: SLS, EVP y herramientas de campo.

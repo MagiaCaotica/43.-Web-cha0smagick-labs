@@ -19,7 +19,7 @@ Static site (HTML/CSS/JS) — GitHub Pages — [cha0smagicklabs.com](https://cha
 
 ## 📦 Products
 
-### Android Apps (12) — $3.99 to $14.99 — One-time purchase (no subs)
+### Android Apps (12) — $3.99 to $9.99 — One-time purchase (no subs)
 
 | App | Price | Funnel |
 |-----|-------|--------|
@@ -30,7 +30,7 @@ Static site (HTML/CSS/JS) — GitHub Pages — [cha0smagicklabs.com](https://cha
 | Chaos Sigil Generator | $3.99 | [Apps](https://cha0smagicklabs.com/apps/chaos-sigil-generator.html) |
 | Astral Lab | $6.99 | [Apps](https://cha0smagicklabs.com/apps/astral-lab.html) |
 | Arcana Goetia | $3.99 | [Apps](https://cha0smagicklabs.com/apps/arcana-goetia.html) |
-| NOCTEM — Paranormal Suite | $14.99 | [Apps](https://cha0smagicklabs.com/apps/noctem-tools.html) |
+| NOCTEM — Paranormal Suite | $9.99 | [Apps](https://cha0smagicklabs.com/apps/noctem-tools.html) |
 | Eerie Roads | $9.99 | [Apps](https://cha0smagicklabs.com/apps/eerieroads.html) |
 | I Ching Oracle | $3.99 | [Apps](https://cha0smagicklabs.com/apps/iching-oracle.html) |
 | Lunar Phase Calculator | $3.99 | [Apps](https://cha0smagicklabs.com/apps/lunar-phase-calculator.html) |

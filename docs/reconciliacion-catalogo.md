@@ -20,7 +20,7 @@
 | astral-lab | `com.cha0smagicklabs.astralchart` | $6.99 | $6.99 | — | $6.99 | 5+ | sin nota |
 | eerieroads | `com.cha0smagicklabs.eerieroads` | $9.99 | $9.99 | — | $9.99 | 1+ | sin nota |
 | lucid-dream | `com.cha0smagicklabs.luciddreamer` | $9.99 | $9.99 | **$8.99** | $9.99 | 0+ | sin nota |
-| noctem-tools | `com.cha0smagicklabs.noctemapp` | $14.99 | $14.99 | — | $14.99 | 10+ | sin nota |
+| noctem-tools | `com.cha0smagicklabs.noctemapp` | $9.99 | $9.99 | — | $9.99 | 10+ | sin nota |
 
 ### Títulos que muestra Play (hl=es) frente al nombre del sitio
 

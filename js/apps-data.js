@@ -755,7 +755,7 @@ const appsData = [
     {
         id: "noctem-tools",
         name: "NOCTEM: Ghost Hunting Toolkit",
-        price: "$14.99 USD",
+        price: "$9.99 USD",
         url: "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.noctemapp&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=app_noctem_tools",
         status: "available",
         description: "NOCTEM: Ghost Hunting Toolkit. Take your paranormal research to the professional level with SLS camera, EVP recorder, and sensor suite. 👻",
@@ -799,7 +799,7 @@ const appsData = [
             <p>Since paranormal activity cannot yet be scientifically proven, we cannot guarantee that the app will communicate with real spirits or ghosts 100% of the time. This app is intended for paranormal research purposes only. Use it responsibly and always respect the locations you investigate.</p>
 
             <h3>One Purchase. Lifetime Access.</h3>
-            <p>Download <strong>NOCTEM</strong> now for a one-time payment of <strong>$14.99 USD</strong>. No subscriptions, no in-app purchases. The night awaits you. 👻</p>
+            <p>Download <strong>NOCTEM</strong> now for a one-time payment of <strong>$9.99 USD</strong>. No subscriptions, no in-app purchases. The night awaits you. 👻</p>
         `
     }
 ];

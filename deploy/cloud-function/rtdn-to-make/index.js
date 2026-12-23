@@ -7,7 +7,7 @@
 //
 // Cobertura RTDN: suscripciones (purchased, renewed, canceled, expired,
 // revoked...) y compras anuladas (voided purchases). Las ventas one-time de
-// apps ($3.99–$14.99) NO llegan por RTDN → usar el fetch diario 2.4.8
+// apps ($3.99–$9.99) NO llegan por RTDN → usar el fetch diario 2.4.8
 // (scripts/play-sales-report.py).
 //
 // Modo Cloud Function:

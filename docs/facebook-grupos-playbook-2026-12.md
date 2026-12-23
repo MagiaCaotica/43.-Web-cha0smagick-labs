@@ -82,7 +82,7 @@ Emparejamientos que tienen sentido de contenido (no de precio):
 | magia del caos (ES), Magick en español | Chaos Sigil Generator | Manual de Servidores ($3.99) |
 | MAGIA DEL CAOS 333 | Arcana Goetia | Tratado de Servidores ($9.99) |
 | Biblioteca Eliphas Levi, Secret Knowledge | Arcana Goetia | Liber Lvpinux ($3.99) |
-| Cartel Paranormal | NOCTEM ($14.99) | Ouija Cazadora ($3.99) |
+| Cartel Paranormal | NOCTEM ($9.99) | Ouija Cazadora ($3.99) |
 
 ## 4. Reglas de publicación (anti-spam, verificables)
 
@@ -257,7 +257,7 @@ Emparejamientos que tienen sentido de contenido (no de precio):
 > **Cha0smagick Labs — apps y libros de práctica, sin suscripción**
 >
 > Chaos Sigil Generator (Android, $3.99): construye el glifo, guarda registro, temporiza la carga
-> con la fase lunar. Arcana Goetia ($3.99) para los 72 sellos. NOCTEM ($14.99) para investigación
+> con la fase lunar. Arcana Goetia ($3.99) para los 72 sellos. NOCTEM ($9.99) para investigación
 > paranormal. Libros en PDF desde $3.99.
 >
 > Esta semana: app comprada, PDF de regalo; PDF comprado, código de app de regalo. Un código por
@@ -277,7 +277,7 @@ Emparejamientos que tienen sentido de contenido (no de precio):
 > Dejo la ficha de registro en una página, la misma que usamos en NOCTEM, gratis y sin registro:
 > enlace en el primer comentario.
 >
-> La suite completa con brújula, EVP y registro geolocalizado son $14.99. Este mes incluye el PDF
+> La suite completa con brújula, EVP y registro geolocalizado son $9.99. Este mes incluye el PDF
 > de Ouija Cazadora. Recibo por privado, código de vuelta.
 
 ## 6. Qué quedó fuera y por qué

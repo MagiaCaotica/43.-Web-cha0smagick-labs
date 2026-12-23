@@ -18,7 +18,7 @@ Página de desarrollador: https://play.google.com/store/apps/dev?id=522491403332
 | I Ching Oracle | $3.99 | https://play.google.com/store/apps/details?id=com.app.ichingoracle |
 | Lucid Dream: Astral Projection | $8.99 | https://play.google.com/store/apps/details?id=com.cha0smagicklabs.luciddreamer |
 | Lunar Phase Calculator | $3.99 | https://play.google.com/store/apps/details?id=com.lunarapp.app |
-| NOCTEM: Paranormal Investigation Suite | $14.99 | https://play.google.com/store/apps/details?id=com.cha0smagicklabs.noctemapp |
+| NOCTEM: Paranormal Investigation Suite | $9.99 | https://play.google.com/store/apps/details?id=com.cha0smagicklabs.noctemapp |
 | Rider-Waite Tarot Complete | $9.99 | https://play.google.com/store/apps/details?id=com.cha0smagick.unofficialraiderwaite |
 
 Nota: el bundle de 12 apps se gestiona dentro de Google Play; no existe link de checkout propio en el repo.

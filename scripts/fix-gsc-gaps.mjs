@@ -28,8 +28,8 @@ try {
     const block = `
     ${MARK}
     <h2>Which astrology app should you download?</h2>
-    <p>Most app stores bury the good tools under subscriptions. Every app listed here is a one-time purchase: you pay once between $3.99 and $14.99 and you keep it, with no subscription, no account and no ads sold back to you. If you only install one, start with the one that matches the system you are already working with.</p>
-    <p>For natal charts and transits use <a href="apps/astral-lab.html">Astral Lab</a>. For card divination use <a href="apps/unofficial-rider-waite-tarot.html">Rider-Waite Tarot</a>. For runes use <a href="apps/norse-rune-oracle.html">Norse Rune Oracle</a>. If you want several systems in one place, <a href="apps/noctem-tools.html">NOCTEM</a> bundles the whole toolkit at $14.99 instead of buying four apps separately.</p>
+    <p>Most app stores bury the good tools under subscriptions. Every app listed here is a one-time purchase: you pay once between $3.99 and $9.99 and you keep it, with no subscription, no account and no ads sold back to you. If you only install one, start with the one that matches the system you are already working with.</p>
+    <p>For natal charts and transits use <a href="apps/astral-lab.html">Astral Lab</a>. For card divination use <a href="apps/unofficial-rider-waite-tarot.html">Rider-Waite Tarot</a>. For runes use <a href="apps/norse-rune-oracle.html">Norse Rune Oracle</a>. If you want several systems in one place, <a href="apps/noctem-tools.html">NOCTEM</a> bundles the whole toolkit at $9.99 instead of buying four apps separately.</p>
     <div class="app-section">
       <p><a class="play-store-btn" href="${PLAY}" rel="noopener">See all 12 apps on Google Play</a></p>
       <p><a href="landing-pages/books-bundle.html">Or get the 8-book bundle for $19.99</a></p>

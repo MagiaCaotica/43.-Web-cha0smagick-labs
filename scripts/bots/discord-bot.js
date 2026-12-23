@@ -205,7 +205,7 @@ client.on('interactionCreate', async (interaction) => {
 
       case 'pricing':
         await interaction.reply({
-          content: `💰 **Pricing**\n\n📱 Apps: $3.99–$14.99 USD (one-time)\n📖 Books: $3.99–$9.99 USD (PDF)\n🔧 Tools: FREE\n🎁 Bundle: $24.99 (59% off)\n\n**No subscriptions. No recurring fees.**\nYou buy once, you own it forever.`,
+          content: `💰 **Pricing**\n\n📱 Apps: $3.99–$9.99 USD (one-time)\n📖 Books: $3.99–$9.99 USD (PDF)\n🔧 Tools: FREE\n🎁 Bundle: $24.99 (59% off)\n\n**No subscriptions. No recurring fees.**\nYou buy once, you own it forever.`,
         });
         break;
 

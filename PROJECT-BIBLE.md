@@ -307,7 +307,7 @@ projects/  ← NO se despliega a GitHub Pages. Solo desarrollo/interno.
 | `apps/unofficial-rider-waite-tarot.html` | Rider Waite Tarot Complete | $9.99 | `unofficial-rider-waite-tarot` |
 | `apps/dream-machine.html` | Dream Machine: Lucid Dreaming | $3.99 | `dream-machine` |
 | `apps/astral-lab.html` | Astral Lab: Natal Chart & Astrology | $6.99 | `astral-lab` |
-| `apps/noctem-tools.html` | NOCTEM — Paranormal Suite | $14.99 | `noctem-tools` |
+| `apps/noctem-tools.html` | NOCTEM — Paranormal Suite | $9.99 | `noctem-tools` |
 | `apps/eerieroads.html` | Eerie Roads: Mysterious Paths | $9.99 | `eerieroads` |
 | `apps/lucid-dream.html` | Lucid Dream: Astral Projection | $9.99 | `lucid-dream` |
 
@@ -381,7 +381,7 @@ Contiene **dos arrays globales** fuente de verdad del catálogo:
 | 7 | `unofficial-rider-waite-tarot` | Unofficial Rider Waite Tarot | $9.99 |
 | 8 | `dream-machine` | Dream Machine: Lucid Dreaming | $3.99 |
 | 9 | `astral-lab` | Astral Lab: Natal Chart & Astrology | $6.99 |
-| 10 | `noctem-tools` | NOCTEM — Paranormal Suite | $14.99 |
+| 10 | `noctem-tools` | NOCTEM — Paranormal Suite | $9.99 |
 | 11 | `eerieroads` | Eerie Roads: Mysterious Paths | $9.99 |
 | 12 | `lucid-dream` | Lucid Dream: Astral Projection | $9.99 |
 

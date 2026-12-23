@@ -21,7 +21,7 @@ const POSTS = [
     desc: 'Guía completa en español para crear tu primer servitor de caos: diseño,vikearia, activación y mantenimiento. Con journal de servidores gratis.',
     h1: 'Cómo crear tu primer servidor: la guía completa',
     lede: 'Un servidor no es un demonio ni un esclavo: es una construcción mental con cuya presencia aprendes a negociar tu propia atención. Te enseñamos el método completo, desde el diseño del nombre hasta el mantenimiento.',
-    app: { name: 'NOCTEM Tools', price: '$14.99', url: '/apps/noctem-tools.html' },
+    app: { name: 'NOCTEM Tools', price: '$9.99', url: '/apps/noctem-tools.html' },
     hook: [
       'La mayoría de los que se interested por los servidores fracasan en el mismo punto: copian un ritual de otra persona, no entienden qué construyeron y a las tres semanas lo abandonan porque nunca hubo relación con aquello.',
       'Un servidor, en el marco de la magia del caos, es una representación—aunque sea en papel— de una línea de acción que quieres sostener. Puede ser una memoría de algo que necesitas hacer todos los días, o un recuerdo de un estado mental que te sirve cuando estás agotado.',
@@ -40,7 +40,7 @@ const POSTS = [
       ['¿Necesito saber dibujar?', 'No. Un símbolo abstracto, un círculo con el nombre adentro o incluso un rectángulo con líneas alcanza. La identificabilidad importa más que la estética.'],
       ['¿Los servidores son peligrosos?', 'No hay ninguna razón para tratar a un servidor como entidad autônoma. Es una herramienta de la propia mente. El riesgo real es el orden inverso:descuidarlo por semanas y no revisar lo que realmente estaba cambiando en tu rutina.']
     ],
-    cta: ['Tu servidor merece un cuaderno, no un recuerdo', 'Guarda cada llamada, cada resultado y cada ajuste en el journal de servidores gratis. Cuando quieras llevarlo más lejos, el NOCTEM Tools agrupa el diseño, la activación y el seguimiento en una sola herramienta de pago único.', '/tools/servitor-design-journal.html', 'Abrir el journal gratis', '/apps/noctem-tools.html', 'Ver NOCTEM Tools ($14.99)'],
+    cta: ['Tu servidor merece un cuaderno, no un recuerdo', 'Guarda cada llamada, cada resultado y cada ajuste en el journal de servidores gratis. Cuando quieras llevarlo más lejos, el NOCTEM Tools agrupa el diseño, la activación y el seguimiento en una sola herramienta de pago único.', '/tools/servitor-design-journal.html', 'Abrir el journal gratis', '/apps/noctem-tools.html', 'Ver NOCTEM Tools ($9.99)'],
     rel: [['/es/es-ritual-destierro-espacio.html', 'Cómo limpiar el espacio antes de empezar'], ['/es/es-que-es-la-magia-del-caos.html', 'Qué es la magia del caos en 10 minutos'], ['/es/', 'Todas las guías en español']]
   },
   {

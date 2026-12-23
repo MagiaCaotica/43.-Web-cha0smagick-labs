@@ -149,7 +149,7 @@ function rewriteHeading(block, offersById, order) {
   const to = offer ? priceOnly(offer.price) : oldPrice;
   const changed = to !== oldPrice;
   // El reemplazo es una FUNCION, no un string, a proposito: en un string de reemplazo
-  // "$14.99" empieza por "$1", que String.replace lee como "captura grupo 1" y expande al
+  // "$9.99" empieza por "$1", que String.replace lee como "captura grupo 1" y expande al
   // nombre de la app. Es el mismo bug de $1 que ya corrompio dos metas en produccion y que
   // este mismo archivo sufrio en su primera version ("Suite (NOCTEM ... Suite4.99)").
   const next = block.replace(

@@ -264,7 +264,7 @@ const BRAIN = {
         return `🎁 *Esoteric Books Bundle*\n9 books for only $24.99 USD (59% off!)\nIncludes: Codex Chaoticus, Tarot Chaos, Magical Servitors Manual, Liber Lvpinux, Urban Magick\n🔗 ${BRAIN.bundle.url}`;
       }
       if (q.includes('precio') || q.includes('price') || q.includes('cost') || q.includes('cuanto') || q.includes('subscription') || q.includes('suscripcion') || q.includes('mensual')) {
-        return `💰 All our apps are $3.99-$14.99 USD. All books are $4.99-$9.99 USD.\n**One-time purchase. No subscriptions. No recurring fees.**\nYou buy once, you own it forever.`;
+        return `💰 All our apps are $3.99-$9.99 USD. All books are $4.99-$9.99 USD.\n**One-time purchase. No subscriptions. No recurring fees.**\nYou buy once, you own it forever.`;
       }
       if (q.includes('who') || q.includes('what is') || q.includes('chaos magick') || q.includes('magia del caos')) {
         return `🌀 *Cha0smagick Labs* is an indie developer creating digital tools for magick, divination, and esoteric practice. We have 12 Android apps, 7 PDF books, 10 free tools, and 467 blog articles. Founded by Grindho.\n\nWebsite: ${BRAIN.site.url}\nBlog: ${BRAIN.site.blog}`;

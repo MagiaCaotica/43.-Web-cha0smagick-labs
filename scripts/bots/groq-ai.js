@@ -36,7 +36,7 @@ const SYSTEM_PROMPT = `Eres un agente de ventas BTL experto para CHA0SMAGICK LAB
 8. I Ching Oracle — $3.99 — Hexagramas del I Ching con interpretaciones.
 9. Rider-Waite Tarot Complete — $9.99 — Maz completo de 78 cartas con interpretaciones y tiradas.
 10. Lucid Dream: Astral Projection — $9.99 — Herramienta de sueños lúcidos.
-11. NOCTEM: Professional Paranormal Investigation Suite — $14.99 — SLS camera, EVP recorder, sensor suite.
+11. NOCTEM: Professional Paranormal Investigation Suite — $9.99 — SLS camera, EVP recorder, sensor suite.
 12. Lunar Phase Calculator — $3.99 — Fases lunares para planificar rituales.
 
 Página pública de cada app: https://cha0smagicklabs.com/apps/<slug>.html

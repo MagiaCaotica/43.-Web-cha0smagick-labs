@@ -118,7 +118,7 @@ The catalog's own `_meta` block declares `reconciledAt: 2026-09-23`, `externalLi
 | `APP-ICHING-ORACLE` | I Ching Oracle | `com.app.ichingoracle` | $3.99 | `https://play.google.com/store/apps/details?id=com.app.ichingoracle` |
 | `APP-LUCID-DREAM` | Lucid Dream: Astral Projection | `com.cha0smagicklabs.luciddreamer` | $9.99 | `https://play.google.com/store/apps/details?id=com.cha0smagicklabs.luciddreamer` |
 | `APP-LUNAR-CALCULATOR` | Lunar Phase Calculator | `com.lunarapp.app` | $3.99 | `https://play.google.com/store/apps/details?id=com.lunarapp.app` |
-| `APP-NOCTEM` | NOCTEM: Professional Paranormal Investigation Suite | `com.cha0smagicklabs.noctemapp` | $14.99 | `https://play.google.com/store/apps/details?id=com.cha0smagicklabs.noctemapp` |
+| `APP-NOCTEM` | NOCTEM: Professional Paranormal Investigation Suite | `com.cha0smagicklabs.noctemapp` | $9.99 | `https://play.google.com/store/apps/details?id=com.cha0smagicklabs.noctemapp` |
 | `APP-RIDER-WAITE` | Rider-Waite Tarot Complete | `com.cha0smagick.unofficialraiderwaite` | $9.99 | `https://play.google.com/store/apps/details?id=com.cha0smagick.unofficialraiderwaite` |
 
 **Owner:** repository maintainer for local catalog and app pages.

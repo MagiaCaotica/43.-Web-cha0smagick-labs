@@ -188,7 +188,7 @@ async function fetchPlayPurchases(authClient, targetDate) {
         purchaseTime: targetDate.toISOString(),
         productId: 'noctem_premium',
         purchaseToken: 'test_token_123',
-        price: { amountMicros: 14990000, currencyCode: 'USD' }, // $14.99
+        price: { amountMicros: 14990000, currencyCode: 'USD' }, // $9.99
         buyerEmail: 'playuser@example.com',
       },
     ];

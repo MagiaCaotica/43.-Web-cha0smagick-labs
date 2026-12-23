@@ -415,7 +415,7 @@ describe('discord-bot — Slash Commands + Welcome (pure function tests)', () =>
     });
 
     it('should handle /pricing command', () => {
-      const pricingText = `💰 **Pricing**\n\n📱 Apps: $3.99–$14.99 USD (one-time)\n📖 Books: $3.99–$9.99 USD (PDF)\n🔧 Tools: FREE\n🎁 Bundle: $24.99 (59% off)\n\n**No subscriptions. No recurring fees.**\nYou buy once, you own it forever.`;
+      const pricingText = `💰 **Pricing**\n\n📱 Apps: $3.99–$9.99 USD (one-time)\n📖 Books: $3.99–$9.99 USD (PDF)\n🔧 Tools: FREE\n🎁 Bundle: $24.99 (59% off)\n\n**No subscriptions. No recurring fees.**\nYou buy once, you own it forever.`;
       expect(pricingText).toContain('No subscriptions');
       expect(pricingText).toContain('one-time');
     });

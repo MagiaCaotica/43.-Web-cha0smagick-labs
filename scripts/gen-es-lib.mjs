@@ -122,7 +122,7 @@ export function claimbar() {
 export const BTL = `<div class="cta"><h3>💎 Pasa de la práctica al ecosistema completo</h3>
 <p>Esto es solo el inicio. Cha0smagick Labs es el único ecosistema completo de magia del caos en español e inglés: 12 apps de pago único, 8 grimorios digitales y 61 herramientas web gratis.</p>
 <a class="btn" href="https://pay.hotmart.com/D93257466P">📚 Bundle: los 8 grimorios digitales — $19.99 (antes $79.92)</a>
-<a class="btn" href="https://play.google.com/store/apps/developer?id=Cha0smagick+Labs">📱 Las 12 apps en Google Play — $3.99–$14.99, pago único</a>
+<a class="btn" href="https://play.google.com/store/apps/developer?id=Cha0smagick+Labs">📱 Las 12 apps en Google Play — $3.99–$9.99, pago único</a>
 <a class="btn ghost" href="/landing-pages/complete-access.html">🥇 Inner Circle — acceso completo + comunidad</a>
 </div>`;
 
@@ -198,7 +198,7 @@ ${pros}
 ${p.verdict ? `<div class="verdict"><h2 style="margin-top:0">🏆 Veredicto</h2><p>${p.verdict}</p></div>` : ''}
 <div class="cta"><h3>💎 Empieza hoy con el ecosistema</h3>
 <p>Apps de pago único (sin suscripciones), bundle de libros al mejor precio y 61 herramientas gratis para practicar hoy mismo.</p>
-<a class="btn" href="https://play.google.com/store/apps/developer?id=Cha0smagick+Labs">📱 Ver las 12 apps en Google Play ($3.99–$14.99)</a>
+<a class="btn" href="https://play.google.com/store/apps/developer?id=Cha0smagick+Labs">📱 Ver las 12 apps en Google Play ($3.99–$9.99)</a>
 <a class="btn" href="https://pay.hotmart.com/D93257466P">📚 Bundle 8 libros — $19.99</a>
 <a class="btn ghost" href="/tools/">🧰 61 herramientas gratis</a>
 </div>

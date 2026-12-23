@@ -104,7 +104,7 @@ No tienes nada entre $29,99 y $300. Ese hueco es el negocio.
 Tienes 12 apps y **cero estrategia de ASO**. La tienda es un buscador con compradores: quien busca "tarot app" ya quiere instalar. No dependes de Google, ni de un blog, ni de un packing de conversión.
 
 - Coste marginal de un install: $0.
-- Precio: $2,99 a $14,99, pago único, sin suscripción. Eso es un argumento de venta real frente a las apps de suscripción.
+- Precio: $2,99 a $9,99, pago único, sin suscripción. Eso es un argumento de venta real frente a las apps de suscripción.
 - Lo que falta: título/subtítulo con la keyword, capturas que vendan el "offline, sin cuenta", y reseñas. Hay scripts ASO en `scripts/aso/`.
 
 Esta palanca puede superar al blog sin escribir una línea más.
@@ -123,7 +123,7 @@ RPM en ocultismo: $3-8 por mil visitas. 24.000 visitas = $72-192/mes, y te destr
 | 2 | Montar la membresía de $12/mes y ofrecerla en los 3 posts de goetia y en la comunidad | 2.715 personas ya están dentro; es dinero sin tráfico nuevo |
 | 3 | Diseñar el curso de goetia a $97 como oferta principal del hub | El CPC de $11,15 dice que ahí hay comprador |
 | 4 | Reordenar el funnel: app $3,99 como entrada, pack $29,99 como bump, curso $97 como destino | Hoy el techo es $29,99 y compites contigo mismo |
-| 5 | ASO de las 3 apps con más margen (NOCTEM $14,99, Rider-Waite $9,99, Astral Lab $6,99) | Distribución gratis que ya tienes pagada |
+| 5 | ASO de las 3 apps con más margen (NOCTEM $9,99, Rider-Waite $9,99, Astral Lab $6,99) | Distribución gratis que ya tienes pagada |
 
 ---
 

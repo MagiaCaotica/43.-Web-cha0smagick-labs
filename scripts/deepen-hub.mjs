@@ -65,7 +65,7 @@ const PAGES = [
           '<strong>Note the first sign.</strong> Even "nothing happened for nine days" is data.',
           '<strong>Review monthly.</strong> Ten minutes, then add the sigil to your next charging if it worked.'
         ],
-        'The same discipline is what separates the apps that earn their price from the ones that do not. <a href="https://play.google.com/store/apps/developer?id=Cha0smagick+Labs"><strong>NOCTEM is $14.99</strong></a> includes a saved library for long projects, and the free <a href="/tools/digital-grimoire-organizer.html">digital grimoire organiser</a> does the same job in the browser if you would rather not install anything.'
+        'The same discipline is what separates the apps that earn their price from the ones that do not. <a href="https://play.google.com/store/apps/developer?id=Cha0smagick+Labs"><strong>NOCTEM is $9.99</strong></a> includes a saved library for long projects, and the free <a href="/tools/digital-grimoire-organizer.html">digital grimoire organiser</a> does the same job in the browser if you would rather not install anything.'
       ]]
     ],
     faqExtra: [

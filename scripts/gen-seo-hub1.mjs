@@ -55,7 +55,7 @@ build({
             <thead><tr><th>App</th><th>Does it best at</th><th>Price</th><th>Offline</th></tr></thead>
             <tbody>
                 <tr><td>Astral Lab</td><td>Full natal chart, aspects, transits, meanings</td><td>$6.99 once</td><td class="good">Yes</td></tr>
-                <tr><td>NOCTEM Tools</td><td>The whole occult box in one app: sigils, gnosis, runes, banishing, journal</td><td>$14.99 once</td><td class="good">Yes</td></tr>
+                <tr><td>NOCTEM Tools</td><td>The whole occult box in one app: sigils, gnosis, runes, banishing, journal</td><td>$9.99 once</td><td class="good">Yes</td></tr>
                 <tr><td>Lunar Phase Calculator</td><td>Moon phase, illumination, sign and timing for lunar work</td><td>$3.99 once</td><td class="good">Yes</td></tr>
                 <tr><td>Chaos Sigil Generator</td><td>Drawing and storing sigils with a library per intention</td><td>$3.99 once</td><td class="good">Yes</td></tr>
                 <tr><td>Psi Gym</td><td>Psi testing, shifting and application practice</td><td>$3.99 once</td><td class="good">Yes</td></tr>
@@ -75,7 +75,7 @@ build({
         <p>This is the one that replaces the standard astrology subscription apps. It calculates a full natal chart with proper ephemeris data, lays out the aspect patterns rather than dumping a list, gives you the meanings attached to each placement, and flags transits as they happen. It is $6.99 once and it runs with no connection, so you can open it mid-practice and it does not matter whether you have signal.</p>
         <p><a href="apps/astral-lab.html">Read the full Astral Lab page</a> or try the <a href="tools/full-birth-chart.html">free full birth chart in the browser</a> first, which uses the same approach and costs nothing.</p>
         <h3>NOCTEM Tools &mdash; the box of tools</h3>
-        <p>Not an astrology app in the strict sense, but it is the one people buy when they want the whole working set rather than one calculation. Sigils, gnosis timers, runic name translation, banishing routines and a grimoire journal, in one install. $14.99 once. If you are going to buy more than two of the cheaper apps, this is the cheaper route.</p>
+        <p>Not an astrology app in the strict sense, but it is the one people buy when they want the whole working set rather than one calculation. Sigils, gnosis timers, runic name translation, banishing routines and a grimoire journal, in one install. $9.99 once. If you are going to buy more than two of the cheaper apps, this is the cheaper route.</p>
         <h3>Lunar Phase Calculator &mdash; the timing app</h3>
         <p>Moon phase, illumination percentage, the sign the moon is in, and the timing windows for the lunar work that actually depends on them. Small app, single purpose, $3.99 once. There is a free version of the phase data in the browser too.</p>
         <h3>Psi Gym &mdash; the practice app</h3>
@@ -87,7 +87,7 @@ ${CTATOOLS}
         <h2 id="verdict-heading">Which astrology app should you actually install?</h2>
         <div class="verdict">
             <p>If you want one app that replaces the whole subscription tier, take <strong>Astral Lab at $6.99</strong>. It is the chart app, it is complete, and it is a single payment.</p>
-            <p>If your practice spans more than one system, take <strong>NOCTEM Tools at $14.99</strong> instead of three $3.99 apps and get the box of tools with it.</p>
+            <p>If your practice spans more than one system, take <strong>NOCTEM Tools at $9.99</strong> instead of three $3.99 apps and get the box of tools with it.</p>
             <p>If you are still deciding, cast a free chart in the browser first. It costs nothing and it tells you whether the app is worth $6.99 to you.</p>
         </div>
 ${BUNDLEBOX}`,
@@ -98,7 +98,7 @@ ${BUNDLEBOX}`,
     ['Do any of these apps have subscriptions?', 'No. Every app in this catalogue is a single payment with no recurring fee, no trial and no monthly unlock. That is the whole point of the model.'],
     ['Which astrology app is best for beginners?', 'Astral Lab, because it explains what each placement means instead of leaving you to look it up. A beginner who has to leave the app to understand a word will not open it again.'],
     ['Is a birth chart app better than a website?', 'For learning, a website is fine. For practice, an app is better, because the calculation is instant and it works offline. Astral Lab gives you the chart with no connection, which is the difference between a reference and a tool.'],
-    ['What does an astrology app cost in total?', 'One app is $3.99 to $14.99 paid once. NOCTEM Tools at $14.99 covers sigils, gnosis, runes, banishing and the journal, so it is cheaper than buying four of the smaller apps.'],
+    ['What does an astrology app cost in total?', 'One app is $3.99 to $9.99 paid once. NOCTEM Tools at $9.99 covers sigils, gnosis, runes, banishing and the journal, so it is cheaper than buying four of the smaller apps.'],
     ['Can I try an astrology app before paying?', 'Yes. The free birth chart and the free tools on this site do the same core calculation. If the free version is enough for you, you never need to buy anything.'],
     ['Is there an astrology app that works without internet?', 'All twelve do. They are installed on the phone, they read no server, and none of them phone home. That is deliberate, because the moment you most want the chart is usually the moment you have no signal.']
   ],

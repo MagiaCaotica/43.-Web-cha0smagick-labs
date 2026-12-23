@@ -276,7 +276,7 @@ const main = `
         <p>The browser generator draws one shape per session. The Android app keeps a library, so every sigil you have ever built stays in one place with the intention written next to it. That library is the difference between a tool you used once and a practice you can audit.</p>
         <ul>
             <li><strong>Chaos Sigil Generator &mdash; $3.99, one-time.</strong> Letter, number, planetary and elemental modes, high resolution PNG export, offline, no ads.</li>
-            <li><strong>NOCTEM Tools &mdash; $14.99, one-time.</strong> The full box: sigils, gnosis timers, runic name translation, banishing routines and a grimoire journal in one app.</li>
+            <li><strong>NOCTEM Tools &mdash; $9.99, one-time.</strong> The full box: sigils, gnosis timers, runic name translation, banishing routines and a grimoire journal in one app.</li>
         </ul>
         <p>Every app in this catalogue is a single purchase. There are no subscriptions and no recurring fees on any of them.</p>
         <div class="cta-box">
@@ -299,7 +299,7 @@ const main = `
             <tbody>
                 <tr><td>Browser sigil maker</td><td>Draw one symbol, export one PNG</td><td>Free</td></tr>
                 <tr><td>Chaos Sigil Generator app</td><td>All drawing modes plus a library of every sigil</td><td>$3.99 once</td></tr>
-                <tr><td>NOCTEM Tools app</td><td>Sigil library, timers, runic names, banishing, journal</td><td>$14.99 once</td></tr>
+                <tr><td>NOCTEM Tools app</td><td>Sigil library, timers, runic names, banishing, journal</td><td>$9.99 once</td></tr>
                 <tr><td>Codex Chaoticus (book)</td><td>The drawing and charging methods written out in full</td><td>PDF</td></tr>
             </tbody>
         </table>
