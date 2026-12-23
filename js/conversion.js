@@ -695,13 +695,13 @@
       ? 'La biblioteca en español — US$19.99'
       : 'The 9-book English PDF shelf — US$19.99';
     var text = lang
-      ? 'Diez títulos, once archivos PDF: todo el catálogo en español, descarga inmediata y acceso vitalicio. US$19.99 en pago único (antes US$174.66 por separado).'
-      : 'Nine complete books in PDF: chaos magick, servitors, tarot, technomancy and more. US$19.99 instead of US$105.83, one payment, instant download.';
+      ? 'Diez títulos, once archivos PDF: todo el catálogo en español, descarga inmediata y acceso vitalicio. US$19.99 en pago único (antes US$88.90 por separado).'
+      : 'Nine complete books in PDF: chaos magick, servitors, tarot, technomancy and more. US$19.99 instead of US$78.91, one payment, instant download.';
     var cta = lang
       ? 'Ver la biblioteca — US$19.99 →'
       : 'Get the 9 books — US$19.99 →';
     var stat1 = lang ? '10' : '9';
-    var stat2 = lang ? '11 PDF' : '81%';
+    var stat2 = lang ? '11 PDF' : '75%';
     var stat3 = lang ? 'US$19.99' : 'US$19.99';
     var lab1 = lang ? 'títulos' : 'PDF books';
     var lab2 = lang ? 'archivos' : 'off';

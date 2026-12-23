@@ -811,7 +811,7 @@ const booksData = [
         author: "Frater Alek0s",
         language: "English",
         languageFlag: "us",
-        price: "$27.00 USD",
+        price: "$9.99 USD",
         type: "book",
         status: "available",
         image: "assets/images/moneymagick.webp",
@@ -819,7 +819,7 @@ const booksData = [
         hotmartLink: "https://pay.hotmart.com/L108958004K?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_money_magick",
         seo: {
             title: "MONEY MAGICK: Pricing Is the Ritual (PDF, English Edition) | Cha0smagick Labs",
-            description: "A 21-day chaos magic working on money: name the figure, say the price, hold it, invoice it, collect. 117 pages, English edition, interactive PDF with a fillable journal. $27.",
+            description: "A 21-day chaos magic working on money: name the figure, say the price, hold it, invoice it, collect. 117 pages, English edition, interactive PDF with a fillable journal. $9.99.",
             keywords: "money magick, chaos magic money, pricing ritual, prosperity magic, sigil for money, magical servitor, magia del dinero, PDF book"
         },
         detailedDescription: `
@@ -1118,7 +1118,7 @@ const booksData = [
         author: "Frater Alek0s",
         language: "English",
         languageFlag: "us",
-        price: "$19.90 USD",
+        price: "$9.99 USD",
         type: "book",
         status: "available",
         image: "assets/images/urbanmagick.png",
@@ -1126,7 +1126,7 @@ const booksData = [
         hotmartLink: "https://pay.hotmart.com/S108957115B?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_urban_magick",
         seo: {
             title: "URBAN MAGICK: Applied and Theoretical Urban Magic | PDF English Edition",
-            description: "One city, one method. 33 chapters and 7 appendices on urban magic: psychogeography, sigils and graffiti, the Linking Sigil, servitors, rave ritual and a measurable method. English edition, $19.90.",
+            description: "One city, one method. 33 chapters and 7 appendices on urban magic: psychogeography, sigils and graffiti, the Linking Sigil, servitors, rave ritual and a measurable method. English edition, $9.99.",
             keywords: "urban magick, urban magic, psychogeography, linking sigil, graffiti sigil, city magic, servitors, egregore, chaos magick, ritual, PDF book"
         },
         detailedDescription: `

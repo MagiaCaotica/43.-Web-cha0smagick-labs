@@ -47,7 +47,7 @@ Usa la página pública para confirmar el enlace y el estado de cada app. No inv
 2. Tarot Chaos - $9.99 USD - Deep tarot knowledge from a chaos magick perspective.
 3. Magical Servitors Manual - $3.99 USD - Create and work with magical servitors — artificial spirits.
 4. Liber Lvpinux - $3.99 USD - The book of the wolf — werewolf occult philosophy and practice.
-5. Urban Magick - $19.90 USD - Applied and theoretical urban magic, 33 chapters, both PDFs EN/ES.
+5. Urban Magick - $9.99 USD - Applied and theoretical urban magic, 33 chapters, both PDFs EN/ES.
 6. CATHOLICONOMICON - $9.99 USD - Chaos magick para practicantes catolicos.
 7. The Complete Practical Treatise on Magical Servitors - $9.99 USD - The complete grimoire on magical servitors.
 
