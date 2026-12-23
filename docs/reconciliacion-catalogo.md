@@ -9,7 +9,7 @@
 
 | slug | package | sitio | Play (lista) | promo | bot | installs | nota |
 |---|---|---|---|---|---|---|---|
-| psi-gym | `com.cha0smagicklabs.zenercards` | $3.99 | $3.99 | **$2.99** | $3.99 | 10+ | sin nota |
+| psi-gym | `com.cha0smagicklabs.zenercards` | $3.99 | $3.99 | **$3.99** | $3.99 | 10+ | sin nota |
 | arcana-goetia | `com.cha0smagick.sigilgeneratorfinal` | $3.99 | $3.99 | — | $3.99 | 50+ | sin nota |
 | norse-rune-oracle | `com.japps.norse_oracle` | $3.99 | $3.99 | — | $3.99 | 10+ | sin nota |
 | lunar-phase-calculator | `com.lunarapp.app` | $3.99 | $3.99 | — | $3.99 | 10+ | sin nota |
@@ -19,7 +19,7 @@
 | dream-machine | `com.cha0smagick.dreammachine` | $3.99 | $3.99 | — | $3.99 | 10+ | sin nota |
 | astral-lab | `com.cha0smagicklabs.astralchart` | $6.99 | $6.99 | — | $6.99 | 5+ | sin nota |
 | eerieroads | `com.cha0smagicklabs.eerieroads` | $9.99 | $9.99 | — | $9.99 | 1+ | sin nota |
-| lucid-dream | `com.cha0smagicklabs.luciddreamer` | $9.99 | $9.99 | **$8.99** | $9.99 | 0+ | sin nota |
+| lucid-dream | `com.cha0smagicklabs.luciddreamer` | $9.99 | $9.99 | **$6.99** | $9.99 | 0+ | sin nota |
 | noctem-tools | `com.cha0smagicklabs.noctemapp` | $9.99 | $9.99 | — | $9.99 | 10+ | sin nota |
 
 ### Títulos que muestra Play (hl=es) frente al nombre del sitio

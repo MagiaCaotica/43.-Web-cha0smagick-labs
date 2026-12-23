@@ -104,7 +104,7 @@ No tienes nada entre $29,99 y $300. Ese hueco es el negocio.
 Tienes 12 apps y **cero estrategia de ASO**. La tienda es un buscador con compradores: quien busca "tarot app" ya quiere instalar. No dependes de Google, ni de un blog, ni de un packing de conversión.
 
 - Coste marginal de un install: $0.
-- Precio: $2,99 a $9,99, pago único, sin suscripción. Eso es un argumento de venta real frente a las apps de suscripción.
+- Precio: $3,99 a $9,99, pago único, sin suscripción. Eso es un argumento de venta real frente a las apps de suscripción.
 - Lo que falta: título/subtítulo con la keyword, capturas que vendan el "offline, sin cuenta", y reseñas. Hay scripts ASO en `scripts/aso/`.
 
 Esta palanca puede superar al blog sin escribir una línea más.

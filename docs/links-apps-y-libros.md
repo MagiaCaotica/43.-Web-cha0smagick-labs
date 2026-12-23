@@ -9,14 +9,14 @@ Página de desarrollador: https://play.google.com/store/apps/dev?id=522491403332
 | App | Precio | Link |
 |---|---|---|
 | Chaos Sigil Generator (Chaos Arcane Sigil Forge) | $3.99 | https://play.google.com/store/apps/details?id=com.app.goetiansealsgeneratorapp |
-| PSI GYM: Zener Cards & ESP | $2.99 | https://play.google.com/store/apps/details?id=com.cha0smagicklabs.zenercards |
+| PSI GYM: Zener Cards & ESP | $3.99 | https://play.google.com/store/apps/details?id=com.cha0smagicklabs.zenercards |
 | Arcana Goetia: Ritual & Sigils | $3.99 | https://play.google.com/store/apps/details?id=com.cha0smagick.sigilgeneratorfinal |
 | Norse Rune Oracle | $3.99 | https://play.google.com/store/apps/details?id=com.japps.norse_oracle |
 | Dream Machine: Lucid Dreaming | $3.99 | https://play.google.com/store/apps/details?id=com.cha0smagick.dreammachine |
 | Astral Lab: Natal Chart & Astrology | $6.99 | https://play.google.com/store/apps/details?id=com.cha0smagicklabs.astralchart |
 | Eerie Roads: Haunted Map | $9.99 | https://play.google.com/store/apps/details?id=com.cha0smagicklabs.eerieroads |
 | I Ching Oracle | $3.99 | https://play.google.com/store/apps/details?id=com.app.ichingoracle |
-| Lucid Dream: Astral Projection | $8.99 | https://play.google.com/store/apps/details?id=com.cha0smagicklabs.luciddreamer |
+| Lucid Dream: Astral Projection | $6.99 | https://play.google.com/store/apps/details?id=com.cha0smagicklabs.luciddreamer |
 | Lunar Phase Calculator | $3.99 | https://play.google.com/store/apps/details?id=com.lunarapp.app |
 | NOCTEM: Paranormal Investigation Suite | $9.99 | https://play.google.com/store/apps/details?id=com.cha0smagicklabs.noctemapp |
 | Rider-Waite Tarot Complete | $9.99 | https://play.google.com/store/apps/details?id=com.cha0smagick.unofficialraiderwaite |

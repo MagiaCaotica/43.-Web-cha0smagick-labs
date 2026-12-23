@@ -69,7 +69,7 @@ def gen(with_desc):
         '',
         '## Start here — buy (one-time, no subscription)',
         '',
-        '- Android apps — 12 offline apps, $2.99-$9.99 one-time, Google Play: https://cha0smagicklabs.com/apps/',
+        '- Android apps — 12 offline apps, $3.99-$9.99 one-time, Google Play: https://cha0smagicklabs.com/apps/',
         '- English PDF shelf — 9 books, US$19.99 one-time: https://cha0smagicklabs.com/books/',
         '- Spanish PDF library — 10 titles, US$19.99 one-time: https://cha0smagicklabs.com/landing-pages/biblioteca-espanol.html',
         '- Goetia course — US$97, 6 modules, lifetime access: https://cha0smagicklabs.com/books/goetia-72-spirits-course.html',

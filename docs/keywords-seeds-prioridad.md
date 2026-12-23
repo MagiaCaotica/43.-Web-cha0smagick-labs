@@ -2,7 +2,7 @@
 
 Orden, no volumen. Criterio, en este orden:
 
-1. **Activo que cobra.** ¿Hay app (de $2.99 a $9.99) o libro ($3.99 a $9.99) que resuelva exactamente esa búsqueda?
+1. **Activo que cobra.** ¿Hay app (de $3.99 a $9.99) o libro ($3.99 a $9.99) que resuelva exactamente esa búsqueda?
 2. **Autoridad ya construida.** Peso del cluster en tus 949 posts y 71 herramientas.
 3. **Intención.** Transaccional > herramienta > informacional.
 4. **Ganabilidad.** Long tail concreta > término genérico que se pelean YouTube y Reddit.
@@ -35,7 +35,7 @@ Cada una de estas tiene un producto de pago en la web que la responde hoy.
 | 18 | tarot app | Rider-Waite $9.99 + 55 posts |
 | 19 | offline tarot app | Tu diferenciador real: funciona sin conexión |
 | 20 | rider waite tarot app | Nombre exacto del producto |
-| 21 | lucid dreaming app | Lucid Dream $8.99 + Dream Machine $3.99, dos productos |
+| 21 | lucid dreaming app | Lucid Dream $6.99 + Dream Machine $3.99, dos productos |
 | 22 | astral projection | Ídem, 31 posts |
 | 23 | moon phase app | Lunar Phase Calculator $3.99 + herramienta |
 | 24 | birth chart app | Astral Lab $6.99 + 5 calculadoras |
@@ -62,7 +62,7 @@ Autoridad fuerte y producto detrás, pero la búsqueda suele ser informativa.
 | 38 | reality check lucid dream | Tienes herramienta dedicada |
 | 39 | dream journal app | Herramienta + Dream Machine |
 | 40 | dream symbols | Diccionario ya hecho |
-| 41 | zener cards | PSI GYM $2.99, nombre exacto del método |
+| 41 | zener cards | PSI GYM $3.99, nombre exacto del método |
 | 42 | esp training | Variante, 18 posts |
 | 43 | rune reading | Norse Rune Oracle $3.99 + 19 posts |
 | 44 | elder futhark runes | Referencia completa ya publicada |
