@@ -231,3 +231,28 @@ Lectura:
 - `docs/seo-geo-aeo-2026-12-23.md` — este informe.
 
 **Próximo paso concreto:** aprobar P0 (0.1–0.4) y ejecutarla en una sola tanda; no hace falta plan nuevo para 0.1/0.3/0.4 (son cambios puntuales), y 0.2 requiere decidir si se revierte el noindex o se mantiene la guía como única URL.
+
+---
+
+## 6. Ejecución del plan — 23-dic-2026
+
+Aprobado P0–P2 y publicado en `main` (commits `7879002c` y `70499deb`), verificado en producción tras el despliegue de GitHub Pages.
+
+| Bloque | Hecho | Verificación en vivo |
+|---|---|---|
+| 0.1 | Título de la guía de caos restaurado a `Chaos Magick for Beginners: Complete Guide (2026)` | `<title>` en producción = original |
+| 0.2 | `astrology-apps-compared.html`: `noindex` retirado, canonical propio, H1/title alineados, bloque Quick Answer, sección "Apps like Co-Star and The Pattern", JSON-LD Article + FAQPage | `robots: index, follow`; canonical self; Quick Answer visible |
+| 0.3 | Spirit box: title/H1/description a 100–150 ms, Quick Answer + tabla, FAQ y schema `dateModified` actualizados | `<title>Best Spirit Box Sweep Rate: 100-150 ms (2026)</title>`; 14 menciones a 100-150 ms |
+| 0.4 | Recuentos unificados en home y `llms.txt`/`llms-full.txt`: 12 apps, 70 herramientas, 9 libros EN, 10 títulos ES; `scripts/gen_llms.py` corregido | home y llms sin "7 chaos books", "10 PDF books" ni "71 free" |
+| 1.1 | `<link rel="alternate" type="text/plain" href="/llms.txt">` y enlace visible en home + 11 páginas clave; `llms.txt` y `llms-full.txt` en sitemap; generador de sitemap actualizado | sitemap 1.116 URLs con ambos llms; etiqueta y enlace en producción |
+| 1.2 | Bloques citables (respuesta 40–70 palabras + tabla 3–4 filas + fecha) en best-occult, goetic guide, spirit box, planetary squares y sigil generator | Quick Answer visible en las 5; JSON-LD válido |
+| 1.3 | Bing Webmaster: sitio verificado con `BingSiteAuth.xml`; sitemap enviado; AI Performance revisado | verificado; sitemap "Submitted – Processing"; AI Performance BETA: 0 citas (sitio recién añadido, datos hasta 48 h) |
+| 1.4 | Top 50 páginas por impresiones: 0 incidencias de description/canonical/H1 | `scripts/seo/verify-final.mjs` + auditoría local |
+| 2.1 | Calculadora de astrología: Quick Answer, enlace interno desde home ("Start Here"), precio de la app corregido a $6.99, FAQ visible | enlaces y bloque en producción |
+| 2.2 | Ganadores: Quick Answer + tabla + fecha en how-to-charge, servitor 2026, goetia-evocation y planetary; enlaces internos desde la guía de caos | bloques visibles; CTA de producto ya existentes |
+| 2.3 | Auditoría de las 50 URLs ES del sitemap: 0 incidencias de hreflang/canonical/title/H1; `/es/tools/iching` reorientada a "I Ching gratis: tirada online de 3 monedas" + Quick Answer | 50/50 sin incidencias; página ES actualizada |
+| 2.4 | Registro mensual: próxima lectura con el mismo método el 23-ene-2027 | este informe como base |
+
+**IndexNow:** 200 OK, 15 URLs del despliegue enviadas a Bing/Yandex/Seznam.
+
+**Pendiente de ventana:** medir 14 días para 0.1 y 0.2 (título de caos y consolidación de astrología); revisar en 48 h los informes de Bing Webmaster (Search Performance y AI Performance). No se tocó ninguna página que estuviera en top 10 fuera de las acciones aprobadas.
