@@ -65,7 +65,7 @@ def gen(with_desc):
     L = [
         '# Cha0smagick Labs — Occult Apps, Technomancy & Digital Esoteric Tools',
         '',
-        '> Corporate Techno-Sorcery Solutions — since 2025. 12 premium occult apps for Android, 71 free online divination tools, 9 digital grimoires, and 850+ educational articles for witches, mages, and practitioners of all magical traditions. One-time payment, no subscriptions, no tracking.',
+        '> Corporate Techno-Sorcery Solutions — since 2025. 12 premium occult apps for Android, 70 free online divination tools, 9 English PDF books, 10 Spanish PDF titles, and 850+ educational articles for witches, mages, and practitioners of all magical traditions. One-time payment, no subscriptions, no tracking.',
         '',
         '## Start here — buy (one-time, no subscription)',
         '',

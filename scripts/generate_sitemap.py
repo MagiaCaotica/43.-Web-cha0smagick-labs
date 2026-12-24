@@ -157,6 +157,12 @@ def discover():
     # Homepage
     add(SITE + "/", ROOT / "index.html", "weekly", "1.0")
 
+    # Machine-readable index for AI assistants (GEO/AEO)
+    for fname, prio in [("llms.txt", "0.5"), ("llms-full.txt", "0.4")]:
+        fp = ROOT / fname
+        if fp.exists():
+            add(f"{SITE}/{fname}", fp, "weekly", prio)
+
     # Paginas de indice de seccion
     for path, freq, priority in [
         ("/tools/", "weekly", "0.8"),

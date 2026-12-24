@@ -1,0 +1,32 @@
+{
+  "date_local": "2026-12-23",
+  "market": "google.com en-US, sesion con cuenta Google del propietario, 20 resultados",
+  "method": "BrowserOS neo (pagina real, lectura DOM->markdown). No es API de SERP; muestra puntual, no ranking estadistico.",
+  "limitations": [
+    "Bing: la pagina devolvio solo cabecera y filtros sin resultados organicos en la sesion; RSS de Bing devolvio resultados no relacionados. No verificable hoy.",
+    "Perplexity: muro de autenticacion ('Sign up and repeat your request'). No verificable hoy.",
+    "AI Overviews pueden variar por usuario, ubicacion y fecha."
+  ],
+  "queries": [
+    {"query": "best occult apps android", "ai_overview": true, "ai_type": "generativa", "cited_domains_in_ai": ["thelema93 (app)", "reddit.com", "forum.spells8.com"], "our_organic_index_from_top_links": 6, "our_organic_position_note": "pagina 1, tras bloque de foros/Play", "our_ai_citation": false},
+    {"query": "sigil generator", "ai_overview": true, "ai_type": "ficha entidad videojuego", "cited_domains_in_ai": ["google play / Sigil Creator"], "our_organic_index_from_top_links": -1, "our_organic_position_note": "GSC onebox 90d: pos 14.7, 13 clics (+160%)", "our_ai_citation": false},
+    {"query": "goetic magic", "ai_overview": true, "ai_type": "generativa", "cited_domains_in_ai": ["wikipedia.org"], "our_organic_index_from_top_links": -1, "our_organic_position_note": "GSC onebox 90d: pos 8.4; pagina visible en SERP", "our_ai_citation": false},
+    {"query": "astrology calculator", "ai_overview": true, "ai_type": "generativa", "cited_domains_in_ai": ["astro.cafeastrology.com", "horoscopes.astro-seek.com", "astro-charts.com"], "our_organic_index_from_top_links": -1, "our_organic_position_note": "GSC 7d: pos 15.0; 28d: pos 37.3", "our_ai_citation": false},
+    {"query": "best astrology app", "ai_overview": true, "ai_type": "generativa", "cited_domains_in_ai": ["chani.com", "astrology.astrosage.com", "routines.club", "reddit.com"], "our_organic_index_from_top_links": -1, "our_organic_position_note": "no visible; comparativa noindex pos 20.9 / guia pos 59.0", "our_ai_citation": false},
+    {"query": "chaos magick", "ai_overview": true, "ai_type": "generativa", "cited_domains_in_ai": ["wikipedia.org", "reddit.com", "quora.com"], "our_organic_index_from_top_links": -1, "our_organic_position_note": "guia pos 26.0 (era 9.0)", "our_ai_citation": false},
+    {"query": "spirit box sweep rate", "ai_overview": true, "ai_type": "generativa", "cited_domains_in_ai": ["appgallery.io", "facebook.com", "amazon.com", "ebay.com"], "our_organic_index_from_top_links": 4, "our_organic_position_note": "pagina 1 (~#4-5); pos 6.6 GSC", "our_ai_citation": false, "note": "AI Overview responde 100-150 ms (rango 50-350); nuestro title dice 200 ms"},
+    {"query": "planetary magic squares sigils", "ai_overview": true, "ai_type": "generativa", "cited_domains_in_ai": ["learnreligions.com", "divinedeeds.substack.com", "scribd.com", "youtube.com"], "our_organic_index_from_top_links": -1, "our_organic_position_note": "GSC 7d pos 5.5; 28d pos 13.5", "our_ai_citation": false},
+    {"query": "sigil maker", "ai_overview": true, "ai_type": "ficha entidad videojuego", "cited_domains_in_ai": ["google play / Sigil Creator"], "our_organic_index_from_top_links": -1, "our_organic_position_note": "GSC onebox 90d: 11 clics (+10%); fuera del top 7 leido", "our_ai_citation": false},
+    {"query": "72 goetia spirits", "ai_overview": true, "ai_type": "generativa", "cited_domains_in_ai": ["wikipedia.org", "the-demonic-paradise.fandom.com", "youtube.com"], "our_organic_index_from_top_links": -1, "our_organic_position_note": "fuera del top 7 leido", "our_ai_citation": false},
+    {"query": "best ghost hunting app", "ai_overview": true, "ai_type": "generativa", "cited_domains_in_ai": ["play.google.com / Ghost Hunting Tools", "play.google.com / Ghost Finder", "reddit.com", "quora.com"], "our_organic_index_from_top_links": -1, "our_organic_position_note": "fuera del top 7 leido", "our_ai_citation": false},
+    {"query": "Cha0smagick Labs", "ai_overview": false, "ai_type": "ninguna", "cited_domains_in_ai": [], "our_organic_index_from_top_links": 0, "our_organic_position_note": "#1 con sitelinks (home, guia caos, libros) + Instagram", "our_ai_citation": false}
+  ],
+  "summary": {
+    "non_brand_queries": 11,
+    "ai_overview_or_entity_card": 11,
+    "generative_ai_overview": 9,
+    "our_ai_citations": 0,
+    "page_1_presence_observed_in_sample": 4,
+    "brand_entity": "#1 organico con sitelinks, sin AI Overview"
+  }
+}

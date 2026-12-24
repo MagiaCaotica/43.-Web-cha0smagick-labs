@@ -1,6 +1,6 @@
 # Cha0smagick Labs — Occult Apps, Technomancy & Digital Esoteric Tools
 
-> Corporate Techno-Sorcery Solutions — since 2025. 12 premium occult apps for Android, 71 free online divination tools, 9 digital grimoires, and 850+ educational articles for witches, mages, and practitioners of all magical traditions. One-time payment, no subscriptions, no tracking.
+> Corporate Techno-Sorcery Solutions — since 2025. 12 premium occult apps for Android, 70 free online divination tools, 9 English PDF books, 10 Spanish PDF titles, and 850+ educational articles for witches, mages, and practitioners of all magical traditions. One-time payment, no subscriptions, no tracking.
 
 ## Start here — buy (one-time, no subscription)
 
@@ -86,11 +86,12 @@
 - [Free Zener Card ESP Trainer | Test Your Intuition](https://cha0smagicklabs.com/tools/zener-esp-trainer.html)
 - [Zodiac Cusp Calculator: Am I on a Cusp?](https://cha0smagicklabs.com/tools/zodiac-cusp-calculator.html)
 
-## Premium Android Apps (13)
+## Premium Android Apps (16)
 
 - [Goetia: 72 Spirits & Sigils | Goetic Grimoire App for Android](https://cha0smagicklabs.com/apps/arcana-goetia.html)
 - [Natal Chart: Astrology Reader | Offline Birth Chart App for Android](https://cha0smagicklabs.com/apps/astral-lab.html)
 - [Chaos Sigil Maker & Generator | Sigil App for Android](https://cha0smagicklabs.com/apps/chaos-sigil-generator.html)
+- [Privacy Policy & Terms — Chaos Sigil](https://cha0smagicklabs.com/apps/chaos-sigil-privacy.html)
 - [Dream Machine: Lucid Dreams & Astral Projection App](https://cha0smagicklabs.com/apps/dream-machine.html)
 - [Eerie Roads: Paranormal Map | Synchronicity App](https://cha0smagicklabs.com/apps/eerieroads.html)
 - [I Ching Oracle: 64 Hexagrams | Book of Changes App for Android](https://cha0smagicklabs.com/apps/iching-oracle.html)
@@ -100,6 +101,8 @@
 - [NOCTEM: Ghost Hunting Toolkit | SLS Camera & EVP App for Android](https://cha0smagicklabs.com/apps/noctem-tools.html)
 - [VÖLVA — Viking Rune Oracle | Elder Futhark App](https://cha0smagicklabs.com/apps/norse-rune-oracle.html)
 - [ESP Test: Zener Cards & PSI | Zener Card Test App for Android](https://cha0smagicklabs.com/apps/psi-gym.html)
+- [Privacy Policy — UFO Toolkit](https://cha0smagicklabs.com/apps/ufo-toolkit-privacy.html)
+- [UFO Toolkit: UAP Field Lab — Free Android app](https://cha0smagicklabs.com/apps/ufo-toolkit.html)
 - [Rider-Waite Tarot: Full Deck | Offline Tarot App](https://cha0smagicklabs.com/apps/unofficial-rider-waite-tarot.html)
 
 ## PDF Books (18)
@@ -282,7 +285,7 @@
 - [How Does Chaos Magic of Money Work? Mechanism Audit](https://cha0smagicklabs.com/blog/chaos-magic-of-money-mechanism-audit.html)
 - [Chaos Magick and the Roman Rites: A Comparison That Holds Up](https://cha0smagicklabs.com/blog/chaos-magick-and-the-roman-rites.html)
 - [Chaos Magick and the Vampire Cult: A History](https://cha0smagicklabs.com/blog/chaos-magick-and-the-vampire-cult-history.html)
-- [Chaos Magic for Beginners: Complete Guide (2026)](https://cha0smagicklabs.com/blog/chaos-magick-beginners-complete-guide.html)
+- [Chaos Magick for Beginners: Complete Guide (2026)](https://cha0smagicklabs.com/blog/chaos-magick-beginners-complete-guide.html)
 - [Belief as a Tool: Complete Paradigm Shifting Protocols](https://cha0smagicklabs.com/blog/chaos-magick-belief-as-tool-paradigm-shifting.html)
 - [Chaos Magick for Skeptics: A Practical Intro (2026)](https://cha0smagicklabs.com/blog/chaos-magick-for-skeptics-a-practical-intro.html)
 - [Chaos Magick GPS Manifestation: How Entropy and Intention](https://cha0smagicklabs.com/blog/chaos-magick-gps-manifestation-guide.html)
@@ -898,7 +901,7 @@
 - [Soul Bonds and Cutting Ties | Cord Cutting Ritual](https://cha0smagicklabs.com/blog/soul-bonds-and-cutting-ties-cutting-cord-ritual-guide-2.html)
 - [Cutting Ties: A Cord Ritual You Can Actually Use](https://cha0smagicklabs.com/blog/soul-bonds-and-cutting-ties-cutting-cord-ritual-guide.html)
 - [Spell Casting Complete Guide: Structure, Correspondences,](https://cha0smagicklabs.com/blog/spell-casting-complete-guide.html)
-- [Best Sweep Rate for a Spirit Box: 200 ms Slices (2026)](https://cha0smagicklabs.com/blog/spirit-box-frequency-settings.html)
+- [Best Spirit Box Sweep Rate: 100-150 ms (2026)](https://cha0smagicklabs.com/blog/spirit-box-frequency-settings.html)
 - [How to Spot a False Teacher in the Occult](https://cha0smagicklabs.com/blog/spotting-scams-and-false-teachers-how-to-spot-a-magic-s-2.html)
 - [Spotting Magic Scams and False Teachers: A Field Test](https://cha0smagicklabs.com/blog/spotting-scams-and-false-teachers-how-to-spot-a-magic-scam.html)
 - [STARLIGHT | Wealth and Abundance Field Notes](https://cha0smagicklabs.com/blog/starlight-chaos-magic-money-ritual.html)
