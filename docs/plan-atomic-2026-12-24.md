@@ -34,13 +34,13 @@
 
 - [x] **3.1** Páginas con 0 clics: title/meta/quick-answer actualizados en `sigils…guide-4`, `astrology-apps-compared`, `nasa-jpl-vs-swiss-ephemeris-accuracy`, `how-long-sigil-takes-to-work`, `72-goetia-demons-complete-list`, `astral-projection-safety…`, `the-78-tarot-cards-complete-reference-list`, `goetia-cabinet-classification`, `lucid-dreaming-alarm-guide`, `evp-vs-spirit-box-comparison-guide`, `birth-chart-app-accuracy-comparison` (rune-casting y astrology-apps ya tenían quick-answer; se revisó su title/meta).
 - [x] **3.2** Consultas a tiro: quick-answer/bloques en `goetic-magic-beginners-guide` (ya existía), `sigil-binding-unbinding…`, `spirit-box-frequency-settings` (ya existía), `evp-recording-complete-guide`, `astrology-sign-calculator` (chiron FAQ + ascendant/big three), `celtic-cross`, `death-card-tarot-meaning` (ya tenía quick-answer).
-- [ ] **3.3** Verificar en producción los cambios y anotar ventana de medición al 7-ene-2027 (14 días).
+- [x] **3.3** Verificado en producción el 24-dic tras el despliegue de Pages (`cc0c516c`): 200 y contenido nuevo en `/tools/astrology-sign-calculator.html`, `/css/tool-polish.css`, `/js/astro-core.js`, `/tools/zener-esp-trainer.html`, `/tools/sigil-generator.html`, `/blog/72-goetia-demons-complete-list.html`. Ventana de medición: 7-ene-2027 (14 días).
 
 ## 4. Cierre
 
 - [x] **4.1** Tests y verificaciones locales: `verify-all` (0 errores, 0 `U+FFFD`, 79/79 polish, 0 testimonios falsos), `node --check` de JS, JSON válidos, pruebas de navegador local de astrología, full-birth-chart, zener y sigil.
-- [ ] **4.2** Commit + push a `main`; comprobar en vivo las URLs tocadas.
-- [ ] **4.3** PLAN-UNICO actualizado y próxima fecha de medición (23-ene-2027) registrada.
+- [x] **4.2** Commit `cc0c516c` en `main` + push; comprobado en vivo con HTTP 200 y texto nuevo en las URLs tocadas (ver 3.3).
+- [x] **4.3** `docs/PLAN-UNICO.md` §10 actualizado con la Fase N; próxima fecha de medición: **23-ene-2027** (misma muestra GSC/SERP/GA4 + revisión de las 12 páginas de CTR).
 
 ---
 
@@ -51,4 +51,5 @@
 | 2026-12-24 | Plan creado | este archivo |
 | 2026-12-24 | Inventario apps, motor astro, herramientas, testimonios y capa visual | `docs/app-logic-to-web-tools-2026-12-24.md`, `docs/design-audit-tools-2026-12-24.md`, verificación local 0 errores |
 | 2026-12-24 | SEO P0 de títulos, metas y respuestas directas | 11 páginas + `celtic-cross.html`; ver informe de diseño/seo |
+| 2026-12-24 | Producción verificada y plan cerrado hasta la próxima medición | commit `cc0c516c`, HTTP 200 + contenido nuevo en 6 URLs comprobadas; próxima lectura 23-ene-2027 |
 
