@@ -294,61 +294,134 @@
 
   var KINDS = {};
 
+  /* --- AstroCore bridge (app astralchart): exact Sun/Moon/Asc/MC when city known --- */
+  function acore() { return (typeof window !== 'undefined' && window.AstroCore) ? window.AstroCore : null; }
+  function cityFrom(v) {
+    var c = acore(); if (!c) return null;
+    var list = (typeof window !== 'undefined' && window.WORLD_CITIES) ? window.WORLD_CITIES : [];
+    return c.findCity(v && v.place, list);
+  }
+  function locSign(coreSign) { return SIGNS[coreSign.index] || SIGNS[0]; }
+  function signLabel(coreSign, core) {
+    var s = locSign(coreSign);
+    return s.n + ' ' + core.fmtDeg(coreSign.degree);
+  }
+
   KINDS['birth-chart'] = function (v) {
     var d = fromYmd(v.date); if (isNaN(d.getTime())) return null;
-    var s = sunSign(d), moon = signOf(moonLongitude(d)), ph = phaseAngle(d);
-    var mode = EN
-      ? { Fire: 'with drive and conviction', Earth: 'with method and practical sense', Air: 'with curiosity and words', Water: 'with emotion and memory' }[s.e]
-      : { Fuego: 'con impulso y convicción', Tierra: 'con método y sentido práctico', Aire: 'con curiosidad y palabra', Agua: 'con emoción y memoria' }[s.e];
-    var r = R(T('Carta natal en lectura de síntesis', 'Natal chart, read as a synthesis'),
+    var c = acore();
+    if (c) {
+      var city = cityFrom(v);
+      var r = c.computeBigThree({ date: v.date, time: v.time || '12:00', city: city });
+      if (r && !r.error) {
+        var sun = r.sun, moon = r.moon, asc = r.asc;
+        var sunLoc = locSign(sun), moonLoc = locSign(moon);
+        var ph = r.phaseAngle;
+        var lead = T(
+          'Sol en ' + signLabel(sun, c) + ', Luna en ' + signLabel(moon, c) + (asc ? ', Ascendente en ' + signLabel(asc, c) + '.' : '.'),
+          'Sun in ' + signLabel(sun, c) + ', Moon in ' + signLabel(moon, c) + (asc ? ', Ascendant in ' + signLabel(asc, c) + '.' : '.'));
+        var out = R(T('Carta natal en lectura de síntesis', 'Natal chart, read as a synthesis'), lead);
+        out.rows.push({ label: T('Fecha', 'Date'), value: fmtDate(v.date) });
+        out.rows.push({ label: T('Hora local', 'Local time'), value: (v.time || '12:00') });
+        out.rows.push({ label: T('Ciudad', 'City'), value: city ? (city.n + ', ' + city.c) : T('Sin ciudad del listado', 'No listed city matched') });
+        out.rows.push({ label: T('Sol', 'Sun'), value: signLabel(sun, c) + ' (' + sunLoc.e + ', ' + sunLoc.m + ')' });
+        out.rows.push({ label: T('Luna', 'Moon'), value: signLabel(moon, c) + ' (' + moonLoc.e + ')' });
+        if (asc) {
+          out.rows.push({ label: T('Ascendente', 'Ascendant'), value: signLabel(asc, c) + ' (' + locSign(asc).e + ')' });
+          out.rows.push({ label: T('Medio Cielo', 'Midheaven'), value: signLabel(r.mc, c) });
+        } else {
+          out.rows.push({ label: T('Ascendente', 'Ascendant'), value: T('Necesita una ciudad del listado', 'Needs a listed city') });
+        }
+        out.rows.push({ label: T('Fase lunar', 'Moon phase'), value: phaseName(ph) + ', ' + illum(ph) + T('% iluminada', '% illuminated') });
+        out.rows.push({ label: T('Hora UTC usada', 'UTC used'), value: r.utc.toISOString().replace('T', ' ').slice(0, 16) + ' · ' + r.tz });
+        out.blocks.push({ h: T('Qué dice tu Sol', 'What your Sun says'), p: [
+          T('Tu Sol está en ' + sunLoc.n + ' ' + c.fmtDeg(sun.degree) + ' (' + norm(sunLoc.e) + '): ' + sunLoc.r + ' es su regente.', 'Your Sun is in ' + sunLoc.n + ' ' + c.fmtDeg(sun.degree) + ' (' + norm(sunLoc.e) + '); its ruler is ' + sunLoc.r + '.'),
+          T('La Luna en ' + moonLoc.n + ' ' + c.fmtDeg(moon.degree) + ' describe cómo necesitas seguridad emocional.', 'The Moon in ' + moonLoc.n + ' ' + c.fmtDeg(moon.degree) + ' describes what emotional safety means for you.')] });
+        if (asc) out.blocks.push({ h: T('Ascendente y Medio Cielo', 'Ascendant and Midheaven'), p: [
+          T('El Ascendente en ' + signLabel(asc, c) + ' es la puerta de entrada: cómo abres cada situación y cómo te perciben.', 'The Ascendant in ' + signLabel(asc, c) + ' is your front door: how you enter situations and how others read you.'),
+          T('El Medio Cielo en ' + signLabel(r.mc, c) + ' marca la dirección pública y vocacional del mapa.', 'The Midheaven in ' + signLabel(r.mc, c) + ' marks the public, vocational direction of the chart.')] });
+        out.tips.push(T('Motor offline con términos lunares Meeus/ELP y fórmula de tiempo sidéreo (la misma base que la app). Precisión: Sol ~0.01°, Luna ~0.3–0.5°. El Ascendente puede moverse ~1° cada 4 minutos: revisa la hora de tu certificado.', 'Offline engine using Meeus/ELP lunar terms and sidereal-time formula (same basis as the app). Accuracy: Sun ~0.01°, Moon ~0.3–0.5°. The Ascendant moves ~1° every 4 minutes: check your birth certificate time.'));
+        if (!asc) out.tips.push(T('Sin una ciudad del listado no se puede calcular el Ascendente real; elige la ciudad más cercana en la misma zona horaria.', 'Without a listed city the real Ascendant cannot be computed; pick the nearest city in the same timezone.'));
+        out.tips.push(T('La app Natal Chart añade los demás planetas, casas, aspectos, tránsitos y sinastría, y guarda tus cartas.', 'The Natal Chart app adds the remaining planets, houses, aspects, transits and synastry, and saves your charts.'));
+        return out;
+      }
+    }
+    // Fallback (no AstroCore loaded): date-only approximation
+    var s = sunSign(d), moon = signOf(moonLongitude(d)), ph2 = phaseAngle(d);
+    var r2 = R(T('Carta natal en lectura de síntesis', 'Natal chart, read as a synthesis'),
       T('Sol en ' + s.n + ', Luna en ' + moon.n + ', regente ' + s.r + '.', 'Sun in ' + s.n + ', Moon in ' + moon.n + ', ruler ' + s.r + '.'));
-    r.rows.push({ label: T('Fecha', 'Date'), value: fmtDate(v.date) });
-    r.rows.push({ label: T('Sol', 'Sun'), value: s.n + ' (' + s.e + ', ' + s.m + ')' });
-    r.rows.push({ label: T('Luna', 'Moon'), value: moon.n + ' (' + moon.e + ')' });
-    r.rows.push({ label: T('Fase lunar', 'Moon phase'), value: phaseName(ph) + ', ' + illum(ph) + T('% iluminada', '% illuminated') });
-    r.rows.push({ label: T('Regente', 'Ruler'), value: accent(s.r) });
-    r.blocks.push({ h: T('Qué dice tu Sol', 'What your Sun says'), p: [
-      T('Tu energía vital sale de ' + s.n + ' (' + norm(s.e) + '): actúas ' + mode + '.', 'Your vital energy comes from ' + s.n + ' (' + String(s.e).toLowerCase() + '): you act ' + mode + '.'),
-      T('El regente ' + accent(s.r) + ' es el planeta que más pesa en tu vida.', 'The ruler ' + accent(s.r) + ' is the planet that weighs most in your life.')] });
-    r.blocks.push({ h: T('Cómo integrarlo', 'How to work with it'), p: [
-      T('Lee tu Luna (' + moon.n + ') como la parte emocional que necesita cuidado.', 'Read your Moon (' + moon.n + ') as the emotional part that needs care.'),
-      T('Hoy tu fase es ' + norm(phaseName(ph)) + ': tu umbral interno pide ' + (illum(ph) > 50 ? 'soltar y revisar' : 'sembrar y empezar') + '.', 'The phase today is ' + phaseName(ph).toLowerCase() + ': your inner threshold asks you to ' + (illum(ph) > 50 ? 'release and review' : 'plant and begin') + '.')] });
-    r.tips.push(T('Es una aproximación sin efemérides: el ascendente y las casas exactas los calcula la app Astral Lab.', 'An approximation without ephemerides. Astral Lab computes the exact ascendant and houses.'));
-    return r;
+    r2.rows.push({ label: T('Sol', 'Sun'), value: s.n + ' (' + s.e + ')' });
+    r2.rows.push({ label: T('Luna', 'Moon'), value: moon.n + ' (' + moon.e + ')' });
+    r2.tips.push(T('Aproximación sin efemérides: la app Astral Lab calcula el ascendente y las casas.', 'Approximation without ephemerides. Astral Lab computes the ascendant and houses.'));
+    return r2;
   };
 
   KINDS['rising-sign'] = function (v) {
     var d = fromYmd(v.date); if (isNaN(d.getTime())) return null;
+    var c = acore();
+    var city = cityFrom(v);
+    if (c && city) {
+      var r = c.computeBigThree({ date: v.date, time: v.time || '12:00', city: city });
+      if (r && r.asc) {
+        var ascLoc = locSign(r.asc), mcLoc = locSign(r.mc);
+        var out = R(T('Ascendente con coordenadas', 'Ascendant from coordinates'),
+          T('Ascendente en ' + signLabel(r.asc, c) + ' · Medio Cielo en ' + signLabel(r.mc, c) + '.', 'Ascendant in ' + signLabel(r.asc, c) + ' · Midheaven in ' + signLabel(r.mc, c) + '.'));
+        out.rows.push({ label: T('Fecha', 'Date'), value: fmtDate(v.date) });
+        out.rows.push({ label: T('Hora local', 'Local time'), value: v.time || '12:00' });
+        out.rows.push({ label: T('Ciudad', 'City'), value: city.n + ', ' + city.c });
+        out.rows.push({ label: T('Ascendente', 'Ascendant'), value: signLabel(r.asc, c) + ' (' + ascLoc.e + ', regente ' + ascLoc.r + ')' });
+        out.rows.push({ label: T('Medio Cielo', 'Midheaven'), value: signLabel(r.mc, c) });
+        out.rows.push({ label: T('Hora UTC usada', 'UTC used'), value: r.utc.toISOString().replace('T', ' ').slice(0, 16) + ' · ' + r.tz });
+        out.blocks.push({ h: T('Qué es el ascendente', 'What the Ascendant is'), p: [
+          T('Es el grado del zodiaco que asciende por el horizonte este en el instante y lugar de nacimiento.', 'It is the zodiac degree rising on the eastern horizon at the exact birth time and place.'),
+          T('En ' + ascLoc.n + ' arrancas con ' + norm(ascLoc.e) + ' y el estilo de su regente, ' + ascLoc.r + '.', 'In ' + ascLoc.n + ' you lead with ' + norm(ascLoc.e) + ' and the style of its ruler, ' + ascLoc.r + '.')] });
+        out.tips.push(T('El Ascendente se mueve ~1° cada 4 minutos. Si tu hora es aproximada, el resultado puede caer en el signo vecino; contrasta con tu certificado.', 'The Ascendant moves ~1° every 4 minutes. If your birth time is approximate, the result can slip into the neighbouring sign; check the certificate.'));
+        return out;
+      }
+    }
+    // Fallback: approximate from time + sun
     var p = String(v.time || '06:00').split(':'), hh = +p[0] || 6, mm = +p[1] || 0;
     var s = sunSign(d), off = Math.round((hh + mm / 60 - 6) / 2) % 12;
     var asc = SIGNS[(SIGNS.indexOf(s) + off + 24) % 12];
-    var way = { Fuego: 'con energía directa', Tierra: 'con calma práctica', Aire: 'con conversación', Agua: 'con sensibilidad' }[asc.e];
-    var r = R('Ascendente estimado', 'El ascendente avanza un signo cada dos horas desde el orto.');
-    r.rows.push({ label: 'Fecha', value: fmtDate(v.date) });
-    r.rows.push({ label: 'Hora', value: v.time });
-    r.rows.push({ label: 'Sol', value: s.n });
-    r.rows.push({ label: 'Ascendente', value: accent(asc.n) + ' (' + asc.e + ')' });
-    r.rows.push({ label: 'Regente', value: accent(asc.r) });
-    r.blocks.push({ h: 'Qué es el ascendente', p: ['Es tu puerta de entrada: el estilo con el que te ven y abres cada situación.', 'En ' + accent(asc.n) + ' (' + norm(asc.e) + ') arrancas ' + way + '.'] });
-    r.blocks.push({ h: 'Para afinar', p: ['Falta tu ciudad de nacimiento para calcularlo con coordenadas reales y casas exactas.'] });
-    r.tips.push('La app Astral Lab calcula ascendente y casas con efemérides exactas.');
-    return r;
+    var way = { Fuego: 'con energía directa', Tierra: 'con calma práctica', Aire: 'con conversación', Agua: 'con sensibilidad' }[asc.e] || '';
+    var r3 = R(T('Ascendente estimado', 'Estimated Ascendant'), T('Sin ciudad del listado: estimación por hora y Sol.', 'No listed city: estimate from time and Sun.'));
+    r3.rows.push({ label: T('Sol', 'Sun'), value: s.n });
+    r3.rows.push({ label: T('Ascendente', 'Ascendant'), value: asc.n + ' (' + asc.e + ')' });
+    r3.tips.push(T('Añade una ciudad del listado (o la más cercana en tu zona horaria) para calcular el ascendente real con coordenadas y zona horaria.', 'Add a listed city (or the nearest one in your timezone) to compute the real Ascendant from coordinates and timezone.'));
+    r3.tips.push(T('La app Astral Lab calcula ascendente, Medio Cielo, casas y planetas.', 'Astral Lab computes your Ascendant, Midheaven, houses and planets.'));
+    return r3;
   };
 
   KINDS['moon-sign'] = function (v) {
     var d = fromYmd(v.date); if (isNaN(d.getTime())) return null;
-    var lon = moonLongitude(d), m = signOf(lon), ph = phaseAngle(d);
-    var reg = { Aries: 'Marte', Tauro: 'Venus', 'Géminis': 'Mercurio', 'Cáncer': 'Luna', Leo: 'Sol', Virgo: 'Mercurio', Libra: 'Venus', Escorpio: 'Plutón y Marte', Sagitario: 'Júpiter', Capricornio: 'Saturno', Acuario: 'Urano', Piscis: 'Neptuno' };
-    var r = R('Tu signo lunar', 'La Luna recorre el zodiaco cada 27,3 días; esta es una aproximación por longitud media.');
-    r.rows.push({ label: 'Fecha', value: fmtDate(v.date) });
-    r.rows.push({ label: 'Luna en', value: m.n + ' (' + m.e + ')' });
-    r.rows.push({ label: 'Grado aproximado', value: Math.round(lon % 30) + ' grados' });
-    r.rows.push({ label: 'Fase', value: phaseName(ph) + ', ' + illum(ph) + '% iluminada' });
-    r.rows.push({ label: 'Regente lunar', value: accent(reg[m.n] || '') });
-    r.blocks.push({ h: 'Qué indica la Luna', p: ['Tu Luna en ' + m.n + ' describe cómo necesitas sentirte seguro y cómo te nutres emocionalmente.', 'Regida por ' + accent(reg[m.n] || 'un planeta') + ': ahí está el recurso de tu mundo emocional.'] });
-    r.blocks.push({ h: 'Práctica', p: ['Cuando te sientes alterado, vuelve a lo que tu Luna ' + m.n + ' necesita: ritmo, compañía o espacio.'] });
-    r.tips.push('Cerca de un cúspide la lectura puede variar un día: la app Astral Lab usa efemérides exactas.');
-    return r;
+    var c = acore();
+    if (c) {
+      var r = c.computeBigThree({ date: v.date, time: v.time || '12:00', city: cityFrom(v) });
+      if (r && !r.error) {
+        var m = locSign(r.moon), ph = r.phaseAngle;
+        var out = R(T('Tu signo lunar', 'Your Moon sign'),
+          T('Luna en ' + signLabel(r.moon, c) + '.', 'Moon in ' + signLabel(r.moon, c) + '.'));
+        out.rows.push({ label: T('Fecha', 'Date'), value: fmtDate(v.date) });
+        out.rows.push({ label: T('Luna en', 'Moon in'), value: signLabel(r.moon, c) + ' (' + m.e + ')' });
+        out.rows.push({ label: T('Regente lunar', 'Moon ruler'), value: m.r });
+        out.rows.push({ label: T('Fase', 'Phase'), value: phaseName(ph) + ', ' + illum(ph) + T('% iluminada', '% illuminated') });
+        out.rows.push({ label: T('Longitud lunar', 'Moon longitude'), value: r.moon.longitude.toFixed(2) + '°' });
+        out.blocks.push({ h: T('Qué indica la Luna', 'What the Moon says'), p: [
+          T('La Luna en ' + m.n + ' describe cómo buscas seguridad emocional, nutres y reaccionas antes de pensar.', 'The Moon in ' + m.n + ' describes how you seek emotional safety, nurture and react before thinking.'),
+          T('Rige ' + m.r + ': ahí está el recurso que necesitas para volver a tu centro.', 'Ruled by ' + m.r + ': that is the resource you return to for balance.')] });
+        out.tips.push(T('La Luna cambia ~0.5° por hora. Sin hora exacta el signo puede variar si estás cerca de un cúspide lunar; el motor usa términos Meeus/ELP (~0.3–0.5°).', 'The Moon moves ~0.5° per hour. Without an exact time the sign can vary near a lunar cusp; the engine uses Meeus/ELP terms (~0.3–0.5°).'));
+        out.tips.push(T('La app Astral Lab calcula la posición exacta y la carta completa.', 'Astral Lab calculates the exact position and the full chart.'));
+        return out;
+      }
+    }
+    // Fallback old
+    var lon = moonLongitude(d), m2 = signOf(lon), ph2 = phaseAngle(d);
+    var r2 = R('Tu signo lunar', 'La Luna recorre el zodiaco cada 27,3 días.');
+    r2.rows.push({ label: 'Fecha', value: fmtDate(v.date) });
+    r2.rows.push({ label: 'Luna en', value: m2.n + ' (' + m2.e + ')' });
+    r2.rows.push({ label: 'Fase', value: phaseName(ph2) + ', ' + illum(ph2) + '%' });
+    r2.tips.push('La app Astral Lab usa efemérides exactas.');
+    return r2;
   };
 
   KINDS['cusp'] = function (v) {

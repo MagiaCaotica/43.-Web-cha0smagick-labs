@@ -100,6 +100,7 @@
     <link rel="stylesheet" href="../css/toolkit.css?v=31f6add2ea">
 <link rel="stylesheet" href="/css/site-nav.css?v=20261217a">
 <link rel="alternate" type="text/plain" href="https://cha0smagicklabs.com/llms.txt" title="LLM-friendly site index">
+<link rel="stylesheet" href="/css/tool-polish.css?v=20261224a">
 </head>
 <body>
         <header>
@@ -225,6 +226,10 @@
                 <input id="sigil-intent" type="text" maxlength="140" placeholder="I am paid for my work" style="flex:1 1 320px;min-width:0;padding:.75rem .9rem;background:#050505;border:1px solid #333;border-radius:6px;color:#f0f0f0;font-size:1rem">
                 <button type="submit" style="padding:.75rem 1.4rem;background:#c9a84c;color:#0a0a0a;border:none;border-radius:6px;font-weight:700;font-size:.95rem;cursor:pointer">Draw my sigil</button>
             </form>
+            <div style="display:flex;gap:1.2rem;justify-content:center;align-items:center;flex-wrap:wrap;margin:.9rem 0 0;color:#bdbdbd;font-size:.86rem">
+                <label style="display:flex;align-items:center;gap:.45rem;cursor:pointer"><input type="checkbox" id="sigil-y-vowel" style="width:16px;height:16px;accent-color:#c9a84c"> Treat Y as a vowel</label>
+                <label style="display:flex;align-items:center;gap:.55rem;cursor:pointer">Line weight <input type="range" id="sigil-weight" min="1.2" max="3.6" step="0.2" value="2" style="width:110px;accent-color:#c9a84c"></label>
+            </div>
             <p style="text-align:center;margin:.8rem 0 0;font-size:.8rem;color:#777">For the good things too:
                 <button type="button" class="sigil-example" onclick="document.getElementById('sigil-intent').value='I pass the exam';document.getElementById('sigil-form').requestSubmit()" style="background:none;border:1px solid #333;border-radius:999px;color:#c9a84c;padding:.15rem .6rem;font-size:.78rem;cursor:pointer;margin:.15rem">I pass the exam</button>
                 <button type="button" class="sigil-example" onclick="document.getElementById('sigil-intent').value='I sign the contract';document.getElementById('sigil-form').requestSubmit()" style="background:none;border:1px solid #333;border-radius:999px;color:#c9a84c;padding:.15rem .6rem;font-size:.78rem;cursor:pointer;margin:.15rem">I sign the contract</button>
@@ -234,6 +239,8 @@
             <p id="sigil-note" style="text-align:center;color:#8a8a8a;font-size:.85rem;margin:.8rem 0 0">Your sigil is drawn in your browser. Nothing is sent anywhere.</p>
             <p id="sigil-actions" style="text-align:center;margin:.6rem 0 0;display:none">
                 <a id="sigil-download" download="sigil.svg" href="#" style="color:#c9a84c;font-size:.9rem">Download the SVG</a>
+                <span style="color:#444">&middot;</span>
+                <a id="sigil-download-png" href="#" style="color:#c9a84c;font-size:.9rem">Download PNG (1200 px)</a>
                 <span style="color:#444">&middot;</span>
                 <a href="../apps/chaos-sigil-generator.html" style="color:#c9a84c;font-size:.9rem">Get the app for alphabets, kameas and offline use &rarr;</a>
             </p>
@@ -247,6 +254,11 @@
             var note = document.getElementById('sigil-note');
             var actions = document.getElementById('sigil-actions');
             var dl = document.getElementById('sigil-download');
+            var dlPng = document.getElementById('sigil-download-png');
+            var yVowel = document.getElementById('sigil-y-vowel');
+            var weight = document.getElementById('sigil-weight');
+            var lastSvg = '';
+            var lastStem = 'sigil';
             if (!form) return;
 
             function normalise(text) {
@@ -254,8 +266,9 @@
                     .toUpperCase().replace(/[^A-Z]/g, '');
             }
 
-            function reduce(letters) {
-                var noVowels = letters.replace(/[AEIOU]/g, '');
+            function reduce(letters, includeY) {
+                var vowelRe = includeY ? /[AEIOUY]/g : /[AEIOU]/g;
+                var noVowels = letters.replace(vowelRe, '');
                 var base = noVowels.length >= 3 ? noVowels : letters;
                 var seen = {};
                 var kept = '';
@@ -298,7 +311,8 @@
                     actions.style.display = 'none';
                     return;
                 }
-                var reduced = reduce(letters);
+                var reduced = reduce(letters, !!(yVowel && yVowel.checked));
+                var stroke = weight ? parseFloat(weight.value) || 2 : 2;
                 var h = hash(intent.trim().toLowerCase());
                 var rotation = ((h % 360) * Math.PI) / 180;
                 var ticks = 6 + (h % 7);
@@ -314,22 +328,42 @@
                     var x2 = 100 + Math.cos(a) * 90, y2 = 100 + Math.sin(a) * 90;
                     svg += '<line x1="' + x1.toFixed(1) + '" y1="' + y1.toFixed(1) + '" x2="' + x2.toFixed(1) + '" y2="' + y2.toFixed(1) + '" stroke="#c9a84c" stroke-width="0.8"/>';
                 }
-                svg += '<path d="' + primary + '" fill="none" stroke="#e8cf8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>'
+                svg += '<path d="' + primary + '" fill="none" stroke="#e8cf8a" stroke-width="' + stroke + '" stroke-linejoin="round" stroke-linecap="round"/>'
                     + '<path d="' + mirrored + '" fill="none" stroke="#c9a84c" stroke-width="1.1" opacity="0.55" stroke-linejoin="round"/>'
                     + '<circle cx="100" cy="100" r="2" fill="#e8cf8a"/>'
                     + '</svg>';
 
                 out.innerHTML = svg;
-                note.textContent = 'Reduced to ' + reduced.split('').join(' \u00b7 ') + '. The same sentence always draws the same mark.';
+                lastSvg = svg;
+                lastStem = 'sigil-' + reduced.toLowerCase().slice(0, 12);
+                note.textContent = 'Reduced to ' + reduced.split('').join(' \u00b7 ') + '. The same sentence, options and line weight always draw the same mark.';
                 actions.style.display = 'block';
                 dl.href = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
-                dl.setAttribute('download', 'sigil-' + reduced.toLowerCase().slice(0, 12) + '.svg');
+                dl.setAttribute('download', lastStem + '.svg');
+                if (dlPng) {
+                    var panes = new XMLSerializer().serializeToString(new DOMParser().parseFromString(svg, 'image/svg+xml').documentElement);
+                    var blob = new Blob([panes], { type: 'image/svg+xml;charset=utf-8' });
+                    var url = URL.createObjectURL(blob);
+                    var img = new Image();
+                    img.onload = function () {
+                        var c = document.createElement('canvas'); c.width = 1200; c.height = 1200;
+                        var ctx = c.getContext('2d');
+                        ctx.fillStyle = '#0a0a0a'; ctx.fillRect(0, 0, 1200, 1200);
+                        ctx.drawImage(img, 0, 0, 1200, 1200);
+                        URL.revokeObjectURL(url);
+                        dlPng.href = c.toDataURL('image/png');
+                        dlPng.setAttribute('download', lastStem + '.png');
+                    };
+                    img.src = url;
+                }
             }
 
             form.addEventListener('submit', function (e) {
                 e.preventDefault();
                 draw(input.value);
             });
+            if (yVowel) yVowel.addEventListener('change', function () { draw(input.value); });
+            if (weight) weight.addEventListener('input', function () { draw(input.value); });
 
             draw('I am paid for my work');
         })();
@@ -354,10 +388,10 @@
         </section>
 
         <!-- FUNNEL: Testimonial -->
-        <div class="funnel-testimonial">
-            <p>&ldquo;I&rsquo;m a fairly experienced practitioner of sigil magick &amp; technomancy. This app is surprisingly good&hellip; I have already had successful results using this app for ritual purposes.&rdquo;</p>
-            <div class="author">&mdash; Alistair Atrus, Google Play review, 6 June 2026. <a href="https://play.google.com/store/apps/details?id=com.app.goetiansealsgeneratorapp&utm_source=cha0smagicklabs&utm_medium=web&utm_campaign=play_web&utm_content=com.app.goetiansealsgeneratorapp" target="_blank" rel="noopener">Read it on Google Play</a>.</div>
-        </div>
+    <div class="funnel-testimonial" lang="en">
+        <p>★★★★★ “I'm a fairly experienced practitioner of sigil magick &amp; technomancy. This app is surprisingly good, allowing for simple and quick sigil creation on the go.”</p>
+        <div class="author">— Alistair Atrus, Google Play review of Chaos Sigil Maker &amp; Generator, 5 Jun 2026 · <a href="https://play.google.com/store/apps/details?id=com.app.goetiansealsgeneratorapp" target="_blank" rel="noopener">Google Play</a></div>
+    </div>
 
         <!-- FUNNEL: FAQ -->
         <section class="funnel-faq">

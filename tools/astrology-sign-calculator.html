@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Astrology Calculator — Sun, Moon &amp; Rising Sign (Free)</title>
-    <meta name="description" content="Free astrology calculator: enter your birth date, time and place to get your Sun, Moon and Rising sign (Ascendant), with links to the full birth chart and Android apps. No signup.">
-    <meta name="keywords" content="astrology sign calculator, sun sign, moon sign, rising sign, ascendant calculator, birth chart, free astrology tool, zodiac sign finder, what is my moon sign, what is my rising sign">
+    <title>Astrology Calculator: Sun, Moon &amp; Ascendant (Big Three, Free)</title>
+    <meta name="description" content="Free Big Three calculator: enter birth date, time and city for your Sun, Moon and Rising sign (Ascendant) plus Midheaven, computed in your browser with real astronomy. No signup.">
+    <meta name="keywords" content="astrology calculator, big three calculator, sun moon rising calculator, ascendant calculator, rising sign calculator, birth chart calculator, moon sign calculator">
     <link rel="canonical" href="https://cha0smagicklabs.com/tools/astrology-sign-calculator.html">
     <link rel="alternate" href="https://cha0smagicklabs.com/tools/astrology-sign-calculator.html" hreflang="en"><link rel="icon" href="../assets/favicon.ico" type="image/x-icon">
     <link rel="manifest" href="../manifest.json">
@@ -61,7 +61,7 @@
       "name": "Is the free calculator accurate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sun sign is 100% accurate. Moon sign uses astronomical algorithms with ±1 sign precision. Rising sign is an approximation based on birth time. The premium app uses Swiss Ephemeris for full accuracy."
+        "text": "Sun sign uses astronomical solar longitude (about 0.01 degrees). Moon sign uses lunar terms from the same engine as the Android app (about 0.3 to 0.5 degrees). Ascendant and Midheaven use sidereal time with the birth city coordinates and historical timezone, so accuracy depends on the birth time and place."
       }
     },
     {
@@ -77,7 +77,7 @@
       "name": "Is this a subscription?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "One-time payment of $3.99. Own it forever."
+        "text": "Natal Chart: Astrology Reader is a one-time payment of $6.99 on Google Play, not a subscription."
       }
     }
   ]
@@ -86,6 +86,7 @@
     <link rel="stylesheet" href="../css/toolkit.css?v=31f6add2ea">
 <link rel="stylesheet" href="/css/site-nav.css?v=20261217a">
 <link rel="alternate" hreflang="x-default" href="https://cha0smagicklabs.com/tools/astrology-sign-calculator.html">
+<link rel="stylesheet" href="/css/tool-polish.css?v=20261224a">
 </head>
 <body>
 <header>
@@ -122,107 +123,120 @@
 </div>
 <div class="container">
 <section class="hero">
-    <h1>Astrology Calculator — Sun, Moon &amp; Rising Sign</h1>
-    <p>Enter your birth details to discover your Sun sign, Moon sign, and Rising sign (Ascendant). Understand the three pillars of your astrological identity and how they influence your magical practice.</p>
+    <h1>Astrology Calculator — Sun, Moon &amp; Rising Sign (Big Three)</h1>
+    <p>Enter your birth date, time and city to get your <strong>Sun sign, Moon sign and Rising sign (Ascendant)</strong> plus the Midheaven degree. The tool converts your local birth time to UTC with the city's timezone and computes the Ascendant from your coordinates — no signup, nothing sent to a server.</p>
 <div class="cm-inline-cta" role="complementary" aria-label="Recommended app">
-  <p class="cm-inline-cta__text"><strong>Got your Sun, Moon and Rising? Now get the whole chart.</strong> <a href="/apps/astral-lab.html">Natal Chart: Astrology Reader</a> adds houses, aspects, transits and synastry on your phone — offline, $6.99 once, no account.</p>
-  <a class="cta-button primary cm-inline-cta__btn" href="https://play.google.com/store/apps/details?id=com.cha0smagicklabs.astralchart&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=inline_calc_astrology" target="_blank" rel="noopener">Get Natal Chart: Astrology Reader — $6.99 on Google Play &rarr;</a>
+  <p class="cm-inline-cta__text"><strong>Got your Sun, Moon and Rising? Now get the whole chart.</strong> <a href="/apps/astral-lab.html">Natal Chart: Astrology Reader</a> (4.7★ from 3 ratings on Google Play) adds houses, aspects, transits and synastry on your phone — offline, $6.99 once, no account.</p>
+  <a class="cta-button primary cm-inline-cta__btn" href="https://play.google.com/store/apps/details?id=com.cha0smagicklabs.astralchart&amp;utm_source=cha0smagicklabs&amp;utm_medium=website&amp;utm_campaign=inline_calc_astrology" target="_blank" rel="noopener">Get Natal Chart: Astrology Reader — $6.99 on Google Play →</a>
 </div>
 
 </section>
 <section class="quick-answer" style="margin:1.4rem 0;padding:1rem 1.15rem;border:1px solid rgba(255,255,255,.12);border-left:3px solid #c9a84c;border-radius:8px;background:rgba(255,255,255,.03);">
     <h2 style="margin:0 0 .5rem;font-size:1.05rem;">Quick answer</h2>
-    <p style="margin:.2rem 0 .8rem;"><strong>This free astrology calculator returns three placements from your birth data:</strong> Sun sign from the birth date, Moon sign from astronomical algorithms, and Rising sign (Ascendant) from the birth time. It does not compute houses, aspects or transits. For a full chart, use the <a href="full-birth-chart.html">free full birth chart calculator</a> or <a href="/apps/astral-lab.html">Natal Chart: Astrology Reader</a> ($6.99 once, offline).</p>
-    <p style="margin:.2rem 0 0;font-size:.78rem;color:#8f897f;">Last updated: 23 December 2026.</p>
+    <p style="margin:.2rem 0 .8rem;"><strong>This free Big Three calculator returns four placements:</strong> Sun sign and degree (from the birth instant), Moon sign and degree (Meeus/ELP lunar terms), Ascendant and Midheaven (standard sidereal-time formula using your birth time, coordinates and timezone). It does <strong>not</strong> compute Chiron, the other planets, aspects, houses or transits. For the full chart on Android, use <a href="/apps/astral-lab.html">Natal Chart: Astrology Reader</a> ($6.99 once, offline; 4.7★ from 3 ratings).</p>
+    <p style="margin:.2rem 0 0;font-size:.78rem;color:#8f897f;">Last updated: 24 December 2026. Accuracy: Sun ≈0.01°, Moon ≈0.3–0.5°, Ascendant/Midheaven depend on the accuracy of the birth time and city.</p>
 </section>
 <section class="benefits">
-    <h2 class="section-title benefits">What You Get</h2>
+    <h2 class="section-title benefits">What you get</h2>
     <ul>
-        <li>Sun sign based on your exact birth date</li>
-        <li>Moon sign calculated using astronomical algorithms</li>
-        <li>Rising sign (Ascendant) estimated from birth time</li>
-        <li>Element, modality, and planetary ruler for each sign</li>
-        <li>Detailed interpretations for magical practice</li>
+        <li><strong>Sun sign and exact degree</strong> from the birth date and time</li>
+        <li><strong>Moon sign and degree</strong> using the lunar terms of the Android chart engine (not a date average)</li>
+        <li><strong>Rising sign (Ascendant) and Midheaven</strong> computed from birth time, city latitude/longitude and historical timezone</li>
+        <li>Search across <strong>321 cities</strong> from the app's curated <code>WorldCities</code> dataset (90+ countries)</li>
+        <li>Element, modality and ruling planet for each sign, plus the local-to-UTC conversion for your record</li>
+        <li>Runs entirely in your browser — no account, no server, no tracking of birth data</li>
     </ul>
 </section>
 
 <div class="astro-container">
     <div class="form-grid">
         <div class="form-group">
-            <label>Birth Date</label>
-            <input type="date" id="birthDate" value="1990-06-15">
+            <label for="birthDate">Birth date</label>
+            <input type="date" id="birthDate" value="1990-06-15" autocomplete="off">
         </div>
         <div class="form-group">
-            <label>Birth Time (optional, for Rising sign)</label>
-            <input type="time" id="birthTime" value="12:00">
+            <label for="birthTime">Birth time (local, 24 h)</label>
+            <input type="time" id="birthTime" value="12:00" autocomplete="off">
+        </div>
+        <div class="form-group" style="grid-column:1/-1">
+            <label for="birthCity">Birth city (start typing)</label>
+            <input id="birthCity" type="text" list="cityList" value="New York, United States" autocomplete="off" placeholder="e.g. Madrid, Spain">
+            <datalist id="cityList"></datalist>
+            <span style="color:#777;font-size:.78rem">321 cities with coordinates, IANA timezone and DST handling. For an unlisted place, choose the nearest city in the same timezone.</span>
         </div>
     </div>
-    <button class="calc-btn" id="calcBtn">✦ Calculate My Signs</button>
+    <button class="calc-btn" id="calcBtn" type="button">Calculate my Big Three</button>
 
     <div id="results" style="display:none">
         <div class="result-grid" id="signGrid"></div>
         <div class="moon-note" id="moonNote"></div>
         <div class="asc-note" id="ascNote"></div>
+        <div class="asc-note" id="cityNote" style="margin-top:.5rem"></div>
     </div>
 </div>
 
 <section class="compare-section">
   <h2 class="section-title">A Sun sign is one placement, not a chart</h2>
-  <p>The calculator returns the Sun sign for a date, and the Sun is one of ten bodies a natal chart records. It says nothing about the Moon, the rising sign, or how those bodies aspect each other, so treat the result as a quick lookup rather than a reading.</p>
-  <p>Cusp dates move by a day between years because of leap years and time zones. A birth on the 20th to the 23rd of a month usually needs the exact time and place to be settled, and a birth time near midnight can flip the date itself.</p>
-  <p>The rising sign needs a birth time accurate to a few minutes; without it the houses are guesswork and any house-based statement is invented. If you want the full chart, use a calculator that takes date, time and place together, and keep the birth certificate time rather than a remembered one.</p>
+  <p>The Sun is one of ten bodies a natal chart records. This calculator gives the Sun, Moon, Ascendant and Midheaven with real astronomy, so the result is usable — but it does not pretend to be a full chart. Houses, aspects, transits, synastry and the outer planets are where the Android app takes over.</p>
+  <p>Cusp dates move by a day between years because of leap years and time zones. A birth on the 20th to the 23rd of a month usually needs the exact time and place; this tool uses the astronomical instant, not a fixed calendar table. The Ascendant can move roughly one degree every four minutes, so an approximate birth time shifts the result: the tool shows the degree so you can see how close it is to a sign boundary.</p>
 </section>
 <section class="compare-section">
     <h2 class="section-title compare-section" style="text-align:center;margin-bottom:1rem;">Free Web Tool vs Premium Android App</h2>
     <table class="compare-table">
-        <tr><th>Feature</th><th>Free Web</th><th>Premium App</th></tr>
-        <tr><td>Sun, Moon & Rising signs</td><td class="check">&#10003;</td><td class="check">&#10003;</td></tr>
-        <tr><td>Birth chart with all planets</td><td class="cross">&#10007;</td><td class="check">&#10003;</td></tr>
-        <tr><td>Transit tracking</td><td class="cross">&#10007;</td><td class="check">&#10003;</td></tr>
-        <tr><td>Works offline</td><td class="cross">&#10007;</td><td class="check">&#10003;</td></tr>
-        <tr><td>Magical timing integration</td><td class="cross">&#10007;</td><td class="check">&#10003;</td></tr>
-        <tr><td>No ads, no tracking</td><td class="check">&#10003;</td><td class="check">&#10003;</td></tr>
-        <tr class="highlight-row"><td><strong>Price</strong></td><td><strong>Free</strong></td><td><strong>$6.99</strong></td></tr>
+        <tr><th>Feature</th><th>Free Web Tool</th><th>Android App</th></tr>
+        <tr><td>Sun, Moon, Rising &amp; Midheaven with degrees</td><td class="check">✓</td><td class="check">✓</td></tr>
+        <tr><td>City lookup + historical timezone conversion</td><td class="check">✓</td><td class="check">✓</td></tr>
+        <tr><td>Full birth chart with all planets</td><td class="cross">✗</td><td class="check">✓</td></tr>
+        <tr><td>Houses (10 systems), aspects, transits, synastry</td><td class="cross">✗</td><td class="check">✓</td></tr>
+        <tr><td>Saved charts &amp; PDF export offline</td><td class="cross">✗</td><td class="check">✓</td></tr>
+        <tr><td>No ads, no tracking, no account</td><td class="check">✓</td><td class="check">✓</td></tr>
+        <tr class="highlight-row"><td><strong>Price</strong></td><td><strong>Free</strong></td><td><strong>$6.99 once</strong></td></tr>
     </table>
 </section>
 
-<div class="funnel-testimonial">
-    <p>"I used the free calculator to find my signs. The Moon Phases & Lunar Calendar app's magical timing feature based on my birth chart transformed my ritual practice."</p>
-    <div class="author">— Elena R., verified purchaser</div>
-</div>
+    <div class="funnel-testimonial" lang="en">
+        <p>★★★★★ “Recomendadisima y ágil. Está en español. <span style="opacity:.8">(Highly recommended and fast. It is in Spanish.)</span>”</p>
+        <div class="author">— Rolando Angeloandrea Justo Gonzalez, Google Play review of Natal Chart: Astrology Reader, 23 Jul 2026 (translated from Spanish) · <a href="https://play.google.com/store/apps/details?id=com.cha0smagicklabs.astralchart" target="_blank" rel="noopener">Google Play</a></div>
+    </div>
 
 <section class="funnel-faq">
-    <h2 class="section-title funnel-faq" style="text-align:center;margin-bottom:1rem;">Free vs Premium</h2>
+    <h2 class="section-title funnel-faq" style="text-align:center;margin-bottom:1rem;">Free calculator FAQ</h2>
     <details>
         <summary>Is the free calculator accurate?</summary>
-        <div class="faq-answer">Sun sign is 100% accurate. Moon sign uses astronomical algorithms with ±1 sign precision. Rising sign is an approximation based on birth time. The premium app uses Swiss Ephemeris for full accuracy.</div>
+        <div class="faq-answer">Sun sign uses the astronomical solar longitude (about 0.01°). Moon sign uses the lunar terms of the same engine as the Android app (about 0.3–0.5°). Ascendant and Midheaven use the standard sidereal-time formula with your city's coordinates and historical timezone; they depend on how accurate your birth time and place are. A birth time rounded to the nearest hour can put the Ascendant one sign off. The app adds the remaining planets, houses, aspects, transits and synastry.</div>
+    </details>
+    <details>
+        <summary>Does it calculate Chiron or the other planets?</summary>
+        <div class="faq-answer">No. Chiron, Neptune, Pluto and the rest of the planets are outside this free Big Three tool. The Android app computes the planetary positions offline so you can read a complete natal chart. If a search brought you here for a Chiron calculator, this page will not give you Chiron — the app's full chart will.</div>
     </details>
     <details>
         <summary>Does the premium app need internet?</summary>
-        <div class="faq-answer">No. 100% offline. No accounts, no data collection.</div>
+        <div class="faq-answer">No. It works offline. All calculations and saved charts stay on the device; no account and no data collection.</div>
     </details>
     <details>
-        <summary>Is this a subscription?</summary>
-        <div class="faq-answer">One-time payment of $3.99. Own it forever.</div>
+        <summary>How much is the app?</summary>
+        <div class="faq-answer">Natal Chart: Astrology Reader is a one-time payment of $6.99 on Google Play (not a subscription). Current rating: 4.7★ from 3 ratings (24 Dec 2026).</div>
     </details>
 </section>
 
 <section class="cta-box">
-    <h2 class="section-title cta-box">✦ Full Astrology Anywhere</h2>
-    <p>Try the free calculator, then unlock your complete birth chart with the <strong>Moon Phases & Lunar Calendar</strong> Android app. Transit tracking, planetary hours, and magical timing.</p>
+    <h2 class="section-title cta-box">Got your Big Three? Read the whole chart next</h2>
+    <p>The free tool stops at the four angles. <strong>Natal Chart: Astrology Reader</strong> adds all ten bodies, houses, aspects, transits and synastry — offline, one payment, no account.</p>
     <div style="display:flex;flex-wrap:wrap;gap:0.5rem;justify-content:center;margin:1rem 0;">
-        <span style="background:#1a1a1a;border:1px solid #333;padding:0.3rem 0.8rem;border-radius:4px;font-size:0.8rem;">&#128202; Full Chart</span>
-        <span style="background:#1a1a1a;border:1px solid #333;padding:0.3rem 0.8rem;border-radius:4px;font-size:0.8rem;">&#128200; Transits</span>
-        <span style="background:#1a1a1a;border:1px solid #333;padding:0.3rem 0.8rem;border-radius:4px;font-size:0.8rem;">&#128274; Offline</span>
+        <span style="background:#1a1a1a;border:1px solid #333;padding:0.3rem 0.8rem;border-radius:4px;font-size:0.8rem;">All planets</span>
+        <span style="background:#1a1a1a;border:1px solid #333;padding:0.3rem 0.8rem;border-radius:4px;font-size:0.8rem;">10 house systems</span>
+        <span style="background:#1a1a1a;border:1px solid #333;padding:0.3rem 0.8rem;border-radius:4px;font-size:0.8rem;">Aspects &amp; transits</span>
+        <span style="background:#1a1a1a;border:1px solid #333;padding:0.3rem 0.8rem;border-radius:4px;font-size:0.8rem;">Offline</span>
     </div>
-    <div class="price">$3.99</div>
-    <a href="https://play.google.com/store/apps/details?id=com.lunarapp.app&utm_source=cha0smagicklabs&utm_medium=web&utm_campaign=play_web&utm_content=com.lunarapp.app" class="play-store-btn pulse" target="_blank"><svg class="play-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.199l2.807 1.626a1 1 0 0 1 0 1.732l-2.807 1.626L15.206 12l2.492-2.492zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg> GET IT ON Google Play</a>
+    <div class="price">$6.99 once</div>
+    <a href="https://play.google.com/store/apps/details?id=com.cha0smagicklabs.astralchart&amp;utm_source=cha0smagicklabs&amp;utm_medium=website&amp;utm_campaign=tool_astrology_bigthree" class="play-store-btn pulse" target="_blank" rel="noopener">GET IT ON Google Play — 4.7★</a>
+    <p style="margin-top:1rem;font-size:.85rem;color:#888;">One-time payment · no ads · no subscription · 7-day guarantee</p>
 </section>
 
 <div class="sticky-conversion-bar">
-    <span class="sticky-text">✦ Moon Phases & Lunar Calendar</span>
-    <span class="price-tag">$3.99</span>
-    <a href="https://play.google.com/store/apps/details?id=com.lunarapp.app&utm_source=cha0smagicklabs&utm_medium=web&utm_campaign=play_web&utm_content=com.lunarapp.app" class="sticky-cta" target="_blank">Get the App ?</a>
+    <span class="sticky-text">Natal Chart: Astrology Reader</span>
+    <span class="price-tag">$6.99</span>
+    <a href="https://play.google.com/store/apps/details?id=com.cha0smagicklabs.astralchart&amp;utm_source=cha0smagicklabs&amp;utm_medium=website&amp;utm_campaign=tool_astrology_sticky" class="sticky-cta" target="_blank" rel="noopener">Get the App →</a>
 </div>
 
 <div class="back-link"><a href="index.html">✦ Back to All Free Tools</a></div>
@@ -291,185 +305,63 @@
     </div>
 </div>
 
+<script src="../js/astro-core.js?v=20261224a"></script>
+<script src="../js/world-cities.js?v=20261224a"></script>
 <script>
-// === ZODIAC DATA ===
-const signs = [
-    { name:'Aries',     icon:'♈', element:'Fire',   ruler:'Mars',     modality:'Cardinal', dates:'Mar 21 – Apr 19', desc:'Bold, competitive, impulsive. Natural leader who initiates action. Aries energy is raw courage and pioneering spirit.' },
-    { name:'Taurus',    icon:'♉', element:'Earth',  ruler:'Venus',    modality:'Fixed', dates:'Apr 20 – May 20', desc:'Stable, patient, sensual. Builds security and appreciates beauty. Taurus energy is persistence and grounded strength.' },
-    { name:'Gemini',    icon:'♊', element:'Air',    ruler:'Mercury',  modality:'Mutable', dates:'May 21 – Jun 20', desc:'Curious, adaptable, communicative. Quick-witted and versatile. Gemini energy is intellectual exploration.' },
-    { name:'Cancer',    icon:'♋', element:'Water',  ruler:'Moon',     modality:'Cardinal', dates:'Jun 21 – Jul 22', desc:'Nurturing, intuitive, emotional. Deeply connected to home and family. Cancer energy is protective care.' },
-    { name:'Leo',       icon:'♌', element:'Fire',   ruler:'Sun',      modality:'Fixed', dates:'Jul 23 – Aug 22', desc:'Confident, generous, dramatic. Natural performer who radiates warmth. Leo energy is creative self-expression.' },
-    { name:'Virgo',     icon:'♍', element:'Earth',  ruler:'Mercury',  modality:'Mutable', dates:'Aug 23 – Sep 22', desc:'Analytical, practical, detail-oriented. Seeks perfection through service. Virgo energy is precision and refinement.' },
-    { name:'Libra',     icon:'♎', element:'Air',    ruler:'Venus',    modality:'Cardinal', dates:'Sep 23 – Oct 22', desc:'Diplomatic, charming, fair-minded. Seeks harmony and balance. Libra energy is relationship and aesthetics.' },
-    { name:'Scorpio',   icon:'♏', element:'Water',  ruler:'Pluto',    modality:'Fixed', dates:'Oct 23 – Nov 21', desc:'Intense, mysterious, transformative. Delves into the hidden. Scorpio energy is depth and regeneration.' },
-    { name:'Sagittarius',icon:'♐',element:'Fire',   ruler:'Jupiter',  modality:'Mutable', dates:'Nov 22 – Dec 21', desc:'Adventurous, optimistic, philosophical. Seeks meaning through expansion. Sagittarius energy is exploration.' },
-    { name:'Capricorn', icon:'♑', element:'Earth',  ruler:'Saturn',   modality:'Cardinal', dates:'Dec 22 – Jan 19', desc:'Ambitious, disciplined, responsible. Builds structures for success. Capricorn energy is mastery and achievement.' },
-    { name:'Aquarius',  icon:'♒', element:'Air',    ruler:'Uranus',   modality:'Fixed', dates:'Jan 20 – Feb 18', desc:'Innovative, independent, humanitarian. Thinks beyond convention. Aquarius energy is visionary progress.' },
-    { name:'Pisces',    icon:'♓', element:'Water',  ruler:'Neptune',  modality:'Mutable', dates:'Feb 19 – Mar 20', desc:'Dreamy, compassionate, artistic. Dissolves boundaries between self and universe. Pisces energy is transcendent unity.' }
-];
+(function () {
+  var core = window.AstroCore;
+  var SIGNS = core.SIGNS;
+  var dateEl = document.getElementById('birthDate');
+  var timeEl = document.getElementById('birthTime');
+  var cityEl = document.getElementById('birthCity');
+  var listEl = document.getElementById('cityList');
+  var results = document.getElementById('results');
 
-// Sun sign date boundaries (month, day)
-const sunDates = [
-    { m:3, d:21, i:0 },  // Aries
-    { m:4, d:20, i:1 },  // Taurus
-    { m:5, d:21, i:2 },  // Gemini
-    { m:6, d:21, i:3 },  // Cancer
-    { m:7, d:23, i:4 },  // Leo
-    { m:8, d:23, i:5 },  // Virgo
-    { m:9, d:23, i:6 },  // Libra
-    { m:10, d:23, i:7 }, // Scorpio
-    { m:11, d:22, i:8 }, // Sagittarius
-    { m:12, d:22, i:9 }, // Capricorn
-    { m:1, d:20, i:10 }, // Aquarius
-    { m:2, d:19, i:11 }  // Pisces
-];
-
-// === SUN SIGN (exact date-based) ===
-function getSunSign(m, d) {
-    for (let i = 0; i < sunDates.length; i++) {
-        const curr = sunDates[i];
-        const next = sunDates[(i + 1) % sunDates.length];
-        if (curr.m < next.m || (curr.m === 12 && next.m === 1)) {
-            if ((m > curr.m || (m === curr.m && d >= curr.d)) && 
-                (m < next.m || (m === next.m && d < next.d) || (curr.m === 12 && m === 1 && d < next.d))) {
-                return curr.i;
-            }
-        }
+  if (listEl && window.WORLD_CITIES) {
+    var opts = window.WORLD_CITIES.map(function (c) { return '<option value="' + c.n + ', ' + c.c + '"></option>'; }).join('');
+    listEl.innerHTML = opts;
+  }
+  function cls(el) { return 'element-' + String(el || '').toLowerCase(); }
+  function card(kicker, symbol, sign, degree, sub) {
+    var desc = sign.element + ' · ' + sign.modality + ' · ruled by ' + sign.ruler;
+    return '<div class="sign-card">' +
+      '<div class="sign-icon" aria-hidden="true">' + symbol + '</div>' +
+      '<h3>' + kicker + '</h3>' +
+      '<div class="sign-name">' + sign.name + '</div>' +
+      '<div class="sign-date">' + degree + ' · ' + SIGNS[sign.index].dates + '</div>' +
+      '<div class="sign-desc">' + desc + (sub ? '<br>' + sub : '') + '</div>' +
+      '<div class="sign-element ' + cls(sign.element) + '">' + sign.element + ' — ' + sign.modality + '</div>' +
+    '</div>';
+  }
+  function draw() {
+    var date = dateEl.value, time = timeEl.value || '12:00', city = cityEl.value;
+    if (!date) { alert('Please select your birth date.'); return; }
+    var r = core.computeBigThree({ date: date, time: time, city: city });
+    if (r.error) { alert(r.error); return; }
+    var grid = document.getElementById('signGrid');
+    var html = card('Sun Sign', '☉', r.sun, core.fmtDeg(r.sun.degree), 'Longitude ' + r.sun.longitude.toFixed(2) + '°');
+    html += card('Moon Sign', '☽', r.moon, core.fmtDeg(r.moon.degree), 'Longitude ' + r.moon.longitude.toFixed(2) + '°');
+    if (r.asc) {
+      html += card('Rising Sign (Ascendant)', 'ASC', r.asc, core.fmtDeg(r.asc.degree), 'Midheaven: ' + r.mc.name + ' ' + core.fmtDeg(r.mc.degree));
+    } else {
+      html += '<div class="sign-card"><div class="sign-icon">?</div><h3>Rising sign</h3><div class="sign-name">City needed</div><div class="sign-desc">Type a city from the list so the tool can read its latitude, longitude and timezone. Sun and Moon above are still valid.</div></div>';
     }
-    // Fallback: Capricorn (Dec 22 - Jan 19)
-    return 9;
-}
-
-// === MOON SIGN (astronomical algorithm) ===
-function getMoonSign(y, m, d) {
-    // Calculate Julian Day Number
-    const a = Math.floor((14 - m) / 12);
-    const yy = y + 4800 - a;
-    const mm = m + 12 * a - 3;
-    let jd = d + Math.floor((153 * mm + 2) / 5) + 365 * yy + Math.floor(yy / 4) - Math.floor(yy / 100) + Math.floor(yy / 400) - 32045;
-    jd += 0.5; // Convert to astronomical JD (starts at noon)
-    
-    // Time since J2000.0 in centuries
-    const T = (jd - 2451545.0) / 36525;
-    
-    // Moon's mean longitude (degrees)
-    const Lp = 218.3165 + 481267.8813 * T;
-    
-    // Mean elongation of the Moon
-    const D = 297.8502 + 445267.1114 * T;
-    
-    // Sun's mean anomaly
-    const M = 357.5291 + 35999.0503 * T;
-    
-    // Moon's mean anomaly
-    const Mp = 134.9634 + 477198.8676 * T;
-    
-    // Moon's argument of latitude
-    const F = 93.2720 + 483202.0175 * T;
-    
-    // Convert to radians
-    const toRad = (deg) => deg * Math.PI / 180;
-    
-    // Major corrections for ecliptic longitude
-    let lambda = Lp
-        + 6.289 * Math.sin(toRad(Mp))
-        - 1.274 * Math.sin(toRad(2 * D - Mp))
-        + 0.658 * Math.sin(toRad(2 * D))
-        - 0.186 * Math.sin(toRad(M))
-        - 0.059 * Math.sin(toRad(2 * F - 2 * D))
-        - 0.057 * Math.sin(toRad(Mp - 2 * D + M))
-        + 0.053 * Math.sin(toRad(Mp + 2 * D))
-        + 0.046 * Math.sin(toRad(2 * D - M))
-        + 0.041 * Math.sin(toRad(Mp - M))
-        - 0.035 * Math.sin(toRad(D))
-        - 0.031 * Math.sin(toRad(Mp + M))
-        - 0.015 * Math.sin(toRad(2 * F - 2 * Mp))
-        + 0.011 * Math.sin(toRad(Mp - 2 * Mp));
-    
-    // Normalize to 0-360
-    lambda = ((lambda % 360) + 360) % 360;
-    
-    return Math.floor(lambda / 30);
-}
-
-// === RISING SIGN (time-based approximation) ===
-function getRisingSign(hour, sunIdx) {
-    // Approximate: at 6 AM, a Sun sign
-    // Every 2 hours shifts by approximately 1 sign
-    const baseSign = (sunIdx + 6) % 12; // 6 AM: a from sun
-    const hourOffset = hour - 6;
-    const signShift = Math.round(hourOffset / 2);
-    return ((baseSign + signShift) % 12 + 12) % 12;
-}
-
-// === ELEMENT CLASS ===
-function elementClass(el) {
-    return 'element-' + el.toLowerCase();
-}
-
-// === MAIN CALCULATION ===
-document.getElementById('calcBtn').onclick = function() {
-    const dateVal = document.getElementById('birthDate').value;
-    const timeVal = document.getElementById('birthTime').value;
-    
-    if (!dateVal) { alert('Please select your birth date.'); return; }
-    
-    const parts = dateVal.split('-');
-    const year = parseInt(parts[0]);
-    const month = parseInt(parts[1]);
-    const day = parseInt(parts[2]);
-    const hour = timeVal ? parseInt(timeVal.split(':')[0]) : 12;
-    
-    // Calculate signs
-    const sunIdx = getSunSign(month, day);
-    const moonIdx = getMoonSign(year, month, day);
-    const ascIdx = getRisingSign(hour, sunIdx);
-    
-    const sun = signs[sunIdx];
-    const moon = signs[moonIdx];
-    const asc = signs[ascIdx];
-    
-    // Render results
-    const grid = document.getElementById('signGrid');
-    grid.innerHTML = `
-        <div class="sign-card">
-            <div class="sign-icon">☀️</div>
-            <h3>Sun Sign</h3>
-            <div class="sign-name">${sun.name}</div>
-            <div class="sign-date">${sun.dates}</div>
-            <div class="sign-desc">${sun.desc}</div>
-            <div class="sign-element ${elementClass(sun.element)}">${sun.element} — ${sun.ruler}</div>
-        </div>
-        <div class="sign-card">
-            <div class="sign-icon">🌙</div>
-            <h3>Moon Sign</h3>
-            <div class="sign-name">${moon.name}</div>
-            <div class="sign-date">Not date-based</div>
-            <div class="sign-desc">${moon.desc}</div>
-            <div class="sign-element ${elementClass(moon.element)}">${moon.element} — ${moon.ruler}</div>
-        </div>
-        <div class="sign-card">
-            <div class="sign-icon">🌅</div>
-            <h3>Rising Sign (Ascendant)</h3>
-            <div class="sign-name">${asc.name}</div>
-            <div class="sign-date">From birth time</div>
-            <div class="sign-desc">${asc.desc}</div>
-            <div class="sign-element ${elementClass(asc.element)}">${asc.element} — ${asc.ruler}</div>
-        </div>
-    `;
-    
-    document.getElementById('moonNote').innerHTML = '🌙 <strong>Moon sign</strong> calculated using astronomical algorithms (Meeus simplified). ±1 sign precision.';
-    document.getElementById('ascNote').innerHTML = '🌅 <strong>Rising sign</strong> estimated from birth time. For exact ascendant, birth location coordinates are needed. <a href="../apps/lunar-phase-calculator.html" style="color:var(--gold)">Premium app</a> includes full Swiss Ephemeris calculation.';
-    
-    document.getElementById('results').style.display = 'block';
-    document.getElementById('results').scrollIntoView({ behavior: 'smooth', block: 'start' });
-};
-
-// Set default date to 21 years ago
-(function() {
-    const d = new Date();
-    d.setFullYear(d.getFullYear() - 21);
-    document.getElementById('birthDate').value = d.toISOString().split('T')[0];
+    grid.innerHTML = html;
+    document.getElementById('moonNote').innerHTML = '☽ Moon calculated with lunar terms (Meeus/ELP) at ' + r.utc.toISOString().replace('T', ' ').slice(0, 16) + ' UTC. Moon ≈0.3–0.5°; sign edge can still shift.';
+    if (r.asc) {
+      document.getElementById('ascNote').innerHTML = '↗ Ascendant and Midheaven computed from local sidereal time, latitude ' + r.lat.toFixed(4) + '°, longitude ' + r.lon.toFixed(4) + '°, UTC offset ' + (r.offsetMinutes / 60).toFixed(2) + ' h. Exact degrees: ASC ' + r.asc.longitude.toFixed(4) + '°, MC ' + r.mc.longitude.toFixed(4) + '°.';
+      document.getElementById('cityNote').innerHTML = '📍 ' + (r.city ? r.city.n + ', ' + r.city.c : 'Custom place') + ' · timezone ' + r.tz + ' · birth time is local at the birthplace.' + (r.city ? '' : ' Nearest city not found: pick a city from the list.');
+    } else {
+      document.getElementById('ascNote').innerHTML = '↗ Rising sign needs a birth city. This free tool stops at Sun and Moon without one.';
+      document.getElementById('cityNote').innerHTML = '📍 No city matched "' + city + '". Start typing and pick one of the 321 cities from the list.';
+    }
+    results.style.display = 'block';
+    if (results.scrollIntoView) results.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  document.getElementById('calcBtn').addEventListener('click', draw);
+  [dateEl, timeEl, cityEl].forEach(function (el) { el.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); draw(); } }); });
+  var d = new Date(); d.setFullYear(d.getFullYear() - 21);
+  dateEl.value = d.toISOString().split('T')[0];
 })();
 </script>
     <script src="../js/analytics-bridge.js?v=f884dad930"></script>

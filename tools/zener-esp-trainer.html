@@ -110,6 +110,7 @@
 </script>
     <link rel="stylesheet" href="../css/toolkit.css?v=31f6add2ea">
 <link rel="stylesheet" href="/css/site-nav.css?v=20261217a">
+<link rel="stylesheet" href="/css/tool-polish.css?v=20261224a">
 </head>
 <body>
 <header>
@@ -154,8 +155,8 @@
     <ul>
         <li>Classic 5 Zener symbols (Circle, Cross, Waves, Square, Star)</li>
         <li>Precognition mode (predict before reveal) & Clairvoyance mode (match hidden)</li>
-        <li>Live stats: hits, misses, hit-rate %, exact binomial p-value</li>
-        <li>Session history with timestamps (localStorage, private)</li>
+        <li>Live stats: hits, misses, hit-rate %, exact binomial p-value, z-score, percentile and Cohen's h</li>
+        <li>Session history with timestamps and pooled stats across all saved sessions (localStorage, private)</li>
         <li>Statistical significance indicator (p &lt; 0.05, p &lt; 0.01, p &lt; 0.001)</li>
         <li>Works offline — no signup, no tracking, no data collection</li>
     </ul>
@@ -200,7 +201,11 @@
             <div class="result-item"><div class="label">Expected (Chance)</div><div class="value">20% (5/25)</div></div>
             <div class="result-item"><div class="label">P-Value (Exact Binomial)</div><div class="value" id="resPval">1.0000</div></div>
             <div class="result-item"><div class="label">Significance</div><div class="value" id="resSig">Not Significant</div></div>
+            <div class="result-item"><div class="label">Z-Score</div><div class="value" id="resZ">0.00</div></div>
+            <div class="result-item"><div class="label">Percentile vs chance</div><div class="value" id="resPct">50.0%</div></div>
+            <div class="result-item"><div class="label">Effect size (Cohen's h)</div><div class="value" id="resH">0.00</div></div>
         </div>
+        <div class="pooled-stats" id="pooledStats"></div>
         <div class="history-list" id="historyList"></div>
         <div style="text-align:center;margin-top:1.5rem">
             <button class="btn btn-secondary" id="newSession">🔄 New Session</button>
@@ -225,10 +230,10 @@
     </table>
 </section>
 
-<div class="funnel-testimonial">
-    <p>"The web trainer showed me I was hitting 32% on Zener (p &lt; 0.01). ESP Test app added Remote Viewing protocols, trend charts, and daily reminders. My 30-day average is now statistically significant. Data beats faith."</p>
-    <div class="author">— Marcus T., verified purchaser, ESP Test</div>
-</div>
+    <div class="funnel-testimonial" lang="en">
+        <p>★★★★★ “Muy buena para verificar o iniciar y aumentar tus habilidades psiquicas. gracias. recomendable. <span style="opacity:.8">(Very good for verifying or starting out and increasing your psychic abilities. Thanks. Recommended.)</span>”</p>
+        <div class="author">— first, Google Play review of ESP Test: Zener Cards &amp; PSI, 18 Jun 2026 (translated from Spanish) · <a href="https://play.google.com/store/apps/details?id=com.cha0smagicklabs.zenercards" target="_blank" rel="noopener">Google Play</a></div>
+    </div>
 
 <section class="funnel-faq">
     <h2 class="section-title funnel-faq" style="text-align:center;margin-bottom:1rem;">Free vs Premium</h2>

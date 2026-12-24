@@ -7,11 +7,11 @@
       "name": "Carta Natal Gratuita",
       "category": "Astrología",
       "kind": "birth-chart",
-      "description": "Explora una lectura orientativa de tu carta natal con Sol, Luna y Ascendente aproximados a partir de tus datos de nacimiento.",
+      "description": "Calcula Sol, Luna, Ascendente y Medio Cielo con fecha, hora y ciudad usando el motor astronómico offline (términos Meeus/ELP y tiempo sidéreo).",
       "method": [
-        "Introduce fecha, hora y ciudad.",
-        "La herramienta estima tres posiciones symbólicas.",
-        "Lee los resultados como un mapa de reflexión, no como destino."
+        "Introduce fecha, hora y ciudad de nacimiento.",
+        "El motor calcula Sol, Luna, Ascendente y Medio Cielo con grados.",
+        "Lee la síntesis y el siguiente paso para la carta completa."
       ],
       "fields": [
         {
@@ -34,15 +34,15 @@
         }
       ],
       "result": "Perfil astral orientativo",
-      "safety": "Los cálculos son aproximados y no sustituyen una efeméride profesional. Para un análisis exacto se requiere latitud, longitud y zona horaria.",
+      "safety": "Precisión orientativa: Sol ~0.01°, Luna ~0.3–0.5°; el Ascendente depende de la exactitud de la hora y la ciudad. No sustituye una efeméride profesional para investigación.",
       "en": {
         "name": "Free Birth Chart",
         "category": "Astrology",
-        "description": "Read a symbolic approximation of your natal chart, with Sun, Moon and ruler estimated from your birth details.",
+        "description": "Calculate Sun, Moon, Ascendant and Midheaven from birth date, time and city with the offline astronomy engine (Meeus/ELP terms and sidereal time).",
         "method": [
-          "Enter the date, time and city.",
-          "The tool estimates three symbolic positions.",
-          "Read the results as a map for reflection, not as destiny."
+          "Enter birth date, time and city.",
+          "The engine computes Sun, Moon, Ascendant and Midheaven with degrees.",
+          "Read the synthesis and the next step for the full chart."
         ],
         "fields": {
           "date": "Date of birth",
@@ -50,7 +50,7 @@
           "place": "City"
         },
         "result": "Indicative natal profile",
-        "safety": "The calculation is approximate and does not replace a professional ephemeris. An exact analysis needs latitude, longitude and time zone."
+        "safety": "Indicative accuracy: Sun ~0.01°, Moon ~0.3–0.5°; the Ascendant depends on accurate birth time and city. It does not replace a professional ephemeris for research."
       }
     },
     "A02": {
@@ -58,11 +58,11 @@
       "name": "Calculadora de Ascendente",
       "category": "Astrología",
       "kind": "rising-sign",
-      "description": "Estima el signo Ascendente y explica su uso como una perspectiva simbólica de cómo te presentas ante el mundo.",
+      "description": "Calcula el Ascendente y el Medio Cielo con fecha, hora y ciudad usando coordenadas, zona horaria y fórmula de tiempo sidéreo. Sin ciudad ofrece una estimación por hora.",
       "method": [
-        "Indica la fecha y hora de nacimiento.",
-        "Usa la hora y el signo solar como referencia.",
-        "Contrasta el resultado con tu experiencia."
+        "Indica fecha y hora de nacimiento.",
+        "Escribe tu ciudad de nacimiento y elígela del listado.",
+        "El resultado muestra Ascendente y Medio Cielo con grados."
       ],
       "fields": [
         {
@@ -76,10 +76,28 @@
           "label": "Hora de nacimiento",
           "type": "time",
           "required": true
+        },
+        {
+          "id": "place",
+          "label": "Ciudad de nacimiento",
+          "type": "text",
+          "required": false
         }
       ],
       "result": "Ascendente aproximado",
-      "safety": "El signo Ascendente depende de la ciudad y la zona horaria; esta versión es orientativa."
+      "safety": "El Ascendente se mueve ~1° cada 4 minutos; una hora aproximada puede cambiar el signo. Para la carta completa usa la app Natal Chart.",
+      "en": {
+        "description": "Calculate the Ascendant and Midheaven from birth date, time and city using coordinates, timezone and the sidereal-time formula. Without a city it gives a time-based estimate.",
+        "method": [
+          "Enter birth date and time.",
+          "Type your birth city and pick it from the list.",
+          "Read the Ascendant and Midheaven with degrees."
+        ],
+        "safety": "The Ascendant moves ~1° every 4 minutes; an approximate time can flip the sign. For the full chart use the Natal Chart app.",
+        "fields": {
+          "place": "Birth city"
+        }
+      }
     },
     "A03": {
       "slug": "moon-sign-calculator",

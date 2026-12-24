@@ -390,3 +390,4 @@ Revisión semanal. Un cambio sin métrica asociada no se considera hecho.
 | 2026-11-07 | v2: se añaden los planes de contenido y de top-3 del cluster de sigilos |
 | 2026-11-19 | v3: mega-auditoría con datos frescos (GSC/GA4/Hotmart/Play), cierre de 6 puertas, corrección de estados obsoletos, plan 90 días orientado a conversión |
 | 2026-11-29 | v4: Fase T (cuatro salas de Telegram) y Fase M (momento de compra frente a estado de ánimo), con datos de GA4 por día de la semana |
+| 2026-12-24 | Fase N: herramientas gratuitas con lógica de las apps (motor astro, Zener, sigilo), auditoría visual y SEO de captura. Plan atómico: `docs/plan-atomic-2026-12-24.md`; informes: `docs/app-logic-to-web-tools-2026-12-24.md`, `docs/design-audit-tools-2026-12-24.md` |
