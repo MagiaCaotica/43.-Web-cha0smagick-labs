@@ -1,1 +1,19 @@
-{"_instructions": "SOCIAL PROOF - SOLO testimonios REALES. Cada entrada: { \"text\": \"cita literal del cliente\", \"author\": \"nombre o inicial + pais\" }. Maximo 3 se muestran (las primeras). NUNCA inventar citas: ley de proteccion al consumidor y confianza de marca lo prohiben. Cuando un cliente escriba por email/WhatsApp/Hotmart, pide permiso y pega aqui la cita textual.", "testimonials": []}
+{
+  "_instructions": "SOCIAL PROOF - SOLO testimonios REALES y verificables. Cada entrada: { \"text\": \"cita literal\", \"author\": \"nombre — app, Google Play (★)\" }. Maximo 3 se muestran (las primeras). NUNCA inventar citas. Fuente completa: data/play-reviews-2026-12-24.json (Google Play Console, 24-dic-2026).",
+  "curated_at": "2026-12-24",
+  "source": "Google Play Console > Reseñas, cuenta Cha0smagick (BrowserOS neo)",
+  "testimonials": [
+    {
+      "text": "I'm a fairly experienced practitioner of sigil magick & technomancy. This app is surprisingly good, allowing for simple and quick sigil creation on the go. The sigil is generated in real time as you type your incantation, and there are a couple different options to change it's appearance, allowing you to mix and match until you find a design that resonates, along with a slider to adjust the thickness of the lines. I have already had successful results using this app for ritual purposes.",
+      "author": "Alistair Atrus — Sigil Maker, Google Play (5★)"
+    },
+    {
+      "text": "Es de las mejores aplicaciones el pago vale completamente la pena su uso y sus sistemas están completos. muchas gracias por la oportunidad de utilizar esta App",
+      "author": "Gonzalo Falcón — Goetia: 72 Spirits & Sigils, Google Play (5★)"
+    },
+    {
+      "text": "Interesante app, la recomiendo 100%",
+      "author": "Ashkiriel al-Birufi — ESP Test: Zener Cards & PSI, Google Play (5★)"
+    }
+  ]
+}

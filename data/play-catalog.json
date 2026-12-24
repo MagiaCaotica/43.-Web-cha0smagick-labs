@@ -1,7 +1,7 @@
 {
   "$comment": "Catalogo autoritativo de las apps de Cha0smagick Labs en Google Play. Fuente de verdad única. Si una app no está en este archivo, NO existe: no publiques su ID en ninguna página, email, script de redes sociales ni dato de Pinterest. Verificado por el owner el 2026-09-26 contra el dominio real y por HTTP 200 individual contra play.google.com. scripts/verify_play_catalog.mjs falla si el repo usa un ID que no está aquí.",
-  "verified_at": "2026-10-21",
-  "verified_by": "BrowserOS neo (sesion de Google del owner, ficha publica de Play, hl=es&gl=US)",
+  "verified_at": "2026-12-24",
+  "verified_by": "BrowserOS neo (sesión de Google del owner): Play Console para rating, rating_count y reseñas; ficha pública para título, precio e instalaciones",
   "verification": {
     "play_listing_http_200": "12 de 12 comprobadas una por una contra https://play.google.com/store/apps/details?id=<package>",
     "listing_state": "todas en produccion, fichas completas (atribucion del owner)",
@@ -21,15 +21,17 @@
       "package": "com.cha0smagick.sigilgeneratorfinal",
       "page": "apps/arcana-goetia.html",
       "play": {
-        "$comment": "Verificado el 2026-10-21 via BrowserOS neo sobre la ficha publica de Play Store (hl=es&gl=US): titulo del h1, boton de compra, aggregateRating y tier de instalaciones. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
+        "$comment": "Datos actualizados el 2026-12-24 via BrowserOS neo: rating, rating_count y resenas escritas desde Play Console; titulo, precio e instalaciones de la ficha publica. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
         "store_title": "Arcana Goetia (Grimoire Goetia)",
-        "rating": null,
-        "rating_count": null,
+        "rating": 4.833,
+        "rating_count": 6,
         "installs_tier": "50+",
         "price_usd": "3.99",
         "store_title_es": "Arcana Goetia: 72 Espiritus",
         "listing_state": "live",
-        "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagick.sigilgeneratorfinal"
+        "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagick.sigilgeneratorfinal",
+        "written_reviews": 4,
+        "reviews_checked_at": "2026-12-24"
       }
     },
     {
@@ -37,15 +39,17 @@
       "package": "com.cha0smagicklabs.astralchart",
       "page": "apps/astral-lab.html",
       "play": {
-        "$comment": "Verificado el 2026-10-21 via BrowserOS neo sobre la ficha publica de Play Store (hl=es&gl=US): titulo del h1, boton de compra, aggregateRating y tier de instalaciones. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
+        "$comment": "Datos actualizados el 2026-12-24 via BrowserOS neo: rating, rating_count y resenas escritas desde Play Console; titulo, precio e instalaciones de la ficha publica. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
         "store_title": "Astral Lab",
-        "rating": null,
-        "rating_count": null,
+        "rating": 4.667,
+        "rating_count": 3,
         "installs_tier": "5+",
         "price_usd": "6.99",
         "store_title_es": "Astral Lab: Carta Natal",
         "listing_state": "live",
-        "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.astralchart"
+        "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.astralchart",
+        "written_reviews": 2,
+        "reviews_checked_at": "2026-12-24"
       }
     },
     {
@@ -53,15 +57,17 @@
       "package": "com.app.goetiansealsgeneratorapp",
       "page": "apps/chaos-sigil-generator.html",
       "play": {
-        "$comment": "Verificado el 2026-10-21 via BrowserOS neo sobre la ficha publica de Play Store (hl=es&gl=US): titulo del h1, boton de compra, aggregateRating y tier de instalaciones. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
+        "$comment": "Datos actualizados el 2026-12-24 via BrowserOS neo: rating, rating_count y resenas escritas desde Play Console; titulo, precio e instalaciones de la ficha publica. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
         "store_title": "Chaos Magick Sigil Generator",
         "rating": 5,
-        "rating_count": 23,
+        "rating_count": 24,
         "installs_tier": "50+",
         "price_usd": "3.99",
         "store_title_es": "Generador de Sigilos Caos",
         "listing_state": "live",
-        "play_url": "https://play.google.com/store/apps/details?id=com.app.goetiansealsgeneratorapp"
+        "play_url": "https://play.google.com/store/apps/details?id=com.app.goetiansealsgeneratorapp",
+        "written_reviews": 15,
+        "reviews_checked_at": "2026-12-24"
       }
     },
     {
@@ -69,15 +75,17 @@
       "package": "com.cha0smagick.dreammachine",
       "page": "apps/dream-machine.html",
       "play": {
-        "$comment": "Verificado el 2026-10-21 via BrowserOS neo sobre la ficha publica de Play Store (hl=es&gl=US): titulo del h1, boton de compra, aggregateRating y tier de instalaciones. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
+        "$comment": "Datos actualizados el 2026-12-24 via BrowserOS neo: rating, rating_count y resenas escritas desde Play Console; titulo, precio e instalaciones de la ficha publica. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
         "store_title": "Dream Machine",
-        "rating": null,
-        "rating_count": null,
+        "rating": 5,
+        "rating_count": 1,
         "installs_tier": "10+",
         "price_usd": "3.99",
         "store_title_es": "Dreamachine: Lucidez con IA",
         "listing_state": "live",
-        "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagick.dreammachine"
+        "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagick.dreammachine",
+        "written_reviews": 1,
+        "reviews_checked_at": "2026-12-24"
       }
     },
     {
@@ -85,15 +93,17 @@
       "package": "com.cha0smagicklabs.eerieroads",
       "page": "apps/eerieroads.html",
       "play": {
-        "$comment": "Verificado el 2026-10-21 via BrowserOS neo sobre la ficha publica de Play Store (hl=es&gl=US): titulo del h1, boton de compra, aggregateRating y tier de instalaciones. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
+        "$comment": "Datos actualizados el 2026-12-24 via BrowserOS neo: rating, rating_count y resenas escritas desde Play Console; titulo, precio e instalaciones de la ficha publica. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
         "store_title": "Eerie Roads",
-        "rating": null,
-        "rating_count": null,
+        "rating": 5,
+        "rating_count": 1,
         "installs_tier": "1+",
         "price_usd": "9.99",
         "store_title_es": "Eerie Roads: Rutas Malditas",
         "listing_state": "live",
-        "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.eerieroads"
+        "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.eerieroads",
+        "written_reviews": 1,
+        "reviews_checked_at": "2026-12-24"
       }
     },
     {
@@ -101,15 +111,17 @@
       "package": "com.app.ichingoracle",
       "page": "apps/iching-oracle.html",
       "play": {
-        "$comment": "Verificado el 2026-10-21 via BrowserOS neo sobre la ficha publica de Play Store (hl=es&gl=US): titulo del h1, boton de compra, aggregateRating y tier de instalaciones. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
+        "$comment": "Datos actualizados el 2026-12-24 via BrowserOS neo: rating, rating_count y resenas escritas desde Play Console; titulo, precio e instalaciones de la ficha publica. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
         "store_title": "I Ching Oracle",
         "rating": null,
-        "rating_count": null,
+        "rating_count": 0,
         "installs_tier": "10+",
         "price_usd": "3.99",
         "store_title_es": "I Ching: Guia de Hexagramas",
         "listing_state": "live",
-        "play_url": "https://play.google.com/store/apps/details?id=com.app.ichingoracle"
+        "play_url": "https://play.google.com/store/apps/details?id=com.app.ichingoracle",
+        "written_reviews": 0,
+        "reviews_checked_at": "2026-12-24"
       }
     },
     {
@@ -117,17 +129,19 @@
       "package": "com.cha0smagicklabs.luciddreamer",
       "page": "apps/lucid-dream.html",
       "play": {
-        "$comment": "Verificado el 2026-10-21 via BrowserOS neo sobre la ficha publica de Play Store (hl=es&gl=US): titulo del h1, boton de compra, aggregateRating y tier de instalaciones. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
+        "$comment": "Datos actualizados el 2026-12-24 via BrowserOS neo: rating, rating_count y resenas escritas desde Play Console; titulo, precio e instalaciones de la ficha publica. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
         "store_title": "Lucid Dream",
         "rating": null,
-        "rating_count": null,
+        "rating_count": 0,
         "installs_tier": "0+",
         "price_usd": "9.99",
         "store_title_es": "Lucidez: Proyeccion Astral",
         "listing_state": "live",
         "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.luciddreamer",
         "promo_price_usd": "8.99",
-        "promo_note": "Promocion activa en Play el 2026-10-21: el boton muestra 6.99 USD. El precio de lista es 9.99 USD."
+        "promo_note": "Promocion activa en Play el 2026-10-21: el boton muestra 6.99 USD. El precio de lista es 9.99 USD.",
+        "written_reviews": 0,
+        "reviews_checked_at": "2026-12-24"
       }
     },
     {
@@ -135,15 +149,17 @@
       "package": "com.lunarapp.app",
       "page": "apps/lunar-phase-calculator.html",
       "play": {
-        "$comment": "Verificado el 2026-10-21 via BrowserOS neo sobre la ficha publica de Play Store (hl=es&gl=US): titulo del h1, boton de compra, aggregateRating y tier de instalaciones. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
+        "$comment": "Datos actualizados el 2026-12-24 via BrowserOS neo: rating, rating_count y resenas escritas desde Play Console; titulo, precio e instalaciones de la ficha publica. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
         "store_title": "Moon Phases",
-        "rating": null,
-        "rating_count": null,
+        "rating": 4.25,
+        "rating_count": 4,
         "installs_tier": "10+",
         "price_usd": "3.99",
         "store_title_es": "Fase Lunar: Calendario",
         "listing_state": "live",
-        "play_url": "https://play.google.com/store/apps/details?id=com.lunarapp.app"
+        "play_url": "https://play.google.com/store/apps/details?id=com.lunarapp.app",
+        "written_reviews": 4,
+        "reviews_checked_at": "2026-12-24"
       }
     },
     {
@@ -151,15 +167,17 @@
       "package": "com.cha0smagicklabs.noctemapp",
       "page": "apps/noctem-tools.html",
       "play": {
-        "$comment": "Verificado el 2026-10-21 via BrowserOS neo sobre la ficha publica de Play Store (hl=es&gl=US): titulo del h1, boton de compra, aggregateRating y tier de instalaciones. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
+        "$comment": "Datos actualizados el 2026-12-24 via BrowserOS neo: rating, rating_count y resenas escritas desde Play Console; titulo, precio e instalaciones de la ficha publica. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
         "store_title": "NOCTEM",
-        "rating": null,
-        "rating_count": null,
+        "rating": 5,
+        "rating_count": 1,
         "installs_tier": "10+",
         "price_usd": "9.99",
         "store_title_es": "NOCTEM: Kit Cazafantasmas",
         "listing_state": "live",
-        "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.noctemapp"
+        "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.noctemapp",
+        "written_reviews": 0,
+        "reviews_checked_at": "2026-12-24"
       }
     },
     {
@@ -167,15 +185,17 @@
       "package": "com.japps.norse_oracle",
       "page": "apps/norse-rune-oracle.html",
       "play": {
-        "$comment": "Verificado el 2026-10-21 via BrowserOS neo sobre la ficha publica de Play Store (hl=es&gl=US): titulo del h1, boton de compra, aggregateRating y tier de instalaciones. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
+        "$comment": "Datos actualizados el 2026-12-24 via BrowserOS neo: rating, rating_count y resenas escritas desde Play Console; titulo, precio e instalaciones de la ficha publica. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
         "store_title": "Norse Rune Oracle",
-        "rating": null,
-        "rating_count": null,
+        "rating": 5,
+        "rating_count": 2,
         "installs_tier": "10+",
         "price_usd": "3.99",
         "store_title_es": "Oraculo Runico Nordico Futhark",
         "listing_state": "live",
-        "play_url": "https://play.google.com/store/apps/details?id=com.japps.norse_oracle"
+        "play_url": "https://play.google.com/store/apps/details?id=com.japps.norse_oracle",
+        "written_reviews": 1,
+        "reviews_checked_at": "2026-12-24"
       }
     },
     {
@@ -183,17 +203,19 @@
       "package": "com.cha0smagicklabs.zenercards",
       "page": "apps/psi-gym.html",
       "play": {
-        "$comment": "Verificado el 2026-10-21 via BrowserOS neo sobre la ficha publica de Play Store (hl=es&gl=US): titulo del h1, boton de compra, aggregateRating y tier de instalaciones. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
+        "$comment": "Datos actualizados el 2026-12-24 via BrowserOS neo: rating, rating_count y resenas escritas desde Play Console; titulo, precio e instalaciones de la ficha publica. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
         "store_title": "PSI GYM",
-        "rating": null,
-        "rating_count": null,
+        "rating": 5,
+        "rating_count": 4,
         "installs_tier": "10+",
         "price_usd": "3.99",
         "store_title_es": "PSI GYM: Zener e Intuicion",
         "listing_state": "live",
         "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.zenercards",
         "promo_price_usd": "2.99",
-        "promo_note": "Promocion activa en Play el 2026-10-21: el boton muestra 3.99 USD. El precio de lista es 3.99 USD."
+        "promo_note": "Promocion activa en Play el 2026-10-21: el boton muestra 3.99 USD. El precio de lista es 3.99 USD.",
+        "written_reviews": 4,
+        "reviews_checked_at": "2026-12-24"
       }
     },
     {
@@ -201,15 +223,17 @@
       "package": "com.cha0smagick.unofficialraiderwaite",
       "page": "apps/unofficial-rider-waite-tarot.html",
       "play": {
-        "$comment": "Verificado el 2026-10-21 via BrowserOS neo sobre la ficha publica de Play Store (hl=es&gl=US): titulo del h1, boton de compra, aggregateRating y tier de instalaciones. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
+        "$comment": "Datos actualizados el 2026-12-24 via BrowserOS neo: rating, rating_count y resenas escritas desde Play Console; titulo, precio e instalaciones de la ficha publica. price_usd es el precio de LISTA; promo_price_usd, si existe, es una promocion activa en ese momento.",
         "store_title": "Tarot Rider Waite",
-        "rating": null,
-        "rating_count": null,
+        "rating": 4.5,
+        "rating_count": 10,
         "installs_tier": "10+",
         "price_usd": "9.99",
         "store_title_es": "Tarot: Lector Rider-Waite",
         "listing_state": "live",
-        "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagick.unofficialraiderwaite"
+        "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagick.unofficialraiderwaite",
+        "written_reviews": 9,
+        "reviews_checked_at": "2026-12-24"
       }
     }
   ],

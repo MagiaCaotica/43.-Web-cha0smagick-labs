@@ -1299,9 +1299,9 @@
     </div>\
     <div class="cm-tstat-sep"></div>\
     <div class="cm-tstat">\
-      <span class="cm-tstat-num">23</span>\
+      <span class="cm-tstat-num">24</span>\
       <span class="cm-tstat-label">' + (isSpanish() ? 'Rese\u00F1as' : 'Reviews') + '</span>\
-      <span class="cm-tstat-sub">' + (isSpanish() ? 'En Sigil Maker' : 'On Sigil Maker') + '</span>\
+      <span class="cm-tstat-sub">' + (isSpanish() ? 'Valoraciones en Sigil Maker' : 'Ratings on Sigil Maker') + '</span>\
     </div>\
     <div class="cm-tstat-sep"></div>\
     <div class="cm-tstat">\
@@ -2714,11 +2714,16 @@
     if (!/\/(books|apps)\//.test(location.pathname) || document.querySelector('.cm-proof')) return;
     viralEnsureStyles();
     var es = isSpanish();
-    var badges = es
-      ? ['Pago seguro vía Hotmart', 'Descarga inmediata', 'Actualizaciones incluidas', 'Soporte directo del autor']
-      : ['Secure checkout via Hotmart', 'Instant download', 'Updates included', 'Direct author support'];
+    var isApp = /\/apps\//.test(location.pathname);
+    var badges = isApp
+      ? (es
+        ? ['Pago único vía Google Play', 'Funciona 100% offline', 'Sin anuncios ni rastreo', 'Soporte directo del autor']
+        : ['One-time payment via Google Play', 'Works 100% offline', 'No ads, no tracking', 'Direct author support'])
+      : (es
+        ? ['Pago seguro vía Hotmart', 'Descarga inmediata', 'Actualizaciones incluidas', 'Soporte directo del autor']
+        : ['Secure checkout via Hotmart', 'Instant download', 'Updates included', 'Direct author support']);
     var html = '<section class="cm-proof" aria-label="' + (es ? 'Confianza' : 'Trust') + '">' +
-      '<p class="cm-proof-title">' + (es ? 'Por qué los lectores confían' : 'Why readers trust it') + '</p>' +
+      '<p class="cm-proof-title">' + (es ? (isApp ? 'Por qué los usuarios confían' : 'Por qué los lectores confían') : (isApp ? 'Why users trust it' : 'Why readers trust it')) + '</p>' +
       '<ul class="cm-proof-badges">';
     for (var i = 0; i < badges.length; i++) html += '<li>' + viralEsc(badges[i]) + '</li>';
     html += '</ul><div class="cm-proof-quotes" hidden></div></section>';
@@ -2738,7 +2743,7 @@
       var data;
       try { data = JSON.parse(xhr.responseText); } catch (e) { return; }
       var quotes = (data && data.testimonials) || [];
-      if (!quotes.length) return;
+      if (!quotes.length || /\/apps\//.test(location.pathname)) return;
       var box = document.querySelector('.cm-proof-quotes');
       if (!box) return;
       var inner = '';

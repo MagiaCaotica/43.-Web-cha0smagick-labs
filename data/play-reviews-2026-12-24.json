@@ -1,0 +1,479 @@
+{
+  "_comment": "Reseñas de Google Play Console recogidas literalmente el 2026-12-24 con BrowserOS neo (sesión del propietario, cuenta de desarrollador Cha0smagick). rating = valoración media que muestra Play Console; rating_count = 'Usuarios' (total de valoraciones); written_reviews = 'Valoraciones con reseñas'. Los textos están en su idioma original; las traducciones del sitio se marcan como tales. No editar a mano para inventar citas.",
+  "captured_at": "2026-12-24",
+  "source": "Google Play Console > Monitorizar y mejorar > Valoraciones y reseñas > Reseñas",
+  "apps": [
+    {
+      "name": "Chaos Sigil Maker & Generator",
+      "package": "com.app.goetiansealsgeneratorapp",
+      "page": "apps/chaos-sigil-generator.html",
+      "play_url": "https://play.google.com/store/apps/details?id=com.app.goetiansealsgeneratorapp",
+      "console_app_id": "4976454808071456671",
+      "rating": 5.0,
+      "rating_count": 24,
+      "written_reviews": 15,
+      "reviews": [
+        {
+          "author": "Sp3ctraL",
+          "date": "2026-09-14",
+          "rating": 5,
+          "lang": "en",
+          "text": "very fun and customizable"
+        },
+        {
+          "author": "Laura Matta",
+          "date": "2026-09-08",
+          "rating": 5,
+          "lang": "es",
+          "text": "genial 👌🏻"
+        },
+        {
+          "author": "Alistair Atrus",
+          "date": "2026-06-05",
+          "rating": 5,
+          "lang": "en",
+          "text": "I'm a fairly experienced practitioner of sigil magick & technomancy. This app is surprisingly good, allowing for simple and quick sigil creation on the go. The sigil is generated in real time as you type your incantation, and there are a couple different options to change it's appearance, allowing you to mix and match until you find a design that resonates, along with a slider to adjust the thickness of the lines. I have already had successful results using this app for ritual purposes."
+        },
+        {
+          "author": "Macarena Castro",
+          "date": "2026-05-21",
+          "rating": 5,
+          "lang": "es",
+          "text": "Convertí una intención en símbolo… y el símbolo comenzó a hablarle directo a mi subconsciente. Esta app para crear sigilos tiene una energía increíble: intuitiva, creativa y perfecta para quienes trabajan manifestación, enfoque y magia del caos. A veces, un simple símbolo puede recordarte el poder que siempre estuvo dentro de ti."
+        },
+        {
+          "author": "Laura Mata",
+          "date": "2026-05-19",
+          "rating": 5,
+          "lang": "es",
+          "text": "Me gustó mucho la app para trabajar con el método de la rueda. Es súper intuitiva y destaca por encima de otras porque incluye muchísimos lenguajes, incluso cirílico. Ideal para trazar sigilos con total libertad lingüística. Muy recomendada."
+        },
+        {
+          "author": "Jc Poe",
+          "date": "2026-04-21",
+          "rating": 5,
+          "lang": "es",
+          "text": "Excelente APP de sigilos, felicitaciones al creador, N.O.X. 93 93 / 93"
+        },
+        {
+          "author": "Aitziber Conesa (Familiar)",
+          "date": "2026-03-21",
+          "rating": 5,
+          "lang": "es",
+          "text": "Un buen recurso si te interesa la sigilica pero el dibujo no es lo tuyo. Es bastante personalizable y efectivo. Se puede usar en una variedad de alfabetos interesante sin importar tu lengua materna o preferencia esotérica. Ademas permite adaptar el patrón y la linea, por intención o estética. Una buena herramienta sin duda."
+        },
+        {
+          "author": "car16int",
+          "date": "2026-03-20",
+          "rating": 5,
+          "lang": "es",
+          "text": "Excellente app para crear sigilos para esparcir por el cyberspacio."
+        },
+        {
+          "author": "Ezequiel Dante",
+          "date": "2026-03-17",
+          "rating": 5,
+          "lang": "es",
+          "text": "falta probarla,se mira excelente y muy atractiva"
+        },
+        {
+          "author": "fernando jose vera cernuda",
+          "date": "2026-03-13",
+          "rating": 5,
+          "lang": "es",
+          "text": "hey muy buena apk te ahorra el trabajo de crear el sigilo solo lo cargas y ya 😉"
+        },
+        {
+          "author": "Luis perla",
+          "date": "2026-03-12",
+          "rating": 5,
+          "lang": "es",
+          "text": "es un gran avance para la magia del caos y la tecnohechiceria"
+        },
+        {
+          "author": "Angel Osegueda",
+          "date": "2026-03-12",
+          "rating": 5,
+          "lang": "es",
+          "text": "Le recomiendo. Es muy sencilla de usar y el diseño es muy elegante además está en varios idiomas y para sigilizar, te permite usar varios alfabetos diferentes"
+        },
+        {
+          "author": "Raquel Chao Palacios",
+          "date": "2026-03-11",
+          "rating": 5,
+          "lang": "es",
+          "text": "genera sigilos y mantras en varios idiomas y formas lo único malo q no genera la imagen pero le puedes sacar screen xq no la guarda automatico"
+        },
+        {
+          "author": "Alex Aranda",
+          "date": "2026-03-11",
+          "rating": 5,
+          "lang": "es",
+          "text": "muy buena y recomendable para los caotes"
+        },
+        {
+          "author": "Ashkiriel al-Birufi",
+          "date": "2026-03-11",
+          "rating": 5,
+          "lang": "es",
+          "text": "Me gusta, es bastante completa en cuanto a los alfabetos (me sirve a mi que manejo varios alfabetos) y creación de sigilos rápidos. Aunque yo agregría lanopción de \"garabatear\": que haya opción de dibujar más cosas a mano alzada sobre el sigil resultante."
+        }
+      ]
+    },
+    {
+      "name": "Goetia: 72 Spirits & Sigils",
+      "package": "com.cha0smagick.sigilgeneratorfinal",
+      "page": "apps/arcana-goetia.html",
+      "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagick.sigilgeneratorfinal",
+      "console_app_id": "4975894061266798002",
+      "rating": 4.833,
+      "rating_count": 6,
+      "written_reviews": 4,
+      "reviews": [
+        {
+          "author": "Mateus Filipe",
+          "date": "2026-09-01",
+          "rating": 5,
+          "lang": "pt",
+          "text": "É um ótimo aplicativo, comprei pensando que teria a língua portuguesa inclusa, sou brasileiro, seria possível mais a frente uma atualização contendo a língua Português Brasileira ?"
+        },
+        {
+          "author": "Am",
+          "date": "2026-07-17",
+          "rating": 4,
+          "lang": "en",
+          "text": "Overall, I think this is a amazing app for the Goetia practices and getting information in a app! I think what I would suggest is adding a download sigil feature."
+        },
+        {
+          "author": "first",
+          "date": "2026-06-18",
+          "rating": 5,
+          "lang": "es",
+          "text": "Excelente aplicacion para crear tu propio talisman para tus meditaciones. gracias."
+        },
+        {
+          "author": "Gonzalo Falcón",
+          "date": "2026-06-08",
+          "rating": 5,
+          "lang": "es",
+          "text": "es de las mejores aplicaciones el pago vale completamente la pena su uso y sus sistemas están completos. muchas gracias por la oportunidad de utilizar esta App"
+        }
+      ]
+    },
+    {
+      "name": "Rider-Waite Tarot: Full Deck",
+      "package": "com.cha0smagick.unofficialraiderwaite",
+      "page": "apps/unofficial-rider-waite-tarot.html",
+      "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagick.unofficialraiderwaite",
+      "console_app_id": "4975190897612265327",
+      "rating": 4.5,
+      "rating_count": 10,
+      "written_reviews": 9,
+      "reviews": [
+        {
+          "author": "salvatore sipione",
+          "date": "2026-12-06",
+          "rating": 5,
+          "lang": "it",
+          "text": "Le carte riportano (fedelmente) le 78 immagini del mazzo Waite, pregiata e sintetica anche la ricostruzione storica del manufatto con sintetiche e chiare spiegazioni del relativo significato per ciascuna carta."
+        },
+        {
+          "author": "Jos",
+          "date": "2026-08-15",
+          "rating": 5,
+          "lang": "es",
+          "text": "Excelente app"
+        },
+        {
+          "author": "MONSTER1994ify",
+          "date": "2026-07-27",
+          "rating": 4,
+          "lang": "es",
+          "text": "es la mejor aplicación que he tenido"
+        },
+        {
+          "author": "James Wall",
+          "date": "2026-06-19",
+          "rating": 2,
+          "lang": "en",
+          "text": "Doesn't record history or stats. Card descriptions lacklustre. Can't disable reversals, which are dumb."
+        },
+        {
+          "author": "Alistair Atrus",
+          "date": "2026-06-05",
+          "rating": 5,
+          "lang": "en",
+          "text": "Surprisingly good tarot app. Several different spreads are available, and asking a question is optional. Each spread comes with brief explanation to help you interpret the cards, which can be helpful for beginners. There is also an \"encyclopedia\" to look up the meanings of individual cards, as well as a history of all past readings. There are even different card back options. Definitely would recommend, especially for beginners as a tool for learning tarot."
+        },
+        {
+          "author": "Laura Mata",
+          "date": "2026-04-03",
+          "rating": 5,
+          "lang": "es",
+          "text": "Es una app muy práctica para hacer diferentes tiradas y encontrar la respuesta que necesitamos de manera que se puede tener como guía para iniciar el día o para una consulta más profunda. En lugar de dar predicciones vacías, los textos invitan a la autoexploración, analizando no solo el significado tradicional de la carta, sino cómo este resuena con los desafíos psicológicos del presente."
+        },
+        {
+          "author": "daniela montañez rivera",
+          "date": "2026-03-23",
+          "rating": 5,
+          "lang": "es",
+          "text": "la mejor app para llevar tu tarot virtual. si vale la pena comprarlo"
+        },
+        {
+          "author": "Luis perla",
+          "date": "2026-03-15",
+          "rating": 5,
+          "lang": "es",
+          "text": "una muy buena aplicación para comenzar con el tarot,la recomiendo"
+        },
+        {
+          "author": "Raquel Chao Palacios",
+          "date": "2026-03-15",
+          "rating": 5,
+          "lang": "es",
+          "text": "muy buena app de tarot. muy completa con distintas tiradas: carta del día. pasado presente futuro. gran cruz. cruz celta. enciclopedia para aprender etc. lo único malo q veo q en la cruz celta la carta 6 nose levanta sola y pasa a la 7 x el resto todo bien 5 estrellas"
+        }
+      ]
+    },
+    {
+      "name": "Moon Phases & Lunar Calendar",
+      "package": "com.lunarapp.app",
+      "page": "apps/lunar-phase-calculator.html",
+      "play_url": "https://play.google.com/store/apps/details?id=com.lunarapp.app",
+      "console_app_id": "4974304610796653004",
+      "rating": 4.25,
+      "rating_count": 4,
+      "written_reviews": 4,
+      "reviews": [
+        {
+          "author": "Michael Day",
+          "date": "2026-11-18",
+          "rating": 2,
+          "lang": "en",
+          "text": "Even though I have the app set to English it is still giving me Spanish answers."
+        },
+        {
+          "author": "Rolando Angeloandrea Justo Gonzalez",
+          "date": "2026-07-24",
+          "rating": 5,
+          "lang": "es",
+          "text": "bastante fluida y bonita."
+        },
+        {
+          "author": "Laura Mata",
+          "date": "2026-04-03",
+          "rating": 5,
+          "lang": "es",
+          "text": "Esta app no es solo una calculadora; es un recordatorio diario de que formamos parte de algo más grande. Es la app perfecta para quienes valoran la estética, los ritmos biológicos y la introspección. Logra que el seguimiento de los astros se sienta como un ritual moderno y necesario. Me ha ayudado mucho para sintonizar con la energía lunar y los momentos propicios para curar cuarzos."
+        },
+        {
+          "author": "fernando jose vera cernuda",
+          "date": "2026-03-15",
+          "rating": 5,
+          "lang": "es",
+          "text": "donde yo vivo no se ve la luna porque hay muchos edificios con esto se cual fase ahí y poder hacer rituales con la luna correspondiente la recomiendo"
+        }
+      ]
+    },
+    {
+      "name": "ESP Test: Zener Cards & PSI",
+      "package": "com.cha0smagicklabs.zenercards",
+      "page": "apps/psi-gym.html",
+      "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.zenercards",
+      "console_app_id": "4973749450910633683",
+      "rating": 5.0,
+      "rating_count": 4,
+      "written_reviews": 4,
+      "reviews": [
+        {
+          "author": "first",
+          "date": "2026-06-18",
+          "rating": 5,
+          "lang": "es",
+          "text": "Muy buena para verificar o iniciar y aumentar tus habilidades psiquicas. gracias. recomendable."
+        },
+        {
+          "author": "Mario",
+          "date": "2026-06-18",
+          "rating": 5,
+          "lang": "es",
+          "text": "Excelente aplicación, como su nombre lo dice, es una forma de desarrollar tu intuición y desarrollar tu intuición. Certificado 👌🏽"
+        },
+        {
+          "author": "Ashkiriel al-Birufi",
+          "date": "2026-06-14",
+          "rating": 5,
+          "lang": "es",
+          "text": "Interesante app, la recomiendo 100%"
+        },
+        {
+          "author": "Luis perla",
+          "date": "2026-06-14",
+          "rating": 5,
+          "lang": "es",
+          "text": "muy buena, encima permite mejorar habilidades psíquicas"
+        }
+      ]
+    },
+    {
+      "name": "Natal Chart: Astrology Reader",
+      "package": "com.cha0smagicklabs.astralchart",
+      "page": "apps/astral-lab.html",
+      "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.astralchart",
+      "console_app_id": "4974383437027209226",
+      "rating": 4.667,
+      "rating_count": 3,
+      "written_reviews": 2,
+      "reviews": [
+        {
+          "author": "Timothy Stoddart",
+          "date": "2026-12-12",
+          "rating": 4,
+          "lang": "en",
+          "text": "Force closes often whilst reviewing chart results causing app restarts losing data"
+        },
+        {
+          "author": "Rolando Angeloandrea Justo Gonzalez",
+          "date": "2026-07-23",
+          "rating": 5,
+          "lang": "es",
+          "text": "Recomendadisima y ágil. Está en español."
+        }
+      ]
+    },
+    {
+      "name": "Eerie Roads: Paranormal Map",
+      "package": "com.cha0smagicklabs.eerieroads",
+      "page": "apps/eerieroads.html",
+      "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.eerieroads",
+      "console_app_id": "4976383804071608626",
+      "rating": 5.0,
+      "rating_count": 1,
+      "written_reviews": 1,
+      "reviews": [
+        {
+          "author": "Ashkiriel al-Birufi",
+          "date": "2026-07-23",
+          "rating": 5,
+          "lang": "es",
+          "text": "amooo 😍😍 esta interesante 😍😍"
+        }
+      ]
+    },
+    {
+      "name": "VÖLVA — Viking Rune Oracle",
+      "package": "com.japps.norse_oracle",
+      "page": "apps/norse-rune-oracle.html",
+      "play_url": "https://play.google.com/store/apps/details?id=com.japps.norse_oracle",
+      "console_app_id": "4972638875906310110",
+      "rating": 5.0,
+      "rating_count": 2,
+      "written_reviews": 1,
+      "reviews": [
+        {
+          "author": "linguista Monboddo",
+          "date": "2026-03-23",
+          "rating": 5,
+          "lang": "es",
+          "text": "Es una aplicación muy interesante porque de manera simple te permite acercarte al sistema runico de lectura del alfabeto Futhark antiguo... Realmente la recomiendo con 5 estrellas, sobre todo para quienes se inician en este sistema"
+        }
+      ]
+    },
+    {
+      "name": "Dream Machine: Lucid Dreams",
+      "package": "com.cha0smagick.dreammachine",
+      "page": "apps/dream-machine.html",
+      "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagick.dreammachine",
+      "console_app_id": "4974074372622033139",
+      "rating": 5.0,
+      "rating_count": 1,
+      "written_reviews": 1,
+      "reviews": [
+        {
+          "author": "Luis perla",
+          "date": "2026-06-28",
+          "rating": 5,
+          "lang": "es",
+          "text": "muy buena app, es la primera y un parteaguas"
+        }
+      ]
+    },
+    {
+      "name": "NOCTEM: Ghost Hunting Toolkit",
+      "package": "com.cha0smagicklabs.noctemapp",
+      "page": "apps/noctem-tools.html",
+      "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.noctemapp",
+      "console_app_id": "4972962732317092613",
+      "rating": 5.0,
+      "rating_count": 1,
+      "written_reviews": 0,
+      "reviews": []
+    },
+    {
+      "name": "Lucid Dream: Astral Projection",
+      "package": "com.cha0smagicklabs.luciddreamer",
+      "page": "apps/lucid-dream.html",
+      "play_url": "https://play.google.com/store/apps/details?id=com.cha0smagicklabs.luciddreamer",
+      "console_app_id": "4974860198514695232",
+      "rating": null,
+      "rating_count": 0,
+      "written_reviews": 0,
+      "reviews": []
+    },
+    {
+      "name": "I Ching Oracle: 64 Hexagrams",
+      "package": "com.app.ichingoracle",
+      "page": "apps/iching-oracle.html",
+      "play_url": "https://play.google.com/store/apps/details?id=com.app.ichingoracle",
+      "console_app_id": "4973400582527921868",
+      "rating": null,
+      "rating_count": 0,
+      "written_reviews": 0,
+      "reviews": []
+    },
+    {
+      "name": "Oracos: Horoscope & Astrology",
+      "package": "com.cha0smagicklabs.oracos",
+      "page": null,
+      "play_url": null,
+      "console_app_id": "4972258997183884929",
+      "in_catalog": false,
+      "rating": null,
+      "rating_count": 0,
+      "written_reviews": 0,
+      "reviews": []
+    },
+    {
+      "name": "ArcheoKit: field archaeology",
+      "package": "com.cha0smagicklabs.archeokit",
+      "page": null,
+      "play_url": null,
+      "console_app_id": "4973239035488297315",
+      "in_catalog": false,
+      "rating": null,
+      "rating_count": 0,
+      "written_reviews": 0,
+      "reviews": []
+    },
+    {
+      "name": "Holy Faith: Offline Bible",
+      "package": null,
+      "page": null,
+      "play_url": null,
+      "console_app_id": "4975940235402295624",
+      "in_catalog": false,
+      "rating": null,
+      "rating_count": 0,
+      "written_reviews": 0,
+      "reviews": []
+    }
+  ],
+  "studio_totals": {
+    "apps_in_catalog": 12,
+    "apps_with_ratings": 10,
+    "apps_with_written_reviews": 9,
+    "total_ratings": 56,
+    "weighted_average": 4.82,
+    "total_written_reviews": 41
+  }
+}
