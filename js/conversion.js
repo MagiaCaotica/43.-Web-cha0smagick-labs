@@ -1174,23 +1174,36 @@
       facebook: '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 3.925 23.094 9.101 24v-8.437H6.627v-3.49h2.474V9.9c0-3.476 2.06-5.398 5.22-5.398 1.512 0 3.093.271 3.093.271v3.42h-1.743c-1.717 0-2.252 1.072-2.252 2.171v2.607h3.833l-.612 3.49h-3.22V24C20.075 23.094 24 18.1 24 12.073"/></svg>',
       reddit: '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.633 4.906 1.544.604-.48 1.354-.76 2.174-.76 1.863 0 3.374 1.51 3.374 3.373a3.36 3.36 0 0 1-1.352 2.695c.064.27.1.558.1.846 0 3.22-3.604 5.834-8.05 5.834-4.444 0-8.05-2.614-8.05-5.834 0-.285.034-.57.094-.838A3.36 3.36 0 0 1 3.754 12c0-1.863 1.51-3.373 3.373-3.373.813 0 1.554.275 2.154.736 1.406-.89 3.033-1.44 4.823-1.516l.949-4.437a.3.3 0 0 1 .186-.222l3.664-1.039a.3.3 0 0 1 .237.028zm-3.609 7.48a.44.44 0 0 0-.462.442c0 .245.2.442.462.442s.462-.197.462-.442a.44.44 0 0 0-.462-.442zm5.022.008a.44.44 0 0 0-.462.443c0 .244.2.441.462.441s.462-.197.462-.441a.44.44 0 0 0-.462-.443zm-5.022 1.537c-.521 0-.867.604-.867 1.359 0 .754.346 1.358.867 1.358s.867-.604.867-1.358c0-.755-.346-1.359-.867-1.359zm5.022.008c-.521 0-.867.604-.867 1.359 0 .754.346 1.358.867 1.358s.867-.604.867-1.358c0-.755-.346-1.359-.867-1.359zm-3.552 3.047a2.12 2.12 0 0 0-.604.096c-.558.2-1.008.667-1.216 1.254a3.1 3.1 0 0 0 3.623-.003 2.17 2.17 0 0 0-1.803-1.347z"/></svg>',
       telegram: '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>',
+      instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>',
+      tiktok: '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M16.5 3c.4 2.1 1.8 3.6 3.9 3.9v3.1c-1.5 0-2.9-.5-3.9-1.3v6.1c0 3.4-2.8 6.2-6.2 6.2S4.1 18.2 4.1 14.8s2.8-6.2 6.2-6.2c.4 0 .8 0 1.2.1v3.2c-.4-.1-.8-.2-1.2-.2-1.7 0-3 1.3-3 3s1.3 3 3 3 3-1.3 3-3V3h3.2z"/></svg>',
+      linkedin: '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3-.02-3-1.83-3-1.83 0-2.12 1.43-2.12 2.9V21H9z"/></svg>',
+      email: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
       link: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="18" height="18" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>'
     };
 
-    // window.open target URLs (600x500 popup, wired below)
+    // Share targets. Instagram and TikTok have no public web share intent;
+    // they copy the link and open the platform so the visitor can paste it.
     var NETS = [
       { key: 'x', label: 'X', cls: 'cm-social-x', href: 'https://twitter.com/intent/tweet?text=' + title + '&url=' + url },
-      { key: 'pinterest', label: 'Pinterest', cls: 'cm-social-pin', href: 'https://pinterest.com/pin/create/button/?url=' + url + '&description=' + description },
+      { key: 'facebook', label: 'Facebook', cls: 'cm-social-fb', href: 'https://www.facebook.com/sharer/sharer.php?u=' + url },
+      { key: 'telegram', label: 'Telegram', cls: 'cm-social-tg', href: 'https://t.me/share/url?url=' + url + '&text=' + title },
       { key: 'whatsapp', label: 'WhatsApp', cls: 'cm-social-wa', href: 'https://wa.me/?text=' + encodeURIComponent(rawTitle + ' ' + rawUrl) },
-      { key: 'facebook', label: 'Facebook', cls: 'cm-social-fb', href: 'https://www.facebook.com/sharer/sharer.php?u=' + url }
+      { key: 'instagram', label: 'Instagram', cls: 'cm-social-ig', action: 'instagram' },
+      { key: 'tiktok', label: 'TikTok', cls: 'cm-social-tt', action: 'tiktok' },
+      { key: 'reddit', label: 'Reddit', cls: 'cm-social-rd', href: 'https://www.reddit.com/submit?url=' + url + '&title=' + title },
+      { key: 'pinterest', label: 'Pinterest', cls: 'cm-social-pin', href: 'https://pinterest.com/pin/create/button/?url=' + url + '&description=' + description },
+      { key: 'linkedin', label: 'LinkedIn', cls: 'cm-social-li', href: 'https://www.linkedin.com/sharing/share-offsite/?url=' + url },
+      { key: 'email', label: 'Email', cls: 'cm-social-mail', href: 'mailto:?subject=' + title + '&body=' + encodeURIComponent(rawTitle + ' — ' + rawUrl) },
+      { key: 'copy', label: isSpanish() ? 'Copiar enlace' : 'Copy link', cls: 'cm-social-copy', action: 'copy' }
     ];
-
-    var buttons = NETS.map(function (n) {
-      return '<a href="' + n.href + '" target="_blank" rel="noopener" ' +
-        'data-cm-share="' + n.key + '" class="cm-social-btn ' + n.cls + '" ' +
-        'aria-label="Share on ' + n.label + '">' + ICONS[n.key] +
-        '<span>' + n.label + '</span></a>';
-    }).join('');
+    function netHtml(n) {
+      var label = (n.action === 'instagram' || n.action === 'tiktok') ? 'Share on ' + n.label + ' (copies link & opens ' + n.label + ')' : n.label;
+      if (n.action) {
+        return '<button type="button" data-cm-share="' + n.key + '" class="cm-social-btn ' + n.cls + '" aria-label="' + label + '" title="' + label + '">' + ICONS[n.key] + '<span>' + n.label + '</span></button>';
+      }
+      return '<a href="' + n.href + '" target="_blank" rel="noopener" data-cm-share="' + n.key + '" class="cm-social-btn ' + n.cls + '" aria-label="' + label + '" title="' + label + '">' + ICONS[n.key] + '<span>' + n.label + '</span></a>';
+    }
+    var buttons = NETS.map(netHtml).join('');
 
     var label = isSpanish() ? 'Comparte este art\u00EDculo:' : 'Share this article:';
 
@@ -1218,6 +1231,10 @@
                   : /facebook\.com/.test(h) ? 'facebook'
                   : /reddit\.com/.test(h) ? 'reddit'
                   : /t\.me|telegram/.test(h) ? 'telegram'
+                  : /instagram\.com/.test(h) ? 'instagram'
+                  : /tiktok\.com/.test(h) ? 'tiktok'
+                  : /linkedin\.com/.test(h) ? 'linkedin'
+                  : /^mailto:/.test(h) ? 'email'
                   : 'link';
           a.setAttribute('data-cm-share', key);
           a.classList.add('share-btn');
@@ -1226,19 +1243,14 @@
           if (!a.getAttribute('title')) a.setAttribute('title', a.getAttribute('aria-label'));
         });
 
-        // Add any of our four networks that the template omitted.
+        // Add any missing network, including Instagram, TikTok, LinkedIn, email and copy link.
         var present = {};
-        Array.prototype.forEach.call(host.querySelectorAll('a[data-cm-share]'), function (a) {
+        Array.prototype.forEach.call(host.querySelectorAll('[data-cm-share]'), function (a) {
           present[a.getAttribute('data-cm-share')] = true;
         });
         var missing = NETS.filter(function (n) { return !present[n.key]; });
         if (missing.length) {
-          host.insertAdjacentHTML('beforeend', missing.map(function (n) {
-            return '<a href="' + n.href + '" target="_blank" rel="noopener" ' +
-              'data-cm-share="' + n.key + '" class="cm-social-btn ' + n.cls + '" ' +
-              'aria-label="Share on ' + n.label + '">' + ICONS[n.key] +
-              '<span>' + n.label + '</span></a>';
-          }).join(''));
+          host.insertAdjacentHTML('beforeend', missing.map(netHtml).join(''));
         }
       } else {
         // Empty container — fill it.
@@ -1275,12 +1287,30 @@
   function bindShareClicks(scope) {
     if (!scope) return;
     scope.addEventListener('click', function (e) {
-      var a = e.target.closest && e.target.closest('a[data-cm-share]');
+      var a = e.target.closest && e.target.closest('[data-cm-share]');
       if (!a) return;
+      var key = a.getAttribute('data-cm-share');
+      var shareUrl = window.location.href;
+      if (key === 'copy' || key === 'instagram' || key === 'tiktok') {
+        e.preventDefault();
+        var done = function () {};
+        try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(shareUrl).then(done, done); } catch (err) {}
+        if (key === 'instagram' || key === 'tiktok') {
+          window.open(key === 'instagram' ? 'https://www.instagram.com/' : 'https://www.tiktok.com/', 'cm_share_win', 'width=600,height=500,noopener,scrollbars=yes,resizable=yes');
+        } else {
+          a.setAttribute('title', 'Link copied'); a.setAttribute('aria-label', 'Link copied');
+        }
+        track('share', { method: key, content_type: getPageType(), item_id: location.pathname });
+        return;
+      }
+      if (key === 'email') {
+        track('share', { method: key, content_type: getPageType(), item_id: location.pathname });
+        return; // let mailto proceed
+      }
       e.preventDefault();
       window.open(a.href, 'cm_share_win', 'width=600,height=500,noopener,scrollbars=yes,resizable=yes');
       track('share', {
-        method: a.getAttribute('data-cm-share'),
+        method: key,
         content_type: getPageType(),
         item_id: location.pathname
       });
@@ -2221,6 +2251,9 @@
 }\
 .cm-social-buttons {\
   display: flex;\
+  flex-wrap: wrap;\
+  justify-content: center;\
+  align-items: center;\
   gap: 0.5rem;\
 }\
 .cm-social-btn {\
@@ -2558,16 +2591,16 @@
     if (document.getElementById('cm-viral-styles')) return;
     var css = '' +
       '.cm-share-bar{margin:28px 0;padding:18px 20px;border:1px solid rgba(214,173,85,.22);' +
-      'border-radius:14px;background:linear-gradient(180deg,#12100c,#0b0a08);color:#f6f2e9;}' +
-      '.cm-share-title{font:700 13px/1.3 Helvetica,Arial,sans-serif;color:#d6ad55;' +
+      'border-radius:14px;background:linear-gradient(180deg,#12100c,#0b0a08);color:#f6f2e9;text-align:center;}' +
+      '.cm-share-title{font:700 13px/1.3 Helvetica,Arial,sans-serif;color:#d6ad55;text-align:center;' +
       'text-transform:uppercase;letter-spacing:.12em;margin:0 0 12px;}' +
-      '.cm-share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;}' +
-      '.cm-share-btn{display:inline-flex;align-items:center;gap:7px;padding:10px 14px;border-radius:999px;' +
+      '.cm-share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;}' +
+      '.cm-share-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:10px 14px;border-radius:999px;' +
       'border:1px solid rgba(214,173,85,.28);background:rgba(214,173,85,.06);color:#e8cf8a !important;' +
       'font:600 13px Helvetica,Arial,sans-serif;cursor:pointer;text-decoration:none;min-height:42px;transition:background .16s ease,color .16s ease,border-color .16s ease;}' +
       '.cm-share-btn svg{width:17px;height:17px;flex-shrink:0;}' +
       '.cm-share-btn:hover,.cm-share-btn:focus-visible{background:#d6ad55 !important;border-color:#f0d28a;color:#14100a !important;}' +
-      '.cm-share-note{margin:10px 0 0;font:400 12px/1.5 Helvetica,Arial,sans-serif;color:#9b9386;}' +
+      '.cm-share-note{margin:10px 0 0;font:400 12px/1.5 Helvetica,Arial,sans-serif;color:#9b9386;text-align:center;}' +
       '.cm-proof{margin:26px 0;padding:18px 20px;border:1px solid rgba(53,196,217,.3);' +
       'border-radius:14px;background:rgba(19,26,58,.7);color:#F5F7FF;}' +
       '.cm-proof-title{font:700 14px Helvetica,Arial,sans-serif;color:#35C4D9;' +
@@ -2595,15 +2628,32 @@
       copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>',
       wa: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg>',
       x: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>',
+      fb: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 3.925 23.094 9.101 24v-8.437H6.627v-3.49h2.474V9.9c0-3.476 2.06-5.398 5.22-5.398 1.512 0 3.093.271 3.093.271v3.42h-1.743c-1.717 0-2.252 1.072-2.252 2.171v2.607h3.833l-.612 3.49h-3.22V24C20.075 23.094 24 18.1 24 12.073"/></svg>',
+      tg: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>',
+      rd: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.633 4.906 1.544.604-.48 1.354-.76 2.174-.76 1.863 0 3.374 1.51 3.374 3.373a3.36 3.36 0 0 1-1.352 2.695c.064.27.1.558.1.846 0 3.22-3.604 5.834-8.05 5.834-4.444 0-8.05-2.614-8.05-5.834 0-.285.034-.57.094-.838A3.36 3.36 0 0 1 3.754 12c0-1.863 1.51-3.373 3.373-3.373.813 0 1.554.275 2.154.736 1.406-.89 3.033-1.44 4.823-1.516l.949-4.437a.3.3 0 0 1 .186-.222l3.664-1.039a.3.3 0 0 1 .237.028z"/></svg>',
+      ig: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>',
+      tt: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 3c.4 2.1 1.8 3.6 3.9 3.9v3.1c-1.5 0-2.9-.5-3.9-1.3v6.1c0 3.4-2.8 6.2-6.2 6.2S4.1 18.2 4.1 14.8s2.8-6.2 6.2-6.2c.4 0 .8 0 1.2.1v3.2c-.4-.1-.8-.2-1.2-.2-1.7 0-3 1.3-3 3s1.3 3 3 3 3-1.3 3-3V3h3.2z"/></svg>',
       png: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>'
     };
+    var sharePage = encodeURIComponent(location.href), shareTitle = encodeURIComponent(document.title || 'Cha0smagick Labs');
+    function barLink(key, label, href, icon) {
+      return '<a class="cm-share-btn" data-share="' + key + '" target="_blank" rel="noopener" href="' + href + '">' + icon + '<span>' + label + '</span></a>';
+    }
+    function barButton(key, label, icon) {
+      return '<button type="button" class="cm-share-btn" data-share="' + key + '">' + icon + '<span>' + label + '</span></button>';
+    }
     return '<div class="cm-share-bar" data-cm-share="' + viralEsc(slug) + '">' +
       '<p class="cm-share-title">' + t.title + '</p>' +
       '<div class="cm-share-row">' +
-      '<button type="button" class="cm-share-btn" data-share="copy">' + IC.copy + '<span>' + t.copy + '</span></button>' +
-      '<a class="cm-share-btn" data-share="wa" target="_blank" rel="noopener" href="https://wa.me/?text=' + text + '%20' + url + '">' + IC.wa + '<span>' + t.wa + '</span></a>' +
-      '<a class="cm-share-btn" data-share="x" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=' + text + '&url=' + url + '">' + IC.x + '<span>' + t.x + '</span></a>' +
-      '<button type="button" class="cm-share-btn" data-share="png">' + IC.png + '<span>' + t.png + '</span></button>' +
+      barButton('copy', t.copy, IC.copy) +
+      barLink('wa', t.wa, 'https://wa.me/?text=' + text + '%20' + url, IC.wa) +
+      barLink('tg', 'Telegram', 'https://t.me/share/url?url=' + sharePage + '&text=' + shareTitle, IC.tg) +
+      barLink('fb', 'Facebook', 'https://www.facebook.com/sharer/sharer.php?u=' + sharePage, IC.fb) +
+      barLink('x', t.x, 'https://twitter.com/intent/tweet?text=' + text + '&url=' + url, IC.x) +
+      barButton('instagram', 'Instagram', IC.ig) +
+      barButton('tiktok', 'TikTok', IC.tt) +
+      barLink('reddit', 'Reddit', 'https://www.reddit.com/submit?url=' + sharePage + '&title=' + shareTitle, IC.rd) +
+      barButton('png', t.png, IC.png) +
       '</div><p class="cm-share-note">' + t.note + '</p></div>';
   }
 
@@ -2677,7 +2727,7 @@
     if (!slug || document.querySelector('.cm-share-bar')) return;
     viralEnsureStyles();
     var host = viralHost();
-    var lang = isSpanish() ? 'en' : 'es';
+    var lang = isSpanish() ? 'es' : 'en';
     host.insertAdjacentHTML('afterend', viralShareBarHtml(slug, lang));
     var bar = document.querySelector('.cm-share-bar');
     if (!bar) return;
@@ -2687,11 +2737,19 @@
       var method = el.getAttribute('data-share');
       var url = viralShareUrl(slug);
       track('share_artifact', { method: method, tool_id: slug });
+      if (method === 'instagram' || method === 'tiktok') {
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url);
+        window.open(method === 'instagram' ? 'https://www.instagram.com/' : 'https://www.tiktok.com/', '_blank', 'noopener');
+        return;
+      }
       if (method === 'copy') {
         var done = function () {
+          var span = el.querySelector('span');
           var original = lang === 'en' ? 'Copy link' : 'Copiar enlace';
-          el.textContent = lang === 'en' ? 'Copied!' : '¡Copiado!';
-          setTimeout(function () { el.textContent = original; }, 1600);
+          if (span) {
+            span.textContent = lang === 'en' ? 'Copied!' : '¡Copiado!';
+            setTimeout(function () { span.textContent = original; }, 1600);
+          }
         };
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(url).then(done, done);
