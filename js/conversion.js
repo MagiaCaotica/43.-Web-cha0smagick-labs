@@ -1168,10 +1168,13 @@
     );
 
     var ICONS = {
-      x: '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>',
-      pinterest: '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0a12 12 0 0 0-4.36 23.17c-.1-.79-.2-2.02.04-2.89.22-.79 1.4-5.69 1.4-5.69s-.36-.72-.36-1.78c0-1.67.97-2.92 2.18-2.92 1.03 0 1.53.77 1.53 1.7 0 1.03-.66 2.58-1 4.01-.28 1.2.6 2.18 1.78 2.18 2.14 0 3.78-2.25 3.78-5.5 0-2.88-2.07-4.89-5.02-4.89-3.42 0-5.43 2.56-5.43 5.22 0 1.03.4 2.14.89 2.74a.36.36 0 0 1 .08.34l-.33 1.35c-.05.22-.17.27-.4.16-1.5-.7-2.44-2.88-2.44-4.64 0-3.78 2.74-7.25 7.92-7.25 4.15 0 7.38 2.96 7.38 6.92 0 4.13-2.6 7.45-6.22 7.45-1.21 0-2.35-.63-2.74-1.38l-.75 2.85c-.27 1.04-1 2.35-1.49 3.14A12 12 0 1 0 12 0z"/></svg>',
-      whatsapp: '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 6.99 2.896 9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.885-9.887 9.885M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.892c0 2.096.549 4.142 1.595 5.945L0 24l6.335-1.652a12.02 12.02 0 0 0 5.71 1.447h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.495-8.411"/></svg>',
-      facebook: '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 3.925 23.094 9.101 24v-8.437H6.627v-3.49h2.474V9.9c0-3.476 2.06-5.398 5.22-5.398 1.512 0 3.093.271 3.093.271v3.42h-1.743c-1.717 0-2.252 1.072-2.252 2.171v2.607h3.833l-.612 3.49h-3.22V24C20.075 23.094 24 18.1 24 12.073"/></svg>'
+      x: '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>',
+      pinterest: '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M12 0a12 12 0 0 0-4.36 23.17c-.1-.79-.2-2.02.04-2.89.22-.79 1.4-5.69 1.4-5.69s-.36-.72-.36-1.78c0-1.67.97-2.92 2.18-2.92 1.03 0 1.53.77 1.53 1.7 0 1.03-.66 2.58-1 4.01-.28 1.2.6 2.18 1.78 2.18 2.14 0 3.78-2.25 3.78-5.5 0-2.88-2.07-4.89-5.02-4.89-3.42 0-5.43 2.56-5.43 5.22 0 1.03.4 2.14.89 2.74a.36.36 0 0 1 .08.34l-.33 1.35c-.05.22-.17.27-.4.16-1.5-.7-2.44-2.88-2.44-4.64 0-3.78 2.74-7.25 7.92-7.25 4.15 0 7.38 2.96 7.38 6.92 0 4.13-2.6 7.45-6.22 7.45-1.21 0-2.35-.63-2.74-1.38l-.75 2.85c-.27 1.04-1 2.35-1.49 3.14A12 12 0 1 0 12 0z"/></svg>',
+      whatsapp: '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 6.99 2.896 9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.885-9.887 9.885M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.892c0 2.096.549 4.142 1.595 5.945L0 24l6.335-1.652a12.02 12.02 0 0 0 5.71 1.447h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.495-8.411"/></svg>',
+      facebook: '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 3.925 23.094 9.101 24v-8.437H6.627v-3.49h2.474V9.9c0-3.476 2.06-5.398 5.22-5.398 1.512 0 3.093.271 3.093.271v3.42h-1.743c-1.717 0-2.252 1.072-2.252 2.171v2.607h3.833l-.612 3.49h-3.22V24C20.075 23.094 24 18.1 24 12.073"/></svg>',
+      reddit: '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.633 4.906 1.544.604-.48 1.354-.76 2.174-.76 1.863 0 3.374 1.51 3.374 3.373a3.36 3.36 0 0 1-1.352 2.695c.064.27.1.558.1.846 0 3.22-3.604 5.834-8.05 5.834-4.444 0-8.05-2.614-8.05-5.834 0-.285.034-.57.094-.838A3.36 3.36 0 0 1 3.754 12c0-1.863 1.51-3.373 3.373-3.373.813 0 1.554.275 2.154.736 1.406-.89 3.033-1.44 4.823-1.516l.949-4.437a.3.3 0 0 1 .186-.222l3.664-1.039a.3.3 0 0 1 .237.028zm-3.609 7.48a.44.44 0 0 0-.462.442c0 .245.2.442.462.442s.462-.197.462-.442a.44.44 0 0 0-.462-.442zm5.022.008a.44.44 0 0 0-.462.443c0 .244.2.441.462.441s.462-.197.462-.441a.44.44 0 0 0-.462-.443zm-5.022 1.537c-.521 0-.867.604-.867 1.359 0 .754.346 1.358.867 1.358s.867-.604.867-1.358c0-.755-.346-1.359-.867-1.359zm5.022.008c-.521 0-.867.604-.867 1.359 0 .754.346 1.358.867 1.358s.867-.604.867-1.358c0-.755-.346-1.359-.867-1.359zm-3.552 3.047a2.12 2.12 0 0 0-.604.096c-.558.2-1.008.667-1.216 1.254a3.1 3.1 0 0 0 3.623-.003 2.17 2.17 0 0 0-1.803-1.347z"/></svg>',
+      telegram: '<svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>',
+      link: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="18" height="18" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>'
     };
 
     // window.open target URLs (600x500 popup, wired below)
@@ -1214,8 +1217,13 @@
                   : /wa\.me|whatsapp/.test(h) ? 'whatsapp'
                   : /facebook\.com/.test(h) ? 'facebook'
                   : /reddit\.com/.test(h) ? 'reddit'
-                  : 'other';
+                  : /t\.me|telegram/.test(h) ? 'telegram'
+                  : 'link';
           a.setAttribute('data-cm-share', key);
+          a.classList.add('share-btn');
+          if (!a.querySelector('svg')) a.insertAdjacentHTML('afterbegin', ICONS[key] || ICONS.link);
+          if (!a.getAttribute('aria-label')) a.setAttribute('aria-label', a.getAttribute('title') || ('Share on ' + key));
+          if (!a.getAttribute('title')) a.setAttribute('title', a.getAttribute('aria-label'));
         });
 
         // Add any of our four networks that the template omitted.
@@ -2549,16 +2557,17 @@
   function viralEnsureStyles() {
     if (document.getElementById('cm-viral-styles')) return;
     var css = '' +
-      '.cm-share-bar{margin:28px 0;padding:18px 20px;border:1px solid rgba(255,176,58,.35);' +
-      'border-radius:14px;background:rgba(19,26,58,.85);color:#F5F7FF;}' +
-      '.cm-share-title{font:700 15px/1.3 Helvetica,Arial,sans-serif;color:#FFB03A;' +
-      'text-transform:uppercase;letter-spacing:.08em;margin:0 0 10px;}' +
-      '.cm-share-row{display:flex;flex-wrap:wrap;gap:8px;}' +
-      '.cm-share-btn{display:inline-block;padding:9px 14px;border-radius:999px;' +
-      'border:1px solid rgba(245,247,255,.25);background:#131A3A;color:#F5F7FF;' +
-      'font:600 13px Helvetica,Arial,sans-serif;cursor:pointer;text-decoration:none;}' +
-      '.cm-share-btn:hover{border-color:#FFB03A;color:#FFB03A;}' +
-      '.cm-share-note{margin:8px 0 0;font:400 12px/1.5 Helvetica,Arial,sans-serif;color:#8A93B8;}' +
+      '.cm-share-bar{margin:28px 0;padding:18px 20px;border:1px solid rgba(214,173,85,.22);' +
+      'border-radius:14px;background:linear-gradient(180deg,#12100c,#0b0a08);color:#f6f2e9;}' +
+      '.cm-share-title{font:700 13px/1.3 Helvetica,Arial,sans-serif;color:#d6ad55;' +
+      'text-transform:uppercase;letter-spacing:.12em;margin:0 0 12px;}' +
+      '.cm-share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;}' +
+      '.cm-share-btn{display:inline-flex;align-items:center;gap:7px;padding:10px 14px;border-radius:999px;' +
+      'border:1px solid rgba(214,173,85,.28);background:rgba(214,173,85,.06);color:#e8cf8a !important;' +
+      'font:600 13px Helvetica,Arial,sans-serif;cursor:pointer;text-decoration:none;min-height:42px;transition:background .16s ease,color .16s ease,border-color .16s ease;}' +
+      '.cm-share-btn svg{width:17px;height:17px;flex-shrink:0;}' +
+      '.cm-share-btn:hover,.cm-share-btn:focus-visible{background:#d6ad55 !important;border-color:#f0d28a;color:#14100a !important;}' +
+      '.cm-share-note{margin:10px 0 0;font:400 12px/1.5 Helvetica,Arial,sans-serif;color:#9b9386;}' +
       '.cm-proof{margin:26px 0;padding:18px 20px;border:1px solid rgba(53,196,217,.3);' +
       'border-radius:14px;background:rgba(19,26,58,.7);color:#F5F7FF;}' +
       '.cm-proof-title{font:700 14px Helvetica,Arial,sans-serif;color:#35C4D9;' +
@@ -2582,13 +2591,19 @@
       : { title: 'Share your result', copy: 'Copy link', wa: 'WhatsApp', x: 'X', png: 'Download image', note: 'Your result becomes a branded image with the link: share it and someone else discovers the tool.' };
     var url = encodeURIComponent(viralShareUrl(slug));
     var text = encodeURIComponent(es ? 'Mi resultado en Cha0smagick Labs' : 'My result on Cha0smagick Labs');
+    var IC = {
+      copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>',
+      wa: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg>',
+      x: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>',
+      png: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>'
+    };
     return '<div class="cm-share-bar" data-cm-share="' + viralEsc(slug) + '">' +
       '<p class="cm-share-title">' + t.title + '</p>' +
       '<div class="cm-share-row">' +
-      '<button type="button" class="cm-share-btn" data-share="copy">' + t.copy + '</button>' +
-      '<a class="cm-share-btn" data-share="wa" target="_blank" rel="noopener" href="https://wa.me/?text=' + text + '%20' + url + '">' + t.wa + '</a>' +
-      '<a class="cm-share-btn" data-share="x" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=' + text + '&url=' + url + '">' + t.x + '</a>' +
-      '<button type="button" class="cm-share-btn" data-share="png">' + t.png + '</button>' +
+      '<button type="button" class="cm-share-btn" data-share="copy">' + IC.copy + '<span>' + t.copy + '</span></button>' +
+      '<a class="cm-share-btn" data-share="wa" target="_blank" rel="noopener" href="https://wa.me/?text=' + text + '%20' + url + '">' + IC.wa + '<span>' + t.wa + '</span></a>' +
+      '<a class="cm-share-btn" data-share="x" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=' + text + '&url=' + url + '">' + IC.x + '<span>' + t.x + '</span></a>' +
+      '<button type="button" class="cm-share-btn" data-share="png">' + IC.png + '<span>' + t.png + '</span></button>' +
       '</div><p class="cm-share-note">' + t.note + '</p></div>';
   }
 

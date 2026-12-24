@@ -1,0 +1,642 @@
+[
+  {
+    "id": 1,
+    "pinyin": "Qián",
+    "name": "The Creative",
+    "judgment": "Sublime success through perseverance.",
+    "image": "The movement of heaven is full of power.",
+    "keyword": "Creation, Strength, Initiative",
+    "advice": "Summon your inner strength. Now is the time for bold action. Trust in your creative power and move forward with confidence.",
+    "binary": "111111"
+  },
+  {
+    "id": 2,
+    "pinyin": "Kūn",
+    "name": "The Receptive",
+    "judgment": "Sublime success. Furthering through the perseverance of a mare.",
+    "image": "The earth's condition is receptive devotion.",
+    "keyword": "Receptivity, Devotion, Yielding",
+    "advice": "Practice surrender and receptivity. Let things unfold naturally without forcing outcomes. There is great power in yielding.",
+    "binary": "000000"
+  },
+  {
+    "id": 3,
+    "pinyin": "Zhūn",
+    "name": "Difficulty at the Beginning",
+    "judgment": "Sublime success. Furthering through perseverance.",
+    "image": "Clouds and thunder: order out of confusion.",
+    "keyword": "Beginning, Struggle, Birth",
+    "advice": "Every beginning is difficult. Push through the initial chaos with patience and perseverance.",
+    "binary": "100010"
+  },
+  {
+    "id": 4,
+    "pinyin": "Méng",
+    "name": "Youthful Folly",
+    "judgment": "Youthful folly has success. The young fool seeks me.",
+    "image": "A spring wells up at the foot of the mountain.",
+    "keyword": "Inexperience, Learning, Growth",
+    "advice": "Embrace your beginner's mind. Ask questions and seek guidance from those wiser. True wisdom comes from acknowledging what you do not know.",
+    "binary": "010001"
+  },
+  {
+    "id": 5,
+    "pinyin": "Xū",
+    "name": "Waiting",
+    "judgment": "Waiting. Success through perseverance.",
+    "image": "Clouds rise up to heaven: enjoy and stay joyous.",
+    "keyword": "Patience, Timing, Nourishment",
+    "advice": "The time is not yet ripe. Wait with trust and patience. Nourish yourself and prepare while the natural rhythm unfolds.",
+    "binary": "111010"
+  },
+  {
+    "id": 6,
+    "pinyin": "Sòng",
+    "name": "Conflict",
+    "judgment": "Conflict. Cautious halt halfway brings good fortune.",
+    "image": "Heaven and water go opposite ways.",
+    "keyword": "Dispute, Opposition, Caution",
+    "advice": "Avoid unnecessary conflict. If you find yourself in dispute, seek resolution through compromise.",
+    "binary": "010111"
+  },
+  {
+    "id": 7,
+    "pinyin": "Shī",
+    "name": "The Army",
+    "judgment": "The Army needs perseverance and a strong leader.",
+    "image": "In the middle of the earth is water.",
+    "keyword": "Discipline, Organization, Leadership",
+    "advice": "Organize your resources and lead with discipline. A strong structure is needed to achieve your goals.",
+    "binary": "010000"
+  },
+  {
+    "id": 8,
+    "pinyin": "Bǐ",
+    "name": "Holding Together",
+    "judgment": "Holding together brings good fortune.",
+    "image": "On the earth is water: the image of union.",
+    "keyword": "Union, Harmony, Fellowship",
+    "advice": "Seek connection with others who share your values. There is strength in unity.",
+    "binary": "000010"
+  },
+  {
+    "id": 9,
+    "pinyin": "Xiǎo Xù",
+    "name": "Small Taming",
+    "judgment": "Taming power of the small. Success.",
+    "image": "The wind drives across heaven: refine character.",
+    "keyword": "Gentle Power, Refinement, Patience",
+    "advice": "Small, persistent efforts will yield great results. Refine your character through patience.",
+    "binary": "111011"
+  },
+  {
+    "id": 10,
+    "pinyin": "Lǚ",
+    "name": "Treading",
+    "judgment": "Treading on the tail of the tiger. It does not bite. Success.",
+    "image": "Heaven above, lake below: discriminate high and low.",
+    "keyword": "Conduct, Caution, Respect",
+    "advice": "Walk with awareness and respect for the situation. Even dangerous situations can be navigated with proper conduct.",
+    "binary": "110111"
+  },
+  {
+    "id": 11,
+    "pinyin": "Tài",
+    "name": "Peace",
+    "judgment": "Peace. Small departs, great approaches. Success.",
+    "image": "Heaven and earth unite: harmony.",
+    "keyword": "Harmony, Prosperity, Flow",
+    "advice": "A time of harmony and progress. Everything flows smoothly. Use this favorable period to advance your goals.",
+    "binary": "111000"
+  },
+  {
+    "id": 12,
+    "pinyin": "Pǐ",
+    "name": "Standstill",
+    "judgment": "Standstill. Evil people do not further perseverance.",
+    "image": "Heaven and earth do not unite: fall back on inner worth.",
+    "keyword": "Stagnation, Blockage, Retreat",
+    "advice": "Times are unfavorable. Do not push forward. Retreat within and cultivate your inner resources.",
+    "binary": "000111"
+  },
+  {
+    "id": 13,
+    "pinyin": "Tóng Rén",
+    "name": "Fellowship",
+    "judgment": "Fellowship in the open: success.",
+    "image": "Heaven and fire: organize the clans.",
+    "keyword": "Community, Solidarity, Cooperation",
+    "advice": "Join with like-minded people in common purpose. Cooperation brings success.",
+    "binary": "101111"
+  },
+  {
+    "id": 14,
+    "pinyin": "Dà Yǒu",
+    "name": "Great Possession",
+    "judgment": "Possession in great measure works sublime success.",
+    "image": "Fire in the heaven: curb evil, further good.",
+    "keyword": "Abundance, Wealth, Success",
+    "advice": "You are blessed with abundance. Use your resources wisely and generously.",
+    "binary": "111101"
+  },
+  {
+    "id": 15,
+    "pinyin": "Qiān",
+    "name": "Modesty",
+    "judgment": "Modesty creates success. Terminate things.",
+    "image": "Within the earth, a mountain: reduce excess.",
+    "keyword": "Humility, Balance, Simplicity",
+    "advice": "True strength is quiet. Remain humble even in success.",
+    "binary": "001000"
+  },
+  {
+    "id": 16,
+    "pinyin": "Yù",
+    "name": "Enthusiasm",
+    "judgment": "Enthusiasm. Install helpers and set armies in motion.",
+    "image": "Thunder comes out of the earth: music and merit.",
+    "keyword": "Enthusiasm, Preparation, Mobilization",
+    "advice": "Channel your excitement into organized action. Prepare thoroughly before launching your plans.",
+    "binary": "000100"
+  },
+  {
+    "id": 17,
+    "pinyin": "Suí",
+    "name": "Following",
+    "judgment": "Following has sublime success. No blame.",
+    "image": "Thunder in the lake: nightfall and rest.",
+    "keyword": "Adaptability, Following, Harmony",
+    "advice": "Know when to lead and when to follow. Adapting to circumstances brings success.",
+    "binary": "100110"
+  },
+  {
+    "id": 18,
+    "pinyin": "Gǔ",
+    "name": "Work on Decay",
+    "judgment": "Work on spoiled things has sublime success.",
+    "image": "Wind at the foot of mountain: stir up people.",
+    "keyword": "Reform, Restoration, Correction",
+    "advice": "Address what has been neglected. Set things right with patience and care.",
+    "binary": "011001"
+  },
+  {
+    "id": 19,
+    "pinyin": "Lín",
+    "name": "Approach",
+    "judgment": "Approach has sublime success.",
+    "image": "Above the lake is earth: inexhaustible teaching.",
+    "keyword": "Advance, Progress, Teaching",
+    "advice": "Move forward with confidence. The time is right to approach your goals.",
+    "binary": "110000"
+  },
+  {
+    "id": 20,
+    "pinyin": "Guān",
+    "name": "Contemplation",
+    "judgment": "Contemplation. Ablution made, offering not yet.",
+    "image": "Wind blows over earth: visit the regions.",
+    "keyword": "Observation, Reflection, Wisdom",
+    "advice": "Step back and observe before acting. True understanding comes from patient contemplation.",
+    "binary": "000011"
+  },
+  {
+    "id": 21,
+    "pinyin": "Shì Hé",
+    "name": "Biting Through",
+    "judgment": "Biting through has success. Exercise justice.",
+    "image": "Thunder and lightning: firm laws.",
+    "keyword": "Obstacle, Justice, Breakthrough",
+    "advice": "Remove obstacles with decisive action. Justice must be served.",
+    "binary": "100101"
+  },
+  {
+    "id": 22,
+    "pinyin": "Bì",
+    "name": "Grace",
+    "judgment": "Grace has success in small matters.",
+    "image": "Fire at the foot of mountain: light to affairs.",
+    "keyword": "Beauty, Grace, Elegance",
+    "advice": "Add beauty and refinement to your life. Grace enhances even small matters.",
+    "binary": "101001"
+  },
+  {
+    "id": 23,
+    "pinyin": "Bō",
+    "name": "Splitting Apart",
+    "judgment": "Splitting apart. Do not undertake anything.",
+    "image": "Mountain rests on earth: ensure position.",
+    "keyword": "Collapse, Decay, Retreat",
+    "advice": "Things are falling apart. Do not force progress. Preserve what you can.",
+    "binary": "000001"
+  },
+  {
+    "id": 24,
+    "pinyin": "Fù",
+    "name": "Return",
+    "judgment": "Return. Success. Friends come without blame.",
+    "image": "Thunder in middle of earth: close the passes.",
+    "keyword": "Turning Point, Renewal, Rebirth",
+    "advice": "A turning point has arrived. What was lost can be recovered. Return to your path with renewed energy.",
+    "binary": "100000"
+  },
+  {
+    "id": 25,
+    "pinyin": "Wú Wàng",
+    "name": "Innocence",
+    "judgment": "Innocence. Sublime success. Perseverance furthers.",
+    "image": "Under heaven thunder rolls: foster life.",
+    "keyword": "Spontaneity, Purity, Naturalness",
+    "advice": "Act with pure intention, without ulterior motives. Natural, spontaneous action brings success.",
+    "binary": "100111"
+  },
+  {
+    "id": 26,
+    "pinyin": "Dà Chù",
+    "name": "Great Taming",
+    "judgment": "Taming power of the great. Perseverance.",
+    "image": "Heaven in the mountain: study much.",
+    "keyword": "Accumulation, Discipline, Restraint",
+    "advice": "Accumulate knowledge and resources patiently. Great power comes from disciplined preparation.",
+    "binary": "111001"
+  },
+  {
+    "id": 27,
+    "pinyin": "Yí",
+    "name": "Mouth",
+    "judgment": "Corners of mouth. Pay attention to nourishment.",
+    "image": "Foot of mountain thunder: careful in words.",
+    "keyword": "Nourishment, Care, Sustenance",
+    "advice": "Pay attention to what nourishes you - body, mind, and spirit. Quality of input determines quality of output.",
+    "binary": "100001"
+  },
+  {
+    "id": 28,
+    "pinyin": "Dà Guò",
+    "name": "Great Preponderance",
+    "judgment": "Preponderance of the great. Ridgepole sags. Success.",
+    "image": "Lake above trees: stands alone.",
+    "keyword": "Excess, Crisis, Overload",
+    "advice": "You are carrying too much. The ridgepole is sagging under the weight. Lighten your load before it breaks.",
+    "binary": "011110"
+  },
+  {
+    "id": 29,
+    "pinyin": "Kǎn",
+    "name": "Abysmal",
+    "judgment": "Abysmal repeated. Success in heart.",
+    "image": "Water flows to its goal: virtue.",
+    "keyword": "Danger, Risk, Challenge",
+    "advice": "Face danger with an open heart. The abyss can be crossed if you remain sincere and centered.",
+    "binary": "010010"
+  },
+  {
+    "id": 30,
+    "pinyin": "Lí",
+    "name": "Clinging",
+    "judgment": "Clinging. Success. Care of cow brings fortune.",
+    "image": "Bright rises twice: clarity.",
+    "keyword": "Attachment, Clarity, Warmth",
+    "advice": "Cling to what gives light and warmth. Nurture your sources of inspiration.",
+    "binary": "101101"
+  },
+  {
+    "id": 31,
+    "pinyin": "Xián",
+    "name": "Influence",
+    "judgment": "Influence. Success. To take a wife brings fortune.",
+    "image": "Lake on mountain: open to men.",
+    "keyword": "Inspiration, Attraction, Influence",
+    "advice": "Be open to influence and inspiration. True influence flows naturally from sincerity.",
+    "binary": "001110"
+  },
+  {
+    "id": 32,
+    "pinyin": "Héng",
+    "name": "Duration",
+    "judgment": "Duration. Success. Perseverance furthers.",
+    "image": "Thunder and wind: firm and no change.",
+    "keyword": "Constancy, Endurance, Perseverance",
+    "advice": "Stay the course. Consistency brings success. Endurance through all seasons is the mark of true character.",
+    "binary": "011100"
+  },
+  {
+    "id": 33,
+    "pinyin": "Dùn",
+    "name": "Retreat",
+    "judgment": "Retreat. Success. Perseverance in small.",
+    "image": "Mountain under heaven: distance from inferior.",
+    "keyword": "Retreat, Withdrawal, Timing",
+    "advice": "Know when to retreat. Withdrawing strategically is not weakness. Create distance to gain perspective.",
+    "binary": "001111"
+  },
+  {
+    "id": 34,
+    "pinyin": "Dà Zhuàng",
+    "name": "Great Power",
+    "judgment": "Power of the great. Perseverance furthers.",
+    "image": "Thunder in heaven: keeping with rites.",
+    "keyword": "Strength, Power, Authority",
+    "advice": "Great power is available to you. Use it wisely and with restraint.",
+    "binary": "111100"
+  },
+  {
+    "id": 35,
+    "pinyin": "Jìn",
+    "name": "Progress",
+    "judgment": "Progress. Prince honored. 3 audiences in day.",
+    "image": "Sun rises over earth: bright dotes.",
+    "keyword": "Progress, Advancement, Recognition",
+    "advice": "You are advancing steadily. Recognition is coming. Continue with dedication.",
+    "binary": "000101"
+  },
+  {
+    "id": 36,
+    "pinyin": "Míng Yí",
+    "name": "Darkening",
+    "judgment": "Darkening of light. Perseverance in adversity.",
+    "image": "Sun sunk under earth: lives with mass.",
+    "keyword": "Adversity, Obscurity, Endurance",
+    "advice": "Times are dark, but your inner light cannot be extinguished. Endure with patience.",
+    "binary": "101000"
+  },
+  {
+    "id": 37,
+    "pinyin": "Jiā Rén",
+    "name": "Family",
+    "judgment": "Family. Perseverance of woman furthers.",
+    "image": "Wind from fire: truthful in words.",
+    "keyword": "Family, Community, Belonging",
+    "advice": "Nurture your family and close relationships. The bonds of kinship are your foundation.",
+    "binary": "101011"
+  },
+  {
+    "id": 38,
+    "pinyin": "Kuí",
+    "name": "Opposition",
+    "judgment": "Opposition. Small matters fortune.",
+    "image": "Fire above lake: maintains individuality.",
+    "keyword": "Diversity, Opposition, Individuality",
+    "advice": "Differences can be productive. Respect diverse viewpoints.",
+    "binary": "110101"
+  },
+  {
+    "id": 39,
+    "pinyin": "Jiǎn",
+    "name": "Obstruction",
+    "judgment": "Obstruction. Southwest furthers. See great man.",
+    "image": "Water on mountain: turns to own person.",
+    "keyword": "Obstacle, Difficulty, Pause",
+    "advice": "Face obstacles with patience. Difficulties slow but do not stop the determined.",
+    "binary": "001010"
+  },
+  {
+    "id": 40,
+    "pinyin": "Xiè",
+    "name": "Deliverance",
+    "judgment": "Deliverance. Return is fortune.",
+    "image": "Thunder and rain: pardons faults.",
+    "keyword": "Release, Resolution, Deliverance",
+    "advice": "Relief is coming. Release what no longer serves you.",
+    "binary": "010100"
+  },
+  {
+    "id": 41,
+    "pinyin": "Sǔn",
+    "name": "Decrease",
+    "judgment": "Decrease with sincerity works success.",
+    "image": "Foot of mountain lake: curbs anger.",
+    "keyword": "Reduction, Loss, Simplification",
+    "advice": "Loss can be a gift. Simplification clarifies what truly matters.",
+    "binary": "110001"
+  },
+  {
+    "id": 42,
+    "pinyin": "Yì",
+    "name": "Increase",
+    "judgment": "Increase. Undertake something. Cross water.",
+    "image": "Wind and thunder: sees good, follows.",
+    "keyword": "Growth, Increase, Benefit",
+    "advice": "Growth is coming. Seize opportunities for expansion.",
+    "binary": "100011"
+  },
+  {
+    "id": 43,
+    "pinyin": "Guài",
+    "name": "Break-through",
+    "judgment": "Break-through. Known in court.",
+    "image": "Lake risen to heaven: distributes wealth.",
+    "keyword": "Breakthrough, Decision, Resolution",
+    "advice": "The moment of breakthrough has arrived. Make your decision with clarity.",
+    "binary": "111110"
+  },
+  {
+    "id": 44,
+    "pinyin": "Gòu",
+    "name": "Coming to Meet",
+    "judgment": "Coming to meet. Maiden powerful. No marriage.",
+    "image": "Under heaven wind: proclaims orders.",
+    "keyword": "Encounter, Opportunity, Surprise",
+    "advice": "Unexpected encounters bring new possibilities. Be open to what comes.",
+    "binary": "011111"
+  },
+  {
+    "id": 45,
+    "pinyin": "Cuì",
+    "name": "Gathering",
+    "judgment": "Gathering. Success. King in temple.",
+    "image": "Above earth lake: renews arms.",
+    "keyword": "Gathering, Community, Convergence",
+    "advice": "Come together with your people. There is power in gathering.",
+    "binary": "000110"
+  },
+  {
+    "id": 46,
+    "pinyin": "Shēng",
+    "name": "Pushing Upward",
+    "judgment": "Pushing upward works success.",
+    "image": "Earth trees grow: accumulates small.",
+    "keyword": "Rising, Growth, Advancement",
+    "advice": "Steady upward progress is assured. Keep pushing forward.",
+    "binary": "011000"
+  },
+  {
+    "id": 47,
+    "pinyin": "Kùn",
+    "name": "Oppression",
+    "judgment": "Oppression. Success. Great man fortune.",
+    "image": "In lake no water: risks life.",
+    "keyword": "Exhaustion, Oppression, Limitation",
+    "advice": "In times of oppression, maintain your integrity. The sage finds freedom even in confinement.",
+    "binary": "010110"
+  },
+  {
+    "id": 48,
+    "pinyin": "Jǐng",
+    "name": "The Well",
+    "judgment": "Well. City changed, well not.",
+    "image": "Water over wood: encourages people.",
+    "keyword": "Nourishment, Source, Community",
+    "advice": "Access the source of spiritual nourishment. The well is deep and its waters are pure.",
+    "binary": "011010"
+  },
+  {
+    "id": 49,
+    "pinyin": "Gé",
+    "name": "Revolution",
+    "judgment": "Revolution. Day signaled, faith. Success.",
+    "image": "In lake fire: orders time.",
+    "keyword": "Revolution, Change, Transformation",
+    "advice": "Radical change is necessary. The old must be swept away for the new to emerge.",
+    "binary": "101110"
+  },
+  {
+    "id": 50,
+    "pinyin": "Dǐng",
+    "name": "The Caldron",
+    "judgment": "Caldron. Sublime fortune. Success.",
+    "image": "Fire over wood: consolidates destiny.",
+    "keyword": "Transformation, Cultivation, Refinement",
+    "advice": "Refine and transform raw material into gold. Cultivate what you have been given.",
+    "binary": "011101"
+  },
+  {
+    "id": 51,
+    "pinyin": "Zhèn",
+    "name": "Arousing",
+    "judgment": "Arousing success. Thunder comes, laughing.",
+    "image": "Thunder repeated: order in life.",
+    "keyword": "Shock, Awakening, Movement",
+    "advice": "A shock awakens you to new possibilities. Thunder brings rain that nourishes the earth.",
+    "binary": "100100"
+  },
+  {
+    "id": 52,
+    "pinyin": "Gèn",
+    "name": "Keeping Still",
+    "judgment": "Keeping still back, no feel body.",
+    "image": "Mountain repeated: thoughts not beyond.",
+    "keyword": "Stillness, Meditation, Rest",
+    "advice": "Find peace in stillness. The mountain does not move, yet all things grow around it.",
+    "binary": "001001"
+  },
+  {
+    "id": 53,
+    "pinyin": "Jiàn",
+    "name": "Development",
+    "judgment": "Development. Maiden marries. Fortune.",
+    "image": "On mountain trees: virtue.",
+    "keyword": "Gradual Progress, Development, Growth",
+    "advice": "Slow and steady progress leads to lasting results. Take your time to develop strong roots.",
+    "binary": "001011"
+  },
+  {
+    "id": 54,
+    "pinyin": "Guī Mèi",
+    "name": "Marrying Maiden",
+    "judgment": "Marrying maiden. Undertakings misfortune.",
+    "image": "Above thunder lake: understands transitory.",
+    "keyword": "Commitment, Timing, Choice",
+    "advice": "Not all unions are favorable. Consider carefully before committing.",
+    "binary": "110100"
+  },
+  {
+    "id": 55,
+    "pinyin": "Fēng",
+    "name": "Abundance",
+    "judgment": "Abundance success. Be as sun.",
+    "image": "Thunder and lightning: decides.",
+    "keyword": "Abundance, Fullness, Generosity",
+    "advice": "Enjoy abundance while remaining generous. Abundance is appreciating what you have.",
+    "binary": "101100"
+  },
+  {
+    "id": 56,
+    "pinyin": "Lǚ",
+    "name": "The Wanderer",
+    "judgment": "Wanderer. Success small. Fortune.",
+    "image": "On mountain fire: clear and precautious.",
+    "keyword": "Travel, Exploration, Searching",
+    "advice": "Embrace the path of the wanderer. Travel brings perspective.",
+    "binary": "001101"
+  },
+  {
+    "id": 57,
+    "pinyin": "Xùn",
+    "name": "Gentle",
+    "judgment": "Gentle. Success small. Great man.",
+    "image": "Winds follow: diffuses orders.",
+    "keyword": "Gentleness, Penetration, Adaptability",
+    "advice": "Gentleness penetrates where force cannot. Be like the wind that shapes mountains over time.",
+    "binary": "011011"
+  },
+  {
+    "id": 58,
+    "pinyin": "Duì",
+    "name": "Joyous",
+    "judgment": "Joyous success. Perseverance.",
+    "image": "Lakes rest: joins friends.",
+    "keyword": "Joy, Openness, Connection",
+    "advice": "Open yourself to joy and connection. True joy is contagious and transformative.",
+    "binary": "110110"
+  },
+  {
+    "id": 59,
+    "pinyin": "Huàn",
+    "name": "Dispersion",
+    "judgment": "Dispersion success. King in temple.",
+    "image": "Wind over water: sacrifices.",
+    "keyword": "Dispersion, Scattering, Release",
+    "advice": "Let go of what divides you. Dispersion clears the way for new gathering.",
+    "binary": "010011"
+  },
+  {
+    "id": 60,
+    "pinyin": "Jié",
+    "name": "Limitation",
+    "judgment": "Limitation success. No bitterness.",
+    "image": "Above lake water: measures and weights.",
+    "keyword": "Limitation, Moderation, Structure",
+    "advice": "Set healthy boundaries and limitations. Structure creates freedom.",
+    "binary": "110010"
+  },
+  {
+    "id": 61,
+    "pinyin": "Zhōng Fú",
+    "name": "Inner Truth",
+    "judgment": "Inner truth. Pigs and fishes. Fortune.",
+    "image": "Above lake wind: penal matters.",
+    "keyword": "Sincerity, Truth, Integrity",
+    "advice": "Let your inner truth guide all actions. Sincerity reaches where cleverness cannot.",
+    "binary": "110011"
+  },
+  {
+    "id": 62,
+    "pinyin": "Xiǎo Guò",
+    "name": "Small Preponderance",
+    "judgment": "Small preponderance success. Small things.",
+    "image": "Above mountain thunder: excessive respect.",
+    "keyword": "Moderation, Caution, Restraint",
+    "advice": "Be cautious in small matters. The small preponderates over the great.",
+    "binary": "001100"
+  },
+  {
+    "id": 63,
+    "pinyin": "Jì Jì",
+    "name": "After Completion",
+    "judgment": "After completion success small.",
+    "image": "Water over fire: reflects.",
+    "keyword": "Completion, Order, Caution",
+    "advice": "The goal is achieved, but stay vigilant. Completion is a moment of balance, not a final destination.",
+    "binary": "101010"
+  },
+  {
+    "id": 64,
+    "pinyin": "Wèi Jì",
+    "name": "Before Completion",
+    "judgment": "Before completion success. Fox tail.",
+    "image": "Fire over water: precautious.",
+    "keyword": "Transition, Caution, Completion",
+    "advice": "The end is near but not yet reached. Stay cautious and complete what remains.",
+    "binary": "010101"
+  }
+]

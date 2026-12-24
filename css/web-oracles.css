@@ -1,0 +1,281 @@
+/* =============================================================================
+   web-oracles.css — 5 free web apps (lunar, I Ching, Rider-Waite, Futhark, Goetia)
+   Misma familia visual del sitio: negro profundo, oro, superficies mate, foco
+   visible y jerarquía clara. Cargado después de style.min.css, toolkit.css y
+   tool-polish.css.
+   ========================================================================== */
+
+.oracle-main {
+  box-sizing: border-box;
+  margin-inline: auto;
+  max-width: 1020px;
+  padding: clamp(1.2rem, 4vw, 2.4rem) 1.15rem 6rem;
+}
+
+.oracle-hero { padding-bottom: 1.4rem; }
+.oracle-hero h1 {
+  color: #f6f2e9;
+  font-size: clamp(2.05rem, 5.4vw, 3.3rem);
+  font-weight: 800;
+  letter-spacing: -.022em;
+  line-height: 1.06;
+  margin: 0 0 .8rem;
+  text-wrap: balance;
+}
+.oracle-hero h1::after {
+  background: linear-gradient(90deg, #d6ad55, transparent);
+  content: "";
+  display: block;
+  height: 2px;
+  margin-top: 1rem;
+  width: 62px;
+}
+.oracle-kicker {
+  color: #d6ad55;
+  font-family: "JetBrains Mono", Consolas, monospace;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  margin: 0 0 .55rem;
+  text-transform: uppercase;
+}
+.oracle-hero > p:not(.oracle-kicker) {
+  color: #b4ac9f;
+  font-size: clamp(1rem, 2vw, 1.08rem);
+  line-height: 1.65;
+  max-width: 68ch;
+}
+
+.oracle-shell {
+  background: linear-gradient(180deg, #12100d, #0b0a08);
+  border: 1px solid rgba(214, 173, 85, .2);
+  border-radius: 16px;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, .45);
+  margin: 1.3rem 0;
+  padding: clamp(1.1rem, 3.2vw, 2rem);
+}
+.oracle-shell > h2 {
+  border-left: 0;
+  color: #f6f2e9;
+  font-size: clamp(1.25rem, 2.8vw, 1.65rem);
+  font-weight: 750;
+  letter-spacing: -.01em;
+  margin: 0 0 .35rem;
+  padding: 0;
+  text-transform: none;
+}
+.oracle-shell > p { color: #b4ac9f; font-size: .94rem; line-height: 1.6; margin: 0 0 1.1rem; }
+
+.oracle-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .85rem;
+  align-items: end;
+  margin-bottom: 1.1rem;
+}
+.oracle-field { display: flex; flex: 1 1 210px; flex-direction: column; gap: .4rem; min-width: 0; }
+.oracle-field label { color: #b4ac9f; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.oracle-field :where(input, select) {
+  background: #08080a;
+  border: 1px solid rgba(214, 173, 85, .28);
+  border-radius: 10px;
+  box-sizing: border-box;
+  color: #f6f2e9;
+  font: inherit;
+  font-size: 16px;
+  min-height: 48px;
+  padding: .7rem .85rem;
+  width: 100%;
+}
+.oracle-field :where(input, select):focus {
+  border-color: #d6ad55;
+  box-shadow: 0 0 0 3px rgba(214, 173, 85, .28);
+  outline: none;
+}
+.oracle-check { display: inline-flex; align-items: center; gap: .5rem; color: #b4ac9f; cursor: pointer; font-size: .88rem; min-height: 46px; }
+.oracle-check input { accent-color: #d6ad55; height: 18px; width: 18px; }
+
+.oracle-btn {
+  align-items: center;
+  background: linear-gradient(180deg, #f0d28a, #d6ad55);
+  border: 1px solid #d6ad55;
+  border-radius: 10px;
+  box-shadow: 0 8px 22px rgba(214, 173, 85, .18);
+  color: #17120a;
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  font-weight: 800;
+  justify-content: center;
+  min-height: 48px;
+  padding: .75rem 1.35rem;
+  text-decoration: none;
+  transition: transform .14s ease, box-shadow .18s ease;
+}
+.oracle-btn:hover { box-shadow: 0 10px 28px rgba(214, 173, 85, .3); transform: translateY(-1px); }
+.oracle-btn--ghost {
+  background: transparent;
+  border-color: rgba(214, 173, 85, .32);
+  box-shadow: none;
+  color: #e8cf8a;
+  font-weight: 650;
+  min-height: 44px;
+  padding: .55rem 1rem;
+}
+.oracle-btn--ghost:hover { background: rgba(214, 173, 85, .1); color: #f0d28a; box-shadow: none; }
+.oracle-row { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+
+.oracle-result { margin-top: .5rem; }
+.oracle-result:empty { display: none; }
+.oracle-result-head { display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.oracle-result-head h3 { color: #f6f2e9; font-size: 1.6rem; font-weight: 750; margin: 0 0 .25rem; }
+.oracle-lead-sm { color: #b4ac9f; line-height: 1.55; margin: 0; }
+
+.moon-meter {
+  --lit: 50%;
+  align-items: center;
+  background: conic-gradient(from -90deg, #f0d28a 0 var(--lit), rgba(255, 255, 255, .07) var(--lit) 100%);
+  border: 1px solid rgba(214, 173, 85, .3);
+  border-radius: 50%;
+  display: flex;
+  flex: 0 0 104px;
+  height: 104px;
+  justify-content: center;
+  position: relative;
+  width: 104px;
+}
+.moon-meter::before { background: #0b0a08; border-radius: 50%; content: ""; inset: 12px; position: absolute; }
+.moon-meter span { color: #f6f2e9; font-family: "JetBrains Mono", Consolas, monospace; font-size: .85rem; font-weight: 700; position: relative; z-index: 1; }
+
+.oracle-grid { display: grid; gap: .7rem; margin: 1rem 0; }
+.oracle-grid--3 { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+.oracle-grid--4 { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+.oracle-stat {
+  background: rgba(0, 0, 0, .28);
+  border: 1px solid rgba(255, 255, 255, .06);
+  border-radius: 10px;
+  padding: .75rem .85rem;
+}
+.oracle-stat span { color: #8a8378; display: block; font-size: .72rem; font-weight: 700; letter-spacing: .07em; margin-bottom: .25rem; text-transform: uppercase; }
+.oracle-stat strong { color: #f6f2e9; font-size: .95rem; font-variant-numeric: tabular-nums; line-height: 1.35; }
+
+.oracle-panel {
+  background: rgba(0, 0, 0, .24);
+  border: 1px solid rgba(255, 255, 255, .06);
+  border-left: 2px solid #d6ad55;
+  border-radius: 10px;
+  margin: .8rem 0;
+  padding: .85rem 1rem;
+}
+.oracle-panel h4 { color: #f0d28a; font-size: .86rem; margin: 0 0 .3rem; }
+.oracle-panel p { color: #b4ac9f; line-height: 1.6; margin: 0; }
+.oracle-note { color: #8a8378; font-size: .8rem; line-height: 1.55; margin: .7rem 0 0; }
+.oracle-error { background: rgba(255, 120, 100, .08); border: 1px solid rgba(255, 140, 120, .3); border-radius: 10px; color: #ffb0a6; padding: .9rem 1rem; }
+.oracle-question { color: #f0d28a; font-style: italic; margin: 0 0 .8rem; }
+.oracle-keywords { color: #d6ad55; font-family: "JetBrains Mono", Consolas, monospace; font-size: .78rem; letter-spacing: .03em; margin: .1rem 0 .7rem; }
+.oracle-subresult { border-top: 1px solid rgba(255, 255, 255, .08); margin-top: 1rem; padding-top: .9rem; }
+.oracle-code code { background: #050505; border: 1px solid rgba(214, 173, 85, .22); border-radius: 6px; color: #f0d28a; display: block; font-family: "JetBrains Mono", Consolas, monospace; font-size: .86rem; overflow-wrap: anywhere; padding: .55rem .7rem; }
+.oracle-share-text { background: rgba(0, 0, 0, .22); border: 1px dashed rgba(214, 173, 85, .28); border-radius: 10px; color: #b4ac9f; font-size: .82rem; line-height: 1.55; margin: 1rem 0 0; padding: .7rem .9rem; }
+.oracle-share-text:empty { display: none; }
+
+/* I Ching */
+.iching-layout { display: grid; gap: 1.2rem; grid-template-columns: 120px minmax(0, 1fr); align-items: start; }
+.iching-lines { display: flex; flex-direction: column; gap: .5rem; padding-top: .3rem; }
+.iching-line { align-items: center; display: flex; gap: .45rem; min-height: 16px; }
+.iching-line .bar { background: #e8cf8a; border-radius: 2px; display: block; height: 9px; width: 58px; }
+.iching-line.is-yin .bar { width: 26px; }
+.iching-line.is-moving .bar { background: #d6ad55; box-shadow: 0 0 10px rgba(214, 173, 85, .45); }
+.iching-line em { color: #8a8378; font-family: "JetBrains Mono", Consolas, monospace; font-size: .68rem; font-style: normal; }
+.iching-reading h3 { color: #f6f2e9; font-size: 1.45rem; margin: .1rem 0; }
+.iching-reading p { color: #b4ac9f; line-height: 1.65; margin: .45rem 0; }
+.iching-reading strong { color: #e8cf8a; }
+
+/* Tarot */
+.tarot-row { display: grid; gap: 1rem; margin-top: .6rem; }
+.tarot-row--1 { grid-template-columns: minmax(0, 320px); justify-content: center; }
+.tarot-row--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.tarot-card {
+  background: rgba(0, 0, 0, .26);
+  border: 1px solid rgba(255, 255, 255, .07);
+  border-radius: 14px;
+  padding: 1rem;
+}
+.tarot-img-wrap { background: #050505; border-radius: 10px; margin: 0 auto .8rem; max-width: 190px; overflow: hidden; }
+.tarot-img-wrap img { display: block; height: auto; transition: transform .3s ease; width: 100%; }
+.tarot-img-wrap.is-reversed img { transform: rotate(180deg); }
+.tarot-pos { color: #d6ad55; font-family: "JetBrains Mono", Consolas, monospace; font-size: .7rem; letter-spacing: .09em; margin: 0 0 .25rem; text-transform: uppercase; }
+.tarot-card h3 { color: #f6f2e9; font-size: 1.2rem; margin: 0 0 .2rem; }
+.tarot-orient { color: #8a8378; font-size: .78rem; margin: 0 0 .5rem; }
+.tarot-kw { color: #d6ad55; font-size: .8rem; margin: 0 0 .5rem; }
+.tarot-card p { color: #b4ac9f; font-size: .88rem; line-height: 1.6; margin: .35rem 0; }
+
+/* Runes */
+.rune-row { display: grid; gap: 1rem; margin-top: .6rem; }
+.rune-row--1 { grid-template-columns: minmax(0, 360px); justify-content: center; }
+.rune-row--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.rune-card {
+  background: rgba(0, 0, 0, .26);
+  border: 1px solid rgba(255, 255, 255, .07);
+  border-radius: 14px;
+  padding: 1.1rem;
+  text-align: center;
+}
+.rune-symbol { color: #f0d28a; display: block; font-size: 4.2rem; line-height: 1.1; margin-bottom: .4rem; text-shadow: 0 0 24px rgba(214, 173, 85, .25); }
+.rune-symbol.is-reversed { display: inline-block; transform: rotate(180deg); }
+.rune-card h3 { color: #f6f2e9; font-size: 1.15rem; margin: .2rem 0; }
+.rune-card p { color: #b4ac9f; font-size: .88rem; line-height: 1.6; margin: .4rem 0; text-align: left; }
+
+/* Goetia */
+.goetia-layout { display: grid; gap: 1.2rem; grid-template-columns: minmax(220px, 290px) minmax(0, 1fr); align-items: start; }
+.goetia-side { display: flex; flex-direction: column; gap: .6rem; }
+.goetia-list { display: flex; flex-direction: column; gap: .45rem; max-height: 520px; overflow-y: auto; padding-right: .2rem; }
+.spirit-btn {
+  background: rgba(0, 0, 0, .24);
+  border: 1px solid rgba(255, 255, 255, .07);
+  border-radius: 10px;
+  color: #f6f2e9;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: .15rem;
+  min-height: 46px;
+  padding: .6rem .75rem;
+  text-align: left;
+  transition: border-color .16s ease, background .16s ease;
+}
+.spirit-btn strong { color: #f0d28a; font-size: .92rem; }
+.spirit-btn span { color: #8a8378; font-size: .76rem; line-height: 1.4; }
+.spirit-btn:hover, .spirit-btn:focus-visible { background: rgba(214, 173, 85, .08); border-color: #d6ad55; }
+.goetia-detail { background: rgba(0, 0, 0, .24); border: 1px solid rgba(214, 173, 85, .2); border-radius: 14px; padding: 1.1rem; }
+.goetia-detail h3 { color: #f6f2e9; font-size: 1.6rem; margin: 0 0 .2rem; }
+.goetia-detail p { color: #b4ac9f; line-height: 1.6; }
+.goetia-count { color: #8a8378; font-size: .78rem; margin: 0; }
+
+/* Bloque de reseña real / nota honesta */
+.oracle-review {
+  background: linear-gradient(180deg, rgba(214, 173, 85, .07), rgba(255, 255, 255, .015));
+  border-left: 2px solid #d6ad55;
+  border-radius: 0 10px 10px 0;
+  color: #b4ac9f;
+  margin: 1.2rem 0;
+  padding: .95rem 1.1rem;
+}
+.oracle-review p { margin: 0; line-height: 1.6; font-size: .92rem; }
+.oracle-review footer { color: #8a8378; font-family: "JetBrains Mono", Consolas, monospace; font-size: .74rem; margin-top: .5rem; }
+.oracle-review footer a { color: #d6ad55; }
+
+@media (max-width: 720px) {
+  .iching-layout, .goetia-layout { grid-template-columns: 1fr; }
+  .tarot-row--3, .rune-row--3 { grid-template-columns: 1fr; }
+  .tarot-row--3 .tarot-card, .rune-row--3 .rune-card { max-width: 380px; margin-inline: auto; }
+  .goetia-list { max-height: 260px; }
+  .moon-meter { flex-basis: 84px; height: 84px; width: 84px; }
+  .oracle-hero h1 { font-size: clamp(1.75rem, 8vw, 2.4rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .oracle-btn, .spirit-btn, .tarot-img-wrap img { transition: none !important; }
+}
+@media print {
+  .sticky-conversion-bar, .cta-box, .oracle-controls, .oracle-row, .related-guides { display: none !important; }
+  body { background: #fff !important; color: #111 !important; }
+}

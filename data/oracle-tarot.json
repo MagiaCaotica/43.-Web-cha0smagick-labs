@@ -1,0 +1,1484 @@
+[
+  {
+    "id": 0,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 0,
+    "image": "assets/tarot/thefool.webp",
+    "name": "The Fool",
+    "keywords": [
+      "Innocence",
+      "Beginnings",
+      "Faith"
+    ],
+    "upright": "The Fool represents the beginning of a spiritual journey, purity of intention, and a leap of faith into the unknown.",
+    "reversed": "Recklessness, risk-taking, fear of the unknown, or blocked beginnings.",
+    "advice": "Take a leap of faith and trust the universe.",
+    "yesNo": "Yes",
+    "love": "A new romantic adventure or spontaneous feelings.",
+    "career": "A new career path or unconventional choices."
+  },
+  {
+    "id": 1,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 1,
+    "image": "assets/tarot/themagician.webp",
+    "name": "The Magician",
+    "keywords": [
+      "Manifestation",
+      "Willpower",
+      "Resourcefulness"
+    ],
+    "upright": "The Magician indicates that you have all the tools and resources needed to turn your dreams into reality.",
+    "reversed": "Manipulation, poor planning, or untapped talents.",
+    "advice": "Focus your will and manifest your goals.",
+    "yesNo": "Yes",
+    "love": "Attraction, communication, and taking initiative in love.",
+    "career": "Great professional potential and skill execution."
+  },
+  {
+    "id": 2,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 2,
+    "image": "assets/tarot/thehighpriestess.webp",
+    "name": "The High Priestess",
+    "keywords": [
+      "Intuition",
+      "Subconscious",
+      "Mystery"
+    ],
+    "upright": "The High Priestess invites you to look within. It represents mystery, intuition, and hidden wisdom.",
+    "reversed": "Secrets, lack of center, or ignoring intuition.",
+    "advice": "Listen to your intuition and seek the silence.",
+    "yesNo": "Maybe",
+    "love": "Hidden feelings or a spiritual connection in a relationship.",
+    "career": "Wisdom and patience are required; not all info is available."
+  },
+  {
+    "id": 3,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 3,
+    "image": "assets/tarot/theempress.webp",
+    "name": "The Empress",
+    "keywords": [
+      "Abundance",
+      "Nature",
+      "Fertility"
+    ],
+    "upright": "The Empress is the nurturing mother, overwhelming creativity, and the abundance of nature.",
+    "reversed": "Creative block, dependence on others, or smothering.",
+    "advice": "Connect with nature and your creative power.",
+    "yesNo": "Yes",
+    "love": "Nurturing love, sensuality, and potential for pregnancy.",
+    "career": "A project is flourishing; abundance is coming."
+  },
+  {
+    "id": 4,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 4,
+    "image": "assets/tarot/theemperor.webp",
+    "name": "The Emperor",
+    "keywords": [
+      "Authority",
+      "Structure",
+      "Establishment"
+    ],
+    "upright": "The Emperor personifies structure, authority, and stability. He is the leader who brings order to chaos.",
+    "reversed": "Tyranny, rigidity, or lack of discipline.",
+    "advice": "Establish order and take control of the situation.",
+    "yesNo": "Yes",
+    "love": "Stability, protection, and sometimes a rigid relationship.",
+    "career": "Leadership, strategic planning, and solid foundations."
+  },
+  {
+    "id": 5,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 5,
+    "image": "assets/tarot/thehierophant.webp",
+    "name": "The Hierophant",
+    "keywords": [
+      "Tradition",
+      "Beliefs",
+      "Education"
+    ],
+    "upright": "The Hierophant represents tradition, sacred knowledge, and institutions. Seek advice in established structures.",
+    "reversed": "Rebellion, non-conformity, or challenging the status quo.",
+    "advice": "Follow traditional paths or seek professional guidance.",
+    "yesNo": "Yes",
+    "love": "Commitment, traditional marriage, or shared values.",
+    "career": "Mentorship, working in a large institution, or formal study."
+  },
+  {
+    "id": 6,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 6,
+    "image": "assets/tarot/thelovers.webp",
+    "name": "The Lovers",
+    "keywords": [
+      "Relationships",
+      "Choices",
+      "Values"
+    ],
+    "upright": "The Lovers talk about crucial decisions based on values. They represent harmony and choosing with the heart.",
+    "reversed": "Disharmony, imbalance, or poor choices in love.",
+    "advice": "Make a choice aligned with your true values.",
+    "yesNo": "Yes",
+    "love": "Deep connection, romance, and a major relationship choice.",
+    "career": "Important partnership or a crossroads in your career path."
+  },
+  {
+    "id": 7,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 7,
+    "image": "assets/tarot/thechariot.webp",
+    "name": "The Chariot",
+    "keywords": [
+      "Victory",
+      "Willpower",
+      "Determination"
+    ],
+    "upright": "The Chariot is the triumph of will over obstacles. It symbolizes determination, control, and victory through discipline.",
+    "reversed": "Lack of control, aggression, or directionless movement.",
+    "advice": "Stay focused and disciplined to achieve your goal.",
+    "yesNo": "Yes",
+    "love": "Taking charge of your love life or overcoming obstacles together.",
+    "career": "Success achieved through hard work and ambition."
+  },
+  {
+    "id": 8,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 8,
+    "image": "assets/tarot/thestrength.webp",
+    "name": "Strength",
+    "keywords": [
+      "Courage",
+      "Influence",
+      "Compassion"
+    ],
+    "upright": "Strength represents moral courage and compassion. It suggests taming base instincts with patience.",
+    "reversed": "Self-doubt, weakness, or raw emotion.",
+    "advice": "Use gentle influence rather than brute force.",
+    "yesNo": "Yes",
+    "love": "Patience and understanding are key in your relationship.",
+    "career": "Confidence and resilience will lead to progress."
+  },
+  {
+    "id": 9,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 9,
+    "image": "assets/tarot/thehermit.webp",
+    "name": "The Hermit",
+    "keywords": [
+      "Solitude",
+      "Guidance",
+      "Introspection"
+    ],
+    "upright": "The Hermit is a call for retreat and sought solitude. Find your own inner light and answers.",
+    "reversed": "Isolation, loneliness, or withdrawal from others.",
+    "advice": "Take time for self-reflection and inner search.",
+    "yesNo": "Maybe",
+    "love": "A period of being single or needing space within a couple.",
+    "career": "Searching for a deeper purpose or working independently."
+  },
+  {
+    "id": 10,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 10,
+    "image": "assets/tarot/thewheeloffortune.webp",
+    "name": "Wheel of Fortune",
+    "keywords": [
+      "Change",
+      "Destiny",
+      "Cycles"
+    ],
+    "upright": "Life is cyclic. Change is inevitable and fate is in motion, bringing new opportunities.",
+    "reversed": "Bad luck, resistance to change, or breaking a cycle.",
+    "advice": "Adapt to the changes and trust the turning of the wheel.",
+    "yesNo": "Yes",
+    "love": "A karmic connection or a sudden turn in your love life.",
+    "career": "A turn of luck or a shift in professional direction."
+  },
+  {
+    "id": 11,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 11,
+    "image": "assets/tarot/thejustice.webp",
+    "name": "Justice",
+    "keywords": [
+      "Truth",
+      "Fairness",
+      "Accountability"
+    ],
+    "upright": "Justice demands balance, truth, and responsibility. It represents the law of cause and effect.",
+    "reversed": "Unfairness, dishonesty, or legal complications.",
+    "advice": "Be honest and take responsibility for your actions.",
+    "yesNo": "Maybe",
+    "love": "Fairness and truth in relationships; legalizing a union.",
+    "career": "Contracts, legal matters, and fair results of work."
+  },
+  {
+    "id": 12,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 12,
+    "image": "assets/tarot/thehangedman.webp",
+    "name": "The Hanged Man",
+    "keywords": [
+      "Surrender",
+      "Pause",
+      "Perspective"
+    ],
+    "upright": "The Hanged Man invites pause and voluntary sacrifice. View the world from a different perspective.",
+    "reversed": "Stalling, resistance, or avoiding sacrifice.",
+    "advice": "Let go of control and look at things differently.",
+    "yesNo": "Maybe",
+    "love": "Waiting for the right moment or a sacrifice in love.",
+    "career": "A period of stagnation or reconsidering your path."
+  },
+  {
+    "id": 13,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 13,
+    "image": "assets/tarot/thedeath.webp",
+    "name": "Death",
+    "keywords": [
+      "Transformation",
+      "Endings",
+      "Transition"
+    ],
+    "upright": "Death is not physical end, but deep transformation. Closing a cycle so something better can be born.",
+    "reversed": "Resistance to change, or fear of letting go.",
+    "advice": "Allow the old to die to make room for the new.",
+    "yesNo": "No",
+    "love": "The end of a relationship or a major shift in one.",
+    "career": "A complete career change or the end of a project."
+  },
+  {
+    "id": 14,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 14,
+    "image": "assets/tarot/thetemperance.webp",
+    "name": "Temperance",
+    "keywords": [
+      "Balance",
+      "Moderation",
+      "Patience"
+    ],
+    "upright": "Temperance is the alchemy of the soul. Balance, moderation, and finding the middle path.",
+    "reversed": "Imbalance, excess, or lack of long-term vision.",
+    "advice": "Seek balance and avoid extremes.",
+    "yesNo": "Yes",
+    "love": "Harmony, patience, and finding a shared rhythm in love.",
+    "career": "Working well with others and gradual progress."
+  },
+  {
+    "id": 15,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 15,
+    "image": "assets/tarot/thedevil.webp",
+    "name": "The Devil",
+    "keywords": [
+      "Bondage",
+      "Materialism",
+      "Addiction"
+    ],
+    "upright": "The Devil points to chains of materialism, addictions, or limiting fears. An invitation to recognize shadows.",
+    "reversed": "Release, breaking chains, or confronting shadow self.",
+    "advice": "Recognize your self-imposed limitations and break free.",
+    "yesNo": "No",
+    "love": "Temptation, lust, or an unhealthy obsession.",
+    "career": "Feeling trapped in a job or focus only on material gain."
+  },
+  {
+    "id": 16,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 16,
+    "image": "assets/tarot/thetower.webp",
+    "name": "The Tower",
+    "keywords": [
+      "Sudden Change",
+      "Revelation",
+      "Chaos"
+    ],
+    "upright": "A sudden shake that tears down false structures. Painful, but reveals the naked truth.",
+    "reversed": "Averting disaster, delayed change, or fear of suffering.",
+    "advice": "Surrender to the change; rebuild on solid truth.",
+    "yesNo": "No",
+    "love": "A sudden breakup or a shocking revelation in a relationship.",
+    "career": "Sudden job loss or a fundamental change in your organization."
+  },
+  {
+    "id": 17,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 17,
+    "image": "assets/tarot/thestar.webp",
+    "name": "The Star",
+    "keywords": [
+      "Hope",
+      "Inspiration",
+      "Serenity"
+    ],
+    "upright": "Hope and healing after the storm. Inspiration, serenity, and divine guidance that never leaves us.",
+    "reversed": "Despair, lack of faith, or discouragement.",
+    "advice": "Have faith and keep your vision clear.",
+    "yesNo": "Yes",
+    "love": "Healing in love, a new spark of hope, or idealizing someone.",
+    "career": "Inspiration and seeing the long-term possibilities."
+  },
+  {
+    "id": 18,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 18,
+    "image": "assets/tarot/themoon.webp",
+    "name": "The Moon",
+    "keywords": [
+      "Illusion",
+      "Fear",
+      "Anxiety"
+    ],
+    "upright": "The realm of dreams, illusions, and subconscious fears. Not all is as it seems; trust intuition.",
+    "reversed": "Releasing fear, uncovering secrets, or confusion.",
+    "advice": "Face your shadows and trust your instincts.",
+    "yesNo": "Maybe",
+    "love": "Insecurity or hidden things in the relationship.",
+    "career": "Lack of clarity or deceptive information at work."
+  },
+  {
+    "id": 19,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 19,
+    "image": "assets/tarot/thesun.webp",
+    "name": "The Sun",
+    "keywords": [
+      "Vitality",
+      "Success",
+      "Joy"
+    ],
+    "upright": "Supreme joy, success, and vitality. Everything comes to light with clarity, bringing warmth and happiness.",
+    "reversed": "Temporary sadness, lack of clarity, or delayed success.",
+    "advice": "Celebrate your success and shine with confidence.",
+    "yesNo": "Yes",
+    "love": "Happiness, clarity, and truth in relationships.",
+    "career": "Recognition, achievement, and great energy at work."
+  },
+  {
+    "id": 20,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 20,
+    "image": "assets/tarot/thejudgement.webp",
+    "name": "Judgement",
+    "keywords": [
+      "Rebirth",
+      "Calling",
+      "Absolution"
+    ],
+    "upright": "A call to spiritual awakening and evaluation of life. Time to forgive and heal the past.",
+    "reversed": "Self-doubt, refusal of self-examination, or stagnation.",
+    "advice": "Heed the call and forgive your past mistakes.",
+    "yesNo": "Yes",
+    "love": "A moment of reckoning or rebirth in a relationship.",
+    "career": "Evaluation of your path and responding to a higher calling."
+  },
+  {
+    "id": 21,
+    "arcana": "MAJOR",
+    "suit": null,
+    "value": 21,
+    "image": "assets/tarot/theworld.webp",
+    "name": "The World",
+    "keywords": [
+      "Completion",
+      "Travel",
+      "Integration"
+    ],
+    "upright": "Successful completion, wholeness, and integration. You have completed a cycle and enjoy fulfillment.",
+    "reversed": "Incompletion, delays, or lack of closure.",
+    "advice": "Celebrate your completion and embrace the universe.",
+    "yesNo": "Yes",
+    "love": "Fulfillment in love, traveling with a partner, or a complete union.",
+    "career": "Achievement of long-term goals and global expansion."
+  },
+  {
+    "id": 101,
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "value": 1,
+    "image": "assets/tarot/cups01.webp",
+    "name": "Ace of Cups",
+    "keywords": [
+      "Love",
+      "Intuition",
+      "New Feelings"
+    ],
+    "upright": "A new wave of emotion, spiritual blessing, or the start of a deep love. Trust your heart.",
+    "reversed": "Emotional drain, blocked intuition, or unrequited love.",
+    "advice": "Open your heart and allow your emotions to flow naturally.",
+    "yesNo": "Yes",
+    "love": "The beginning of a beautiful romance or deep spiritual connection.",
+    "career": "A creative breakthrough or finding joy in your work."
+  },
+  {
+    "id": 102,
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "value": 2,
+    "image": "assets/tarot/cups02.webp",
+    "name": "Two of Cups",
+    "keywords": [
+      "Partnership",
+      "Attraction",
+      "Harmony"
+    ],
+    "upright": "A deep connection between two people, mutual respect, and harmony. A balanced relationship.",
+    "reversed": "Disharmony, breakup, or an imbalance of power in a partnership.",
+    "advice": "Seek common ground and build relationships based on mutual respect.",
+    "yesNo": "Yes",
+    "love": "A soulmate connection, engagement, or a perfectly balanced partnership.",
+    "career": "A successful business partnership or positive teamwork."
+  },
+  {
+    "id": 103,
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "value": 3,
+    "image": "assets/tarot/cups03.webp",
+    "name": "Three of Cups",
+    "keywords": [
+      "Celebration",
+      "Friendship",
+      "Community"
+    ],
+    "upright": "Celebration, joy shared with friends, and community spirit. Happy gatherings.",
+    "reversed": "Overindulgence, gossip, or isolation from friends.",
+    "advice": "Celebrate your successes with those who support you.",
+    "yesNo": "Yes",
+    "love": "A group gathering, social joy, or a relationship that starts as friendship.",
+    "career": "Successful collaboration or celebrating a work achievement."
+  },
+  {
+    "id": 104,
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "value": 4,
+    "image": "assets/tarot/cups04.webp",
+    "name": "Four of Cups",
+    "keywords": [
+      "Apathy",
+      "Contemplation",
+      "Disconnected"
+    ],
+    "upright": "Apathy, feeling bored or dissatisfied with what you have. Missing new opportunities.",
+    "reversed": "Awareness, choosing to move forward, or accepting a new offer.",
+    "advice": "Look beyond your current dissatisfaction to see the gifts being offered.",
+    "yesNo": "Maybe",
+    "love": "Boredom in love or ignoring potential romantic interests.",
+    "career": "Lack of motivation or feeling uninspired at your job."
+  },
+  {
+    "id": 105,
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "value": 5,
+    "image": "assets/tarot/cups05.webp",
+    "name": "Five of Cups",
+    "keywords": [
+      "Loss",
+      "Regret",
+      "Grief"
+    ],
+    "upright": "Focusing on what is lost, regret, and sorrow. Mourning a situation.",
+    "reversed": "Acceptance, moving on, and realizing what remains.",
+    "advice": "Process your grief but don't forget the positive things that still remain.",
+    "yesNo": "No",
+    "love": "Heartbreak or dwelling on a past relationship.",
+    "career": "Regret over a failed project or business loss."
+  },
+  {
+    "id": 106,
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "value": 6,
+    "image": "assets/tarot/cups06.webp",
+    "name": "Six of Cups",
+    "keywords": [
+      "Nostalgia",
+      "Innocence",
+      "Reunion"
+    ],
+    "upright": "Nostalgia, childhood memories, and pure intentions. Reconnecting with the past.",
+    "reversed": "Stuck in the past, or ready to move on into the future.",
+    "advice": "Draw strength from your happy memories but live in the present.",
+    "yesNo": "Yes",
+    "love": "Reconnecting with an old flame or a relationship with pure intentions.",
+    "career": "A past contact returns or working on a nostalgic project."
+  },
+  {
+    "id": 107,
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "value": 7,
+    "image": "assets/tarot/cups07.webp",
+    "name": "Seven of Cups",
+    "keywords": [
+      "Choices",
+      "Illusion",
+      "Fantasy"
+    ],
+    "upright": "Many options, but many are illusions. The need to ground your dreams.",
+    "reversed": "Clarity, making a choice, and seeing through deception.",
+    "advice": "Beware of wishful thinking; choose the path that is realistic and true.",
+    "yesNo": "Maybe",
+    "love": "Confusion about multiple partners or unrealistic romantic ideals.",
+    "career": "Too many projects at once or lack of a clear career goal."
+  },
+  {
+    "id": 108,
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "value": 8,
+    "image": "assets/tarot/cups08.webp",
+    "name": "Eight of Cups",
+    "keywords": [
+      "Withdrawal",
+      "Search",
+      "Moving On"
+    ],
+    "upright": "Choosing to leave a situation that no longer fulfills you. Seeking deeper meaning.",
+    "reversed": "Fear of moving on, returning to a situation, or lack of direction.",
+    "advice": "Don't be afraid to leave behind what no longer serves your soul.",
+    "yesNo": "No",
+    "love": "Leaving a relationship in search of spiritual growth or something better.",
+    "career": "Leaving a job that is no longer fulfilling."
+  },
+  {
+    "id": 109,
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "value": 9,
+    "image": "assets/tarot/cups09.webp",
+    "name": "Nine of Cups",
+    "keywords": [
+      "Satisfaction",
+      "Wishes",
+      "Contentment"
+    ],
+    "upright": "The wish-fulfillment card. Happiness, comfort, and emotional satisfaction.",
+    "reversed": "Greed, dissatisfaction, or a wish that doesn't bring happiness.",
+    "advice": "Enjoy your success and the emotional abundance you have achieved.",
+    "yesNo": "Yes",
+    "love": "A very happy period in love or your romantic wishes coming true.",
+    "career": "Achieving your professional goals and feeling proud."
+  },
+  {
+    "id": 110,
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "value": 10,
+    "image": "assets/tarot/cups10.webp",
+    "name": "Ten of Cups",
+    "keywords": [
+      "Harmony",
+      "Fulfillment",
+      "Family"
+    ],
+    "upright": "Total emotional fulfillment, happy home life, and lasting harmony. Bliss.",
+    "reversed": "Broken home, family conflict, or an emotional disconnect.",
+    "advice": "Appreciate the love and harmony in your closest relationships.",
+    "yesNo": "Yes",
+    "love": "Lasting happiness, marriage, and deep emotional security.",
+    "career": "A fulfilling work environment or reaching a long-term goal."
+  },
+  {
+    "id": 111,
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "value": 11,
+    "image": "assets/tarot/cups11.webp",
+    "name": "Page of Cups",
+    "keywords": [
+      "Creative Message",
+      "Sensitivity",
+      "Opportunity"
+    ],
+    "upright": "A creative offer, a message of love, or the birth of a new artistic project.",
+    "reversed": "Emotional immaturity, creative block, or a disappointing message.",
+    "advice": "Be open to your artistic side and the intuitive messages you receive.",
+    "yesNo": "Yes",
+    "love": "A romantic message, a new crush, or being sensitive in love.",
+    "career": "A creative opportunity or news about a collaborative project."
+  },
+  {
+    "id": 112,
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "value": 12,
+    "image": "assets/tarot/cups12.webp",
+    "name": "Knight of Cups",
+    "keywords": [
+      "Romance",
+      "Idealism",
+      "Invitation"
+    ],
+    "upright": "A romantic offer, an artistic invitation, or following your heart. The dreamer.",
+    "reversed": "Moodiness, unrealistic expectations, or a deceptive seducer.",
+    "advice": "Follow your dreams and intuition, but keep one foot on the ground.",
+    "yesNo": "Yes",
+    "love": "A romantic proposal, a charming partner, or chasing an ideal in love.",
+    "career": "An inspiring career move or an invitation to a creative role."
+  },
+  {
+    "id": 113,
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "value": 13,
+    "image": "assets/tarot/cups13.webp",
+    "name": "Queen of Cups",
+    "keywords": [
+      "Compassion",
+      "Intuition",
+      "Empathy"
+    ],
+    "upright": "Compassion, emotional stability, and deep intuition. The nurturing soul.",
+    "reversed": "Emotional insecurity, codependency, or ignoring your own needs.",
+    "advice": "Listen to your intuition and offer compassion to yourself and others.",
+    "yesNo": "Yes",
+    "love": "A caring and empathetic partner, or a deep emotional understanding.",
+    "career": "A mentor who supports your growth or a career in a caring field."
+  },
+  {
+    "id": 114,
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "value": 14,
+    "image": "assets/tarot/cups14.webp",
+    "name": "King of Cups",
+    "keywords": [
+      "Emotional Mastery",
+      "Calm",
+      "Wisdom"
+    ],
+    "upright": "Emotional control, wisdom, and keeping calm in a storm. Compassionate leadership.",
+    "reversed": "Emotional manipulation, mood swings, or coldness.",
+    "advice": "Stay emotionally balanced and handle situations with wisdom and grace.",
+    "yesNo": "Yes",
+    "love": "A mature and stable partner who offers emotional security.",
+    "career": "A leader who remains calm under pressure and values emotional intelligence."
+  },
+  {
+    "id": 115,
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "value": 1,
+    "image": "assets/tarot/pentacles01.webp",
+    "name": "Ace of Pentacles",
+    "keywords": [
+      "Opportunity",
+      "Prosperity",
+      "New Venture"
+    ],
+    "upright": "A new financial or professional beginning. Manifestation, abundance, and physical grounding.",
+    "reversed": "Missed opportunities, lack of planning, or financial instability.",
+    "advice": "Seize the new opportunity; it has the potential for long-term growth.",
+    "yesNo": "Yes",
+    "love": "A solid and stable start to a new relationship.",
+    "career": "A new job, promotion, or a profitable business venture."
+  },
+  {
+    "id": 116,
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "value": 2,
+    "image": "assets/tarot/pentacles02.webp",
+    "name": "Two of Pentacles",
+    "keywords": [
+      "Balance",
+      "Adaptability",
+      "Prioritization"
+    ],
+    "upright": "Juggling multiple priorities, flexibility, and finding balance in life.",
+    "reversed": "Overwhelmed, disorganization, or struggling to keep up.",
+    "advice": "Adapt to changes and prioritize effectively to maintain your balance.",
+    "yesNo": "Maybe",
+    "love": "Balancing your relationship with other life demands.",
+    "career": "Managing multiple tasks or adapting to a changing work environment."
+  },
+  {
+    "id": 117,
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "value": 3,
+    "image": "assets/tarot/pentacles03.webp",
+    "name": "Three of Pentacles",
+    "keywords": [
+      "Teamwork",
+      "Skill",
+      "Collaboration"
+    ],
+    "upright": "Collaboration, mastery of a craft, and successful teamwork. Laying a solid foundation.",
+    "reversed": "Poor teamwork, lack of effort, or internal conflict.",
+    "advice": "Work with others; your combined efforts lead to higher quality results.",
+    "yesNo": "Yes",
+    "love": "Building a relationship together through teamwork and shared effort.",
+    "career": "Professional success through collaboration and specialized skill."
+  },
+  {
+    "id": 118,
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "value": 4,
+    "image": "assets/tarot/pentacles04.webp",
+    "name": "Four of Pentacles",
+    "keywords": [
+      "Security",
+      "Control",
+      "Possessiveness"
+    ],
+    "upright": "Financial stability, saving, but also fear of change or being overly controlling.",
+    "reversed": "Spending, releasing control, or greed leading to loss.",
+    "advice": "Be mindful of your resources, but don't let fear prevent you from living.",
+    "yesNo": "Maybe",
+    "love": "Stability in love, but avoid being too possessive.",
+    "career": "Security in your position, but be open to necessary change."
+  },
+  {
+    "id": 119,
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "value": 5,
+    "image": "assets/tarot/pentacles05.webp",
+    "name": "Five of Pentacles",
+    "keywords": [
+      "Hardship",
+      "Lack",
+      "Insecurity"
+    ],
+    "upright": "Financial struggle, feeling left out, or health issues. Focusing on lack.",
+    "reversed": "Recovery, finding help, or overcoming financial difficulties.",
+    "advice": "Don't be afraid to ask for help; support is often closer than you think.",
+    "yesNo": "No",
+    "love": "Feeling insecure in a relationship or experiencing a rough patch.",
+    "career": "Job loss, financial insecurity, or feeling undervalued at work."
+  },
+  {
+    "id": 120,
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "value": 6,
+    "image": "assets/tarot/pentacles06.webp",
+    "name": "Six of Pentacles",
+    "keywords": [
+      "Generosity",
+      "Balance",
+      "Giving"
+    ],
+    "upright": "Generosity, sharing wealth, and balanced exchanges. Receiving or giving help.",
+    "reversed": "Selfishness, unfair distribution, or debt imbalance.",
+    "advice": "Be generous with your resources, but ensure you also allow yourself to receive.",
+    "yesNo": "Yes",
+    "love": "A balanced and supportive relationship where giving is mutual.",
+    "career": "Mentorship, fair pay, or charity in the workplace."
+  },
+  {
+    "id": 121,
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "value": 7,
+    "image": "assets/tarot/pentacles07.webp",
+    "name": "Seven of Pentacles",
+    "keywords": [
+      "Patience",
+      "Assessment",
+      "Long-term"
+    ],
+    "upright": "Patience, investing for the future, and taking stock of progress.",
+    "reversed": "Impatience, lack of results, or poor planning.",
+    "advice": "Patience is key; let your hard work take the time it needs to grow.",
+    "yesNo": "Maybe",
+    "love": "Reflecting on the future of your relationship and its growth.",
+    "career": "Waiting for the results of an investment or project to pay off."
+  },
+  {
+    "id": 122,
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "value": 8,
+    "image": "assets/tarot/pentacles08.webp",
+    "name": "Eight of Pentacles",
+    "keywords": [
+      "Skill",
+      "Diligence",
+      "Mastery"
+    ],
+    "upright": "Hard work, attention to detail, and honing your skills. Dedication to the craft.",
+    "reversed": "Perfectionism, lack of focus, or cutting corners.",
+    "advice": "Focus on the details; consistent effort leads to true mastery.",
+    "yesNo": "Yes",
+    "love": "Putting work into your relationship to make it better.",
+    "career": "Focusing on professional development and doing high-quality work."
+  },
+  {
+    "id": 123,
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "value": 9,
+    "image": "assets/tarot/pentacles09.webp",
+    "name": "Nine of Pentacles",
+    "keywords": [
+      "Independence",
+      "Luxury",
+      "Success"
+    ],
+    "upright": "Self-reliance, luxury, and reaping the rewards of hard work. Personal freedom.",
+    "reversed": "Dependency, overspending, or lack of self-discipline.",
+    "advice": "Enjoy your success and the comfortable life you have built for yourself.",
+    "yesNo": "Yes",
+    "love": "Confidence and independence in your love life.",
+    "career": "Achieving financial freedom and professional independence."
+  },
+  {
+    "id": 124,
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "value": 10,
+    "image": "assets/tarot/pentacles10.webp",
+    "name": "Ten of Pentacles",
+    "keywords": [
+      "Wealth",
+      "Legacy",
+      "Stability"
+    ],
+    "upright": "Financial security, family legacy, and long-term stability. Lasting success.",
+    "reversed": "Financial instability, family disputes, or losing your heritage.",
+    "advice": "Build something that lasts and creates a foundation for your future family.",
+    "yesNo": "Yes",
+    "love": "A solid, long-term relationship or family-oriented commitments.",
+    "career": "Achieving ultimate career success and lasting financial prosperity."
+  },
+  {
+    "id": 125,
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "value": 11,
+    "image": "assets/tarot/pentacles11.webp",
+    "name": "Page of Pentacles",
+    "keywords": [
+      "Learning",
+      "Opportunity",
+      "Ambition"
+    ],
+    "upright": "A new financial opportunity, study, or a practical plan to achieve goals.",
+    "reversed": "Lack of focus, procrastination, or unrealistic financial dreams.",
+    "advice": "Be practical and stay focused on your learning; a great opportunity is starting.",
+    "yesNo": "Yes",
+    "love": "A young, practical approach to romance or new relationship potential.",
+    "career": "A new study path, entry-level job opportunity, or career growth plan."
+  },
+  {
+    "id": 126,
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "value": 12,
+    "image": "assets/tarot/pentacles12.webp",
+    "name": "Knight of Pentacles",
+    "keywords": [
+      "Consistency",
+      "Hard Work",
+      "Reliability"
+    ],
+    "upright": "Responsibility, hard work, and persistence. A steady and reliable progress.",
+    "reversed": "Stagnation, boredom, or excessive focus on work over life.",
+    "advice": "Stay consistent; slow and steady progress will yield the best results.",
+    "yesNo": "Yes",
+    "love": "A stable and reliable partner who is committed to the long term.",
+    "career": "A steady job, diligence in your work, or a slow but sure promotion."
+  },
+  {
+    "id": 127,
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "value": 13,
+    "image": "assets/tarot/pentacles13.webp",
+    "name": "Queen of Pentacles",
+    "keywords": [
+      "Abundance",
+      "Nurturing",
+      "Practicality"
+    ],
+    "upright": "Abundance, generosity, and grounded nature. The successful provider.",
+    "reversed": "Financial imbalance, self-centeredness, or neglect of home/work.",
+    "advice": "Manage your resources with care and provide for those you love.",
+    "yesNo": "Yes",
+    "love": "A warm, nurturing, and stable relationship.",
+    "career": "Success in a practical career, financial health, and wise management."
+  },
+  {
+    "id": 128,
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "value": 14,
+    "image": "assets/tarot/pentacles14.webp",
+    "name": "King of Pentacles",
+    "keywords": [
+      "Wealth",
+      "Business",
+      "Security"
+    ],
+    "upright": "Financial mastery, security, and entrepreneurial success. A solid leader.",
+    "reversed": "Greed, financial risk-taking, or being overly materialistic.",
+    "advice": "Lead with confidence and focus on long-term security and prosperity.",
+    "yesNo": "Yes",
+    "love": "A secure and committed relationship where material needs are met.",
+    "career": "A successful business owner or leader who excels at wealth building."
+  },
+  {
+    "id": 129,
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "value": 1,
+    "image": "assets/tarot/swords01.webp",
+    "name": "Ace of Swords",
+    "keywords": [
+      "Clarity",
+      "Breakthrough",
+      "Victory"
+    ],
+    "upright": "A breakthrough, a new idea, or a moment of mental clarity. Victory through intellect.",
+    "reversed": "Confusion, miscommunication, or mental blocks.",
+    "advice": "Use your logic and cut through the confusion.",
+    "yesNo": "Yes",
+    "love": "Clear communication or a breakthrough in a relationship.",
+    "career": "A brilliant idea or success in an intellectual project."
+  },
+  {
+    "id": 130,
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "value": 2,
+    "image": "assets/tarot/swords02.webp",
+    "name": "Two of Swords",
+    "keywords": [
+      "Indecision",
+      "Truce",
+      "Stalemate"
+    ],
+    "upright": "A difficult decision, a stalemate, or an emotional block. Seeking inner balance.",
+    "reversed": "Indecision, information overload, or an emotional outburst.",
+    "advice": "Take time to weigh your options before making a choice.",
+    "yesNo": "Maybe",
+    "love": "A stalemate in love or avoiding a difficult conversation.",
+    "career": "Indecision about a job path or a temporary truce at work."
+  },
+  {
+    "id": 131,
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "value": 3,
+    "image": "assets/tarot/swords03.webp",
+    "name": "Three of Swords",
+    "keywords": [
+      "Heartbreak",
+      "Sorrow",
+      "Separation"
+    ],
+    "upright": "Emotional pain, heartbreak, or a difficult separation. The truth hurts.",
+    "reversed": "Healing, forgiveness, or releasing old pain.",
+    "advice": "Allow yourself to grieve but don't stay stuck in the pain.",
+    "yesNo": "No",
+    "love": "Heartbreak, betrayal, or a painful breakup.",
+    "career": "Conflict at work or a project that didn't meet expectations."
+  },
+  {
+    "id": 132,
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "value": 4,
+    "image": "assets/tarot/swords04.webp",
+    "name": "Four of Swords",
+    "keywords": [
+      "Rest",
+      "Meditation",
+      "Recovery"
+    ],
+    "upright": "Rest, contemplation, and mental recovery. A time to step back from the world.",
+    "reversed": "Restlessness, burnout, or returning to the world too soon.",
+    "advice": "Take a mental break and recharge your batteries.",
+    "yesNo": "Yes",
+    "love": "Needing space in a relationship or a period of reflection.",
+    "career": "Taking a sabbatical or a break to avoid burnout."
+  },
+  {
+    "id": 133,
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "value": 5,
+    "image": "assets/tarot/swords05.webp",
+    "name": "Five of Swords",
+    "keywords": [
+      "Conflict",
+      "Defeat",
+      "Self-Interest"
+    ],
+    "upright": "A hollow victory, conflict, or betrayal. Winning at all costs.",
+    "reversed": "Reconciliation, ending a conflict, or learning from defeat.",
+    "advice": "Choose your battles wisely and consider the cost of winning.",
+    "yesNo": "No",
+    "love": "Conflict, arguments, or feeling defeated in a relationship.",
+    "career": "Office politics, unfair competition, or a bitter victory."
+  },
+  {
+    "id": 134,
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "value": 6,
+    "image": "assets/tarot/swords06.webp",
+    "name": "Six of Swords",
+    "keywords": [
+      "Transition",
+      "Travel",
+      "Relief"
+    ],
+    "upright": "Transition, a journey, or moving toward calmer waters. Leaving the past behind.",
+    "reversed": "Stuck in the past, resistance to change, or a difficult journey.",
+    "advice": "Trust the process of moving from chaos to calm.",
+    "yesNo": "Yes",
+    "love": "Moving on from a difficult relationship or a joint trip.",
+    "career": "Changing jobs or moving toward a better professional environment."
+  },
+  {
+    "id": 135,
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "value": 7,
+    "image": "assets/tarot/swords07.webp",
+    "name": "Seven of Swords",
+    "keywords": [
+      "Strategy",
+      "Stealth",
+      "Deception"
+    ],
+    "upright": "Strategy, stealth, or acting alone. Potentially deceptive or avoiding direct conflict.",
+    "reversed": "Coming clean, revealing secrets, or poor strategy.",
+    "advice": "Be strategic but consider if you are avoiding the truth.",
+    "yesNo": "No",
+    "love": "Secrets, lack of trust, or someone being indirect in love.",
+    "career": "Competitive strategy, working alone, or avoiding a difficult task."
+  },
+  {
+    "id": 136,
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "value": 8,
+    "image": "assets/tarot/swords08.webp",
+    "name": "Eight of Swords",
+    "keywords": [
+      "Trapped",
+      "Powerless",
+      "Fear"
+    ],
+    "upright": "Feeling trapped, powerless, or restricted by your own thoughts. Blinded by fear.",
+    "reversed": "Release, finding a way out, or gaining new perspective.",
+    "advice": "Realize that your restrictions are mostly mental; you can free yourself.",
+    "yesNo": "No",
+    "love": "Feeling stuck in a relationship or blinded by fear of the future.",
+    "career": "Feeling trapped in a job or powerless to change a situation."
+  },
+  {
+    "id": 137,
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "value": 9,
+    "image": "assets/tarot/swords09.webp",
+    "name": "Nine of Swords",
+    "keywords": [
+      "Anxiety",
+      "Nightmares",
+      "Worry"
+    ],
+    "upright": "Anxiety, nightmares, and extreme worry. Mental anguish often based on irrational fears.",
+    "reversed": "Recovery, releasing anxiety, or facing your fears.",
+    "advice": "Reach out for help; your worries are not as big as they seem.",
+    "yesNo": "No",
+    "love": "Anxiety about a relationship, guilt, or sleepless nights.",
+    "career": "Stress, fear of failure, or overthinking at work."
+  },
+  {
+    "id": 138,
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "value": 10,
+    "image": "assets/tarot/swords10.webp",
+    "name": "Ten of Swords",
+    "keywords": [
+      "Endings",
+      "Betrayal",
+      "Hitting Bottom"
+    ],
+    "upright": "A final ending, betrayal, or hitting rock bottom. It can't get any worse.",
+    "reversed": "Recovery, regeneration, or avoiding an inevitable end.",
+    "advice": "Accept the end and look toward the new dawn.",
+    "yesNo": "No",
+    "love": "The end of a relationship or feeling betrayed in love.",
+    "career": "A project ending badly or losing a job unexpectedly."
+  },
+  {
+    "id": 139,
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "value": 11,
+    "image": "assets/tarot/swords11.webp",
+    "name": "Page of Swords",
+    "keywords": [
+      "Curiosity",
+      "Alertness",
+      "Communication"
+    ],
+    "upright": "Curiosity, alertness, and new ideas. A young, sharp mind eager for knowledge.",
+    "reversed": "Gossip, tactlessness, or being overly defensive.",
+    "advice": "Stay curious and keep your mind open to new information.",
+    "yesNo": "Maybe",
+    "love": "Curiosity in love or a message that requires clarity.",
+    "career": "New ideas, learning a skill, or a message about a project."
+  },
+  {
+    "id": 140,
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "value": 12,
+    "image": "assets/tarot/swords12.webp",
+    "name": "Knight of Swords",
+    "keywords": [
+      "Action",
+      "Impulse",
+      "Directness"
+    ],
+    "upright": "Fast-paced action, impulsiveness, and direct communication. Charging forward with intensity.",
+    "reversed": "Restlessness, impulsivity, or a lack of direction.",
+    "advice": "Charge ahead but don't forget to look where you're going.",
+    "yesNo": "Yes",
+    "love": "A sudden romantic pursuit or intense communication.",
+    "career": "Rapid progress or an impulsive career move."
+  },
+  {
+    "id": 141,
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "value": 13,
+    "image": "assets/tarot/swords13.webp",
+    "name": "Queen of Swords",
+    "keywords": [
+      "Independence",
+      "Logic",
+      "Directness"
+    ],
+    "upright": "Independence, sharp intellect, and clear communication. Using logic over emotion.",
+    "reversed": "Coldness, tactlessness, or overly critical attitude.",
+    "advice": "Be honest and use your logic to make fair decisions.",
+    "yesNo": "Maybe",
+    "love": "Independence in love or a clear-headed approach to a relationship.",
+    "career": "A strong, independent female figure or a clear strategic path."
+  },
+  {
+    "id": 142,
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "value": 14,
+    "image": "assets/tarot/swords14.webp",
+    "name": "King of Swords",
+    "keywords": [
+      "Authority",
+      "Truth",
+      "Intellect"
+    ],
+    "upright": "Intellectual authority, truth, and fair judgment. A master of logic and communication.",
+    "reversed": "Manipulation, abuse of power, or being overly rigid.",
+    "advice": "Seek the truth and judge based on objective facts.",
+    "yesNo": "Yes",
+    "love": "Intellectual connection or a fair and honest relationship.",
+    "career": "A mentor, a judge, or a position of intellectual authority."
+  },
+  {
+    "id": 143,
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "value": 1,
+    "image": "assets/tarot/wands01.webp",
+    "name": "Ace of Wands",
+    "keywords": [
+      "Inspiration",
+      "Energy",
+      "Potential"
+    ],
+    "upright": "A burst of creative energy, new beginnings, and enthusiasm. A spark of inspiration.",
+    "reversed": "Lack of direction, delays, or creative blocks.",
+    "advice": "Follow your passion and take the first step towards your goals.",
+    "yesNo": "Yes",
+    "love": "New passion, exciting beginnings, and intense attraction.",
+    "career": "A new project, a fresh job offer, or starting a business."
+  },
+  {
+    "id": 144,
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "value": 2,
+    "image": "assets/tarot/wands02.webp",
+    "name": "Two of Wands",
+    "keywords": [
+      "Planning",
+      "Decisions",
+      "Discovery"
+    ],
+    "upright": "Future planning, making decisions, and stepping out of your comfort zone.",
+    "reversed": "Fear of the unknown, poor planning, or hesitation.",
+    "advice": "Define your vision and prepare for the next phase of your journey.",
+    "yesNo": "Yes",
+    "love": "Planning a future together or a period of decision-making.",
+    "career": "Strategizing your career path and considering new international opportunities."
+  },
+  {
+    "id": 145,
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "value": 3,
+    "image": "assets/tarot/wands03.webp",
+    "name": "Three of Wands",
+    "keywords": [
+      "Expansion",
+      "Foresight",
+      "Leadership"
+    ],
+    "upright": "Expansion, long-term goals, and reaping the rewards of your vision.",
+    "reversed": "Obstacles, lack of foresight, or unforeseen delays.",
+    "advice": "Be patient and keep looking toward the horizon; your success is growing.",
+    "yesNo": "Yes",
+    "love": "A committed relationship with long-term goals and shared growth.",
+    "career": "Expanding your business, global trade, or seeing your hard work pay off."
+  },
+  {
+    "id": 146,
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "value": 4,
+    "image": "assets/tarot/wands04.webp",
+    "name": "Four of Wands",
+    "keywords": [
+      "Celebration",
+      "Harmony",
+      "Stability"
+    ],
+    "upright": "Homecoming, celebration, and stability. A period of rest and community.",
+    "reversed": "Lack of support, temporary instability, or family conflict.",
+    "advice": "Celebrate your achievements and cherish your home and community.",
+    "yesNo": "Yes",
+    "love": "Marriage, engagement, or a harmonious family life.",
+    "career": "Successful team milestone or a supportive work environment."
+  },
+  {
+    "id": 147,
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "value": 5,
+    "image": "assets/tarot/wands05.webp",
+    "name": "Five of Wands",
+    "keywords": [
+      "Conflict",
+      "Competition",
+      "Challenge"
+    ],
+    "upright": "Competition, internal conflict, and the struggle to be heard.",
+    "reversed": "Avoiding conflict, finding common ground, or peace after a struggle.",
+    "advice": "Focus on your individual growth rather than just fighting others.",
+    "yesNo": "No",
+    "love": "Arguments, competition for attention, or relationship friction.",
+    "career": "Workplace rivalry or intense competition for a promotion."
+  },
+  {
+    "id": 148,
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "value": 6,
+    "image": "assets/tarot/wands06.webp",
+    "name": "Six of Wands",
+    "keywords": [
+      "Victory",
+      "Success",
+      "Recognition"
+    ],
+    "upright": "Public recognition, success, and confidence. Triumph after a challenge.",
+    "reversed": "Lack of confidence, ego issues, or public failure.",
+    "advice": "Accept your success with humility and confidence.",
+    "yesNo": "Yes",
+    "love": "Being proud of your relationship or mutual admiration.",
+    "career": "Winning a promotion, praise for a job well done, or project success."
+  },
+  {
+    "id": 149,
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "value": 7,
+    "image": "assets/tarot/wands07.webp",
+    "name": "Seven of Wands",
+    "keywords": [
+      "Defensiveness",
+      "Perseverance",
+      "Challenge"
+    ],
+    "upright": "Defending your position, courage, and standing your ground.",
+    "reversed": "Giving up, feeling overwhelmed, or burnout.",
+    "advice": "Stay firm; your hard work is being tested, but you have the strength.",
+    "yesNo": "Maybe",
+    "love": "Overcoming obstacles as a couple or standing up for your values.",
+    "career": "Protecting your professional reputation or standing up to challenges."
+  },
+  {
+    "id": 150,
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "value": 8,
+    "image": "assets/tarot/wands08.webp",
+    "name": "Eight of Wands",
+    "keywords": [
+      "Speed",
+      "Movement",
+      "Action"
+    ],
+    "upright": "Fast results, sudden action, and momentum. Everything happening at once.",
+    "reversed": "Slowdowns, frustration, or lack of progress.",
+    "advice": "Be ready to move fast; the time to act is now.",
+    "yesNo": "Yes",
+    "love": "A whirlwind romance or rapid progress in a relationship.",
+    "career": "Projects moving forward quickly, travel, or quick decisions."
+  },
+  {
+    "id": 151,
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "value": 9,
+    "image": "assets/tarot/wands09.webp",
+    "name": "Nine of Wands",
+    "keywords": [
+      "Resilience",
+      "Courage",
+      "Persistence"
+    ],
+    "upright": "Resilience, persistence, and holding on. The final push.",
+    "reversed": "Exhaustion, defensiveness, or letting your guard down.",
+    "advice": "You are almost there; don't give up now.",
+    "yesNo": "Yes",
+    "love": "A challenging time in a relationship but staying strong together.",
+    "career": "Persistence in the face of pressure or near the end of a project."
+  },
+  {
+    "id": 152,
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "value": 10,
+    "image": "assets/tarot/wands10.webp",
+    "name": "Ten of Wands",
+    "keywords": [
+      "Burden",
+      "Responsibility",
+      "Overload"
+    ],
+    "upright": "Overloaded, taking on too much, and heavy responsibility.",
+    "reversed": "Releasing responsibility, burnout, or delegating tasks.",
+    "advice": "It's time to set down the burden; you don't have to carry it all.",
+    "yesNo": "No",
+    "love": "Feeling burdened by the relationship or family issues.",
+    "career": "Being overwhelmed with work and needing to delegate."
+  },
+  {
+    "id": 153,
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "value": 11,
+    "image": "assets/tarot/wands11.webp",
+    "name": "Page of Wands",
+    "keywords": [
+      "Exploration",
+      "Excitement",
+      "Messenger"
+    ],
+    "upright": "A creative and enthusiastic youth. New ideas, exploration, and energy.",
+    "reversed": "Lack of direction, bad news, or a distracted youth.",
+    "advice": "Stay curious and follow your creative instincts.",
+    "yesNo": "Yes",
+    "love": "Fun, flirtatious energy, or a new romantic spark.",
+    "career": "Starting an exciting new job or having a fresh creative idea."
+  },
+  {
+    "id": 154,
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "value": 12,
+    "image": "assets/tarot/wands12.webp",
+    "name": "Knight of Wands",
+    "keywords": [
+      "Adventure",
+      "Passion",
+      "Ambition"
+    ],
+    "upright": "Adventurous, fearless, and energetic. Following passions immediately.",
+    "reversed": "Impatience, reckless behavior, or lack of progress.",
+    "advice": "Go for it; your passion will lead you to great adventures.",
+    "yesNo": "Yes",
+    "love": "An intense, fast-paced romance or an adventurous partner.",
+    "career": "Chasing a bold career dream or traveling for work."
+  },
+  {
+    "id": 155,
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "value": 13,
+    "image": "assets/tarot/wands13.webp",
+    "name": "Queen of Wands",
+    "keywords": [
+      "Confidence",
+      "Vibrancy",
+      "Determined"
+    ],
+    "upright": "Confident, charismatic, and determined. A natural leader.",
+    "reversed": "Overly demanding, short-tempered, or lacking self-belief.",
+    "advice": "Believe in yourself and radiate your inner confidence.",
+    "yesNo": "Yes",
+    "love": "A passionate, independent partner who knows what they want.",
+    "career": "A strong, inspiring leader or professional success with authority."
+  },
+  {
+    "id": 156,
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "value": 14,
+    "image": "assets/tarot/wands14.webp",
+    "name": "King of Wands",
+    "keywords": [
+      "Visionary",
+      "Innovation",
+      "Charisma"
+    ],
+    "upright": "Visionary leader, entrepreneur, and inspirational. Bold and decisive.",
+    "reversed": "Impulsive, ruthless, or poor leadership.",
+    "advice": "Take charge and inspire others with your vision.",
+    "yesNo": "Yes",
+    "love": "A mature, confident, and exciting partner.",
+    "career": "A successful business owner, mentor, or high-impact professional."
+  }
+]

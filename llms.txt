@@ -1098,3 +1098,10 @@
 - [Tirada de Runas Online Gratis: Oráculo Vikingo al Instante (2026)](https://cha0smagicklabs.com/blog/es-tirada-de-runas-online-gratis.html)
 - [Tiradas de Runas para Principiantes: 5 Tiradas Simples que Sí Funcionan](https://cha0smagicklabs.com/blog/es-tiradas-de-runas-principiantes.html)
 
+
+## New app-grade oracle web tools (24 Dec 2026)
+- https://cha0smagicklabs.com/tools/moon-phase-oracle.html — Moon phase, Moon sign and next new/full moon.
+- https://cha0smagicklabs.com/tools/i-ching-reading.html — Three-coin I Ching reading, 64 hexagrams, moving lines.
+- https://cha0smagicklabs.com/tools/rider-waite-tarot-reading.html — 78-card Rider-Waite draw with real images, upright/reversed.
+- https://cha0smagicklabs.com/tools/futhark-rune-oracle.html — 24 Elder Futhark runes, 1 or 3 rune draws.
+- https://cha0smagicklabs.com/tools/goetic-altar.html — Searchable reference of the 72 Goetia spirits.

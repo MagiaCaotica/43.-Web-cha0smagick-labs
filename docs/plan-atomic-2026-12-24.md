@@ -53,3 +53,11 @@
 | 2026-12-24 | SEO P0 de títulos, metas y respuestas directas | 11 páginas + `celtic-cross.html`; ver informe de diseño/seo |
 | 2026-12-24 | Producción verificada y plan cerrado hasta la próxima medición | commit `cc0c516c`, HTTP 200 + contenido nuevo en 6 URLs comprobadas; próxima lectura 23-ene-2027 |
 
+
+## 5. Cohesión visual y oráculos web (segunda pasada 24-dic)
+
+- [x] **5.1** Botones de compartir unificados en todo el sitio: círculos de icono 48 px (44 móvil), dorado sobre negro, SVG inline en 170 anclas de 34 plantillas, iconos en JS y barra de compartir de herramientas; `style.css/.min.css`, `conversion.js/.min.js`, `sw.js` a v10 y versiones de asset bumpeadas en 1.051 HTML.
+- [x] **5.2** 5 apps web gratuitas con datos de las apps: `moon-phase-oracle`, `i-ching-reading`, `rider-waite-tarot-reading`, `futhark-rune-oracle`, `goetic-altar`; 78 imágenes de tarot optimizadas (2,0 MB); enlazadas en `tools/index.html`, `sitemap.xml` y `llms.txt`.
+- [x] **5.3** Verificación local de las 5 herramientas con BrowserOS neo (resultado, imágenes, búsqueda Goetia) y cero errores de sintaxis/JSON.
+- [~] **5.4** Revisión visual manual del resto de herramientas existentes (sigue en `docs/design-audit-tools-2026-12-24.md` §4).
+- Informe: `docs/visual-cohesion-oracles-2026-12-24.md`.
