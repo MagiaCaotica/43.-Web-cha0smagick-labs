@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="420" viewBox="0 0 360 420">
+<rect width="360" height="420" fill="#ffffff"/>
+<text x="180" y="34" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="17" font-weight="bold" text-anchor="middle">Saturn · 3 × 3 · constant 15</text>
+<rect x="60" y="60" width="80" height="80" fill="#fbfaf6" stroke="#1c1c1c" stroke-width="1.5"/>
+<text x="100.0" y="101.0" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="26" font-weight="bold" text-anchor="middle" dominant-baseline="central">4</text>
+<rect x="140" y="60" width="80" height="80" fill="#fbfaf6" stroke="#1c1c1c" stroke-width="1.5"/>
+<text x="180.0" y="101.0" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="26" font-weight="bold" text-anchor="middle" dominant-baseline="central">9</text>
+<rect x="220" y="60" width="80" height="80" fill="#fbfaf6" stroke="#1c1c1c" stroke-width="1.5"/>
+<text x="260.0" y="101.0" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="26" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+<rect x="60" y="140" width="80" height="80" fill="#fbfaf6" stroke="#1c1c1c" stroke-width="1.5"/>
+<text x="100.0" y="181.0" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="26" font-weight="bold" text-anchor="middle" dominant-baseline="central">3</text>
+<rect x="140" y="140" width="80" height="80" fill="#fbfaf6" stroke="#1c1c1c" stroke-width="1.5"/>
+<text x="180.0" y="181.0" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="26" font-weight="bold" text-anchor="middle" dominant-baseline="central">5</text>
+<rect x="220" y="140" width="80" height="80" fill="#fbfaf6" stroke="#1c1c1c" stroke-width="1.5"/>
+<text x="260.0" y="181.0" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="26" font-weight="bold" text-anchor="middle" dominant-baseline="central">7</text>
+<rect x="60" y="220" width="80" height="80" fill="#fbfaf6" stroke="#1c1c1c" stroke-width="1.5"/>
+<text x="100.0" y="261.0" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="26" font-weight="bold" text-anchor="middle" dominant-baseline="central">8</text>
+<rect x="140" y="220" width="80" height="80" fill="#fbfaf6" stroke="#1c1c1c" stroke-width="1.5"/>
+<text x="180.0" y="261.0" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="26" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="220" y="220" width="80" height="80" fill="#fbfaf6" stroke="#1c1c1c" stroke-width="1.5"/>
+<text x="260.0" y="261.0" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="26" font-weight="bold" text-anchor="middle" dominant-baseline="central">6</text>
+<text x="180" y="330" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" text-anchor="middle" fill="#6b6b6b">Rows, columns and diagonals all add to 15</text>
+</svg>

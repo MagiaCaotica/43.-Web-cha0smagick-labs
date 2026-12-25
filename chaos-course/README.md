@@ -38,8 +38,10 @@ Validación: `python scripts/content/validate-course.py` (marcadores, palabras p
 |---|---|
 | `outline.json` | 11 módulos / 52 lecciones validados |
 | Landings waitlist EN/ES | `books/chaos-magick-course.html`, `es/curso-magia-del-caos.html` (vivas 200 + sitemap) |
-| Contenido de lecciones | **30 / 52** escritas en ES y EN (módulos 0–5); 22 pendientes |
-| Quizzes | **6 / 11** (m0–m5, 10 preguntas, 4 opciones, respuesta rotada A–D) + examen final pendiente |
+| Contenido de lecciones | **40 / 52** escritas en ES y EN (módulos 0–7); 12 pendientes (m8–m10) |
+| Quizzes | **8 / 11** (m0–m7, 10 preguntas, 4 opciones, respuesta rotada A–D) + examen final pendiente |
 | Fuentes y evidencia | `chaos-course/sources.md` (bibliografía primaria, académica y psicológica + mapa de afirmaciones) |
-| Workbook PDF | **hecho (borrador)**: `chaos-course/output/CHAOS-MAGICK-WORKBOOK-EN.pdf` y `-ES.pdf`, 64 páginas cada uno, módulos 0–5 (`scripts/build-chaos-course-pdf.py`) |
+| Figuras SVG | 4 de 24 (`chaos-course/figures/`: rueda de sigilos, cuadrado de Saturno, 7 cuadrados, arquitectura del ritual; `scripts/content/gen-chaos-figures.py`) |
+| Plantillas | 3 de 18 (`chaos-course/templates/`: diario de 10 campos, guion de ritual, hoja de servidor) |
+| Workbook PDF | **borrador 84 páginas** por idioma: `chaos-course/output/CHAOS-MAGICK-WORKBOOK-EN.pdf` y `-ES.pdf`, módulos 0–7 (`scripts/build-chaos-course-pdf.py`) |
 | Hotmart | pendiente (producto, quizzes, certificado, afiliados 60 %) |

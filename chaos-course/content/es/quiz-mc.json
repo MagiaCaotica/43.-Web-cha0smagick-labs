@@ -637,6 +637,218 @@
           "answer": 0
         }
       ]
+    },
+    {
+      "m": 6,
+      "name": "Cuestionario 6 — Ritual: del guion a la práctica",
+      "questions": [
+        {
+          "q": "¿Cuál es el orden correcto de las seis partes de un ritual?",
+          "options": [
+            "Apertura, centro, preparación, liberación, entrada, cierre.",
+            "Preparación, entrada, apertura, centro, cierre, liberación.",
+            "Preparación, apertura, entrada, operación central, liberación, cierre y registro.",
+            "Centro, apertura, preparación, liberación, entrada, registro."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Por qué recomienda el curso una operación por ritual?",
+          "options": [
+            "Porque mezclar operaciones hace imposible saber qué hizo qué.",
+            "Porque solo se permite el encantamiento.",
+            "Porque los rituales largos están prohibidos.",
+            "Porque la adivinación anula los sigilos."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué conjunto debe incluir un guion ritual escrito?",
+          "options": [
+            "Solo el título.",
+            "Solo la lista de herramientas.",
+            "Solo las palabras de apertura.",
+            "La operación, la frase o pregunta exacta, las señales, la acción ordinaria y la fecha de revisión."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Qué planeta rige el miércoles y cuál el sábado?",
+          "options": [
+            "Marte y la Luna.",
+            "Mercurio y Saturno.",
+            "Júpiter y Venus.",
+            "El Sol y Marte."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo funciona el sistema tradicional de horas planetarias?",
+          "options": [
+            "Doce horas iguales de 60 minutos desde medianoche.",
+            "Solo cuenta la primera hora de cada día.",
+            "Día planetario de amanecer a amanecer, dividido en doce horas desiguales de día y doce de noche, regidas en orden caldeo.",
+            "Las horas se asignan por la fase lunar."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuál es el estatus honesto de cronometrar por fase lunar u hora planetaria?",
+          "options": [
+            "Una estructura tradicional y un marcador; sin evidencia controlada de efecto causal.",
+            "Una ley de la naturaleza demostrada.",
+            "Algo prohibido en la magia del caos.",
+            "Solo válido a medianoche."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué es una herramienta en este curso?",
+          "options": [
+            "Una batería que almacena energía mágica.",
+            "Una compra obligatoria antes del módulo 2.",
+            "Un objeto consagrado de tienda.",
+            "Un ancla de atención; nada en el curso exige comprar herramientas."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Cuál es la forma segura de usar una vela?",
+          "options": [
+            "Cerca de cortinas para que dé más luz.",
+            "Sobre una bandeja metálica, lejos de tela y papel, nunca sin vigilancia y con agua cerca.",
+            "Dejarla encendida toda la noche.",
+            "En la mano mientras caminas."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué regla se aplica al hablar en un ritual?",
+          "options": [
+            "Retener el aire para terminar frases largas.",
+            "Gritar para elevar la energía.",
+            "Respiración normal, volumen cómodo, frases cortas; parar si duele la garganta.",
+            "Hablar solo en lenguas arcaicas."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué regla hace más seguro un ritual de grupo?",
+          "options": [
+            "Solo adultos con consentimiento informado, roles definidos con una persona de anclaje, cualquiera puede irse en cualquier momento y cuidado posterior.",
+            "Un líder que habla por el grupo.",
+            "Mantener el propósito en secreto para los participantes.",
+            "Sin límite de tiempo para que el estado se profundice."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "m": 7,
+      "name": "Cuestionario 7 — Adivinación dentro de la magia del caos",
+      "questions": [
+        {
+          "q": "¿Cuál es el uso honesto de la adivinación en este curso?",
+          "options": [
+            "Un canal garantizado al futuro.",
+            "Una herramienta estructurada de reflexión y feedback sobre tu parte en una pregunta.",
+            "Un sustituto del consejo médico.",
+            "Una forma de leer la mente ajena."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué sesgo hace que la gente note los aciertos e ignore los fallos?",
+          "options": [
+            "Negligencia de la base rate.",
+            "Sesgo de retrospectiva.",
+            "Efecto ideomotor.",
+            "Sesgo de confirmación."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Qué afirmación sobre una baraja estándar de tarot es correcta?",
+          "options": [
+            "78 cartas: 22 Mayores y 56 Menores; la Rider-Waite-Smith se publicó por primera vez en 1909.",
+            "64 cartas: 22 Mayores y 42 Menores.",
+            "78 cartas diseñadas por Crowley en 1909.",
+            "22 cartas en total."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuál es el orden correcto en una lectura caótica?",
+          "options": [
+            "Mirar la guía, luego preguntar, luego sacar.",
+            "Sacar varias veces hasta que salga la respuesta que te gusta.",
+            "Escribir la pregunta, sacar, escribir tu primera impresión, después consultar la guía y elegir una acción.",
+            "Preguntar qué piensa en secreto otra persona."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "En el método de tres monedas del I Ching, ¿qué significa una suma de 9 (tres caras)?",
+          "options": [
+            "Yin viejo, una línea partida cambiante.",
+            "Yang viejo, una línea entera cambiante.",
+            "Yin joven, una línea partida estable.",
+            "Una tirada inválida."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué afirmación sobre las runas es exacta?",
+          "options": [
+            "Echar las runas está documentado en la antigua Roma.",
+            "El Futhark antiguo tiene 16 runas.",
+            "Las runas se inventaron en el siglo XIX.",
+            "El Futhark antiguo tiene 24 runas (siglos II–VIII); echar las runas como adivinación es sobre todo práctica moderna."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Cuál es la mejor explicación del vaivén del péndulo?",
+          "options": [
+            "El efecto ideomotor: ajustes musculares inconscientes guiados por la expectativa.",
+            "Campos magnéticos de objetos ocultos.",
+            "La influencia de la Luna.",
+            "Un espíritu que responde sí o no."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo describió Jung la sincronicidad?",
+          "options": [
+            "Una ley demostrada de causa y efecto.",
+            "Una coincidencia aleatoria sin significado.",
+            "Un «principio de conexión acausal»: una coincidencia significativa no explicada por causa y efecto.",
+            "La influencia de las horas planetarias."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué significa calibración?",
+          "options": [
+            "Sacar más cartas para estar seguro.",
+            "Que tu confianza coincide con tu precisión; p. ej. 80 % de confianza debería acertar unas 8 de cada 10.",
+            "Predecir siempre éxito.",
+            "Cronometrar las lecturas por la luna."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué uso de la adivinación está prohibido en este curso?",
+          "options": [
+            "Explorar una decisión que ya has investigado.",
+            "Romper un bloqueo creativo.",
+            "Diario estructurado.",
+            "Tomar decisiones médicas, legales o financieras en lugar de un profesional."
+          ],
+          "answer": 3
+        }
+      ]
     }
   ]
 }

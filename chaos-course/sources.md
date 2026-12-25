@@ -1,6 +1,6 @@
 # Fuentes y mapa de evidencia — Chaos Magick: The Complete System
 
-Actualizado: 2026-12-25 (cubre módulos 0–5). Esta es la bibliografía de referencia del
+Actualizado: 2026-12-25 (cubre módulos 0–7). Esta es la bibliografía de referencia del
 curso y la tabla que separa lo documentado, lo operativo, la evidencia y la conjetura.
 Se amplía con cada módulo nuevo.
 
@@ -64,6 +64,8 @@ operativo, no como taxonomía cerrada.
 | Benedetti, F. (2014). *Placebo Effects* (2.ª ed.). Oxford University Press | Efectos de expectativa y placebo | 1-2 |
 | Risen, J. L. (2016). Believing what we do not believe: Acquiescence to superstitious beliefs and other powerful intuitions. *Psychological Review*, 123(2), 182–207 | Creencia y conducta supersticiosa | 1-2 |
 | Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. *European Journal of Social Psychology*, 40(6), 998–1009 | La repetición en contexto estable forma hábitos a lo largo de semanas | 5-1, 5-2, 5-3 |
+| Jung, C. G. (1952). *Synchronicity: An Acausal Connecting Principle* | Origen del término «sincronicidad» (conjetura, no mecanismo demostrado) | 7-5 |
+| Wegner, D. M. (2002). *The Illusion of Conscious Will*. MIT Press | Efecto ideomotor y sentido de agencia; el péndulo como expectativa | 7-4 |
 
 ## 4. Mapa de afirmaciones
 
@@ -80,6 +82,12 @@ operativo, no como taxonomía cerrada.
 | La práctica breve de atención puede mejorar la atención en novatos | Evidencia (efectos pequeños, variables) | 3-2, 3-3 |
 | El cuadrado de Saturno atrae influencia saturnina | Conjetura declarada / sin evidencia | 2-5 |
 | La gnosis es un estado alterado usado para cargar un trabajo | Modelo operativo de la tradición | 1-4, 3-2 |
+| El tarot Rider-Waite-Smith se publicó en 1909; 78 cartas (22 Mayores + 56 Menores) | Documentado | 7-2 |
+| El I Ching recibido se formó en el periodo Zhou; 8 trigramas y 64 hexagramas | Documentado | 7-3 |
+| El Futhark antiguo tiene 24 runas (siglos II–VIII); echarlas como adivinación es sobre todo práctica moderna | Documentado | 7-4 |
+| El péndulo se mueve por el efecto ideomotor (expectativa y movimiento inconsciente) | Evidencia | 7-4 |
+| La sincronicidad es un concepto de Jung (1952), no un mecanismo causal demostrado | Documentado como concepto / sin evidencia de información oculta | 7-5 |
+| Las cartas, hexagramas o runas predicen acontecimientos futuros | Sin evidencia controlada; no se promete | 7-1, 7-2, 7-3 |
 
 ## 5. Lecturas recomendadas al alumno
 

@@ -1,6 +1,6 @@
 # Avance del plan $5.000/mes — tablero de porcentajes
 
-Actualizado: **2026-12-25** (tanda 4). Plan: `docs/plan-5000-apps-curso-2026-12-25.md`
+Actualizado: **2026-12-25** (tanda 5). Plan: `docs/plan-5000-apps-curso-2026-12-25.md`
 (**aprobado**). Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con
 evidencia (archivo/commit/comprobación), no de sensaciones.
 
@@ -9,11 +9,11 @@ evidencia (archivo/commit/comprobación), no de sensaciones.
 | Línea de trabajo | Peso | Avance | Estado |
 |---|---:|---:|---|
 | F — Fugas y cimientos (Fase 0 + F1–F10) | 25 % | **18 %** | En marcha; bloqueos del dueño en GSC y webhook |
-| C — Curso insignia Magia del Caos (C1–C11) | 30 % | **28 %** | Módulos 0–5 ES/EN + quizzes + workbook PDF 64 pp |
+| C — Curso insignia Magia del Caos (C1–C11) | 30 % | **33 %** | Módulos 0–7 ES/EN + quizzes + workbook 84 pp |
 | A — Motor de apps (A1–A8) | 25 % | **0 %** | Pendiente Play Console |
 | H — Motor Hotmart (H1–H5) | 10 % | **0 %** | Pendiente |
 | D — Datos y medición | 10 % | **13 %** | DB lista; rutina sin registrar |
-| **TOTAL ponderado** | **100 %** | **14 %** | Tanda 4 de ~12 |
+| **TOTAL ponderado** | **100 %** | **16 %** | Tanda 5 de ~12 |
 
 > Método: avance de cada línea = media simple de sus tareas atómicas; global = suma
 > ponderada. Una tarea bloqueada por el dueño cuenta 0 hasta que se desbloquea.
@@ -50,10 +50,10 @@ evidencia (archivo/commit/comprobación), no de sensaciones.
 | ID | Tarea | % | Evidencia | Siguiente paso |
 |---|---|---:|---|---|
 | C1 | Waitlist / validación barata | 70 % | `books/chaos-magick-course.html` y `es/curso-magia-del-caos.html`; **vivo 200 y en sitemap**; CTA en 6 páginas top; captura en 5 herramientas top | Publicar post en Telegram + medir 7 días (meta ≥150 o ≥10 preventas) |
-| C2 | Currículo y fuentes | 92 % | `chaos-course/outline.json` (11 módulos, 52 lecciones); `chaos-course/sources.md`: bibliografía primaria, académica y psicológica + mapa de afirmaciones (cubre m0–m5; añadida Lally et al. 2010 para hábitos); precisión histórica anotada | Revisión independiente de método (occult/magia-caos) y tanda de erratas |
-| C3 | Contenido ES/EN | **58 %** | **Módulos 0–5 completos en ambos idiomas: 30/52 lecciones (60 textos)**, ~17.700 palabras EN + ~18.400 ES. M4: carga, activación/borrado/olvido, lanzamiento, banishing/cierre, obsesión. M5: servidores (diseño 8 campos, alimentación, caducidad, fallos, retirada) y egreggores. Validador OK | Módulos 6 y 7 (10 lecciones × 2) |
-| C4 | Quizzes y examen | **50 %** | Quizzes m0–m5 EN/ES: **6/11** (60 preguntas por idioma), 4 opciones, respuesta rotada A–D, paridad EN/ES | Quizzes m6–m7; examen final |
-| C5 | Workbook PDF, figuras, plantillas | **35 %** | **Borrador PDF generado** (`scripts/build-chaos-course-pdf.py`, reportlab): `chaos-course/output/CHAOS-MAGICK-WORKBOOK-EN.pdf` y `-ES.pdf`, **64 páginas** cada uno, con portada, índice navegable, módulos 0–5, cajas de práctica y autochequeo. Verificado: 64 pp y texto extraíble | Figuras SVG (24), plantillas (18), maquetación final |
+| C2 | Currículo y fuentes | 92 % | `chaos-course/outline.json` (11 módulos, 52 lecciones); `chaos-course/sources.md`: bibliografía primaria, académica y psicológica + mapa de afirmaciones (cubre m0–m7; añadidas Jung 1952 y Wegner 2002); precisión histórica anotada (I Ching, tarot 1909, Futhark, sincronicidad) | Revisión independiente de método (occult/magia-caos) y tanda de erratas |
+| C3 | Contenido ES/EN | **77 %** | **Módulos 0–7 completos en ambos idiomas: 40/52 lecciones (80 textos)**, ~23.100 palabras EN + ~24.000 ES. M6: arquitectura del ritual, herramientas/altar/espacio, días y horas planetarias y luna, voz/silencio, sistema propio y ritual de grupo. M7: adivinación como feedback, tarot, I Ching (3 monedas), runas y péndulo (efecto ideomotor), sincronicidad/sesgos/calibración. Validador OK | Módulos 8–10 (12 lecciones × 2) |
+| C4 | Quizzes y examen | **67 %** | Quizzes m0–m7 EN/ES: **8/11** (80 preguntas por idioma), 4 opciones, respuesta rotada A–D, paridad EN/ES | Quizzes m8–m10; examen final (20 preguntas) |
+| C5 | Workbook PDF, figuras, plantillas | **55 %** | **Borrador PDF regenerado**: 84 páginas por idioma (módulos 0–7), portada, índice navegable, cajas de práctica/autochequeo; verificado (84 pp, texto extraíble). **4 figuras SVG** (`chaos-course/figures/`: rueda de sigilos, cuadrado de Saturno, 7 cuadrados planetarios, arquitectura del ritual) y **3 plantillas** (`templates/`: diario 10 campos, guion de ritual, hoja de servidor) | Completar 24 figuras y 18 plantillas; maquetación final |
 | C6 | Landings finales del curso | 0 % | — | Sustituir waitlist por venta cuando esté completo |
 | C7 | Producto en Hotmart | 0 % | — | Producto, 52 lecciones, quizzes, certificado, afiliados 60 % |
 | C8 | Emails (waitlist, lanzamiento, post-compra) | 0 % | — | Secuencias ES/EN en MailerLite |
@@ -83,11 +83,10 @@ evidencia (archivo/commit/comprobación), no de sensaciones.
    reseña (A2).
 5. **Hotmart**: crear el producto del curso cuando el contenido esté listo (C7).
 
-## Próxima tanda (Tanda 5)
+## Próxima tanda (Tanda 6)
 
-- C3: módulos 6 y 7 ES/EN (ritual y adivinación; 10 lecciones × 2 idiomas).
-- C4: quizzes m6 y m7 ES/EN.
-- C5: figuras SVG y plantillas del cuaderno; regenerar el PDF con módulos 0–7.
-- F3: preparar secuencia post-compra y texto de reseña (sin enviar aún si falta el dueño).
-- F2: secuencia de bienvenida en MailerLite (API) y comprobación de SPF/DKIM.
-- F1: CTA en páginas ES top (`/es/tools/iching.html`, `/es/index.html`).
+- C3: módulos 8–10 ES/EN (magia aplicada, método experimental, maestría; 12 lecciones × 2 idiomas) → 52/52.
+- C4: quizzes m8–m10 ES/EN + **examen final de 20 preguntas** en ambos idiomas.
+- C5: completar figuras/plantillas restantes y regenerar el PDF final (módulos 0–10).
+- C6/C7: preparar la landing de venta definitiva (copy ES/EN) y el guion de carga en Hotmart para cuando el dueño abra la sesión.
+- F3/F2/F1: secuencia post-compra, bienvenida MailerLite, CTA en páginas ES top.

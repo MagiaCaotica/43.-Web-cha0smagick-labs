@@ -637,6 +637,218 @@
           "answer": 0
         }
       ]
+    },
+    {
+      "m": 6,
+      "name": "Quiz 6 — Ritual: from script to practice",
+      "questions": [
+        {
+          "q": "What is the correct order of the six parts of a ritual?",
+          "options": [
+            "Opening, core, preparation, release, entry, closing.",
+            "Preparation, entry, opening, core, closing, release.",
+            "Preparation, opening, entry, core operation, release, closing and record.",
+            "Core, opening, preparation, release, entry, record."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does the course recommend one operation per ritual?",
+          "options": [
+            "Because mixing operations makes it impossible to tell what did what.",
+            "Because only enchantment is allowed.",
+            "Because longer rituals are forbidden.",
+            "Because divination cancels sigils."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which set must a written ritual script include?",
+          "options": [
+            "Only the title.",
+            "Only the list of tools.",
+            "Only the opening words.",
+            "The operation, exact statement or question, cues, ordinary action and review date."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "Which planet rules Wednesday and which rules Saturday?",
+          "options": [
+            "Mars and Moon.",
+            "Mercury and Saturn.",
+            "Jupiter and Venus.",
+            "Sun and Mars."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does the traditional planetary-hour system work?",
+          "options": [
+            "Twelve equal 60-minute hours from midnight.",
+            "Only the first hour of each day counts.",
+            "Planetary day from sunrise to sunrise, divided into twelve unequal day hours and twelve night hours, ruled in Chaldean order.",
+            "Hours are assigned by the moon phase."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is the honest status of timing workings by moon phase or planetary hour?",
+          "options": [
+            "A traditional structure and marker; no controlled evidence of causal effect.",
+            "A proven law of nature.",
+            "Forbidden in chaos magick.",
+            "Only valid at midnight."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is a tool in this course?",
+          "options": [
+            "A battery that stores magical energy.",
+            "A required purchase before module 2.",
+            "A consecrated object from a shop.",
+            "An attention anchor; nothing in the course requires buying tools."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "Which is the safe way to use a candle?",
+          "options": [
+            "Near curtains so the light is brighter.",
+            "On a metal tray, away from fabric and paper, never unattended, water nearby.",
+            "Left burning overnight.",
+            "Held in the hand while walking."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which rule applies to speaking in ritual?",
+          "options": [
+            "Hold your breath to finish long phrases.",
+            "Shout to raise energy.",
+            "Use normal breathing, comfortable volume, short phrases; stop if your throat hurts.",
+            "Speak only in archaic languages."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Which rule makes a group ritual safer?",
+          "options": [
+            "Adults only with informed consent, defined roles including a grounding person, anyone may leave at any time, and aftercare.",
+            "A leader who speaks for the group.",
+            "Keeping the purpose secret from participants.",
+            "No time limit so the state can deepen."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "m": 7,
+      "name": "Quiz 7 — Divination inside chaos magick",
+      "questions": [
+        {
+          "q": "What is the honest use of divination in this course?",
+          "options": [
+            "A guaranteed channel to the future.",
+            "A structured tool for reflection and feedback on your part in a question.",
+            "A replacement for medical advice.",
+            "A way to read other people's minds."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which bias makes people notice hits and ignore misses?",
+          "options": [
+            "Base-rate neglect.",
+            "Hindsight bias.",
+            "Ideomotor effect.",
+            "Confirmation bias."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "Which statement about a standard tarot deck is correct?",
+          "options": [
+            "78 cards: 22 Major and 56 Minor; Rider-Waite-Smith first published in 1909.",
+            "64 cards: 22 Major and 42 Minor.",
+            "78 cards designed by Crowley in 1909.",
+            "22 cards total."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the right order in a chaos reading?",
+          "options": [
+            "Look up the guide, then ask a question, then draw.",
+            "Draw repeatedly until the answer you like appears.",
+            "Write the question, draw, write your first impression, then consult the guide and choose one action.",
+            "Ask what another person secretly thinks."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "In the three-coin I Ching method, what does a sum of 9 (three heads) mean?",
+          "options": [
+            "Old yin, a changing broken line.",
+            "Old yang, a changing solid line.",
+            "Young yin, a stable broken line.",
+            "An invalid toss."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which statement about runes is accurate?",
+          "options": [
+            "Rune casting is documented in ancient Rome.",
+            "The Elder Futhark has 16 runes.",
+            "Runes were invented in the 19th century.",
+            "The Elder Futhark has 24 runes (c. 2nd–8th century CE); rune casting as divination is mainly a modern practice."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What is the best explanation for the pendulum's swings?",
+          "options": [
+            "The ideomotor effect: unconscious muscle adjustments guided by expectation.",
+            "Magnetic fields from hidden objects.",
+            "The influence of the Moon.",
+            "A spirit answering yes or no."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How did Jung describe synchronicity?",
+          "options": [
+            "A proven law of cause and effect.",
+            "A random coincidence with no meaning.",
+            "An 'acausal connecting principle': a meaningful coincidence not explained by cause and effect.",
+            "The influence of planetary hours."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does calibration mean?",
+          "options": [
+            "Drawing more cards to be sure.",
+            "Your confidence matches your accuracy; e.g. 80% confidence should hit about 8 in 10.",
+            "Always predicting success.",
+            "Timing readings by the moon."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which use of divination is prohibited in this course?",
+          "options": [
+            "Exploring a decision you already researched.",
+            "Breaking a creative block.",
+            "Structured journaling.",
+            "Making medical, legal or financial decisions in place of a professional."
+          ],
+          "answer": 3
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300">
+<rect width="560" height="300" fill="#ffffff"/>
+<text x="20" y="30" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="17" font-weight="bold">The seven planetary squares (Agrippa, 1531/1533)</text>
+<text x="20" y="58" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="12" font-weight="bold">Planet</text><text x="160" y="58" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="12" font-weight="bold">Square</text><text x="280" y="58" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="12" font-weight="bold">Numbers</text><text x="420" y="58" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="12" font-weight="bold">Constant</text>
+<text x="20" y="82" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">Saturn</text>
+<text x="160" y="82" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">3 × 3</text>
+<text x="280" y="82" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">1–9</text>
+<text x="420" y="82" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13" font-weight="bold">15</text>
+<line x1="20" y1="90" x2="540" y2="90" stroke="#d8d0bc" stroke-width="1"/>
+<text x="20" y="112" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">Jupiter</text>
+<text x="160" y="112" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">4 × 4</text>
+<text x="280" y="112" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">1–16</text>
+<text x="420" y="112" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13" font-weight="bold">34</text>
+<line x1="20" y1="120" x2="540" y2="120" stroke="#d8d0bc" stroke-width="1"/>
+<text x="20" y="142" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">Mars</text>
+<text x="160" y="142" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">5 × 5</text>
+<text x="280" y="142" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">1–25</text>
+<text x="420" y="142" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13" font-weight="bold">65</text>
+<line x1="20" y1="150" x2="540" y2="150" stroke="#d8d0bc" stroke-width="1"/>
+<text x="20" y="172" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">Sun</text>
+<text x="160" y="172" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">6 × 6</text>
+<text x="280" y="172" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">1–36</text>
+<text x="420" y="172" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13" font-weight="bold">111</text>
+<line x1="20" y1="180" x2="540" y2="180" stroke="#d8d0bc" stroke-width="1"/>
+<text x="20" y="202" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">Venus</text>
+<text x="160" y="202" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">7 × 7</text>
+<text x="280" y="202" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">1–49</text>
+<text x="420" y="202" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13" font-weight="bold">175</text>
+<line x1="20" y1="210" x2="540" y2="210" stroke="#d8d0bc" stroke-width="1"/>
+<text x="20" y="232" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">Mercury</text>
+<text x="160" y="232" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">8 × 8</text>
+<text x="280" y="232" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">1–64</text>
+<text x="420" y="232" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13" font-weight="bold">260</text>
+<line x1="20" y1="240" x2="540" y2="240" stroke="#d8d0bc" stroke-width="1"/>
+<text x="20" y="262" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">Moon</text>
+<text x="160" y="262" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">9 × 9</text>
+<text x="280" y="262" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13">1–81</text>
+<text x="420" y="262" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13" font-weight="bold">369</text>
+<line x1="20" y1="270" x2="540" y2="270" stroke="#d8d0bc" stroke-width="1"/>
+</svg>

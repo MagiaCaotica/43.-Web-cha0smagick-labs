@@ -164,15 +164,17 @@
     }
   ],
   "content_status": {
-    "written_modules": 6,
-    "written_modules_list": ["m00", "m01", "m02", "m03", "m04", "m05"],
+    "written_modules": 8,
+    "written_modules_list": ["m00", "m01", "m02", "m03", "m04", "m05", "m06", "m07"],
     "reviewed_modules": 0,
-    "quizzes_written": 6,
-    "quizzes_written_list": ["m00", "m01", "m02", "m03", "m04", "m05"],
+    "quizzes_written": 8,
+    "quizzes_written_list": ["m00", "m01", "m02", "m03", "m04", "m05", "m06", "m07"],
     "sources_doc": "chaos-course/sources.md",
+    "figures": ["sigil-wheel.svg", "saturn-square.svg", "seven-planetary-squares.svg", "ritual-architecture.svg"],
+    "templates": ["log-ten-fields.md", "ritual-script.md", "servitor-sheet.md"],
     "workbook_pdf": true,
     "workbook_pdf_files": ["chaos-course/output/CHAOS-MAGICK-WORKBOOK-EN.pdf", "chaos-course/output/CHAOS-MAGICK-WORKBOOK-ES.pdf"],
-    "workbook_pdf_pages": 64,
+    "workbook_pdf_pages": 84,
     "landing_en": true,
     "landing_es": true,
     "waitlist_live": true
