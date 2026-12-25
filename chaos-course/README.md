@@ -14,6 +14,7 @@ chaos-course/
     es/m00.html ... m10.html   # edición española nativa (m00 y m01 escritos)
     en/quiz-mc.json            # quizzes EN (m0 y m1 escritos, 10 preguntas cada uno)
     es/quiz-mc.json            # quizzes ES (m0 y m1 escritos)
+  sources.md              # bibliografia, evidencia psicologica y mapa de afirmaciones (m0-m3)
   figures/*.svg           # 24 figuras (pendiente)
   templates/              # 18 plantillas del cuaderno (pendiente)
 ```
@@ -37,7 +38,8 @@ Validación: `python scripts/content/validate-course.py` (marcadores, palabras p
 |---|---|
 | `outline.json` | 11 módulos / 52 lecciones validados |
 | Landings waitlist EN/ES | `books/chaos-magick-course.html`, `es/curso-magia-del-caos.html` (vivas 200 + sitemap) |
-| Contenido de lecciones | **8 / 52** escritas en ES y EN (módulos 0 y 1); 44 pendientes |
-| Quizzes | **2 / 11** (m0 y m1, 10 preguntas, 4 opciones, respuesta rotada A–D) + examen final pendiente |
+| Contenido de lecciones | **20 / 52** escritas en ES y EN (módulos 0–3); 32 pendientes |
+| Quizzes | **4 / 11** (m0–m3, 10 preguntas, 4 opciones, respuesta rotada A–D) + examen final pendiente |
+| Fuentes y evidencia | `chaos-course/sources.md` (bibliografía primaria, académica y psicológica + mapa de afirmaciones) |
 | Workbook PDF | pendiente (`scripts/build-chaos-course-pdf.py`) |
 | Hotmart | pendiente (producto, quizzes, certificado, afiliados 60 %) |

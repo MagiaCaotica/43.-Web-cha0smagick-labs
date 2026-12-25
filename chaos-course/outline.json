@@ -45,7 +45,7 @@
       "lessons": [
         {"id": "m02l1", "slug": "the-statement-of-intent-three-tests", "en": "The statement of intent: the three tests", "es": "La frase de intención: las tres pruebas"},
         {"id": "m02l2", "slug": "reduction-and-the-classical-method", "en": "Reduction and the classical method", "es": "Reducción y el método clásico"},
-        {"id": "m02l3", "slug": "spares-method-the-rose-and-the-wheel", "en": "Spare's method, the rose and the wheel", "es": "El método de Spare, la rosa y la rueda"},
+        {"id": "m02l3", "slug": "the-rose-the-wheel-and-tracing-sigils", "en": "The rose, the wheel and tracing sigils", "es": "La rosa, la rueda y los sigilos trazados"},
         {"id": "m02l4", "slug": "six-alphabets-and-the-alphabet-of-desire", "en": "The six alphabets and the alphabet of desire", "es": "Los seis alfabetos y el alfabeto del deseo"},
         {"id": "m02l5", "slug": "planetary-squares-and-kamea-sigils", "en": "Planetary squares and kamea sigils", "es": "Cuadrados planetarios y sigilos de kamea"},
         {"id": "m02l6", "slug": "shoaling-mantigation-and-ten-failures", "en": "Shoaling, mantigation and the ten failure modes", "es": "Shoaling, mantigación y los diez errores frecuentes"}
@@ -58,7 +58,7 @@
       "title_en": "Gnosis: the technology of attention",
       "title_es": "Gnosis: tecnología de la atención",
       "lessons": [
-        {"id": "m03l1", "slug": "the-eight-magical-acts-of-peter-carroll", "en": "The eight magical acts of Peter Carroll", "es": "Los ocho actos mágicos de Peter Carroll"},
+        {"id": "m03l1", "slug": "the-operations-of-magic-carrolls-map", "en": "The operations of magic: Carroll's map", "es": "Las operaciones de la magia: el mapa de Carroll"},
         {"id": "m03l2", "slug": "inhibitory-and-excitatory-gnosis", "en": "Inhibitory and excitatory gnosis", "es": "Gnosis inhibitoria y excitatoria"},
         {"id": "m03l3", "slug": "breath-posture-and-sensory-reduction", "en": "Breath, posture and sensory reduction", "es": "Respiración, postura y reducción sensorial"},
         {"id": "m03l4", "slug": "drumming-movement-and-exhaustion", "en": "Drumming, movement and exhaustion", "es": "Tambor, movimiento y agotamiento"},
@@ -164,11 +164,12 @@
     }
   ],
   "content_status": {
-    "written_modules": 2,
-    "written_modules_list": ["m00", "m01"],
+    "written_modules": 4,
+    "written_modules_list": ["m00", "m01", "m02", "m03"],
     "reviewed_modules": 0,
-    "quizzes_written": 2,
-    "quizzes_written_list": ["m00", "m01"],
+    "quizzes_written": 4,
+    "quizzes_written_list": ["m00", "m01", "m02", "m03"],
+    "sources_doc": "chaos-course/sources.md",
     "workbook_pdf": false,
     "landing_en": true,
     "landing_es": true,

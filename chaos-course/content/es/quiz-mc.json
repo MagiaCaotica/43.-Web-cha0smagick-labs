@@ -213,6 +213,218 @@
           "answer": 2
         }
       ]
+    },
+    {
+      "m": 2,
+      "name": "Cuestionario 2 — Intención y lenguaje: el sigilo",
+      "questions": [
+        {
+          "q": "¿Cuáles son las tres pruebas que debe pasar una frase de intención?",
+          "options": [
+            "Longitud, rima y secreto.",
+            "Observable, agencia, ética y seguridad.",
+            "Creencia, intensidad y repetición.",
+            "Precio, fecha y firma."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué reescritura pasa mejor la prueba 1 (observable) para «No quiero estar ansioso»?",
+          "options": [
+            "Nunca vuelvo a estar ansioso.",
+            "La ansiedad se va de mí.",
+            "Me siento tranquilo todo el tiempo.",
+            "Hago la práctica de respiración de diez minutos cinco días antes del domingo."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "En el método clásico de letras, ¿qué se quita de la frase?",
+          "options": [
+            "Espacios, puntuación y toda letra repetida, conservando la primera aparición de cada letra.",
+            "Todas las consonantes.",
+            "Solo los espacios.",
+            "Todas las letras después de la primera palabra."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Por qué debe un sigilo dejar de leerse como letras?",
+          "options": [
+            "Para que impresione más en redes sociales.",
+            "Porque las letras están prohibidas en la magia del caos.",
+            "Para dejar de ensayar las palabras y que la marca sea un signo compacto que cargar y soltar.",
+            "Porque solo funcionan los círculos."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cómo se dibuja un sigilo de rueda?",
+          "options": [
+            "Escribe la frase alrededor de un círculo y colorea las vocales.",
+            "Coloca el alfabeto alrededor de un círculo y une las letras reducidas en orden, marcando inicio y fin.",
+            "Lanza un dado y dibuja una forma al azar.",
+            "Usa solo la primera y la última letra."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuál de los seis conjuntos de la app compañera no es un alfabeto simple?",
+          "options": [
+            "Griego.",
+            "Cirílico.",
+            "Rúnico (Futhark antiguo).",
+            "Jeroglíficos egipcios."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Qué cuadrado y constante mágica corresponden a Júpiter?",
+          "options": [
+            "3 × 3, constante 15.",
+            "5 × 5, constante 65.",
+            "4 × 4, constante 34.",
+            "9 × 9, constante 369."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué afirmación sobre los sigilos de kamea es correcta?",
+          "options": [
+            "Usar A = 1 latino sobre la kamea hebrea es una adaptación moderna de la magia del caos, no práctica hebrea tradicional.",
+            "Los cuadrados de Agrippa han demostrado atraer influencias planetarias.",
+            "El método hebreo prohíbe usar cuadrados numéricos.",
+            "Una kamea solo funciona los martes."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué es un shoal?",
+          "options": [
+            "Un solo sigilo repetido todos los días.",
+            "Un grupo pequeño de sigilos relacionados para una meta, cargados juntos en una sesión y con una fecha de revisión.",
+            "Un ritual de banishing.",
+            "Un tipo de tirada de tarot."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuál de los diez errores frecuentes es un fallo ético y no técnico?",
+          "options": [
+            "Sin fecha de revisión.",
+            "Frase vaga.",
+            "Cambiar de método cada día.",
+            "Coerción o dirigir el trabajo a la voluntad de un tercero."
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "m": 3,
+      "name": "Cuestionario 3 — Gnosis",
+      "questions": [
+        {
+          "q": "En la magia del caos, ¿qué significa gnosis?",
+          "options": [
+            "Conocimiento secreto obtenido de un espíritu.",
+            "El examen final del curso.",
+            "Un estado alterado de conciencia usado para cargar un trabajo.",
+            "Una frase escrita de intención."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuál de estas es una vía inhibitoria?",
+          "options": [
+            "Respiración lenta y contar, en una habitación en penumbra.",
+            "Tambor rápido.",
+            "Bailar hasta el agotamiento.",
+            "Cantar a pleno volumen durante diez minutos."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué técnica excluye este curso sin supervisión médica?",
+          "options": [
+            "Estar sentado erguido con los pies planos.",
+            "Contar respiraciones del uno al cuatro.",
+            "Mirar un punto fijo.",
+            "Retener el aire e hiperventilar a la fuerza."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Qué dice la evidencia sobre la práctica de atención focalizada?",
+          "options": [
+            "Garantiza resultados mágicos en el mundo externo.",
+            "Puede producir efectos pequeños o moderados en atención y regulación emocional en muchas personas.",
+            "No tiene ningún efecto medible.",
+            "Solo funciona con una vela."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cómo trata este curso la «postura de la muerte»?",
+          "options": [
+            "Exige mantener la postura hasta el colapso.",
+            "Es obligatoria antes de cada sigilo.",
+            "No la fuerza: un estiramiento relajado de pie con respiración lenta da la misma atención sin riesgo.",
+            "Es la única forma de entrar en gnosis."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué afirmación sobre el agotamiento es correcta en este curso?",
+          "options": [
+            "La privación de sueño, el ayuno y el agotamiento no se usan como métodos.",
+            "El agotamiento es la vía más rápida a la gnosis.",
+            "El ayuno de tres días es obligatorio en el módulo 4.",
+            "Bailar hasta desmayarse se recomienda en niveles avanzados."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué afirmación sobre la gnosis sexual es correcta?",
+          "options": [
+            "Es obligatoria para aprobar el módulo.",
+            "Es solo para adultos, consensuada, opcional y nunca dirigida a la voluntad de un tercero.",
+            "Debe practicarse con pareja sin decírselo.",
+            "Se recomienda para menores con permiso de sus padres."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Cuál es una dosis razonable para un principiante en práctica de atención?",
+          "options": [
+            "Todos los días durante una hora.",
+            "3–10 minutos por sesión, 2–3 sesiones por semana, pudiendo parar a voluntad.",
+            "Tres horas una vez por semana hasta el agotamiento.",
+            "Solo en luna llena."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué forma parte de la rutina de cierre después de una sesión?",
+          "options": [
+            "Empezar inmediatamente una segunda sesión.",
+            "Borrar la entrada del diario.",
+            "Parar el temporizador, sentir el cuerpo (pies, agua), orientarse (nombre, fecha, lugar), luz/aire, una tarea ordinaria pequeña, contacto si hace falta.",
+            "Quedarse a oscuras una hora sin moverse."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué haces si notas varias señales de estar pasándote?",
+          "options": [
+            "Aumentar la dosis para superarlo.",
+            "Parar una semana, volver a las rutinas ordinarias y pedir ayuda profesional si no se asienta.",
+            "Añadir privación de sueño.",
+            "Cambiar a gnosis sexual todos los días."
+          ],
+          "answer": 1
+        }
+      ]
     }
   ]
 }

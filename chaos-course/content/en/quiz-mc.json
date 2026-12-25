@@ -213,6 +213,218 @@
           "answer": 2
         }
       ]
+    },
+    {
+      "m": 2,
+      "name": "Quiz 2 — Intention and language: the sigil",
+      "questions": [
+        {
+          "q": "What are the three tests a statement of intent must pass?",
+          "options": [
+            "Length, rhyme, secrecy.",
+            "Observable, agency, ethics and safety.",
+            "Belief, intensity, repetition.",
+            "Price, date, signature."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which rewrite passes Test 1 (observable) best for \"I don't want to be anxious\"?",
+          "options": [
+            "I am never anxious again.",
+            "Anxiety leaves me.",
+            "I feel calm all the time.",
+            "I do the ten-minute breathing practice on five days before Sunday."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "In the classical letter method, what is removed from the statement?",
+          "options": [
+            "Spaces, punctuation and every repeated letter, keeping the first occurrence of each letter.",
+            "All consonants.",
+            "Only spaces.",
+            "Every letter after the first word."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why should a sigil stop reading as letters?",
+          "options": [
+            "So it looks more impressive on social media.",
+            "Because letters are forbidden in chaos magick.",
+            "So you stop rehearsing the words and the mark becomes a compact sign to charge and release.",
+            "Because only circles work."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How is a wheel sigil drawn?",
+          "options": [
+            "Write the sentence around a circle and colour the vowels.",
+            "Place the alphabet around a circle and connect the reduced letters in order, marking start and end.",
+            "Roll a dice and draw a random shape.",
+            "Use only the first and last letter."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which of the six sets in the companion app is not a simple alphabet?",
+          "options": [
+            "Greek.",
+            "Cyrillic.",
+            "Runic (Elder Futhark).",
+            "Egyptian hieroglyphs."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "Which square and magic constant match Jupiter?",
+          "options": [
+            "3 × 3, constant 15.",
+            "5 × 5, constant 65.",
+            "4 × 4, constant 34.",
+            "9 × 9, constant 369."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Which statement about kamea sigils is correct?",
+          "options": [
+            "Using Latin A = 1 on the Hebrew kamea is a modern chaos magick adaptation, not traditional Hebrew practice.",
+            "Agrippa's squares have been proven to attract planetary influences.",
+            "The Hebrew method forbids using number squares.",
+            "A kamea works only on Tuesdays."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is a shoal?",
+          "options": [
+            "A single sigil repeated every day.",
+            "A small group of related sigils for one aim, charged together in one session with one review date.",
+            "A banishing ritual.",
+            "A type of tarot spread."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which of the ten failure modes is an ethical failure rather than a technique error?",
+          "options": [
+            "No review date.",
+            "Vague statement.",
+            "Changing method every day.",
+            "Coercion or targeting a third party's will."
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "m": 3,
+      "name": "Quiz 3 — Gnosis",
+      "questions": [
+        {
+          "q": "In chaos magick, what does gnosis mean?",
+          "options": [
+            "Secret knowledge obtained from a spirit.",
+            "The final exam of the course.",
+            "An altered state of consciousness used to charge a working.",
+            "A written statement of intent."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Which of these is an inhibitory route?",
+          "options": [
+            "Slow breathing and counting, in a dim room.",
+            "Fast drumming.",
+            "Dancing to exhaustion.",
+            "Chanting at full volume for ten minutes."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which technique does this course exclude without medical supervision?",
+          "options": [
+            "Sitting upright with feet flat.",
+            "Counting breaths from one to four.",
+            "Looking at a fixed point.",
+            "Breath-holding and forced hyperventilation."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What does the evidence say about focused-attention practice?",
+          "options": [
+            "It guarantees magical results in the external world.",
+            "It can produce small-to-moderate effects on attention and emotional regulation in many people.",
+            "It has no measurable effect at all.",
+            "It works only with a candle."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does this course treat the 'death posture'?",
+          "options": [
+            "It requires holding the pose until collapse.",
+            "It is mandatory before every sigil.",
+            "It does not force it: a relaxed standing stretch with slow breathing gives the same attention without risk.",
+            "It is the only way to enter gnosis."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Which statement about exhaustion is correct in this course?",
+          "options": [
+            "Sleep deprivation, fasting and exhaustion are not used as methods.",
+            "Exhaustion is the fastest route to gnosis.",
+            "Fasting for three days is required in Module 4.",
+            "Dancing until you faint is recommended for advanced students."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which statement about sexual gnosis is correct?",
+          "options": [
+            "It is required to pass the module.",
+            "It is for adults only, consensual, optional, and never aimed at a third party's will.",
+            "It should be practised with a partner without telling them.",
+            "It is recommended for minors with parental consent."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What is a reasonable beginner dose for attention practice?",
+          "options": [
+            "Every day for one hour.",
+            "3–10 minutes per session, 2–3 sessions per week, stopping at will.",
+            "Three hours once a week to exhaustion.",
+            "Only during a full moon."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which is part of the closing routine after a session?",
+          "options": [
+            "Immediately start a second session.",
+            "Delete the log entry.",
+            "Stop the timer, feel the body (feet, water), orient yourself (name, date, place), light/air, one small ordinary task, contact if needed.",
+            "Stay in the dark for an hour without moving."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What should you do if you notice several signs of overdoing it?",
+          "options": [
+            "Increase the dose to push through.",
+            "Stop for a week, return to ordinary routines, and seek professional help if it does not settle.",
+            "Add sleep deprivation.",
+            "Switch to sexual gnosis every day."
+          ],
+          "answer": 1
+        }
+      ]
     }
   ]
 }
