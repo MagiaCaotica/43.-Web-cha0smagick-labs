@@ -34,7 +34,7 @@ evidencia (archivo/commit/comprobación), no de sensaciones.
 
 | ID | Fuga / tarea | % | Evidencia | Siguiente paso |
 |---|---|---:|---|---|
-| F1 | Cursos en páginas top | 40 % | Bloque CTA waitlist insertado en 6 páginas top EN (`chaos guide`, `how-to-charge-sigil`, `servitor`, `goetic guide`, `planetary squares`, `sigil-generator`), con UTM e idempotente (`scripts/content/add-waitlist-cta.py`) | Cambiar a CTA del curso cuando abra; páginas ES top |
+| F1 | Cursos en páginas top | 40 % | Bloque CTA waitlist insertado en 6 páginas top EN (`chaos guide`, `how-to-charge-sigil`, `servitor`, `goetic guide`, `planetary squares`, `sigil-generator`), con UTM e idempotente (`scripts/content/add-waitlist-cta.py`); **vivo verificado** en `how-to-charge-sigil-correctly` (200 + bloque + enlace) | Cambiar a CTA del curso cuando abra; páginas ES top |
 | F2 | Captura de correo | 45 % | Formularios MailerLite EN (`UOlyYH`) en 5 páginas top + waitlist EN; form ES (`I95d94`) en waitlist ES. MailerLite vivo: **15 activos** (12 EN + 3 ES) | Secuencia `quickstart-to-buyer` activada, SPF/DKIM, medir 30 días (meta ≥100) |
 | F3 | Bucle post-compra (reseña + upsell) | 0 % | — | Activar `post-purchase-upsell.json`, escribir a los 10 compradores |
 | F4 | Webhook vivo (compra en GA4) | 0 % | — | Depende de 0.3 |
@@ -49,7 +49,7 @@ evidencia (archivo/commit/comprobación), no de sensaciones.
 
 | ID | Tarea | % | Evidencia | Siguiente paso |
 |---|---|---:|---|---|
-| C1 | Waitlist / validación barata | 65 % | `books/chaos-magick-course.html` (EN) y `es/curso-magia-del-caos.html` (ES), hreflang, schema, FAQ, form MailerLite; CTA en 6 páginas top | Comprobar en vivo tras el push; publicar 1 post en Telegram + medir 7 días (meta ≥150 o ≥10 preventas) |
+| C1 | Waitlist / validación barata | 65 % | `books/chaos-magick-course.html` (EN) y `es/curso-magia-del-caos.html` (ES), hreflang, schema, FAQ, form MailerLite; CTA en 6 páginas top. **Verificado en vivo 25-dic (commit 62441ac2): ambas 200 y en `sitemap.xml`** | Publicar 1 post en Telegram + medir 7 días (meta ≥150 o ≥10 preventas) |
 | C2 | Currículo y fuentes | 55 % | `chaos-course/outline.json`: **11 módulos, 52 lecciones** ES/EN validados (ids únicos) | Bibliografía real, etiquetas de evidencia, disclaimers |
 | C3 | Contenido ES/EN | 0 % | — | Empezar módulos 0 y 1 (8 lecciones × 2 idiomas) |
 | C4 | Quizzes y examen | 0 % | — | `quiz-mc.json` ES/EN (110 + 20 preguntas) |
