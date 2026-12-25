@@ -98,6 +98,64 @@ def ritual() -> str:
     return "\n".join(parts)
 
 
+def gnosis_spectrum() -> str:
+    parts = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220">',
+        '<rect width="760" height="220" fill="#ffffff"/>',
+        f'<text x="20" y="30" {STYLE} font-size="16" font-weight="bold">The spectrum of attention (gnosis): two routes, same aim</text>',
+        '<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#dbe7f0"/><stop offset="1" stop-color="#f3dfc4"/></linearGradient></defs>',
+        '<rect x="40" y="80" width="680" height="46" rx="10" fill="url(#g)" stroke="#8a6d2f" stroke-width="1.5"/>',
+        f'<text x="80" y="108" {STYLE} font-size="13" font-weight="bold">Inhibitory</text>',
+        f'<text x="690" y="108" {STYLE} font-size="13" font-weight="bold" text-anchor="end">Excitatory</text>',
+        f'<text x="40" y="160" {STYLE} font-size="11">Slow breath · counting · darkness · fixed point · stillness</text>',
+        f'<text x="720" y="160" {STYLE} font-size="11" text-anchor="end">Drumming · dance · chanting · sexual energy (adults)</text>',
+        f'<text x="380" y="198" {STYLE} font-size="11" text-anchor="middle" fill="#6b6b6b">Mild, dosed, stoppable at will · 3–10 minutes for beginners · focus 4–7/10</text>',
+        '</svg>',
+    ]
+    return "\n".join(parts)
+
+
+def servitor_lifecycle() -> str:
+    steps = ["1. Design sheet\n(8 fields)", "2. Start\n(one sigil)", "3. Feed\n(fixed time, 30 s)",
+             "4. Review\n(expiry date)", "5. Retire\n(3 steps)"]
+    parts = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="820" height="160" viewBox="0 0 820 160">',
+        '<rect width="820" height="160" fill="#ffffff"/>',
+        f'<text x="20" y="28" {STYLE} font-size="16" font-weight="bold">Servitor lifecycle: bounded by design</text>',
+    ]
+    w, gap, x, y = 142, 14, 20, 56
+    for i, s in enumerate(steps):
+        rx = x + i * (w + gap)
+        parts.append(f'<rect x="{rx}" y="{y}" width="{w}" height="70" rx="8" fill="#f6f1e4" stroke="#8a6d2f" stroke-width="1.5"/>')
+        lines = s.split("\n")
+        for j, line in enumerate(lines):
+            parts.append(f'<text x="{rx + w/2}" y="{y + 28 + j*17}" {STYLE} font-size="11" font-weight="{"bold" if j==0 else "normal"}" text-anchor="middle">{line}</text>')
+        if i < len(steps) - 1:
+            ax = rx + w + 2
+            parts.append(f'<path d="M{ax} {y+35} l9 0 m-3 -4 l3 4 l-3 4" fill="none" stroke="#1c1c1c" stroke-width="1.4"/>')
+    parts.append('</svg>')
+    return "\n".join(parts)
+
+
+def action_loop() -> str:
+    parts = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="230" viewBox="0 0 620 230">',
+        '<rect width="620" height="230" fill="#ffffff"/>',
+        f'<text x="20" y="28" {STYLE} font-size="16" font-weight="bold">The core loop: intention → action → review</text>',
+    ]
+    boxes = [("1. Intention", "observable · agency · deadline", 50), ("2. Action", "when X, I will Y", 235), ("3. Review", "date · metric · verdict", 420)]
+    for title, sub, bx in boxes:
+        parts.append(f'<rect x="{bx}" y="70" width="150" height="72" rx="10" fill="#f6f1e4" stroke="#8a6d2f" stroke-width="1.5"/>')
+        parts.append(f'<text x="{bx+75}" y="100" {STYLE} font-size="13" font-weight="bold" text-anchor="middle">{title}</text>')
+        parts.append(f'<text x="{bx+75}" y="122" {STYLE} font-size="10" text-anchor="middle">{sub}</text>')
+    parts.append('<path d="M200 106 l30 0 m-8 -5 l8 5 l-8 5" fill="none" stroke="#1c1c1c" stroke-width="1.6"/>')
+    parts.append('<path d="M385 106 l30 0 m-8 -5 l8 5 l-8 5" fill="none" stroke="#1c1c1c" stroke-width="1.6"/>')
+    parts.append('<path d="M495 142 C495 190, 125 190, 125 142" fill="none" stroke="#8a6d2f" stroke-width="1.6" stroke-dasharray="5 4"/>')
+    parts.append(f'<text x="310" y="208" {STYLE} font-size="11" text-anchor="middle" fill="#6b6b6b">change one variable per loop · log before, verdict on the review date</text>')
+    parts.append('</svg>')
+    return "\n".join(parts)
+
+
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     files = {
@@ -105,6 +163,9 @@ def main() -> int:
         "saturn-square.svg": saturn(),
         "seven-planetary-squares.svg": seven_squares(),
         "ritual-architecture.svg": ritual(),
+        "gnosis-spectrum.svg": gnosis_spectrum(),
+        "servitor-lifecycle.svg": servitor_lifecycle(),
+        "action-loop.svg": action_loop(),
     }
     for name, content in files.items():
         (OUT / name).write_text(content + "\n", encoding="utf-8")

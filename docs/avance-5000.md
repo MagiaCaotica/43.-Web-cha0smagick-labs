@@ -1,6 +1,6 @@
 # Avance del plan $5.000/mes — tablero de porcentajes
 
-Actualizado: **2026-12-25** (tanda 6). Plan: `docs/plan-5000-apps-curso-2026-12-25.md`
+Actualizado: **2026-12-25** (tanda 7). Plan: `docs/plan-5000-apps-curso-2026-12-25.md`
 (**aprobado**). Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con
 evidencia (archivo/commit/comprobación), no de sensaciones.
 
@@ -9,11 +9,11 @@ evidencia (archivo/commit/comprobación), no de sensaciones.
 | Línea de trabajo | Peso | Avance | Estado |
 |---|---:|---:|---|
 | F — Fugas y cimientos (Fase 0 + F1–F10) | 25 % | **18 %** | En marcha; bloqueos del dueño en GSC y webhook |
-| C — Curso insignia Magia del Caos (C1–C11) | 30 % | **39 %** | **Curso completo**: 52/52 lecciones, 11 quizzes + final, workbook 107 pp |
+| C — Curso insignia Magia del Caos (C1–C11) | 30 % | **59 %** | Curso completo + landing de venta + manifiesto Hotmart + legal/QA |
 | A — Motor de apps (A1–A8) | 25 % | **0 %** | Pendiente Play Console |
 | H — Motor Hotmart (H1–H5) | 10 % | **0 %** | Pendiente |
 | D — Datos y medición | 10 % | **13 %** | DB lista; rutina sin registrar |
-| **TOTAL ponderado** | **100 %** | **17 %** | Tanda 6 de ~12 |
+| **TOTAL ponderado** | **100 %** | **23 %** | Tanda 7 de ~12 |
 
 > Método: avance de cada línea = media simple de sus tareas atómicas; global = suma
 > ponderada. Una tarea bloqueada por el dueño cuenta 0 hasta que se desbloquea.
@@ -53,13 +53,13 @@ evidencia (archivo/commit/comprobación), no de sensaciones.
 | C2 | Currículo y fuentes | **95 %** | `chaos-course/outline.json` (11 módulos, 52 lecciones); `chaos-course/sources.md` cubre m0–m10; añadidas Jung 1952, Wegner 2002 y Harkin et al. 2016; precisión histórica anotada | Revisión independiente de método (occult/magia-caos) y tanda de erratas |
 | C3 | Contenido ES/EN | **100 %** | **52/52 lecciones en ambos idiomas (104 textos)**, **~29.200 palabras EN + ~30.300 ES**. M8: bucle intención→acción→revisión, trabajo/dinero, relaciones y consentimiento, hábitos/creatividad/salud. M9: hipótesis y base rates, replicación/controles, diagnóstico y protocolo de crisis, ética/cultura/límites. M10: experimento de 30 días, sistema propio, enseñar/practicar con otros, examen final y cierre. Validador OK | Revisión independiente y corrección de erratas |
 | C4 | Quizzes y examen | **100 %** | **11/11 quizzes** (m0–m10, 10 preguntas cada uno) + **examen final de 20 preguntas**, en EN y ES (120 preguntas por idioma), 4 opciones, respuesta rotada A–D, paridad EN/ES validada | — |
-| C5 | Workbook PDF, figuras, plantillas | **65 %** | **Workbook completo: 107 páginas por idioma** (módulos 0–10), portada, índice navegable, cajas de práctica/autochequeo; verificado (107 pp). 4/24 figuras SVG y 3/18 plantillas | Completar figuras/plantillas restantes y auditoría visual final |
-| C6 | Landings finales del curso | 0 % | — | Sustituir waitlist por venta cuando esté completo |
-| C7 | Producto en Hotmart | 0 % | — | Producto, 52 lecciones, quizzes, certificado, afiliados 60 % |
+| C5 | Workbook PDF, figuras, plantillas | **72 %** | **Workbook completo: 107 páginas por idioma** (módulos 0–10), verificado. **7/24 figuras SVG** y **6/18 plantillas** (`scripts/content/gen-chaos-figures.py`) | Completar figuras/plantillas y auditoría visual final |
+| C6 | Landings finales del curso | **75 %** | `books/chaos-magick-course.html` y `es/curso-magia-del-caos.html` actualizadas a landing de venta completa: programa de 11 módulos, 52 lecciones, qué incluye, evidencia, para quién, FAQ, precio 147/97, schema Course+FAQ, hreflang, enlaces legales | Verificar en vivo; sustituir waitlist por checkout cuando Hotmart esté activo |
+| C7 | Producto en Hotmart | **35 %** | `chaos-course/hotmart-manifest.json` (11 módulos/52 lecciones/11 quizzes/examen 20) + guion `docs/hotmart-curso-magia-del-caos-2026-12-25.md` (2 productos EN/ES, precio, cupón FUNDADOR, afiliados 60 %, Blueprint, verificación) | **Dueño**: abrir sesión de Hotmart y cargar; después compra/prueba y reembolso |
 | C8 | Emails (waitlist, lanzamiento, post-compra) | 0 % | — | Secuencias ES/EN en MailerLite |
 | C9 | Lanzamiento fundador | 0 % | — | 20 ventas + 10 reseñas |
-| C10 | Legal y confianza | 0 % | — | Términos, reembolso, disclaimer |
-| C11 | QA final | 0 % | — | Compra y reembolso de prueba |
+| C10 | Legal y confianza | **60 %** | Borrador `docs/legal-curso-magia-del-caos-2026-12-25.md` (términos, descargo ES/EN, precio, garantía 7 días, licencia, afiliados, privacidad) + enlaces legales en las landings | Revisión con `biz/legal-advisor` y enlace desde ficha Hotmart |
+| C11 | QA final | **40 %** | Checklist `docs/qa-curso-magia-del-caos-2026-12-25.md` (contenido, PDF, landings, Hotmart, legal, emails, criterio «listo para vender») | Ejecutar QA de compra/reembolso cuando exista producto |
 
 ## Fase 3 / 5 — Apps y Hotmart
 
@@ -83,10 +83,10 @@ evidencia (archivo/commit/comprobación), no de sensaciones.
    reseña (A2).
 5. **Hotmart**: crear el producto del curso cuando el contenido esté listo (C7).
 
-## Próxima tanda (Tanda 7)
+## Próxima tanda (Tanda 8)
 
-- C6: landing de venta definitiva ES/EN (copy con las 4 etiquetas, programa, precio, garantía, FAQ, schema Course/Product, checkout cuando exista) desde el borrador waitlist.
-- C7: guion de carga en Hotmart (producto, 52 lecciones, quizzes, examen, certificado, afiliados 60 %) y preparación para cuando el dueño abra la sesión.
-- C5: figuras/plantillas restantes y auditoría visual del PDF (`media/book-visual-auditor`).
-- C10/C11: páginas legales/disclaimer y checklist de QA; F1/F2: CTA en páginas ES top y bienvenida MailerLite.
-- Revisión independiente de método y erratas (C2 al 100 %).
+- C7: cargar el curso en Hotmart con la sesión del dueño (dos productos EN/ES) y verificar compra/prueba/reembolso; pegar checkout en landings y retirar waitlist.
+- C8/C9: secuencias de email waitlist/lanzamiento/post-compra ES/EN y lanzamiento fundador (Telegram, afiliados, X/Reddit).
+- C5: completar figuras/plantillas restantes y auditoría visual del PDF (`media/book-visual-auditor`).
+- C2/C10: revisión independiente de método, erratas y revisión legal.
+- F1/F2: CTA en páginas ES top (`/es/tools/iching.html`, `/es/index.html`) y bienvenida MailerLite; F3/F6 siguen pendientes de accesos del dueño.

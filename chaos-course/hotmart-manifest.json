@@ -1,0 +1,553 @@
+{
+  "generated_from": [
+    "chaos-course/outline.json",
+    "chaos-course/content/en/quiz-mc.json",
+    "chaos-course/content/es/quiz-mc.json"
+  ],
+  "product": {
+    "title_en": "Chaos Magick: The Complete System",
+    "title_es": "Magia del Caos: El Sistema Completo",
+    "language": "bilingual (en + es, native editions)",
+    "price_regular_usd": 147,
+    "price_founding_usd": 97,
+    "founding_rule": "first 50 sales or 14 days after opening, whichever comes first",
+    "certificate": true,
+    "affiliate_commission": "60%",
+    "category": "Spirituality",
+    "guarantee_days": 7
+  },
+  "totals": {
+    "modules": 11,
+    "lessons_per_language": 52,
+    "quizzes": 11,
+    "quiz_questions_per_language": 110,
+    "final_exam_questions": 20,
+    "final_exam_pass_mark": 0.8,
+    "workbook_pdf_pages": 107
+  },
+  "final_exam": {
+    "name_en": "Final exam — Chaos Magick: The Complete System",
+    "name_es": "Examen final — Magia del Caos: El Sistema Completo",
+    "questions": 20
+  },
+  "modules": [
+    {
+      "number": 0,
+      "id": "m00",
+      "title_en": "Start Here",
+      "title_es": "Start Here",
+      "lessons": [
+        {
+          "position": 1,
+          "id": "m00l1",
+          "slug": "how-to-use-this-course",
+          "title_en": "How to use this course",
+          "title_es": "Cómo usar este curso"
+        },
+        {
+          "position": 2,
+          "id": "m00l2",
+          "slug": "the-journal-and-the-practice-log",
+          "title_en": "The journal and the practice log",
+          "title_es": "El diario y el registro de práctica"
+        },
+        {
+          "position": 3,
+          "id": "m00l3",
+          "slug": "safety-limits-and-what-this-method-cannot-do",
+          "title_en": "Safety, limits and what this method cannot do",
+          "title_es": "Seguridad, límites y lo que este método no puede hacer"
+        }
+      ],
+      "quiz": {
+        "name_en": "Quiz 0 — Start Here",
+        "name_es": "Cuestionario 0 — Start Here",
+        "questions": 10,
+        "pass_mark": 0.8
+      }
+    },
+    {
+      "number": 1,
+      "id": "m01",
+      "title_en": "Foundations and map",
+      "title_es": "Fundamentos y mapa del territorio",
+      "lessons": [
+        {
+          "position": 1,
+          "id": "m01l1",
+          "slug": "before-chaos-magick-spare-70s-iot",
+          "title_en": "Before chaos magick: Spare, the 1970s scene and the IOT",
+          "title_es": "Antes de la magia del caos: Spare, la escena de los 70 y el IOT"
+        },
+        {
+          "position": 2,
+          "id": "m01l2",
+          "slug": "nothing-is-true-five-generations",
+          "title_en": "Nothing is true, everything is permitted: the five generations",
+          "title_es": "Nada es verdad, todo está permitido: las cinco generaciones"
+        },
+        {
+          "position": 3,
+          "id": "m01l3",
+          "slug": "kia-psyche-and-the-model-of-the-mind",
+          "title_en": "Kia, psyche and the model of the mind",
+          "title_es": "Kia, psique y el modelo de la mente"
+        },
+        {
+          "position": 4,
+          "id": "m01l4",
+          "slug": "gnosis-paradigm-and-belief-as-a-tool",
+          "title_en": "Gnosis, paradigm and belief as a tool",
+          "title_es": "Gnosis, paradigma y la creencia como herramienta"
+        },
+        {
+          "position": 5,
+          "id": "m01l5",
+          "slug": "how-to-read-the-sources",
+          "title_en": "How to read the sources without swallowing them",
+          "title_es": "Cómo leer las fuentes sin tragárselas"
+        }
+      ],
+      "quiz": {
+        "name_en": "Quiz 1 — Foundations and map",
+        "name_es": "Cuestionario 1 — Fundamentos y mapa",
+        "questions": 10,
+        "pass_mark": 0.8
+      }
+    },
+    {
+      "number": 2,
+      "id": "m02",
+      "title_en": "Intention and language: the sigil",
+      "title_es": "Intención y lenguaje: el sigilo",
+      "lessons": [
+        {
+          "position": 1,
+          "id": "m02l1",
+          "slug": "the-statement-of-intent-three-tests",
+          "title_en": "The statement of intent: the three tests",
+          "title_es": "La frase de intención: las tres pruebas"
+        },
+        {
+          "position": 2,
+          "id": "m02l2",
+          "slug": "reduction-and-the-classical-method",
+          "title_en": "Reduction and the classical method",
+          "title_es": "Reducción y el método clásico"
+        },
+        {
+          "position": 3,
+          "id": "m02l3",
+          "slug": "the-rose-the-wheel-and-tracing-sigils",
+          "title_en": "The rose, the wheel and tracing sigils",
+          "title_es": "La rosa, la rueda y los sigilos trazados"
+        },
+        {
+          "position": 4,
+          "id": "m02l4",
+          "slug": "six-alphabets-and-the-alphabet-of-desire",
+          "title_en": "The six alphabets and the alphabet of desire",
+          "title_es": "Los seis alfabetos y el alfabeto del deseo"
+        },
+        {
+          "position": 5,
+          "id": "m02l5",
+          "slug": "planetary-squares-and-kamea-sigils",
+          "title_en": "Planetary squares and kamea sigils",
+          "title_es": "Cuadrados planetarios y sigilos de kamea"
+        },
+        {
+          "position": 6,
+          "id": "m02l6",
+          "slug": "shoaling-mantigation-and-ten-failures",
+          "title_en": "Shoaling, mantigation and the ten failure modes",
+          "title_es": "Shoaling, mantigación y los diez errores frecuentes"
+        }
+      ],
+      "quiz": {
+        "name_en": "Quiz 2 — Intention and language: the sigil",
+        "name_es": "Cuestionario 2 — Intención y lenguaje: el sigilo",
+        "questions": 10,
+        "pass_mark": 0.8
+      }
+    },
+    {
+      "number": 3,
+      "id": "m03",
+      "title_en": "Gnosis: the technology of attention",
+      "title_es": "Gnosis: tecnología de la atención",
+      "lessons": [
+        {
+          "position": 1,
+          "id": "m03l1",
+          "slug": "the-operations-of-magic-carrolls-map",
+          "title_en": "The operations of magic: Carroll's map",
+          "title_es": "Las operaciones de la magia: el mapa de Carroll"
+        },
+        {
+          "position": 2,
+          "id": "m03l2",
+          "slug": "inhibitory-and-excitatory-gnosis",
+          "title_en": "Inhibitory and excitatory gnosis",
+          "title_es": "Gnosis inhibitoria y excitatoria"
+        },
+        {
+          "position": 3,
+          "id": "m03l3",
+          "slug": "breath-posture-and-sensory-reduction",
+          "title_en": "Breath, posture and sensory reduction",
+          "title_es": "Respiración, postura y reducción sensorial"
+        },
+        {
+          "position": 4,
+          "id": "m03l4",
+          "slug": "drumming-movement-and-exhaustion",
+          "title_en": "Drumming, movement and exhaustion",
+          "title_es": "Tambor, movimiento y agotamiento"
+        },
+        {
+          "position": 5,
+          "id": "m03l5",
+          "slug": "sexual-gnosis-consent-and-limits",
+          "title_en": "Sexual gnosis, consent and limits (adults only)",
+          "title_es": "Gnosis sexual, consentimiento y límites (solo adultos)"
+        },
+        {
+          "position": 6,
+          "id": "m03l6",
+          "slug": "dosing-safety-and-stop-rules",
+          "title_en": "Dosing, safety and stop rules",
+          "title_es": "Dosis, seguridad y reglas de parada"
+        }
+      ],
+      "quiz": {
+        "name_en": "Quiz 3 — Gnosis",
+        "name_es": "Cuestionario 3 — Gnosis",
+        "questions": 10,
+        "pass_mark": 0.8
+      }
+    },
+    {
+      "number": 4,
+      "id": "m04",
+      "title_en": "Charging, launching and banishing",
+      "title_es": "Carga, lanzamiento y banishing",
+      "lessons": [
+        {
+          "position": 1,
+          "id": "m04l1",
+          "slug": "what-charging-actually-does",
+          "title_en": "What \"charging\" actually does",
+          "title_es": "Qué hace realmente \"cargar\""
+        },
+        {
+          "position": 2,
+          "id": "m04l2",
+          "slug": "activation-erasure-and-forgetting",
+          "title_en": "Activation, erasure and forgetting",
+          "title_es": "Activación, borrado y olvido"
+        },
+        {
+          "position": 3,
+          "id": "m04l3",
+          "slug": "launching-and-letting-go",
+          "title_en": "Launching and letting go",
+          "title_es": "Lanzamiento y soltar"
+        },
+        {
+          "position": 4,
+          "id": "m04l4",
+          "slug": "banishing-closing-and-returning",
+          "title_en": "Banishing, closing and returning",
+          "title_es": "Banishing, cierre y vuelta"
+        },
+        {
+          "position": 5,
+          "id": "m04l5",
+          "slug": "obsession-rumination-and-when-to-stop",
+          "title_en": "Obsession, rumination and when to stop",
+          "title_es": "Obsesión, rumiación y cuándo parar"
+        }
+      ],
+      "quiz": {
+        "name_en": "Quiz 4 — Charging, launching and banishing",
+        "name_es": "Cuestionario 4 — Carga, lanzamiento y banishing",
+        "questions": 10,
+        "pass_mark": 0.8
+      }
+    },
+    {
+      "number": 5,
+      "id": "m05",
+      "title_en": "Servitors, egreggores and the alphabet of desire",
+      "title_es": "Servidores, egreggores y el alfabeto del deseo",
+      "lessons": [
+        {
+          "position": 1,
+          "id": "m05l1",
+          "slug": "what-a-servitor-is-and-is-not",
+          "title_en": "What a servitor is and is not",
+          "title_es": "Qué es un servidor y qué no es"
+        },
+        {
+          "position": 2,
+          "id": "m05l2",
+          "slug": "designing-the-servitor-name-form-task-contract",
+          "title_en": "Designing the servitor: name, form, task, contract",
+          "title_es": "Diseño del servidor: nombre, forma, tarea y contrato"
+        },
+        {
+          "position": 3,
+          "id": "m05l3",
+          "slug": "feeding-lifespan-and-maintenance",
+          "title_en": "Feeding, lifespan and maintenance",
+          "title_es": "Alimentación, ciclo de vida y mantenimiento"
+        },
+        {
+          "position": 4,
+          "id": "m05l4",
+          "slug": "failure-modes-drift-and-banishing",
+          "title_en": "Failure modes, drift and banishing",
+          "title_es": "Fallos, deriva y disolución"
+        },
+        {
+          "position": 5,
+          "id": "m05l5",
+          "slug": "egreggores-and-group-thoughtforms",
+          "title_en": "Egreggores and group thoughtforms",
+          "title_es": "Egreggores y formas-pensamiento de grupo"
+        }
+      ],
+      "quiz": {
+        "name_en": "Quiz 5 — Servitors, egreggores and the alphabet of desire",
+        "name_es": "Cuestionario 5 — Servidores, egreggores y el alfabeto del deseo",
+        "questions": 10,
+        "pass_mark": 0.8
+      }
+    },
+    {
+      "number": 6,
+      "id": "m06",
+      "title_en": "Ritual: from script to practice",
+      "title_es": "Ritual: del guion a la práctica",
+      "lessons": [
+        {
+          "position": 1,
+          "id": "m06l1",
+          "slug": "the-architecture-of-a-ritual",
+          "title_en": "The architecture of a ritual",
+          "title_es": "La arquitectura de un ritual"
+        },
+        {
+          "position": 2,
+          "id": "m06l2",
+          "slug": "tools-altar-and-space",
+          "title_en": "Tools, altar and space",
+          "title_es": "Herramientas, altar y espacio"
+        },
+        {
+          "position": 3,
+          "id": "m06l3",
+          "slug": "time-planetary-days-hours-and-the-moon",
+          "title_en": "Time: planetary days, hours and the moon",
+          "title_es": "Tiempo: días, horas planetarias y luna"
+        },
+        {
+          "position": 4,
+          "id": "m06l4",
+          "slug": "voice-word-and-silence",
+          "title_en": "Voice, word and silence",
+          "title_es": "Voz, palabra y silencio"
+        },
+        {
+          "position": 5,
+          "id": "m06l5",
+          "slug": "your-own-system-and-group-ritual",
+          "title_en": "Your own system and group ritual",
+          "title_es": "Tu propio sistema y el ritual en grupo"
+        }
+      ],
+      "quiz": {
+        "name_en": "Quiz 6 — Ritual: from script to practice",
+        "name_es": "Cuestionario 6 — Ritual: del guion a la práctica",
+        "questions": 10,
+        "pass_mark": 0.8
+      }
+    },
+    {
+      "number": 7,
+      "id": "m07",
+      "title_en": "Divination inside chaos magick",
+      "title_es": "Adivinación dentro de la magia del caos",
+      "lessons": [
+        {
+          "position": 1,
+          "id": "m07l1",
+          "slug": "divination-as-feedback-not-prophecy",
+          "title_en": "Divination as feedback, not prophecy",
+          "title_es": "La adivinación como feedback, no profecía"
+        },
+        {
+          "position": 2,
+          "id": "m07l2",
+          "slug": "tarot-structure-and-a-chaos-reading",
+          "title_en": "Tarot: structure and a chaos reading",
+          "title_es": "Tarot: estructura y lectura caótica"
+        },
+        {
+          "position": 3,
+          "id": "m07l3",
+          "slug": "i-ching-coins-lines-and-changes",
+          "title_en": "I Ching: coins, lines, changes",
+          "title_es": "I Ching: monedas, líneas y cambios"
+        },
+        {
+          "position": 4,
+          "id": "m07l4",
+          "slug": "runes-and-the-pendulum",
+          "title_en": "Runes and the pendulum",
+          "title_es": "Runas y el péndulo"
+        },
+        {
+          "position": 5,
+          "id": "m07l5",
+          "slug": "synchronicity-bias-and-calibration",
+          "title_en": "Synchronicity, bias and calibration",
+          "title_es": "Sincronicidad, sesgo y calibración"
+        }
+      ],
+      "quiz": {
+        "name_en": "Quiz 7 — Divination inside chaos magick",
+        "name_es": "Cuestionario 7 — Adivinación dentro de la magia del caos",
+        "questions": 10,
+        "pass_mark": 0.8
+      }
+    },
+    {
+      "number": 8,
+      "id": "m08",
+      "title_en": "Applied magick: life, work and money",
+      "title_es": "Magia aplicada: vida, obra y dinero",
+      "lessons": [
+        {
+          "position": 1,
+          "id": "m08l1",
+          "slug": "the-intention-action-review-loop",
+          "title_en": "The intention → action → review loop",
+          "title_es": "El bucle intención → acción → revisión"
+        },
+        {
+          "position": 2,
+          "id": "m08l2",
+          "slug": "work-projects-and-money-ethics-and-limits",
+          "title_en": "Work, projects and money: ethics and limits",
+          "title_es": "Trabajo, proyectos y dinero: ética y límites"
+        },
+        {
+          "position": 3,
+          "id": "m08l3",
+          "slug": "relationships-consent-and-other-wills",
+          "title_en": "Relationships, consent and other wills",
+          "title_es": "Relaciones, consentimiento y voluntades ajenas"
+        },
+        {
+          "position": 4,
+          "id": "m08l4",
+          "slug": "habits-creativity-and-health-boundaries",
+          "title_en": "Habits, creativity and health boundaries",
+          "title_es": "Hábitos, creatividad y límites de salud"
+        }
+      ],
+      "quiz": {
+        "name_en": "Quiz 8 — Applied magick: life, work and money",
+        "name_es": "Cuestionario 8 — Magia aplicada: vida, trabajo y dinero",
+        "questions": 10,
+        "pass_mark": 0.8
+      }
+    },
+    {
+      "number": 9,
+      "id": "m09",
+      "title_en": "Experimental method and troubleshooting",
+      "title_es": "Método experimental y resolución de fallos",
+      "lessons": [
+        {
+          "position": 1,
+          "id": "m09l1",
+          "slug": "the-journal-as-data-hypotheses-and-base-rates",
+          "title_en": "The journal as data: hypotheses and base rates",
+          "title_es": "El diario como dato: hipótesis y base rates"
+        },
+        {
+          "position": 2,
+          "id": "m09l2",
+          "slug": "replication-controls-and-honest-evaluation",
+          "title_en": "Replication, controls and honest evaluation",
+          "title_es": "Replicación, controles y evaluación honesta"
+        },
+        {
+          "position": 3,
+          "id": "m09l3",
+          "slug": "when-it-fails-diagnosis-and-crisis-protocol",
+          "title_en": "When it fails: diagnosis and the crisis protocol",
+          "title_es": "Cuando falla: diagnóstico y protocolo de crisis"
+        },
+        {
+          "position": 4,
+          "id": "m09l4",
+          "slug": "ethics-culture-and-the-limits-of-the-method",
+          "title_en": "Ethics, culture and the limits of the method",
+          "title_es": "Ética, cultura y límites del método"
+        }
+      ],
+      "quiz": {
+        "name_en": "Quiz 9 — Experimental method and troubleshooting",
+        "name_es": "Cuestionario 9 — Método experimental y resolución de fallos",
+        "questions": 10,
+        "pass_mark": 0.8
+      }
+    },
+    {
+      "number": 10,
+      "id": "m10",
+      "title_en": "Mastery",
+      "title_es": "Maestría",
+      "lessons": [
+        {
+          "position": 1,
+          "id": "m10l1",
+          "slug": "the-30-day-experiment",
+          "title_en": "The 30-day experiment",
+          "title_es": "El experimento de 30 días"
+        },
+        {
+          "position": 2,
+          "id": "m10l2",
+          "slug": "designing-your-own-system",
+          "title_en": "Designing your own system",
+          "title_es": "Diseñar tu propio sistema"
+        },
+        {
+          "position": 3,
+          "id": "m10l3",
+          "slug": "teaching-and-practising-with-others",
+          "title_en": "Teaching and practising with others",
+          "title_es": "Enseñar y practicar con otros"
+        },
+        {
+          "position": 4,
+          "id": "m10l4",
+          "slug": "final-exam-review-and-closing",
+          "title_en": "Final exam, review and closing",
+          "title_es": "Examen final, repaso y cierre"
+        }
+      ],
+      "quiz": {
+        "name_en": "Quiz 10 — Mastery",
+        "name_es": "Cuestionario 10 — Maestría",
+        "questions": 10,
+        "pass_mark": 0.8
+      }
+    }
+  ]
+}

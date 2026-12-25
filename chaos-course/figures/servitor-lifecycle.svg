@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="160" viewBox="0 0 820 160">
+<rect width="820" height="160" fill="#ffffff"/>
+<text x="20" y="28" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="16" font-weight="bold">Servitor lifecycle: bounded by design</text>
+<rect x="20" y="56" width="142" height="70" rx="8" fill="#f6f1e4" stroke="#8a6d2f" stroke-width="1.5"/>
+<text x="91.0" y="84" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" font-weight="bold" text-anchor="middle">1. Design sheet</text>
+<text x="91.0" y="101" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" font-weight="normal" text-anchor="middle">(8 fields)</text>
+<path d="M164 91 l9 0 m-3 -4 l3 4 l-3 4" fill="none" stroke="#1c1c1c" stroke-width="1.4"/>
+<rect x="176" y="56" width="142" height="70" rx="8" fill="#f6f1e4" stroke="#8a6d2f" stroke-width="1.5"/>
+<text x="247.0" y="84" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" font-weight="bold" text-anchor="middle">2. Start</text>
+<text x="247.0" y="101" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" font-weight="normal" text-anchor="middle">(one sigil)</text>
+<path d="M320 91 l9 0 m-3 -4 l3 4 l-3 4" fill="none" stroke="#1c1c1c" stroke-width="1.4"/>
+<rect x="332" y="56" width="142" height="70" rx="8" fill="#f6f1e4" stroke="#8a6d2f" stroke-width="1.5"/>
+<text x="403.0" y="84" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" font-weight="bold" text-anchor="middle">3. Feed</text>
+<text x="403.0" y="101" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" font-weight="normal" text-anchor="middle">(fixed time, 30 s)</text>
+<path d="M476 91 l9 0 m-3 -4 l3 4 l-3 4" fill="none" stroke="#1c1c1c" stroke-width="1.4"/>
+<rect x="488" y="56" width="142" height="70" rx="8" fill="#f6f1e4" stroke="#8a6d2f" stroke-width="1.5"/>
+<text x="559.0" y="84" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" font-weight="bold" text-anchor="middle">4. Review</text>
+<text x="559.0" y="101" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" font-weight="normal" text-anchor="middle">(expiry date)</text>
+<path d="M632 91 l9 0 m-3 -4 l3 4 l-3 4" fill="none" stroke="#1c1c1c" stroke-width="1.4"/>
+<rect x="644" y="56" width="142" height="70" rx="8" fill="#f6f1e4" stroke="#8a6d2f" stroke-width="1.5"/>
+<text x="715.0" y="84" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" font-weight="bold" text-anchor="middle">5. Retire</text>
+<text x="715.0" y="101" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" font-weight="normal" text-anchor="middle">(3 steps)</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220">
+<rect width="760" height="220" fill="#ffffff"/>
+<text x="20" y="30" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="16" font-weight="bold">The spectrum of attention (gnosis): two routes, same aim</text>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#dbe7f0"/><stop offset="1" stop-color="#f3dfc4"/></linearGradient></defs>
+<rect x="40" y="80" width="680" height="46" rx="10" fill="url(#g)" stroke="#8a6d2f" stroke-width="1.5"/>
+<text x="80" y="108" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13" font-weight="bold">Inhibitory</text>
+<text x="690" y="108" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="13" font-weight="bold" text-anchor="end">Excitatory</text>
+<text x="40" y="160" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Slow breath · counting · darkness · fixed point · stillness</text>
+<text x="720" y="160" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" text-anchor="end">Drumming · dance · chanting · sexual energy (adults)</text>
+<text x="380" y="198" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" text-anchor="middle" fill="#6b6b6b">Mild, dosed, stoppable at will · 3–10 minutes for beginners · focus 4–7/10</text>
+</svg>
