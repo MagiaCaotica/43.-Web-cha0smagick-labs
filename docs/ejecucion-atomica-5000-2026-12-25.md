@@ -195,7 +195,8 @@ Crear en `chaos-course/templates/` (EN/ES en el mismo archivo, como las existent
 - [ ] **A8** CRO fichas de app: CTA a Play, comparativas, FAQ; tasa ficha→clic Play ≥4 %.
 - [x] **H1** Escalera de oferta enlazada (app → libro → bundle → curso Sigilo → Goetia → insignia):
       bloque «la ruta, paso a paso» en `books/chaos-magick-course.html` y
-      `es/curso-magia-del-caos.html` (25-dic; pendiente verificar en vivo tras deploy).
+      `es/curso-magia-del-caos.html` (25-dic; verificado en vivo: HTTP 200 y bloque presente
+      en ambas landings con BrowserOS neo).
 - [ ] **H2 `[D]`** Order bump/upsell en checkout Hotmart (Codex 4,99 / biblioteca 19,99).
 - [ ] **H3** Reseñas Hotmart de 0 a 10 reales el primer mes; mostrar solo reales.
 - [ ] **H4** 20 microafiliados, kit de copy, seguimiento UTM; 5 con ≥1 venta/mes.
