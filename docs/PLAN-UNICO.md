@@ -297,6 +297,52 @@ cifras.
 | M5 | Calendario 2027 de 12 fechas generado por cálculo de fase, no escritas a mano | CONT | 12 fechas publicadas y enlazadas |
 | M6 | Medir el efecto a 60 días sobre ticket medio, reseñas y recompra | DAT | ticket ≥ 10 $ y ≥5 reseñas nuevas |
 
+### Fase R — Reach Engine (aplicada 2026-12-25)
+
+Copia operativa del modelo de <https://reachfront.ai/> para las 12 apps: buscar en Reddit/X
+hilos donde ya preguntan por lo que tenemos, filtrar por encaje, borrador de respuesta y
+publicación manual con divulgación. Sin suscripción ni autoposteos; navegador real
+(BrowserOS neo) + las tools gratuitas que ya existen como lead magnet.
+Documentos: `docs/reachfront-desmontaje-2026-12-25.md` (modelo),
+`docs/reach-cha0smagick-2026-12-25.md` (método y banco de consultas),
+`docs/reach-leads-2026-12-25.md` (barrido, reglas por sub y publicaciones Reddit),
+`docs/reach-x-2026-12-25.md` (proceso X y publicaciones),
+`docs/reach-x-growth-2026-12-25.md` (plan de credibilidad/engagement de marca en X).
+
+| # | Tarea | Resp. | Aceptación |
+|---|---|---|---|
+| R1 | ~~Desmontar el producto y el embudo de ReachFront y copiar el bucle~~ **HECHO 2026-12-25**: desmontaje + versión Cha0smagick (4 trabajos: Growth Engine, ASO, keywords/rank, competitors) enlazados desde aquí | DIR | ambos docs existen y se citan |
+| R2 | ~~Barrido Reddit y publicación~~ **HECHO 2026-12-25**: 32 consultas; reglas de 18 subs leídas; 4 comentarios publicados y verificados en r/GhostHunting, r/AstralProjection, r/LucidDreaming y r/chaosmagick (con divulgación; sin enlaces donde la regla lo prohíbe); subs con prohibición de promo descartados | CRO | ≥3 respuestas publicadas y verificadas (permalink en `docs/reach-leads-2026-12-25.md`); 0 autoposteos |
+| R3 | Rutina semanal: lunes barrido + 3–5 respuestas; viernes rank de 3 keywords/app y cambios de rivales; medir referidos reddit.com / x.com en GA4 y delta de instalaciones en Play Console | CRO/DAT | 4 semanas de registro en `docs/reach-leads-*.md`; sesiones referidas > 0; 1 línea de lectura |
+| R4 | Huecos vistos en los hilos (método pitagórico de sigilo; sinastría en astrología): no construir aún; decidir con la demanda que traiga R2/R3 | DIR | decisión escrita; sin app nueva antes del 4 % de compra |
+| R5 | ~~Proceso X formal~~ **HECHO 2026-12-25**: reglas de X leídas; ~25 búsquedas live; 7 tweets originales (6 de producto + índice) + 3 respuestas con divulgación publicados y verificados en @Cha0smagickLABS (9 URLs en `docs/reach-x-2026-12-25.md`; el índice queda fijado); cola de tweets pendientes anotada | CRO | ≥3 piezas/día en X; URLs verificadas; 0 textos duplicados |
+| R6 | **Hecho (fase 1) 2026-12-25**: credibilidad de marca en X — perfil optimizado (bio, ubicación, web, banner `assets/images/x-banner.png` 1500×500), tweet índice fijado, **15 follows** del nicho (13→28), **2 piezas de utilidad/pregunta**, **5 respuestas útiles con like** (4 sin promo, 1 con divulgación) y **11 likes**; verificación humana resuelta por el dueño y actividad retomada sin bloqueo; **1 seguidor real** (@SanpakuSoul). Plan de 7 días, bucles y 22 cuentas en `docs/reach-x-growth-2026-12-25.md` | CRO | verificación resuelta; 15 follows y 5 respuestas el primer día; 1 seguidor espontáneo; métricas semanales en el doc |
+
+### Fase D — Datos (aplicada 2026-12-25)
+
+Diagnóstico del salto 100 → 500: `docs/crecimiento-100-a-500-2026-12-25.md`.
+Esquema y uso de la base: `docs/base-datos-2026-12-25.md`.
+
+| # | Tarea | Resp. | Aceptación |
+|---|---|---|---|
+| D1 | ~~Base SQLite única e ingesta incremental~~ **HECHA 2026-12-25**: `data/cha0smagick.db` + `scripts/db/ingest.py` (ventas Play/Hotmart, GSC, GA4, catálogo, reseñas, audiencia, outreach, keywords, leads Reddit/X, Play Console). Segunda ejecución = 0 filas nuevas / 0 actualizadas | DAT | `python scripts/db/ingest.py --summary` termina con `verificacion OK` y suma de ventas = agregados |
+| D2 | Rutina semanal: ingesta + leer el resumen antes de decidir | DAT | 4 ejecuciones registradas en `ingested_runs` |
+
+### Fase S — Escalar de 100 a 500 (propuesta 2026-12-25)
+
+Base medida: Play ~114 USD/mes netos (32 cargos), Hotmart 75 USD en 2026 (10 ventas),
+correo 3 suscriptores, Telegram 2.752, cursos de 97/67 USD enlazados en 2–3 páginas de 1.000+.
+Faltan ~380 USD/mes: 4–5 ventas de curso/mes o 102 cargos más de Play.
+
+| # | Tarea | Resp. | Aceptación |
+|---|---|---|---|
+| S1 | Poner el curso ($97 Goetia / $67 Sigilo) en las 5 páginas top que ya reciben clics, con UTM propio | CRO | ≥1 `purchase_click` de curso por página en 30 días |
+| S2 | Webhook Hotmart → GA4 + MailerLite con etiqueta de comprador (cierra G7) | DAT | evento `purchase` en GA4 con producto y valor |
+| S3 | Secuencia post-compra: gracias + reseña en Play (`leave-a-review.html`) + upsell | CRO | enviada a los 10 compradores Hotmart; ≥5 reseñas nuevas |
+| S4 | Captura de correo en las 5 páginas top + bienvenida activada | CRO | de 3 a ≥100 suscriptores en 30 días |
+| S5 | Oferta en Telegram 2×/semana durante 4 semanas con UTM | CRO | 40 clics atribuidos y ≥2 ventas de curso |
+| S6 | Mantener Reach Engine (R3) y medir con la DB cada lunes | CRO/DAT | 4 semanas de registro; referidos reddit/x > 0 |
+
 ## 5. Backlog absorbido (de los planes eliminados)
 
 Estos puntos vienen de los planes anteriores y siguen vigentes, con su estado corregido:
@@ -392,3 +438,5 @@ Revisión semanal. Un cambio sin métrica asociada no se considera hecho.
 | 2026-11-29 | v4: Fase T (cuatro salas de Telegram) y Fase M (momento de compra frente a estado de ánimo), con datos de GA4 por día de la semana |
 | 2026-12-24 | Fase N: herramientas gratuitas con lógica de las apps (motor astro, Zener, sigilo), auditoría visual y SEO de captura. Plan atómico: `docs/plan-atomic-2026-12-24.md`; informes: `docs/app-logic-to-web-tools-2026-12-24.md`, `docs/design-audit-tools-2026-12-24.md` |
 | 2026-12-24 | Fase N2: cohesión de botones de compartir (iconos SVG de marca), 5 oráculos web (lunar, I Ching, Rider-Waite, Futhark, Goetic Altar) con datos de las apps, sitemap e índice; `docs/visual-cohesion-oracles-2026-12-24.md` |
+| 2026-12-25 | Fase D — Datos: `data/cha0smagick.db` (SQLite) + `scripts/db/ingest.py` incremental; `docs/base-datos-2026-12-25.md`. Fase S — Escalar de 100 a 500: diagnóstico `docs/crecimiento-100-a-500-2026-12-25.md` (cuello: oferta de curso sin conectar, sin lista propia ni bucle post-compra) |
+| 2026-12-25 | Fase R — Reach Engine: desmontaje de ReachFront, versión Cha0smagick y primer barrido Reddit/X con 8 hilos verificados y borradores; `docs/reachfront-desmontaje-2026-12-25.md`, `docs/reach-cha0smagick-2026-12-25.md`, `docs/reach-leads-2026-12-25.md`. Ejecución: 4 comentarios Reddit verificados (r/GhostHunting, r/AstralProjection, r/LucidDreaming, r/chaosmagick) y 9 piezas en @Cha0smagickLABS (6 tweets + 3 respuestas), en `docs/reach-x-2026-12-25.md`. Crecimiento de marca X: perfil optimizado + banner + tweet índice fijado (R6); verificación humana resuelta por el dueño; 15 follows, 2 piezas de utilidad, 5 respuestas con like y 11 likes; 1 seguidor real (@SanpakuSoul); plan en `docs/reach-x-growth-2026-12-25.md` |

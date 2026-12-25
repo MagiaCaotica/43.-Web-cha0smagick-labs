@@ -1,0 +1,42 @@
+{
+  "_comment": "Productos que no salen del catalogo de Play ni del JSON-LD de books/index.html: cursos y bundles. Precios y checkouts leidos de books/index.html y de las landings de curso el 2026-12-25.",
+  "captured_at": "2026-12-25",
+  "products": [
+    {
+      "id": "course:goetia-72-spirits",
+      "kind": "course",
+      "name": "Goetia: The 72 Spirits, Seals and Ritual Protocol",
+      "price_usd": 97.0,
+      "url": "https://cha0smagicklabs.com/books/goetia-72-spirits-course.html",
+      "checkout_url": "https://pay.hotmart.com/G108677301A",
+      "language": "en"
+    },
+    {
+      "id": "course:sigil-magic",
+      "kind": "course",
+      "name": "Sigil Magic: The Complete Method",
+      "price_usd": 67.0,
+      "url": "https://cha0smagicklabs.com/books/sigil-magic-course.html",
+      "checkout_url": "https://pay.hotmart.com/F108769804A",
+      "language": "en"
+    },
+    {
+      "id": "bundle:books-en-9",
+      "kind": "bundle",
+      "name": "9-book English shelf",
+      "price_usd": 19.99,
+      "url": "https://cha0smagicklabs.com/landing-pages/books-bundle-en.html",
+      "checkout_url": "https://pay.hotmart.com/N108147778I",
+      "language": "en"
+    },
+    {
+      "id": "bundle:library-es-10",
+      "kind": "bundle",
+      "name": "Spanish library (10 titles)",
+      "price_usd": 19.99,
+      "url": "https://cha0smagicklabs.com/landing-pages/biblioteca-espanol.html",
+      "checkout_url": "https://pay.hotmart.com/W108855590U",
+      "language": "es"
+    }
+  ]
+}
