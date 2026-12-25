@@ -38,8 +38,8 @@ Validación: `python scripts/content/validate-course.py` (marcadores, palabras p
 |---|---|
 | `outline.json` | 11 módulos / 52 lecciones validados |
 | Landings waitlist EN/ES | `books/chaos-magick-course.html`, `es/curso-magia-del-caos.html` (vivas 200 + sitemap) |
-| Contenido de lecciones | **20 / 52** escritas en ES y EN (módulos 0–3); 32 pendientes |
-| Quizzes | **4 / 11** (m0–m3, 10 preguntas, 4 opciones, respuesta rotada A–D) + examen final pendiente |
+| Contenido de lecciones | **30 / 52** escritas en ES y EN (módulos 0–5); 22 pendientes |
+| Quizzes | **6 / 11** (m0–m5, 10 preguntas, 4 opciones, respuesta rotada A–D) + examen final pendiente |
 | Fuentes y evidencia | `chaos-course/sources.md` (bibliografía primaria, académica y psicológica + mapa de afirmaciones) |
-| Workbook PDF | pendiente (`scripts/build-chaos-course-pdf.py`) |
+| Workbook PDF | **hecho (borrador)**: `chaos-course/output/CHAOS-MAGICK-WORKBOOK-EN.pdf` y `-ES.pdf`, 64 páginas cada uno, módulos 0–5 (`scripts/build-chaos-course-pdf.py`) |
 | Hotmart | pendiente (producto, quizzes, certificado, afiliados 60 %) |

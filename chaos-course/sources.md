@@ -1,6 +1,6 @@
 # Fuentes y mapa de evidencia — Chaos Magick: The Complete System
 
-Actualizado: 2026-12-25 (cubre módulos 0–3). Esta es la bibliografía de referencia del
+Actualizado: 2026-12-25 (cubre módulos 0–5). Esta es la bibliografía de referencia del
 curso y la tabla que separa lo documentado, lo operativo, la evidencia y la conjetura.
 Se amplía con cada módulo nuevo.
 
@@ -21,7 +21,7 @@ Se amplía con cada módulo nuevo.
 | Peter J. Carroll, *Psychonaut* | 1982 | Continuación de *Liber Null* (lección 1-1) |
 | Peter J. Carroll, *Liber Null & Psychonaut* | 1987 | Edición conjunta; referencia de gnosis y operaciones (lecciones 1-1, 3-1, 3-2) |
 | Peter J. Carroll, *Liber Kaos* | 1992 | Obra posterior (lección 1-1) |
-| Phil Hine, *Condensed Chaos* | 1995 | Desacondicionamiento; práctica (lecciones 1-1, 1-2, 1-3) |
+| Phil Hine, *Condensed Chaos* | 1995 | Desacondicionamiento; práctica; servidores (lecciones 1-1, 1-2, 1-3, 5-1) |
 | Phil Hine, *Prime Chaos* | 1998 | Obra posterior (lección 1-1) |
 | Alan Chapman, *Advanced Magick for Beginners* | 2008 | Lectura complementaria (lección 1-5) |
 | Grant Morrison, «Pop Magic!», en *Book of Lies* (ed. Richard Metzger) | 2003 | Hipersigilos y cultura pop (lección 1-1) |
@@ -63,6 +63,7 @@ operativo, no como taxonomía cerrada.
 | Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. *Review of General Psychology*, 2(2), 175–220 | Sesgo de confirmación; por qué el diario es necesario | 1-2, 0-2 |
 | Benedetti, F. (2014). *Placebo Effects* (2.ª ed.). Oxford University Press | Efectos de expectativa y placebo | 1-2 |
 | Risen, J. L. (2016). Believing what we do not believe: Acquiescence to superstitious beliefs and other powerful intuitions. *Psychological Review*, 123(2), 182–207 | Creencia y conducta supersticiosa | 1-2 |
+| Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. *European Journal of Social Psychology*, 40(6), 998–1009 | La repetición en contexto estable forma hábitos a lo largo de semanas | 5-1, 5-2, 5-3 |
 
 ## 4. Mapa de afirmaciones
 

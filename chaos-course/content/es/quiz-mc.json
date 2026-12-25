@@ -425,6 +425,218 @@
           "answer": 1
         }
       ]
+    },
+    {
+      "m": 4,
+      "name": "Cuestionario 4 — Carga, lanzamiento y banishing",
+      "questions": [
+        {
+          "q": "¿Qué es cargar en este curso?",
+          "options": [
+            "Transferir energía medible a un glifo de papel.",
+            "Emparejar una intención compacta con atención absorta y una liberación clara.",
+            "Repetir la frase completa en voz alta diez minutos.",
+            "Una prueba que demuestra que el sigilo funcionará."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuál es la afirmación que el curso NO hace sobre la carga?",
+          "options": [
+            "Puede apoyar la atención y el compromiso.",
+            "Puede reducir la ansiedad antes de una decisión.",
+            "Tiene un inicio y un final.",
+            "Transfiere energía que cambia acontecimientos por medios mágicos."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Cuál es un protocolo de carga razonable para un principiante?",
+          "options": [
+            "6–8 minutos en total, concentración 4–7 sobre 10, una marca, una liberación.",
+            "60 minutos sosteniendo la frase entera.",
+            "Tres cargas al día hasta que «se sienta bien».",
+            "Hasta sentir una súbita oleada de energía."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuáles son los tres movimientos de la carga?",
+          "options": [
+            "Frase, dibujo, cuestionario.",
+            "Invocación, evocación, iluminación.",
+            "Activación, borrado, olvido.",
+            "Respiración, postura, cierre."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuál es el método de borrado más seguro por defecto?",
+          "options": [
+            "Quemar el papel en cualquier habitación.",
+            "Romper y doblar el papel en un sobre o un cajón.",
+            "Dejar el sigilo en la pantalla de bloqueo.",
+            "Enseñarlo a amigos para que opinen."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué significa «olvidar» en este curso?",
+          "options": [
+            "Fingir que el trabajo nunca ocurrió.",
+            "Borrar la entrada del diario.",
+            "No volver a pensar en la meta hasta fin de año.",
+            "Dejar de ensayar la frase y de comprobar; mirar otra vez en la fecha de revisión."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Cuál es la regla sobre el lanzamiento de un sigilo?",
+          "options": [
+            "Se lanza una vez; no se recarga porque dudes.",
+            "Se recarga cada día durante una semana.",
+            "Se reescribe cada vez que preocupa.",
+            "Solo se lanza en luna llena."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuál es una conducta de ansia de resultado y su corrección?",
+          "options": [
+            "Escribir el diario; corrección: dejar de anotar.",
+            "Caminar 10 minutos; corrección: quedarse en la cama.",
+            "Comprobar el resultado muchas veces al día; corrección: sellar la marca, fijar revisión y hacer la acción planeada.",
+            "Escribir una fecha de revisión; corrección: añadir cinco más."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Para qué sirve el banishing en esta lección?",
+          "options": [
+            "Para luchar contra una entidad que te siguió a casa.",
+            "Para un final limpio de la sesión y la vuelta a la vida ordinaria.",
+            "Como pago obligatorio por cada sigilo.",
+            "Para que el deseo funcione más fuerte."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué señal pide parar la práctica una semana y buscar ayuda si persiste?",
+          "options": [
+            "Sentirse calmado después de una sesión.",
+            "Recordar tu propio nombre.",
+            "Urgencia creciente, sensación de ser especial, pérdida de sueño o pensamientos intrusivos de daño.",
+            "Beber agua después de practicar."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "m": 5,
+      "name": "Cuestionario 5 — Servidores, egreggores y el alfabeto del deseo",
+      "questions": [
+        {
+          "q": "¿Qué es un servidor en este curso?",
+          "options": [
+            "Una construcción mental nombrada y acotada, hecha para centrar atención y acción en una tarea durante un periodo fijado.",
+            "Un espíritu invocado de un grimorio.",
+            "Un tipo de sigilo que nunca caduca.",
+            "Un ritual de grupo."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuál es la conjetura declarada sobre los servidores?",
+          "options": [
+            "Que están demostrados por ensayos controlados.",
+            "Que deben alimentarse cada hora.",
+            "Que son seres independientes con voluntad propia o poder sobre el mundo; eso no está evidenciado.",
+            "Que necesitan sangre."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuál de estos NO es un campo obligatorio de la hoja de diseño?",
+          "options": [
+            "Fecha de caducidad.",
+            "Límites (qué no hace nunca).",
+            "Pauta de alimentación.",
+            "Una promesa de que vivirá para siempre."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Qué reescritura convierte una tarea vaga en concreta?",
+          "options": [
+            "«Tráeme oportunidades.»",
+            "«Envío tres solicitudes antes del viernes.»",
+            "«Hazme afortunado.»",
+            "«Ayúdame con todo.»"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué ocurre durante una alimentación?",
+          "options": [
+            "Una hora de canto.",
+            "Un pago de dinero o sangre.",
+            "20–30 segundos a hora fija: mirar la marca y decir la tarea una vez.",
+            "Un ritual de grupo completo cada día."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué haces si sientes un impulso ansioso de alimentar al servidor?",
+          "options": [
+            "Saltarte la alimentación, escribir «impulso» en el diario y seguir el plan de soltar.",
+            "Alimentarlo de inmediato para calmar la ansiedad.",
+            "Alimentarlo tres veces para que funcione.",
+            "Hacer un segundo servidor."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuál es la regla de ciclo de vida de los servidores en este curso?",
+          "options": [
+            "Deben durar al menos un año.",
+            "Nunca caducan.",
+            "Terminan cuando olvidas su nombre.",
+            "7–30 días fijos; en la revisión se retira o se escribe un contrato nuevo."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Qué método de alimentación está prohibido en este curso?",
+          "options": [
+            "Mirar la marca 30 segundos.",
+            "Sangre, dolor, ayuno u ofrendas de dinero.",
+            "Decir la tarea una vez a hora fija.",
+            "Escribir la línea diaria de alimentación en el diario."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Un servidor te hace sentir: «Me castigará si dejo de alimentarlo». ¿Qué respuesta es correcta?",
+          "options": [
+            "Alimentarlo más para estar a salvo.",
+            "Escribir un contrato nuevo que le dé más poder.",
+            "Leer los límites: tú lo hiciste; retíralo y sigue la regla de parada si te sientes mal.",
+            "Pedir a otra persona que lo alimente."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué regla mantiene sano un egreggor de grupo?",
+          "options": [
+            "Nadie afirma canalizar sus órdenes; las decisiones son del grupo y la salida sigue siendo fácil.",
+            "Un líder carismático habla por él.",
+            "Los miembros deben hacer pruebas de lealtad.",
+            "Debe permanecer en secreto para los miembros."
+          ],
+          "answer": 0
+        }
+      ]
     }
   ]
 }

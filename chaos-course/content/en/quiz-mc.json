@@ -425,6 +425,218 @@
           "answer": 1
         }
       ]
+    },
+    {
+      "m": 4,
+      "name": "Quiz 4 — Charging, launching and banishing",
+      "questions": [
+        {
+          "q": "What is charging in this course?",
+          "options": [
+            "Transferring measurable energy into a paper glyph.",
+            "Pairing a compact intention with absorbed attention and a clear release.",
+            "Repeating the full sentence aloud for ten minutes.",
+            "A test that proves the sigil will work."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which claim does the course explicitly NOT make about charging?",
+          "options": [
+            "It can support attention and commitment.",
+            "It can reduce anxiety before a decision.",
+            "It has a start and an end.",
+            "It transfers energy that changes events by magical means."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What is a reasonable beginner charge protocol?",
+          "options": [
+            "6–8 minutes total, focus around 4–7/10, one mark, one release.",
+            "60 minutes holding the whole sentence.",
+            "Three charges a day until it feels right.",
+            "Until you feel a sudden surge of energy."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What are the three movements of the charge?",
+          "options": [
+            "Statement, drawing, quiz.",
+            "Invocation, evocation, illumination.",
+            "Activation, erasure, forgetting.",
+            "Breath, posture, closing."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is the safest default method of erasure?",
+          "options": [
+            "Burning the paper in any room.",
+            "Tearing and folding the paper into an envelope or drawer.",
+            "Keeping the sigil on your lock screen.",
+            "Showing it to friends for feedback."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does \"forget\" mean in this course?",
+          "options": [
+            "Pretending the working never happened.",
+            "Deleting the log entry.",
+            "Never think about the goal again until the year ends.",
+            "Stop rehearsing the sentence and checking; look again on the review date."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What is the rule about launching a sigil?",
+          "options": [
+            "Launch once; do not re-charge it because you feel doubt.",
+            "Re-charge it every day for a week.",
+            "Rewrite it every time it worries you.",
+            "Launch only during a full moon."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which is a lust-for-result behaviour and its fix?",
+          "options": [
+            "Writing the log; fix: stop logging.",
+            "Walking 10 minutes; fix: stay in bed.",
+            "Checking the outcome many times a day; fix: seal the mark, set a review date, do the planned action.",
+            "Writing one review date; fix: add five more."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is the purpose of banishing in this lesson?",
+          "options": [
+            "To fight an entity that followed you home.",
+            "A clean end to a session and a return to ordinary life.",
+            "A required payment for every sigil.",
+            "To make the wish work harder."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which sign calls for stopping practice for a week and seeking help if it persists?",
+          "options": [
+            "Feeling calm after a session.",
+            "Remembering your own name.",
+            "Rising urgency, specialness, sleep loss or intrusive harmful thoughts.",
+            "Drinking water after practice."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "m": 5,
+      "name": "Quiz 5 — Servitors, egreggores and the alphabet of desire",
+      "questions": [
+        {
+          "q": "What is a servitor in this course?",
+          "options": [
+            "A named, bounded mental construct made to focus attention and action on one task for a set period.",
+            "A spirit summoned from a grimoire.",
+            "A type of sigil that never expires.",
+            "A group ritual."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the declared conjecture about servitors?",
+          "options": [
+            "That they are proven by controlled trials.",
+            "That they must be fed every hour.",
+            "That they are independent beings with their own will or power over the world; this is not evidenced.",
+            "That they require blood."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Which of these is NOT a required field on the design sheet?",
+          "options": [
+            "Expiry date.",
+            "Boundaries (what it never does).",
+            "Feeding schedule.",
+            "A promise that it will live forever."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "Which rewrite turns a vague task into a concrete one?",
+          "options": [
+            "\"Bring me opportunities.\"",
+            "\"I send three applications before Friday.\"",
+            "\"Make me lucky.\"",
+            "\"Help me with everything.\""
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What happens during a feeding?",
+          "options": [
+            "One hour of chanting.",
+            "A payment of money or blood.",
+            "20–30 seconds at a fixed time: look at the mark and state the task once.",
+            "A full group ritual every day."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What should you do if you feel an anxious urge to feed the servitor?",
+          "options": [
+            "Skip the feeding, write \"urge\" in the log, and follow the letting-go plan.",
+            "Feed it immediately to stop the anxiety.",
+            "Feed it three times so it works.",
+            "Make a second servitor."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the lifespan rule for servitors in this course?",
+          "options": [
+            "They must last at least one year.",
+            "They never expire.",
+            "They end when you forget their name.",
+            "Fixed 7–30 days; at review either retire or write a new contract."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "Which feeding method is prohibited in this course?",
+          "options": [
+            "Looking at the mark for 30 seconds.",
+            "Blood, pain, fasting or money offerings.",
+            "Saying the task once at a fixed time.",
+            "Writing the daily feeding line in the log."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "A servitor makes you feel: \"It will punish me if I stop feeding it.\" What is the correct response?",
+          "options": [
+            "Feed it more to be safe.",
+            "Write a new contract giving it more power.",
+            "Read the boundaries: you made it; retire it and follow the stop rule if you feel distressed.",
+            "Ask someone else to feed it."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Which rule keeps a group thoughtform (egreggor) healthy?",
+          "options": [
+            "No one claims to channel its orders; decisions are the group's and exit stays easy.",
+            "One charismatic leader speaks for it.",
+            "Members must take loyalty tests.",
+            "It must remain secret from members."
+          ],
+          "answer": 0
+        }
+      ]
     }
   ]
 }
