@@ -64,6 +64,13 @@ tenían (algunas con cambios del 23–24-dic).
 - Al reautorizar GSC: `node .gsc.cjs sites`, capturar `seo-snapshot-2027-01-08.json`, ingerir
   con `python scripts/db/ingest.py --summary` y comparar contra esta tabla.
 
+## 3b. Verificación en vivo
+
+Comprobado con BrowserOS neo el 25-dic tras el deploy: `rune-casting-methods-tips-beginners.html`
+y `how-to-induce-lucid-dreams-techniques-guide.html` devuelven 200 y contienen el bloque
+«Quick answer»; `tools/moon-phase-calendar.html` devuelve 200 y el enlace de Play apunta a
+`com.lunarapp.app`.
+
 ## 4. Cambios de herramientas en la misma pasada
 
 - `tools/full-birth-chart.html`, `tools/zodiac-cusp-calculator.html` y
