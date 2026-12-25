@@ -15,6 +15,11 @@
 **Fecha de corte de datos:** 2026-11-19. Todo lo que sigue está medido, no estimado,
 salvo lo que lleva la etiqueta *(estimación)*.
 
+> **META VIGENTE (2026-12-25): US$5.000 netos/mes** — apps ~60 % (US$3.000) y Hotmart
+> ~40 % (US$2.000, con el curso bilingüe de Magia del Caos como insignia). Plan atómico:
+> `docs/plan-5000-apps-curso-2026-12-25.md` (**pendiente de aprobación**; sustituye la
+> meta 100→500 de `docs/crecimiento-100-a-500-2026-12-25.md`).
+
 ---
 
 ## 0. Resumen para dirección
@@ -328,7 +333,10 @@ Esquema y uso de la base: `docs/base-datos-2026-12-25.md`.
 | D1 | ~~Base SQLite única e ingesta incremental~~ **HECHA 2026-12-25**: `data/cha0smagick.db` + `scripts/db/ingest.py` (ventas Play/Hotmart, GSC, GA4, catálogo, reseñas, audiencia, outreach, keywords, leads Reddit/X, Play Console). Segunda ejecución = 0 filas nuevas / 0 actualizadas | DAT | `python scripts/db/ingest.py --summary` termina con `verificacion OK` y suma de ventas = agregados |
 | D2 | Rutina semanal: ingesta + leer el resumen antes de decidir | DAT | 4 ejecuciones registradas en `ingested_runs` |
 
-### Fase S — Escalar de 100 a 500 (propuesta 2026-12-25)
+### Fase S — Escalar de 100 a 500 (propuesta 2026-12-25 · **SUSTITUIDA por Fase $5K**)
+
+> Sus tareas S1–S6 quedan absorbidas por el plan `docs/plan-5000-apps-curso-2026-12-25.md`
+> (fugas L1–L12 y fases F/C/A/H). Se conserva como histórico.
 
 Base medida: Play ~114 USD/mes netos (32 cargos), Hotmart 75 USD en 2026 (10 ventas),
 correo 3 suscriptores, Telegram 2.752, cursos de 97/67 USD enlazados en 2–3 páginas de 1.000+.
@@ -342,6 +350,24 @@ Faltan ~380 USD/mes: 4–5 ventas de curso/mes o 102 cargos más de Play.
 | S4 | Captura de correo en las 5 páginas top + bienvenida activada | CRO | de 3 a ≥100 suscriptores en 30 días |
 | S5 | Oferta en Telegram 2×/semana durante 4 semanas con UTM | CRO | 40 clics atribuidos y ≥2 ventas de curso |
 | S6 | Mantener Reach Engine (R3) y medir con la DB cada lunes | CRO/DAT | 4 semanas de registro; referidos reddit/x > 0 |
+
+### Fase $5K — Apps primero + Curso bilingüe de Magia del Caos (plan 2026-12-25, **pendiente de aprobación**)
+
+Plan atómico completo, aritmética, gates y mapa de especialistas:
+`docs/plan-5000-apps-curso-2026-12-25.md`.
+
+**Meta:** US$5.000 netos/mes a 12 meses con gates a 30/90/180/365 días:
+Apps ~3.000 $ (577 cargos × 5,20 $ neto o 500 × 6,00 $) + Hotmart ~2.000 $ (10 curso
+insignia + 5 cursos + 20 libros/bundles al mes). Base: ~125 $/mes.
+
+| # | Tarea | Resp. | Aceptación |
+|---|---|---|---|
+| $5K-0 | Fase 0: GSC renovado (dueño), webhook Hotmart→GA4/MailerLite desplegado, UTMs, tablas de embudo del curso en la DB | DAT/CRO | `purchase` real en GA4; `ingest.py --summary` con embudo |
+| $5K-F | Fase 1: cerrar las 12 fugas verificadas (L1–L12): cursos en páginas top, captura de correo, post-compra, ASO pack, CTR SEO, Reach/Telegram, Hotmart (reseñas/afiliados/Blueprint/order bump), precio apps | CRO/ASO/DAT | cada fuga con su aceptación en el plan §2 |
+| $5K-C | Curso insignia bilingüe de Magia del Caos (11 módulos: 0–10, 52 lecciones ES/EN, 11 quizzes + examen final, workbook PDF, plantillas, landings ES/EN, Hotmart completo, afiliados 60 %, lanzamiento fundador) | CONT/HOTMART | waitlist ≥150 o ≥10 preventas antes de escribir; ≥20 ventas fundador y ≥10 reseñas a 30 días |
+| $5K-A | Motor de apps: listings 12/12, prompt de reseña nativo, 6–12 apps nuevas, herramientas→app, precio/promos, distribución, ads solo con CAC validado | ASO/DEV | gates G1–G4 del plan §6 |
+| $5K-H | Motor Hotmart: escalera de oferta, order bump/upsell, reseñas, 20 microafiliados, contenido de apoyo | CRO | 5 afiliados con ≥1 venta/mes; gate G4 |
+| $5K-D | Medición: ingesta semanal + revisión de gates con la DB | DAT | 4 semanas registradas por gate |
 
 ## 5. Backlog absorbido (de los planes eliminados)
 
@@ -438,5 +464,6 @@ Revisión semanal. Un cambio sin métrica asociada no se considera hecho.
 | 2026-11-29 | v4: Fase T (cuatro salas de Telegram) y Fase M (momento de compra frente a estado de ánimo), con datos de GA4 por día de la semana |
 | 2026-12-24 | Fase N: herramientas gratuitas con lógica de las apps (motor astro, Zener, sigilo), auditoría visual y SEO de captura. Plan atómico: `docs/plan-atomic-2026-12-24.md`; informes: `docs/app-logic-to-web-tools-2026-12-24.md`, `docs/design-audit-tools-2026-12-24.md` |
 | 2026-12-24 | Fase N2: cohesión de botones de compartir (iconos SVG de marca), 5 oráculos web (lunar, I Ching, Rider-Waite, Futhark, Goetic Altar) con datos de las apps, sitemap e índice; `docs/visual-cohesion-oracles-2026-12-24.md` |
+| 2026-12-25 | **Meta vigente US$5.000 netos/mes** (antes 100→500). Fase $5K — Apps primero + curso bilingüe de Magia del Caos: plan atómico en `docs/plan-5000-apps-curso-2026-12-25.md` (pendiente de aprobación); Fase S marcada como sustituida |
 | 2026-12-25 | Fase D — Datos: `data/cha0smagick.db` (SQLite) + `scripts/db/ingest.py` incremental; `docs/base-datos-2026-12-25.md`. Fase S — Escalar de 100 a 500: diagnóstico `docs/crecimiento-100-a-500-2026-12-25.md` (cuello: oferta de curso sin conectar, sin lista propia ni bucle post-compra) |
 | 2026-12-25 | Fase R — Reach Engine: desmontaje de ReachFront, versión Cha0smagick y primer barrido Reddit/X con 8 hilos verificados y borradores; `docs/reachfront-desmontaje-2026-12-25.md`, `docs/reach-cha0smagick-2026-12-25.md`, `docs/reach-leads-2026-12-25.md`. Ejecución: 4 comentarios Reddit verificados (r/GhostHunting, r/AstralProjection, r/LucidDreaming, r/chaosmagick) y 9 piezas en @Cha0smagickLABS (6 tweets + 3 respuestas), en `docs/reach-x-2026-12-25.md`. Crecimiento de marca X: perfil optimizado + banner + tweet índice fijado (R6); verificación humana resuelta por el dueño; 15 follows, 2 piezas de utilidad, 5 respuestas con like y 11 likes; 1 seguidor real (@SanpakuSoul); plan en `docs/reach-x-growth-2026-12-25.md` |
