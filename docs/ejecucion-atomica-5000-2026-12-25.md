@@ -193,11 +193,15 @@ Crear en `chaos-course/templates/` (EN/ES en el mismo archivo, como las existent
 - [ ] **A7** Anuncios solo con gate: Google App campaign 100 $ en 1 app/1 país si CVR web >4 %
       y CAC < 30 % del neto.
 - [ ] **A8** CRO fichas de app: CTA a Play, comparativas, FAQ; tasa ficha→clic Play ≥4 %.
-- [ ] **H1** Escalera de oferta enlazada (app → libro → bundle → curso Sigilo → Goetia → insignia).
+- [x] **H1** Escalera de oferta enlazada (app → libro → bundle → curso Sigilo → Goetia → insignia):
+      bloque «la ruta, paso a paso» en `books/chaos-magick-course.html` y
+      `es/curso-magia-del-caos.html` (25-dic; pendiente verificar en vivo tras deploy).
 - [ ] **H2 `[D]`** Order bump/upsell en checkout Hotmart (Codex 4,99 / biblioteca 19,99).
 - [ ] **H3** Reseñas Hotmart de 0 a 10 reales el primer mes; mostrar solo reales.
 - [ ] **H4** 20 microafiliados, kit de copy, seguimiento UTM; 5 con ≥1 venta/mes.
-- [ ] **H5** 12 piezas de contenido de apoyo que venden el curso desde el problema.
+- [x] **H5** 12 piezas de contenido de apoyo que venden el curso desde el problema:
+      `content-calendar/chaos-course-support-pieces-2026-12.json` (12 borradores con problema,
+      formato, puntos y CTA con UTM; 25-dic; sin publicar).
 
 ---
 
@@ -205,6 +209,7 @@ Crear en `chaos-course/templates/` (EN/ES en el mismo archivo, como las existent
 
 - [ ] **D1** Rutina semanal: `python scripts/db/ingest.py --summary` + revisar gates;
       registrar 4 semanas en `ingested_runs` y `docs/avance-5000.md`.
+      (Semana 1 de 4: ejecutado 25-dic; `ingested_runs` con 3 filas de auditoría.)
 - [ ] **D2** Gates con la DB: G1 día 30 (≥450 $), G2 día 90 (≥1.100 $), G3 día 180 (≥2.300 $),
       G4 día 365 (≥5.000 $: apps 3.000 + Hotmart 2.000). Si un gate falla, replantear con datos.
 - [ ] **D3** Al cerrar cada bloque: actualizar `docs/avance-5000.md`, `docs/PLAN-UNICO.md` §10

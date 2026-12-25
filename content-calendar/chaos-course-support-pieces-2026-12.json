@@ -1,0 +1,187 @@
+{
+  "generated": "2026-12-25",
+  "campaign": "chaos_course_support",
+  "note": "H5 - 12 piezas de contenido de apoyo que venden el curso desde el problema. Estado: BORRADOR, sin publicar. Cada pieza resuelve un problema concreto primero y lleva el enlace al curso con UTM al final. Sin promesas de resultados externos. Sustituir la URL por el checkout cuando exista; hasta entonces apunta a la landing con lista de espera.",
+  "utm_base": "utm_source=content&utm_medium=<canal>&utm_campaign=chaos_course_support&utm_content=<id>",
+  "pieces": [
+    {
+      "id": "h5_01_faith",
+      "title_es": "Tu sigilo no falla por falta de fe (y por qué culpar a la fe es el error)",
+      "title_en": "Your sigil does not fail for lack of faith (and why blaming faith is the trap)",
+      "problem": "La persona cree que si el ritual no funcionó fue por dudar; añade más ritual y menos acción.",
+      "format": ["blog", "short 9:16", "newsletter"],
+      "key_points": [
+        "«Me faltó creer» no se puede comprobar: no es una variable.",
+        "Revisa la frase, la acción ordinaria, la fecha, las variables cambiadas y la tasa base.",
+        "Un fallo es un dato: una sola variable para el siguiente ensayo."
+      ],
+      "cta_es": "https://cha0smagicklabs.com/es/curso-magia-del-caos.html?utm_source=content&utm_medium=blog&utm_campaign=chaos_course_support&utm_content=h5_01_faith",
+      "cta_en": "https://cha0smagicklabs.com/books/chaos-magick-course.html?utm_source=content&utm_medium=blog&utm_campaign=chaos_course_support&utm_content=h5_01_faith"
+    },
+    {
+      "id": "h5_02_three_tests",
+      "title_es": "Las tres pruebas que toda frase de intención debería pasar antes de dibujar un sigilo",
+      "title_en": "The three tests every statement of intent should pass before you draw a sigil",
+      "problem": "Frases vagas, negaciones o metas sobre la voluntad de otra persona que no se pueden comprobar.",
+      "format": ["blog", "carousel", "short 9:16"],
+      "key_points": [
+        "Observable: ¿podría un desconocido decir en una fecha si ocurrió?",
+        "Agencia: ¿depende de tu parte y no de la voluntad de otro?",
+        "Ética y seguridad: sin daño ni decisiones médicas, legales o financieras.",
+        "Reescribir es parte del método; una meta por frase y plazo real."
+      ],
+      "cta_es": "https://cha0smagicklabs.com/es/curso-magia-del-caos.html?utm_source=content&utm_medium=carousel&utm_campaign=chaos_course_support&utm_content=h5_02_three_tests",
+      "cta_en": "https://cha0smagicklabs.com/books/chaos-magick-course.html?utm_source=content&utm_medium=carousel&utm_campaign=chaos_course_support&utm_content=h5_02_three_tests"
+    },
+    {
+      "id": "h5_03_stop_rules",
+      "title_es": "Cómo saber si una práctica te está haciendo daño (señales y regla de parada)",
+      "title_en": "How to tell if a practice is hurting you (signs and stop rule)",
+      "problem": "Estados alterados, obsesión o pánico que se confunden con «avance».",
+      "format": ["blog", "short 9:16", "newsletter"],
+      "key_points": [
+        "Señales: urgencia, grandiosidad, aislamiento, pérdida de sueño o apetito.",
+        "Parar no es fracasar: es parte del protocolo.",
+        "Protocolo de crisis: para, ancla, contacta, busca ayuda profesional o emergencias.",
+        "Nunca retención de aire, hiperventilación, privación de sueño, ayuno, drogas ni alcohol."
+      ],
+      "cta_es": "https://cha0smagicklabs.com/es/curso-magia-del-caos.html?utm_source=content&utm_medium=blog&utm_campaign=chaos_course_support&utm_content=h5_03_stop_rules",
+      "cta_en": "https://cha0smagicklabs.com/books/chaos-magick-course.html?utm_source=content&utm_medium=blog&utm_campaign=chaos_course_support&utm_content=h5_03_stop_rules"
+    },
+    {
+      "id": "h5_04_servitor",
+      "title_es": "Qué es y qué no es un servidor: contrato, caducidad y retirada",
+      "title_en": "What a servitor is and is not: contract, expiry and retirement",
+      "problem": "Miedo o misticismo alrededor de los servidores; diseños sin límites ni fecha de fin.",
+      "format": ["blog", "carousel"],
+      "key_points": [
+        "Modelo operativo: un constructo con nombre, tarea, alimentación y fecha de caducidad.",
+        "No es un ser independiente ni un sustituto de la acción ordinaria.",
+        "Reglas: uno a la vez, 7–30 días, sin terceros, sin daño, retirada en tres pasos.",
+        "Hoja de diseño y registro diario en el cuaderno del curso."
+      ],
+      "cta_es": "https://cha0smagicklabs.com/es/curso-magia-del-caos.html?utm_source=content&utm_medium=blog&utm_campaign=chaos_course_support&utm_content=h5_04_servitor",
+      "cta_en": "https://cha0smagicklabs.com/books/chaos-magick-course.html?utm_source=content&utm_medium=blog&utm_campaign=chaos_course_support&utm_content=h5_04_servitor"
+    },
+    {
+      "id": "h5_05_base_rates",
+      "title_es": "Lo que ocurre igualmente sin ritual: tasa base, controles y una semana de control",
+      "title_en": "What happens anyway without a ritual: base rates, controls and a control week",
+      "problem": "Atribuir al ritual cosas que ocurrirían solas; confundir coincidencia con eficacia.",
+      "format": ["blog", "newsletter"],
+      "key_points": [
+        "Anota con qué frecuencia ocurre el hecho sin trabajo.",
+        "Deja una semana de control de cada cuatro.",
+        "Pre-registra predicción, confianza 0–100 % y criterio pasa/falla.",
+        "Un resultado mixto es normal y útil."
+      ],
+      "cta_es": "https://cha0smagicklabs.com/es/curso-magia-del-caos.html?utm_source=content&utm_medium=blog&utm_campaign=chaos_course_support&utm_content=h5_05_base_rates",
+      "cta_en": "https://cha0smagicklabs.com/books/chaos-magick-course.html?utm_source=content&utm_medium=blog&utm_campaign=chaos_course_support&utm_content=h5_05_base_rates"
+    },
+    {
+      "id": "h5_06_review",
+      "title_es": "La revisión de 5 minutos que cierra cada trabajo (y por qué el 90 % no la hace)",
+      "title_en": "The 5-minute review that closes every working (and why 90% skip it)",
+      "problem": "Trabajos abiertos para siempre, sin fecha de revisión ni veredicto.",
+      "format": ["blog", "short 9:16", "newsletter"],
+      "key_points": [
+        "Escribe la fecha antes de empezar; sin fecha no hay trabajo, hay intención.",
+        "Revisión semanal de 5 minutos; mensual de 20.",
+        "Un veredicto por trabajo: acierto, mixto, fallo o no comprobable.",
+        "Máximo dos trabajos abiertos a la vez; el resto se aparca."
+      ],
+      "cta_es": "https://cha0smagicklabs.com/es/curso-magia-del-caos.html?utm_source=content&utm_medium=blog&utm_campaign=chaos_course_support&utm_content=h5_06_review",
+      "cta_en": "https://cha0smagicklabs.com/books/chaos-magick-course.html?utm_source=content&utm_medium=blog&utm_campaign=chaos_course_support&utm_content=h5_06_review"
+    },
+    {
+      "id": "h5_07_divination",
+      "title_es": "Adivinación sin profecía: una lectura, una pregunta, una acción",
+      "title_en": "Divination without prophecy: one reading, one question, one action",
+      "problem": "Tirar cartas o monedas una y otra vez sobre lo mismo, buscando una respuesta que calme la ansiedad.",
+      "format": ["blog", "carousel", "short 9:16"],
+      "key_points": [
+        "Una lectura por pregunta y semana; no se vuelve a tirar.",
+        "Primera impresión antes de mirar significados; diferencia entre guía e intuición.",
+        "La lectura termina en una acción concreta en 48 horas.",
+        "Sesgos que inflan aciertos: confirmación, retrospectiva, tasa base, mover la portería."
+      ],
+      "cta_es": "https://cha0smagicklabs.com/es/curso-magia-del-caos.html?utm_source=content&utm_medium=carousel&utm_campaign=chaos_course_support&utm_content=h5_07_divination",
+      "cta_en": "https://cha0smagicklabs.com/books/chaos-magick-course.html?utm_source=content&utm_medium=carousel&utm_campaign=chaos_course_support&utm_content=h5_07_divination"
+    },
+    {
+      "id": "h5_08_gnosis",
+      "title_es": "Gnosis sin extenuación: dosis, señales de exceso y rutina de vuelta",
+      "title_en": "Gnosis without exhaustion: dose, signs of overdoing it and the return routine",
+      "problem": "Buscar estados intensos con hiperventilación, privación de sueño o agotamiento.",
+      "format": ["blog", "short 9:16"],
+      "key_points": [
+        "La meta es atención absorta, no colapso: sesiones de 5 minutos con temporizador.",
+        "Vía inhibitoria o excitatoria, una cada vez; sin retención de aire ni hiperventilación.",
+        "Cierre en 5 pasos y 30–60 minutos sin decisiones grandes.",
+        "Si el malestar dura más de uno o dos días, parar y consultar."
+      ],
+      "cta_es": "https://cha0smagicklabs.com/es/curso-magia-del-caos.html?utm_source=content&utm_medium=short&utm_campaign=chaos_course_support&utm_content=h5_08_gnosis",
+      "cta_en": "https://cha0smagicklabs.com/books/chaos-magick-course.html?utm_source=content&utm_medium=short&utm_campaign=chaos_course_support&utm_content=h5_08_gnosis"
+    },
+    {
+      "id": "h5_09_log",
+      "title_es": "El diario de 10 campos: la diferencia entre recuerdas y datos",
+      "title_en": "The 10-field log: the difference between remembering and data",
+      "problem": "La memoria reescribe lo que pasó; sin registro previo no hay aprendizaje.",
+      "format": ["blog", "carousel", "newsletter"],
+      "key_points": [
+        "Los diez campos: fecha, frase exacta, criterio, método, estado, acción, resultado, confusores, revisión, veredicto.",
+        "Escribir antes de la sesión y cerrar en la fecha de revisión; nunca editar entradas viejas.",
+        "Una semana de control de cada cuatro; sin datos privados de otros.",
+        "El diario es el dato; el ritual es solo una parte del bucle."
+      ],
+      "cta_es": "https://cha0smagicklabs.com/es/curso-magia-del-caos.html?utm_source=content&utm_medium=blog&utm_campaign=chaos_course_support&utm_content=h5_09_log",
+      "cta_en": "https://cha0smagicklabs.com/books/chaos-magick-course.html?utm_source=content&utm_medium=blog&utm_campaign=chaos_course_support&utm_content=h5_09_log"
+    },
+    {
+      "id": "h5_10_group",
+      "title_es": "Por qué el ritual en grupo necesita reglas escritas (y cuáles son)",
+      "title_en": "Why group ritual needs written rules (and what they are)",
+      "problem": "Deriva de autoridad, presión, secretismo o agendas ocultas en grupos.",
+      "format": ["blog", "newsletter"],
+      "key_points": [
+        "Propósito benigno y consentido; adultos; cualquiera puede salir sin explicación.",
+        "Roles: facilitador, cronometrista y persona de anclaje.",
+        "Guion escrito compartido con hora de fin; sin sustancias ni fuego sin responsable.",
+        "Cuidado posterior: agua, comida y debrief de 10 minutos."
+      ],
+      "cta_es": "https://cha0smagicklabs.com/es/curso-magia-del-caos.html?utm_source=content&utm_medium=blog&utm_campaign=chaos_course_support&utm_content=h5_10_group",
+      "cta_en": "https://cha0smagicklabs.com/books/chaos-magick-course.html?utm_source=content&utm_medium=blog&utm_campaign=chaos_course_support&utm_content=h5_10_group"
+    },
+    {
+      "id": "h5_11_thirty_days",
+      "title_es": "30 días: el experimento que responde si el método te sirve (sin fe)",
+      "title_en": "30 days: the experiment that answers whether the method works for you (no faith needed)",
+      "problem": "Practicar sin métrica ni línea base; no saber si algo cambió.",
+      "format": ["blog", "carousel", "newsletter"],
+      "key_points": [
+        "Una meta, un método, una acción diaria con señal «cuando X, haré Y».",
+        "Línea base de 7 días antes de empezar; métrica numérica o sí/no.",
+        "Revisión semanal y auditoría con regla de veredicto pre-registrada.",
+        "Monitorizar el progreso ayuda a conseguirlo; los resultados se leen como datos, no como identidad."
+      ],
+      "cta_es": "https://cha0smagicklabs.com/es/curso-magia-del-caos.html?utm_source=content&utm_medium=carousel&utm_campaign=chaos_course_support&utm_content=h5_11_thirty_days",
+      "cta_en": "https://cha0smagicklabs.com/books/chaos-magick-course.html?utm_source=content&utm_medium=carousel&utm_campaign=chaos_course_support&utm_content=h5_11_thirty_days"
+    },
+    {
+      "id": "h5_12_history",
+      "title_es": "1913 y 1978: la historia corta de la magia del caos (y por qué no necesita ser antigua)",
+      "title_en": "1913 and 1978: the short history of chaos magick (and why it need not be ancient)",
+      "problem": "Vender autoridad con «tradición milenaria» cuando las fuentes documentadas son del siglo XX.",
+      "format": ["blog", "short 9:16", "newsletter"],
+      "key_points": [
+        "Spare publica The Book of Pleasure en 1913; Sherwin y Carroll, 1978; el IOT a finales de los 70.",
+        "Las fechas quitan la apelación a la autoridad y abren el método a la prueba.",
+        "La creencia como herramienta: usar un modelo y dejarlo.",
+        "Cómo leer fuentes: quién, cuándo, qué evidencia, qué lo cambiaría."
+      ],
+      "cta_es": "https://cha0smagicklabs.com/es/curso-magia-del-caos.html?utm_source=content&utm_medium=blog&utm_campaign=chaos_course_support&utm_content=h5_12_history",
+      "cta_en": "https://cha0smagicklabs.com/books/chaos-magick-course.html?utm_source=content&utm_medium=blog&utm_campaign=chaos_course_support&utm_content=h5_12_history"
+    }
+  ]
+}

@@ -12,10 +12,10 @@ Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con evidencia
 |---|---:|---:|---|
 | F — Fugas y cimientos (Fase 0 + F1–F10) | 25 % | **24 %** | F1 completo y vivo (4 tools ES + `es/index.html`); bloqueos del dueño en GSC y webhook |
 | C — Curso insignia Magia del Caos (C1–C11) | 30 % | **75 %** | 18/18 plantillas, 24/24 figuras, PDF 107 pp revisado, erratas y método revisados (`reviewed_modules: 11`), legal revisado, emails/lanzamiento escritos; falta Hotmart |
-| A — Motor de apps (A1–A8) | 25 % | **0 %** | Pendiente Play Console |
-| H — Motor Hotmart (H1–H5) | 10 % | **0 %** | Pendiente |
-| D — Datos y medición | 10 % | **13 %** | DB lista; rutina sin registrar |
-| **TOTAL ponderado** | **100 %** | **30 %** | Tanda 8 de ~12 |
+| A — Motor de apps (A1–A8) | 25 % | **8 %** | A5 auditado: 73/76 herramientas con enlace a Play (59 con UTM web); resto bloqueado por Play Console |
+| H — Motor Hotmart (H1–H5) | 10 % | **38 %** | H1 escalera enlazada EN/ES; H5 12 piezas escritas; H4 kit y 20 objetivos escritos; H2/H3 pendientes de checkout/reseñas |
+| D — Datos y medición | 10 % | **16 %** | DB lista; semana 1 de 4 registrada en `ingested_runs` (25-dic) |
+| **TOTAL ponderado** | **100 %** | **36 %** | Tanda 8 de ~12 |
 
 > Método: avance de cada línea = media simple de sus tareas atómicas; global = suma
 > ponderada. Una tarea bloqueada por el dueño cuenta 0 hasta que se desbloquea.
@@ -67,9 +67,9 @@ Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con evidencia
 
 | Línea | % | Estado |
 |---|---:|---|
-| Apps A1–A8 (ASO, reseñas, nuevas apps, precio, herramientas→app, distribución, ads con CAC, CRO fichas) | 0 % | Pendiente de desbloquear Play Console/ASO |
-| Hotmart H1–H5 (escalera, bump, reseñas, afiliados, contenido) | 0 % | Pendiente |
-| Datos D1 (rutina semanal `ingest.py --summary`) | 25 % | DB viva y verificada; falta registrar 4 semanas |
+| Apps A1–A8 (ASO, reseñas, nuevas apps, precio, herramientas→app, distribución, ads con CAC, CRO fichas) | **8 %** | A5: 73/76 herramientas con enlace a Play, 59 con UTM web (auditado 25-dic); A1–A2/A4/A7/A8 bloqueados por Play Console; A3/A6 pendientes |
+| Hotmart H1–H5 (escalera, bump, reseñas, afiliados, contenido) | **38 %** | H1 escalera app→libro→bundle→Sigilo→Goetia→curso en las dos landings (EN/ES, pendiente deploy); H5 12 piezas en `content-calendar/chaos-course-support-pieces-2026-12.json`; H4 doc de afiliados con 20 objetivos y kit (0 contactados); H2 bump y H3 reseñas pendientes de producto |
+| Datos D1 (rutina semanal `ingest.py --summary`) | **35 %** | DB viva; ejecución semanal 25-dic registrada en `ingested_runs` (1 de 4 semanas; 3 filas de auditoría en la DB) |
 
 ---
 
@@ -107,6 +107,16 @@ Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con evidencia
 - **Bloqueos**: Hotmart (producto, cupón, afiliados, compra/refund), MailerLite (activar
   secuencias), Telegram/X (publicar), páginas legales del sitio (quitar draft + versión ES),
   datos fiscales del dueño.
+- **H1**: escalera de oferta app → libro → bundle → Sigilo → Goetia → curso en
+  `books/chaos-magick-course.html` y `es/curso-magia-del-caos.html`.
+- **H5**: 12 piezas de apoyo en `content-calendar/chaos-course-support-pieces-2026-12.json`
+  (borradores con problema, formato, puntos y CTA UTM; sin publicar).
+- **A5 (auditoría)**: 73/76 herramientas con enlace a Play; 59 con UTM `web`/`tool`. Las 3
+  restantes (`full-birth-chart`, `moon-phase-calendar`, `zodiac-cusp-calculator`) enlazan a
+  páginas de app, no directo a Play.
+- **D1 (semana 1 de 4)**: `ingest.py --summary` ejecutado 25-dic; `data/cha0smagick.db` con
+  3 filas en `ingested_runs`; ingresos netos del último mes con datos (nov-2026): Play 115,45 $
+  + Hotmart 8,90 $ = 124,35 $.
 
 ## Próxima tanda (Tanda 8)
 
