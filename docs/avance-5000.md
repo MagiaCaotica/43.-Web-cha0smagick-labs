@@ -1,7 +1,8 @@
 # Avance del plan $5.000/mes — tablero de porcentajes
 
-Actualizado: **2026-12-25** (tanda 8, en curso). Plan: `docs/plan-5000-apps-curso-2026-12-25.md`
-(**aprobado**). Lista atómica paso a paso: `docs/ejecucion-atomica-5000-2026-12-25.md`.
+Actualizado: **2026-12-25** (tanda 8: Bloque 1 cerrado y Bloque 3.1 escrito). Plan:
+`docs/plan-5000-apps-curso-2026-12-25.md` (**aprobado**). Lista atómica paso a paso:
+`docs/ejecucion-atomica-5000-2026-12-25.md`.
 Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con evidencia
 (archivo/commit/comprobación), no de sensaciones.
 
@@ -9,12 +10,12 @@ Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con evidencia
 
 | Línea de trabajo | Peso | Avance | Estado |
 |---|---:|---:|---|
-| F — Fugas y cimientos (Fase 0 + F1–F10) | 25 % | **18 %** | En marcha; bloqueos del dueño en GSC y webhook |
-| C — Curso insignia Magia del Caos (C1–C11) | 30 % | **60 %** | 24/24 figuras; plantillas 6/18; resto según lista atómica |
+| F — Fugas y cimientos (Fase 0 + F1–F10) | 25 % | **20 %** | F1 ES vivo (4 tools); bloqueos del dueño en GSC y webhook |
+| C — Curso insignia Magia del Caos (C1–C11) | 30 % | **75 %** | 18/18 plantillas, 24/24 figuras, PDF 107 pp revisado, erratas y método revisados (`reviewed_modules: 11`), legal revisado, emails/lanzamiento escritos; falta Hotmart |
 | A — Motor de apps (A1–A8) | 25 % | **0 %** | Pendiente Play Console |
 | H — Motor Hotmart (H1–H5) | 10 % | **0 %** | Pendiente |
 | D — Datos y medición | 10 % | **13 %** | DB lista; rutina sin registrar |
-| **TOTAL ponderado** | **100 %** | **24 %** | Tanda 8 de ~12 |
+| **TOTAL ponderado** | **100 %** | **29 %** | Tanda 8 de ~12 |
 
 > Método: avance de cada línea = media simple de sus tareas atómicas; global = suma
 > ponderada. Una tarea bloqueada por el dueño cuenta 0 hasta que se desbloquea.
@@ -35,7 +36,7 @@ Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con evidencia
 
 | ID | Fuga / tarea | % | Evidencia | Siguiente paso |
 |---|---|---:|---|---|
-| F1 | Cursos en páginas top | 40 % | Bloque CTA waitlist en 6 páginas top EN (`scripts/content/add-waitlist-cta.py`), vivo en `how-to-charge-sigil-correctly` | CTA del curso final cuando abra; páginas ES top |
+| F1 | Cursos en páginas top | 60 % | Bloque CTA waitlist en 6 páginas top EN + 4 páginas ES top (`es/tools/iching.html`, `sigil-generator.html`, `rune-drawer.html`, `lunar-phase.html`, commit `c2851bf3`, vivo 25-dic); EN vivo en `how-to-charge-sigil-correctly` | CTA del curso final cuando abra checkout; valorar mención en `es/index.html` |
 | F2 | Captura de correo | 60 % | Form MailerLite EN (`UOlyYH`) en 5 páginas top + **5 herramientas top** (`scripts/content/add-tools-capture.py`: astrology-sign-calculator, spell-builder, full-birth-chart, viking-runes, iching-changing-lines; **vivo verificado** en astrology-sign-calculator: bloque + ml-embedded + script universal) + waitlist EN; ES (`I95d94`) en waitlist ES. MailerLite vivo: 15 activos (12 EN + 3 ES) | Activar secuencia `quickstart-to-buyer`, SPF/DKIM, medir 30 días (meta ≥100) |
 | F3 | Bucle post-compra (reseña + upsell) | 0 % | — | Activar `post-purchase-upsell.json`, escribir a los 10 compradores |
 | F4 | Webhook vivo (compra en GA4) | 0 % | — | Depende de 0.3 |
@@ -51,16 +52,16 @@ Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con evidencia
 | ID | Tarea | % | Evidencia | Siguiente paso |
 |---|---|---:|---|---|
 | C1 | Waitlist / validación barata | 70 % | `books/chaos-magick-course.html` y `es/curso-magia-del-caos.html`; **vivo 200 y en sitemap**; CTA en 6 páginas top; captura en 5 herramientas top | Publicar post en Telegram + medir 7 días (meta ≥150 o ≥10 preventas) |
-| C2 | Currículo y fuentes | **95 %** | `chaos-course/outline.json` (11 módulos, 52 lecciones); `chaos-course/sources.md` cubre m0–m10; añadidas Jung 1952, Wegner 2002 y Harkin et al. 2016; precisión histórica anotada | Revisión independiente de método (occult/magia-caos) y tanda de erratas |
+| C2 | Currículo y fuentes | **100 %** | `chaos-course/outline.json` (11 módulos, 52 lecciones, `reviewed_modules: 11`); `sources.md` cubre m0–m10; citas y fechas cotejadas; revisión de método (`occult/magia-caos` + `occult/ocultista`) y erratas en `docs/erratas-curso-2026-12-25.md` | — |
 | C3 | Contenido ES/EN | **100 %** | **52/52 lecciones en ambos idiomas (104 textos)**, **~29.200 palabras EN + ~30.300 ES**. M8: bucle intención→acción→revisión, trabajo/dinero, relaciones y consentimiento, hábitos/creatividad/salud. M9: hipótesis y base rates, replicación/controles, diagnóstico y protocolo de crisis, ética/cultura/límites. M10: experimento de 30 días, sistema propio, enseñar/practicar con otros, examen final y cierre. Validador OK | Revisión independiente y corrección de erratas |
 | C4 | Quizzes y examen | **100 %** | **11/11 quizzes** (m0–m10, 10 preguntas cada uno) + **examen final de 20 preguntas**, en EN y ES (120 preguntas por idioma), 4 opciones, respuesta rotada A–D, paridad EN/ES validada | — |
-| C5 | Workbook PDF, figuras, plantillas | **80 %** | **Workbook completo: 107 páginas por idioma** (módulos 0–10), verificado. **24/24 figuras SVG** (`scripts/content/gen-chaos-figures.py`) y **6/18 plantillas** | Completar 12 plantillas y auditoría visual final |
+| C5 | Workbook PDF, figuras, plantillas | **100 %** | **Workbook 107 páginas EN/ES** regenerado y auditado visualmente (`media/book-visual-auditor`: portada, título duplicado, huérfanos, cajas, página en blanco corregidos; 0 `U+FFFD`, 0 huérfanos, texto extraíble). **24/24 figuras SVG** y **18/18 plantillas** (`chaos-course/templates/`, 12 nuevas EN/ES); `outline.json` actualizado | — |
 | C6 | Landings finales del curso | **75 %** | `books/chaos-magick-course.html` y `es/curso-magia-del-caos.html` actualizadas a landing de venta completa: programa de 11 módulos, 52 lecciones, qué incluye, evidencia, para quién, FAQ, precio 147/97, schema Course+FAQ, hreflang, enlaces legales. **Verificado en vivo 25-dic (200 y contenido nuevo en ambas)** | Sustituir waitlist por checkout cuando Hotmart esté activo |
 | C7 | Producto en Hotmart | **35 %** | `chaos-course/hotmart-manifest.json` (11 módulos/52 lecciones/11 quizzes/examen 20) + guion `docs/hotmart-curso-magia-del-caos-2026-12-25.md` (2 productos EN/ES, precio, cupón FUNDADOR, afiliados 60 %, Blueprint, verificación) | **Dueño**: abrir sesión de Hotmart y cargar; después compra/prueba y reembolso |
-| C8 | Emails (waitlist, lanzamiento, post-compra) | 0 % | — | Secuencias ES/EN en MailerLite |
-| C9 | Lanzamiento fundador | 0 % | — | 20 ventas + 10 reseñas |
-| C10 | Legal y confianza | **60 %** | Borrador `docs/legal-curso-magia-del-caos-2026-12-25.md` (términos, descargo ES/EN, precio, garantía 7 días, licencia, afiliados, privacidad) + enlaces legales en las landings | Revisión con `biz/legal-advisor` y enlace desde ficha Hotmart |
-| C11 | QA final | **40 %** | Checklist `docs/qa-curso-magia-del-caos-2026-12-25.md` (contenido, PDF, landings, Hotmart, legal, emails, criterio «listo para vender») | Ejecutar QA de compra/reembolso cuando exista producto |
+| C8 | Emails (waitlist, lanzamiento, post-compra) | **60 %** | Escritas 4 secuencias EN/ES en `email-sequences/` (`chaos-course-waitlist-{en,es}.json` 5 correos, `chaos-course-postpurchase-{en,es}.json` 4 correos); pendiente activar en MailerLite (bloqueo del dueño) | Activar secuencias, grupo y tag de comprador; SPF/DKIM/DMARC |
+| C9 | Lanzamiento fundador | **30 %** | `content-calendar/chaos-course-launch-2026-12.json` (4 toques Telegram ES/EN con UTM, hilo X, 2 borradores Reddit con reglas y divulgación); `docs/afiliados-chaos-course-outreach-2026-12-25.md` (20 objetivos, mensaje EN/ES, kit, 3 claims, prohibiciones) | Publicar (dueño) y reclutar afiliados cuando exista checkout; meta 20 ventas + 10 reseñas |
+| C10 | Legal y confianza | **90 %** | `docs/legal-curso-magia-del-caos-2026-12-25.md` revisado con `biz/legal-advisor`: partes, desistimiento UE 14 días, impuestos/moneda, límite de responsabilidad, DMCA, RGPD, ley aplicable e idioma (§0 resume cambios); enlaces legales de ambas landings verificados 200 en vivo (25-dic), enlace de reembolso ES corregido | Páginas `terms.html` y `privacy-policy.html` del sitio: quitar «draft» y crear versión ES; datos fiscales del dueño |
+| C11 | QA final | **70 %** | `docs/qa-curso-magia-del-caos-2026-12-25.md` actualizado (contenido, PDF, landings vivas 200, legal, emails); `validate-course.py` OK; JSON válidos y manifiesto regenerado (`hotmart-manifest.json`, 107 pp) | QA de compra/acceso/reembolso cuando exista producto Hotmart |
 
 ## Fase 3 / 5 — Apps y Hotmart
 
@@ -83,6 +84,29 @@ Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con evidencia
 4. **Play Console**: capturas de listings y cambios de precio (F6/F10) y build del prompt de
    reseña (A2).
 5. **Hotmart**: crear el producto del curso cuando el contenido esté listo (C7).
+
+## Evidencia tanda 8 (25-dic-2026)
+
+- **Plantillas 18/18**: 12 nuevas EN/ES en `chaos-course/templates/`; `outline.json` con los 18
+  nombres y las 24 figuras; `reviewed_modules: 11`.
+- **PDF 107 pp EN/ES** regenerado y auditado (`media/book-visual-auditor`): portada
+  actualizada, título duplicado eliminado, 0 encabezados huérfanos, cajas separadas, 0 páginas
+  en blanco, 0 `U+FFFD`, texto extraíble (PyMuPDF 185.823 / 198.211 caracteres).
+- **Erratas y método**: `docs/erratas-curso-2026-12-25.md`; `validate-course.py` → OK;
+  citas cotejadas con `sources.md`.
+- **Legal**: `docs/legal-curso-magia-del-caos-2026-12-25.md` revisado (`biz/legal-advisor`);
+  enlaces legales de ambas landings verificados 200 en vivo con BrowserOS neo (25-dic);
+  refund ES corregido. **QA**: `docs/qa-curso-magia-del-caos-2026-12-25.md`.
+- **JSON + manifiesto**: `outline.json`, `hotmart-manifest.json` y `quiz-mc.json` EN/ES
+  válidos; `gen-hotmart-manifest.py` → 11 módulos / 52 lecciones / 110 preguntas / 20 examen /
+  107 pp.
+- **Emails y lanzamiento (escritos, sin activar)**: 4 secuencias JSON EN/ES en
+  `email-sequences/`, `content-calendar/chaos-course-launch-2026-12.json`,
+  `docs/afiliados-chaos-course-outreach-2026-12-25.md`.
+- **F1**: `es/index.html` con bloque y enlace al curso sin tocar el formulario `I95d94`.
+- **Bloqueos**: Hotmart (producto, cupón, afiliados, compra/refund), MailerLite (activar
+  secuencias), Telegram/X (publicar), páginas legales del sitio (quitar draft + versión ES),
+  datos fiscales del dueño.
 
 ## Próxima tanda (Tanda 8)
 

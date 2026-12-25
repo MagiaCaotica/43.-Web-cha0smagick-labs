@@ -30,61 +30,61 @@
 
 Crear en `chaos-course/templates/` (EN/ES en el mismo archivo, como las existentes):
 
-- [ ] **1.1.1** `statement-worksheet.md` — frase candidata, 3 pruebas, reescritura, criterio
+- [x] **1.1.1** `statement-worksheet.md` — frase candidata, 3 pruebas, reescritura, criterio
       observable, fecha de revisión.
-- [ ] **1.1.2** `sigil-construction-sheet.md` — reducción de letras + rueda + kamea, con
+- [x] **1.1.2** `sigil-construction-sheet.md` — reducción de letras + rueda + kamea, con
       hueco para la marca y el método elegido.
-- [ ] **1.1.3** `gnosis-session-log.md` — vía, minutos, concentración 1–10, distracciones,
+- [x] **1.1.3** `gnosis-session-log.md` — vía, minutos, concentración 1–10, distracciones,
       cierre; reglas de parada.
-- [ ] **1.1.4** `banishing-checklist.md` — rutina de 30 s + métodos opcionales + cuándo no
+- [x] **1.1.4** `banishing-checklist.md` — rutina de 30 s + métodos opcionales + cuándo no
       hace falta.
-- [ ] **1.1.5** `divination-reading-sheet.md` — pregunta, tirada, primera impresión, guía,
+- [x] **1.1.5** `divination-reading-sheet.md` — pregunta, tirada, primera impresión, guía,
       acción; una lectura por pregunta y semana.
-- [ ] **1.1.6** `calibration-tracker.md` — tabla de 10 predicciones con confianza 0–100 %,
+- [x] **1.1.6** `calibration-tracker.md` — tabla de 10 predicciones con confianza 0–100 %,
       fecha y veredicto.
-- [ ] **1.1.7** `habit-21-days-tracker.md` — acción diminuta, señal, 21 casillas, revisión
+- [x] **1.1.7** `habit-21-days-tracker.md` — acción diminuta, señal, 21 casillas, revisión
       día 22.
-- [ ] **1.1.8** `group-ritual-script.md` — propósito, roles, consentimiento, guion, salida,
+- [x] **1.1.8** `group-ritual-script.md` — propósito, roles, consentimiento, guion, salida,
       cuidado posterior.
-- [ ] **1.1.9** `failure-diagnosis-checklist.md` — 8 preguntas + un cambio por ensayo.
-- [ ] **1.1.10** `final-exam-answer-sheet.md` — rejilla de 20 respuestas + nota (16/20 = 80 %).
-- [ ] **1.1.11** `weekly-monthly-review.md` — revisión semanal (5 min) y mensual (20 min).
-- [ ] **1.1.12** `daily-practice-tracker.md` — 30 días: acción sí/no, métrica, nota.
-- [ ] **1.1.13** Verificar: `(Get-ChildItem chaos-course/templates -Filter *.md).Count` = 18
+- [x] **1.1.9** `failure-diagnosis-checklist.md` — 8 preguntas + un cambio por ensayo.
+- [x] **1.1.10** `final-exam-answer-sheet.md` — rejilla de 20 respuestas + nota (16/20 = 80 %).
+- [x] **1.1.11** `weekly-monthly-review.md` — revisión semanal (5 min) y mensual (20 min).
+- [x] **1.1.12** `daily-practice-tracker.md` — 30 días: acción sí/no, métrica, nota.
+- [x] **1.1.13** Verificar: `(Get-ChildItem chaos-course/templates -Filter *.md).Count` = 18
       y actualizar `outline.json` → `templates` con los 18 nombres.
 
 ### 1.2 Workbook PDF (versión final)
 
-- [ ] **1.2.1** Regenerar: `python scripts/build-chaos-course-pdf.py` → 107 pp EN/ES (o más
+- [x] **1.2.1** Regenerar: `python scripts/build-chaos-course-pdf.py` → 107 pp EN/ES (o más
       si se añaden apéndices).
-- [ ] **1.2.2** Verificar páginas y texto extraíble (fitz/pypdf) y que no haya `U+FFFD`.
-- [ ] **1.2.3** Auditoría visual con `media/book-visual-auditor` (tablas, cortes, portada,
+- [x] **1.2.2** Verificar páginas y texto extraíble (fitz/pypdf) y que no haya `U+FFFD`.
+- [x] **1.2.3** Auditoría visual con `media/book-visual-auditor` (tablas, cortes, portada,
       encabezados). Anotar hallazgos en `docs/qa-curso-magia-del-caos-2026-12-25.md`.
-- [ ] **1.2.4** Corregir hallazgos y regenerar.
+- [x] **1.2.4** Corregir hallazgos y regenerar.
 
 ### 1.3 Revisión de método y erratas (C2 → 100 %)
 
-- [ ] **1.3.1** Pasada de erratas con `qa/ai-writing-auditor` + lectura: buscar
+- [x] **1.3.1** Pasada de erratas con `qa/ai-writing-auditor` + lectura: buscar
       `U+FFFD`, dobles espacios, comillas raras, anglicismos en ES, cifras incoherentes.
-- [ ] **1.3.2** Comprobar citas y fechas contra `chaos-course/sources.md` (Spare 1913,
+- [x] **1.3.2** Comprobar citas y fechas contra `chaos-course/sources.md` (Spare 1913,
       Sherwin/Carroll 1978, IOT finales de los 70, RWS 1909, I Ching Zhou, Futhark II–VIII,
       Jung 1952, ideomotor, Gollwitzer 1999, Hobson 2018, Tang 2015, Zeidan 2010,
       Lally 2010, Harkin 2016, Nickerson 1998, Locke & Latham 2002).
-- [ ] **1.3.3** Revisión de método (`occult/magia-caos` + `occult/ocultista`): sin promesas
+- [x] **1.3.3** Revisión de método (`occult/magia-caos` + `occult/ocultista`): sin promesas
       de resultados externos, contraindicaciones y reglas de parada presentes, etiquetas
       correctas. Escribir `docs/erratas-curso-2026-12-25.md` con lo corregido.
-- [ ] **1.3.4** Marcar `outline.json` → `reviewed_modules: 11` solo si la revisión se hizo de verdad.
+- [x] **1.3.4** Marcar `outline.json` → `reviewed_modules: 11` solo si la revisión se hizo de verdad.
 
 ### 1.4 Legal y QA de contenido
 
-- [ ] **1.4.1** Revisar `docs/legal-curso-magia-del-caos-2026-12-25.md` con `biz/legal-advisor`
+- [x] **1.4.1** Revisar `docs/legal-curso-magia-del-caos-2026-12-25.md` con `biz/legal-advisor`
       (cláusulas ES/EN, garantía, licencia, afiliados). Aplicar cambios.
-- [ ] **1.4.2** Comprobar enlaces legales en `books/chaos-magick-course.html` y
+- [x] **1.4.2** Comprobar enlaces legales en `books/chaos-magick-course.html` y
       `es/curso-magia-del-caos.html` (200 en refund-policy, terms, privacy-policy).
-- [ ] **1.4.3** Pasar `qa/qa-expert` y actualizar `docs/qa-curso-magia-del-caos-2026-12-25.md`.
-- [ ] **1.4.4** Validar JSON (`outline.json`, `hotmart-manifest.json`, `quiz-mc.json` EN/ES) y
+- [x] **1.4.3** Pasar `qa/qa-expert` y actualizar `docs/qa-curso-magia-del-caos-2026-12-25.md`.
+- [x] **1.4.4** Validar JSON (`outline.json`, `hotmart-manifest.json`, `quiz-mc.json` EN/ES) y
       regenerar manifiesto: `python scripts/content/gen-hotmart-manifest.py`.
-- [ ] **1.4.5** Actualizar `chaos-course/README.md` (18/18 plantillas, 24/24 figuras) y
+- [x] **1.4.5** Actualizar `chaos-course/README.md` (18/18 plantillas, 24/24 figuras) y
       `docs/avance-5000.md`; commit + push.
 
 ---
@@ -123,16 +123,16 @@ Crear en `chaos-course/templates/` (EN/ES en el mismo archivo, como las existent
 
 ### 3.1 Secuencias escritas en el repo (sin depender de cuentas)
 
-- [ ] **3.1.1** `email-sequences/chaos-course-waitlist-en.json` — 5 correos: guía rápida,
+- [x] **3.1.1** `email-sequences/chaos-course-waitlist-en.json` — 5 correos: guía rápida,
       historia/mapa, sigilo (mini-ejercicio), qué es/no es el curso, apertura + precio fundador.
-- [ ] **3.1.2** `email-sequences/chaos-course-waitlist-es.json` — espejo nativo.
-- [ ] **3.1.3** `email-sequences/chaos-course-postpurchase-en.json` — 4 correos: gracias +
+- [x] **3.1.2** `email-sequences/chaos-course-waitlist-es.json` — espejo nativo.
+- [x] **3.1.3** `email-sequences/chaos-course-postpurchase-en.json` — 4 correos: gracias +
       acceso, cómo usar el cuaderno, pide reseña (a los 3 días), upsell Sigilo/Goetia/libros.
-- [ ] **3.1.4** `email-sequences/chaos-course-postpurchase-es.json` — espejo nativo.
-- [ ] **3.1.5** `content-calendar/chaos-course-launch-2026-12.json` — 4 toques Telegram ES/EN
+- [x] **3.1.4** `email-sequences/chaos-course-postpurchase-es.json` — espejo nativo.
+- [x] **3.1.5** `content-calendar/chaos-course-launch-2026-12.json` — 4 toques Telegram ES/EN
       con UTM (`utm_campaign=chaos_course_launch`), 1 hilo X, 2 borradores Reddit según reglas
       de cada sub (con divulgación).
-- [ ] **3.1.6** `docs/afiliados-chaos-course-outreach-2026-12-25.md` — lista de 20
+- [x] **3.1.6** `docs/afiliados-chaos-course-outreach-2026-12-25.md` — lista de 20
       microafiliados objetivo + mensaje de reclutamiento + kit (enlace, comisión 60 %,
       capturas, 3 claims permitidos).
 

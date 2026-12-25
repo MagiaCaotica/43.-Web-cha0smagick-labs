@@ -1,7 +1,9 @@
 # Chaos Magick: The Complete System (curso insignia ES/EN)
 
-Estado: **en producción** — aprobado el 2026-12-25. Plan: `docs/plan-5000-apps-curso-2026-12-25.md`.
-Avance: `docs/avance-5000.md`.
+Estado: **contenido completo y revisado (25-dic-2026)** — pendiente de carga en Hotmart y
+apertura de ventas. Plan: `docs/plan-5000-apps-curso-2026-12-25.md`. Avance:
+`docs/avance-5000.md`. QA: `docs/qa-curso-magia-del-caos-2026-12-25.md`. Erratas y método:
+`docs/erratas-curso-2026-12-25.md`.
 
 ## Estructura
 
@@ -14,13 +16,18 @@ chaos-course/
     es/m00.html ... m10.html   # 52 lecciones ES completas (edición nativa)
     en/quiz-mc.json            # quizzes m0–m10 (10 preguntas) + final_exam (20)
     es/quiz-mc.json            # quizzes m0–m10 (10 preguntas) + final_exam (20)
-  sources.md              # bibliografia, evidencia psicologica y mapa de afirmaciones (m0-m3)
-  figures/*.svg           # 24 figuras (pendiente)
-  templates/              # 18 plantillas del cuaderno (pendiente)
+  sources.md              # bibliografía, evidencia psicológica y mapa de afirmaciones (m0–m10)
+  figures/*.svg           # 24/24 figuras
+  templates/*.md          # 18/18 plantillas del cuaderno (EN/ES en el mismo archivo)
+  hotmart-manifest.json   # manifiesto de carga (generado por scripts/content/gen-hotmart-manifest.py)
+  output/                 # CHAOS-MAGICK-WORKBOOK-EN.pdf y -ES.pdf (107 pp cada uno)
 ```
 
 Validación: `python scripts/content/validate-course.py` (marcadores, palabras por lección,
 10 preguntas por quiz, 4 opciones, respuesta rotada, paridad EN/ES, 0 `U+FFFD`).
+
+Construcción del PDF: `python scripts/build-chaos-course-pdf.py` (107 páginas EN y ES;
+portada, índice navegable, 11 módulos, 52 lecciones, cajas de práctica y autochequeo).
 
 ## Reglas de contenido
 
@@ -36,13 +43,14 @@ Validación: `python scripts/content/validate-course.py` (marcadores, palabras p
 
 | Bloque | Estado |
 |---|---|
-| `outline.json` | 11 módulos / 52 lecciones validados |
-| Landings waitlist EN/ES | `books/chaos-magick-course.html`, `es/curso-magia-del-caos.html` (vivas 200 + sitemap) |
+| `outline.json` | 11 módulos / 52 lecciones validados; `reviewed_modules: 11`; figuras 24/24 y plantillas 18/18 listadas |
+| Landings waitlist EN/ES | `books/chaos-magick-course.html`, `es/curso-magia-del-caos.html` (vivas 200 + sitemap; enlaces legales verificados) |
 | Contenido de lecciones | **52 / 52** escritas en ES y EN (11 módulos, 0–10); ~29.200 palabras EN + ~30.300 ES |
 | Quizzes | **11 / 11** (m0–m10, 10 preguntas, 4 opciones, respuesta rotada A–D) + **examen final de 20 preguntas** (80 % para aprobar), EN/ES |
 | Fuentes y evidencia | `chaos-course/sources.md` (bibliografía primaria, académica y psicológica + mapa de afirmaciones; cubre m0–m10) |
-| Figuras SVG | 7 de 24 (`chaos-course/figures/`: rueda de sigilos, cuadrado de Saturno, 7 cuadrados, arquitectura del ritual, espectro de gnosis, ciclo de vida del servidor, bucle intención→acción→revisión; `scripts/content/gen-chaos-figures.py`) |
-| Plantillas | 6 de 18 (`chaos-course/templates/`: diario de 10 campos, guion de ritual, hoja de servidor, protocolo de 30 días, auditoría de 30 días, código de práctica) |
-| Hotmart | `chaos-course/hotmart-manifest.json` + guion `docs/hotmart-curso-magia-del-caos-2026-12-25.md`; producto pendiente de sesión del dueño |
-| Workbook PDF | **borrador completo 107 páginas** por idioma: `chaos-course/output/CHAOS-MAGICK-WORKBOOK-EN.pdf` y `-ES.pdf`, módulos 0–10 (`scripts/build-chaos-course-pdf.py`) |
-| Hotmart | pendiente (producto, quizzes, certificado, afiliados 60 %) |
+| Figuras SVG | **24 / 24** (`chaos-course/figures/`, generadas por `scripts/content/gen-chaos-figures.py`) |
+| Plantillas | **18 / 18** (`chaos-course/templates/`, EN/ES en el mismo archivo: 6 previas + 12 nuevas) |
+| Workbook PDF | **107 páginas** EN y ES (`chaos-course/output/CHAOS-MAGICK-WORKBOOK-EN.pdf` y `-ES.pdf`), texto extraíble, 0 `U+FFFD`, revisado visualmente |
+| Legal y QA | `docs/legal-curso-magia-del-caos-2026-12-25.md` revisado (`biz/legal-advisor`); `docs/qa-curso-magia-del-caos-2026-12-25.md`; `docs/erratas-curso-2026-12-25.md` |
+| Emails y lanzamiento | `email-sequences/chaos-course-waitlist-{en,es}.json` (5 correos), `chaos-course-postpurchase-{en,es}.json` (4 correos), `content-calendar/chaos-course-launch-2026-12.json`, `docs/afiliados-chaos-course-outreach-2026-12-25.md` — escritos, sin activar |
+| Hotmart | `chaos-course/hotmart-manifest.json` + guion `docs/hotmart-curso-magia-del-caos-2026-12-25.md`; **pendiente de sesión del dueño** para crear productos, cupón, afiliados 60 % y compra de prueba |

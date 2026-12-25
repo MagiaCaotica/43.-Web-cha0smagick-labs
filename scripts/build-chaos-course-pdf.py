@@ -22,7 +22,7 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import (BaseDocTemplate, Frame, KeepTogether, PageBreak,
+from reportlab.platypus import (BaseDocTemplate, Frame, KeepTogether, PageBreak, PageBreakIfNotEmpty,
                                 PageTemplate, Paragraph, Spacer, Table, TableStyle)
 from reportlab.platypus.tableofcontents import TableOfContents
 
@@ -145,7 +145,7 @@ def table_from_tag(tbl: Tag):
     return t
 
 
-def children_flowables(nodes, body_style=None):
+def children_flowables(nodes, body_style=None, bind=True):
     out = []
     body_style = body_style or S["body"]
     for ch in nodes:
@@ -174,12 +174,30 @@ def children_flowables(nodes, body_style=None):
         elif n == "blockquote":
             out.append(Paragraph(inline(ch), S["quote"]))
         elif n == "div" and "mission" in (ch.get("class") or []):
-            out.append(box(children_flowables(ch.children, S["body"]), BOX_BG))
+            out.append(box(children_flowables(ch.children, S["body"], bind=False), BOX_BG))
+            out.append(Spacer(1, 4))
         elif n == "div" and "check" in (ch.get("class") or []):
-            out.append(box(children_flowables(ch.children, S["body"]), CHECK_BG))
+            out.append(box(children_flowables(ch.children, S["body"], bind=False), CHECK_BG))
+            out.append(Spacer(1, 4))
         else:
-            out.extend(children_flowables(ch.children, body_style))
-    return out
+            out.extend(children_flowables(ch.children, body_style, bind=bind))
+    while out and isinstance(out[-1], Spacer):
+        out.pop()
+    if not bind:
+        return out
+    # keep a heading with the block that follows so no heading is left alone at a page bottom
+    bound = []
+    i = 0
+    while i < len(out):
+        f = out[i]
+        if (isinstance(f, Paragraph) and f.style.name in ("h2", "h3", "h4")
+                and i + 1 < len(out)):
+            bound.append(KeepTogether([f, out[i + 1]]))
+            i += 2
+        else:
+            bound.append(f)
+            i += 1
+    return bound
 
 
 class Doc(BaseDocTemplate):
@@ -233,8 +251,8 @@ def build(lang: str, outline: dict) -> Path:
     story.append(Paragraph(label, S["subtitle"]))
     story.append(Spacer(1, 12 * mm))
     story.append(Paragraph(
-        ("Working draft — modules 0–5 written; the remaining modules are added as they are written."
-         if en else "Borrador de trabajo — módulos 0–5 escritos; los módulos restantes se añaden al escribirse."),
+        ("Complete edition — 11 modules, 52 lessons, 11 quizzes and a final exam."
+         if en else "Edición completa — 11 módulos, 52 lecciones, 11 cuestionarios y un examen final."),
         S["small"]))
     story.append(Paragraph("Cha0smagick Labs · cha0smagicklabs.com", S["small"]))
     story.append(PageBreak())
@@ -265,7 +283,7 @@ def build(lang: str, outline: dict) -> Path:
     for m, html in mods:
         num = m["number"]
         mtitle = m["title_en"] if en else m["title_es"]
-        story.append(PageBreak())
+        story.append(PageBreakIfNotEmpty())
         h = Paragraph(f"{'Module' if en else 'Módulo'} {num} — {mtitle}", S["h1"])
         h._toc_level = 0
         story.append(h)
@@ -283,15 +301,15 @@ def build(lang: str, outline: dict) -> Path:
             # titulo de leccion propio
             ltitle = les["en"] if en else les["es"]
             if i > 0:
-                story.append(PageBreak())
+                story.append(PageBreakIfNotEmpty())
             lh = Paragraph(f"{num}-{i + 1}. {ltitle}", S["h2"])
             lh._toc_level = 1
             story.append(lh)
-            flow = children_flowables(soup.children)
-            # quitar el primer h2 duplicado si coincide con el titulo
-            if flow and isinstance(flow[0], Paragraph) and flow[0].style.name == "h2":
-                flow = flow[1:]
-            story.extend(flow)
+            # el titulo de leccion ya va en el encabezado; quitar el primer h2 del cuerpo
+            first_h2 = soup.find("h2")
+            if first_h2 is not None:
+                first_h2.decompose()
+            story.extend(children_flowables(soup.children))
 
     doc.multiBuild(story)
     print(f"{out_path} ({doc.page} paginas)")

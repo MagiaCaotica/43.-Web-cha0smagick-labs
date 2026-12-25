@@ -1,0 +1,79 @@
+{
+  "generated": "2026-12-25",
+  "campaign": "chaos_course_launch",
+  "note": "Calendario de lanzamiento fundador del curso (4 toques Telegram ES/EN, 1 hilo de X y 2 borradores de Reddit). Estado: BORRADOR, sin publicar; la publicacion depende del dueno (Blocker 4 de la lista atomica). Los enlaces de checkout solo existen cuando el producto este activo en Hotmart; hasta entonces el destino es la landing (lista de espera). Todas las URLs llevan utm_campaign=chaos_course_launch.",
+  "rules": {
+    "telegram": "Canal: max 1 post de producto por semana; los otros toques son utilidad pura (ejercicio, criterio, error comun). Grupo: sin enlaces de producto; solo respuestas utiles del fundador.",
+    "x": "Un hilo; cada tweet se sostiene solo; sin promesas de resultados; enlace con UTM solo en el ultimo tweet y en el primero si cabe.",
+    "reddit": "Leer las reglas del sub justo antes de publicar; divulgar que el curso es propio; aportar valor en el texto aunque nadie haga clic; no spamear enlaces; si la regla prohibe autopromocion, NO se publica.",
+    "utm": "utm_source=telegram|x|reddit + utm_medium=channel|group|social|reddit + utm_campaign=chaos_course_launch + utm_content=<pieza>"
+  },
+  "telegram": [
+    {
+      "date": "2026-12-26",
+      "room": "channel",
+      "type": "value",
+      "langs": ["es", "en"],
+      "text_es": "Tres pruebas antes de hacer un sigilo: 1) ¿podría un desconocido decir en una fecha si ocurrió? 2) ¿depende de tu parte y no de la voluntad de otro? 3) ¿evita daño y decisiones médicas, legales o financieras? Si falla una, la frase no está lista. El sigilo no arregla una frase vaga.",
+      "text_en": "Three tests before you make a sigil: 1) Could a stranger tell on a date whether it happened? 2) Is it about your part, not someone else's will? 3) Does it avoid harm and medical, legal or financial decisions? If one fails, the sentence is not ready. A sigil does not fix a vague statement.",
+      "link": "https://cha0smagicklabs.com/tools/sigil-generator.html?utm_source=telegram&utm_medium=channel&utm_campaign=chaos_course_launch&utm_content=tg1_tests"
+    },
+    {
+      "date": "2026-12-29",
+      "room": "channel",
+      "type": "case",
+      "langs": ["es", "en"],
+      "text_es": "El error más común no es el ritual: es no tener fecha de revisión. Un trabajo sin fecha es una entrada sin terminar. Escribe hoy una: día, criterio observable y qué harás si falla. El diario de curso incluye una lista de 8 preguntas de diagnóstico para fallos.",
+      "text_en": "The most common error is not the ritual: it is having no review date. A working with no date is an unfinished entry. Write one today: day, observable criterion and what you will do if it misses. The course log includes an 8-question failure diagnosis checklist.",
+      "link": "https://cha0smagicklabs.com/books/chaos-magick-course.html?utm_source=telegram&utm_medium=channel&utm_campaign=chaos_course_launch&utm_content=tg2_review"
+    },
+    {
+      "date": "2027-01-02",
+      "room": "channel",
+      "type": "product",
+      "langs": ["es", "en"],
+      "text_es": "Abre la cohorte fundadora de Magia del Caos: El Sistema Completo. 11 módulos, 52 lecciones, 11 cuestionarios, examen final y cuaderno PDF de 107 páginas en español o inglés. Precio regular 147 US$; fundador 97 US$ (cupón FUNDADOR) para las primeras 50 ventas o 14 días. Todo etiquetado, con reglas de parada y sin promesas de resultados. Garantía de 7 días.",
+      "text_en": "The founding cohort of Chaos Magick: The Complete System is open. 11 modules, 52 lessons, 11 quizzes, a final exam and a 107-page PDF workbook in English or Spanish. Regular US$147; founding US$97 (coupon FUNDADOR) for the first 50 sales or 14 days. Every claim labelled, with stop rules and no promises of results. 7-day guarantee.",
+      "link": "https://cha0smagicklabs.com/books/chaos-magick-course.html?utm_source=telegram&utm_medium=channel&utm_campaign=chaos_course_launch&utm_content=tg3_open"
+    },
+    {
+      "date": "2027-01-06",
+      "room": "channel",
+      "type": "value",
+      "langs": ["es", "en"],
+      "text_es": "La fe no es una variable. Si un trabajo falla, «me faltó creer» no se puede comprobar y solo añade culpa. Se puede revisar la frase, la acción ordinaria, la fecha, el número de variables y la tasa base. Eso sí da información para el siguiente ensayo.",
+      "text_en": "Faith is not a variable. If a working misses, \"I did not believe enough\" cannot be tested and only adds guilt. You can review the statement, the ordinary action, the date, the number of variables and the base rate. That does give you information for the next trial.",
+      "link": "https://cha0smagicklabs.com/books/chaos-magick-course.html?utm_source=telegram&utm_medium=channel&utm_campaign=chaos_course_launch&utm_content=tg4_failure"
+    }
+  ],
+  "x_thread": {
+    "date": "2027-01-02",
+    "status": "draft",
+    "tweets": [
+      {"n": 1, "text": "Most chaos magick content online is either Ancient Wisdom (it is from 1978) or vague promises. I made the opposite: a course where every claim has a label and every practice has a review date."},
+      {"n": 2, "text": "11 modules, 52 lessons, 11 quizzes, a 20-question final exam and a 107-page printable workbook. English and Spanish editions, written as native text, not machine translated."},
+      {"n": 3, "text": "Every claim is labelled: documented, operational model, evidence or declared conjecture. Spare 1913, Sherwin and Carroll 1978, the IOT at the end of the 70s. Dates, not lineage inflation."},
+      {"n": 4, "text": "The method is small: a statement that can be false, one mark, a dosed attention state, one ordinary action, one review date. The log has ten fields and a failure checklist with eight questions."},
+      {"n": 5, "text": "Safety is not an appendix: stop rules, contra-indications, a crisis protocol and no techniques for targeting other people's will. It is not medical, legal or financial advice."},
+      {"n": 6, "text": "Regular US$147, one payment. Founding cohort US$97 with coupon FUNDADOR for the first 50 sales or 14 days. 7-day guarantee on Hotmart. Details and FAQ here: https://cha0smagicklabs.com/books/chaos-magick-course.html?utm_source=x&utm_medium=social&utm_campaign=chaos_course_launch&utm_content=x_thread"}
+    ]
+  },
+  "reddit": [
+    {
+      "subreddit": "r/chaosmagick",
+      "date": "2027-01-03",
+      "status": "draft - verify current rules and spam filter before posting",
+      "rule_check": "Barrido del 25-dic-2026: sin regla anti-promocion explicita; hay filtro anti-spam. Publicar solo con divulgacion clara, texto util y un solo enlace.",
+      "title": "The three tests I use before making a sigil (and the failure checklist when it misses)",
+      "body": "I keep seeing sigil posts that fail before anything is drawn: vague statements, someone else's will, no review date. The three tests I use: (1) could a stranger tell on a given date whether it happened? (2) is it about your own behaviour or decisions, not another person's will? (3) does it avoid harm and medical/legal/financial decisions that need a professional? If one fails, rewrite. And when a working misses, I run an eight-question check: vague statement, no ordinary action, too many variables changed, constant checking or recharging, outcome outside your control, ignored base rate, missed review date, expecting a dramatic sign. Change one variable next time. Disclosure: I am the author of a paid course on chaos magick (Chaos Magick: The Complete System, cha0smagicklabs.com). The tests and checklist are from it, but you do not need the course to use them; happy to answer questions about the method here."
+    },
+    {
+      "subreddit": "r/occult",
+      "date": "2027-01-04",
+      "status": "DO NOT POST - blocked by sub rule (verified 25-dic-2026: anti self-promotion + no AI content). Draft kept only as a reference for a future rule change or a different, permitted venue.",
+      "rule_check": "Regla del sub: autopromocion continuada prohibida y sin contenido IA. No se publica.",
+      "title": "Testing a practice honestly: base rates, controls and a crisis protocol",
+      "body": "If a practice produces mixed results, the useful question is not \"why am I not chosen?\" but \"what single change makes the next trial more informative?\" Two cheap tools: pre-register the prediction (date, criterion, confidence 0-100 %) and record a control week with no working to get the base rate. Keep a crisis protocol on a card: stop all practice if urgency, panic, grandiosity, sleep loss or unusual perceptions appear; ground, contact a trusted person, and seek professional or emergency help. Disclosure: I wrote a paid course that includes this checklist; this post is a summary of the method and no link is included."
+    }
+  ]
+}
