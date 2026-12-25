@@ -1,0 +1,175 @@
+{
+  "project": "chaos-magick-complete-system",
+  "title_en": "Chaos Magick: The Complete System",
+  "title_es": "Magia del Caos: El Sistema Completo",
+  "version": "1.0-draft",
+  "status": "outline-approved-pending-content",
+  "created": "2026-12-25",
+  "languages": ["en", "es"],
+  "price_usd": {"regular": 147, "founding": 97},
+  "total_modules": 11,
+  "total_lessons": 52,
+  "quizzes": {"per_module": 10, "final_exam": 20, "pass_mark": 0.8},
+  "modules": [
+    {
+      "id": "m00",
+      "number": 0,
+      "title_en": "Start Here",
+      "title_es": "Start Here",
+      "lessons": [
+        {"id": "m00l1", "slug": "how-to-use-this-course", "en": "How to use this course", "es": "Cómo usar este curso"},
+        {"id": "m00l2", "slug": "the-journal-and-the-practice-log", "en": "The journal and the practice log", "es": "El diario y el registro de práctica"},
+        {"id": "m00l3", "slug": "safety-limits-and-what-this-method-cannot-do", "en": "Safety, limits and what this method cannot do", "es": "Seguridad, límites y lo que este método no puede hacer"}
+      ],
+      "quiz": 10
+    },
+    {
+      "id": "m01",
+      "number": 1,
+      "title_en": "Foundations and map",
+      "title_es": "Fundamentos y mapa del territorio",
+      "lessons": [
+        {"id": "m01l1", "slug": "before-chaos-magick-spare-occ-iot", "en": "Before chaos magick: Spare, the OCC and the IOT", "es": "Antes de la magia del caos: Spare, el OCC y el IOT"},
+        {"id": "m01l2", "slug": "nothing-is-true-five-generations", "en": "Nothing is true, everything is permitted: the five generations", "es": "Nada es verdad, todo está permitido: las cinco generaciones"},
+        {"id": "m01l3", "slug": "kia-psyche-and-the-model-of-the-mind", "en": "Kia, psyche and the model of the mind", "es": "Kia, psique y el modelo de la mente"},
+        {"id": "m01l4", "slug": "gnosis-paradigm-and-belief-as-a-tool", "en": "Gnosis, paradigm and belief as a tool", "es": "Gnosis, paradigma y la creencia como herramienta"},
+        {"id": "m01l5", "slug": "how-to-read-the-sources", "en": "How to read the sources without swallowing them", "es": "Cómo leer las fuentes sin tragárselas"}
+      ],
+      "quiz": 10
+    },
+    {
+      "id": "m02",
+      "number": 2,
+      "title_en": "Intention and language: the sigil",
+      "title_es": "Intención y lenguaje: el sigilo",
+      "lessons": [
+        {"id": "m02l1", "slug": "the-statement-of-intent-three-tests", "en": "The statement of intent: the three tests", "es": "La frase de intención: las tres pruebas"},
+        {"id": "m02l2", "slug": "reduction-and-the-classical-method", "en": "Reduction and the classical method", "es": "Reducción y el método clásico"},
+        {"id": "m02l3", "slug": "spares-method-the-rose-and-the-wheel", "en": "Spare's method, the rose and the wheel", "es": "El método de Spare, la rosa y la rueda"},
+        {"id": "m02l4", "slug": "six-alphabets-and-the-alphabet-of-desire", "en": "The six alphabets and the alphabet of desire", "es": "Los seis alfabetos y el alfabeto del deseo"},
+        {"id": "m02l5", "slug": "planetary-squares-and-kamea-sigils", "en": "Planetary squares and kamea sigils", "es": "Cuadrados planetarios y sigilos de kamea"},
+        {"id": "m02l6", "slug": "shoaling-mantigation-and-ten-failures", "en": "Shoaling, mantigation and the ten failure modes", "es": "Shoaling, mantigación y los diez errores frecuentes"}
+      ],
+      "quiz": 10
+    },
+    {
+      "id": "m03",
+      "number": 3,
+      "title_en": "Gnosis: the technology of attention",
+      "title_es": "Gnosis: tecnología de la atención",
+      "lessons": [
+        {"id": "m03l1", "slug": "the-eight-magical-acts-of-peter-carroll", "en": "The eight magical acts of Peter Carroll", "es": "Los ocho actos mágicos de Peter Carroll"},
+        {"id": "m03l2", "slug": "inhibitory-and-excitatory-gnosis", "en": "Inhibitory and excitatory gnosis", "es": "Gnosis inhibitoria y excitatoria"},
+        {"id": "m03l3", "slug": "breath-posture-and-sensory-reduction", "en": "Breath, posture and sensory reduction", "es": "Respiración, postura y reducción sensorial"},
+        {"id": "m03l4", "slug": "drumming-movement-and-exhaustion", "en": "Drumming, movement and exhaustion", "es": "Tambor, movimiento y agotamiento"},
+        {"id": "m03l5", "slug": "sexual-gnosis-consent-and-limits", "en": "Sexual gnosis, consent and limits (adults only)", "es": "Gnosis sexual, consentimiento y límites (solo adultos)"},
+        {"id": "m03l6", "slug": "dosing-safety-and-stop-rules", "en": "Dosing, safety and stop rules", "es": "Dosis, seguridad y reglas de parada"}
+      ],
+      "quiz": 10
+    },
+    {
+      "id": "m04",
+      "number": 4,
+      "title_en": "Charging, launching and banishing",
+      "title_es": "Carga, lanzamiento y banishing",
+      "lessons": [
+        {"id": "m04l1", "slug": "what-charging-actually-does", "en": "What \"charging\" actually does", "es": "Qué hace realmente \"cargar\""},
+        {"id": "m04l2", "slug": "activation-erasure-and-forgetting", "en": "Activation, erasure and forgetting", "es": "Activación, borrado y olvido"},
+        {"id": "m04l3", "slug": "launching-and-letting-go", "en": "Launching and letting go", "es": "Lanzamiento y soltar"},
+        {"id": "m04l4", "slug": "banishing-closing-and-returning", "en": "Banishing, closing and returning", "es": "Banishing, cierre y vuelta"},
+        {"id": "m04l5", "slug": "obsession-rumination-and-when-to-stop", "en": "Obsession, rumination and when to stop", "es": "Obsesión, rumiación y cuándo parar"}
+      ],
+      "quiz": 10
+    },
+    {
+      "id": "m05",
+      "number": 5,
+      "title_en": "Servitors, egreggores and the alphabet of desire",
+      "title_es": "Servidores, egreggores y el alfabeto del deseo",
+      "lessons": [
+        {"id": "m05l1", "slug": "what-a-servitor-is-and-is-not", "en": "What a servitor is and is not", "es": "Qué es un servidor y qué no es"},
+        {"id": "m05l2", "slug": "designing-the-servitor-name-form-task-contract", "en": "Designing the servitor: name, form, task, contract", "es": "Diseño del servidor: nombre, forma, tarea y contrato"},
+        {"id": "m05l3", "slug": "feeding-lifespan-and-maintenance", "en": "Feeding, lifespan and maintenance", "es": "Alimentación, ciclo de vida y mantenimiento"},
+        {"id": "m05l4", "slug": "failure-modes-drift-and-banishing", "en": "Failure modes, drift and banishing", "es": "Fallos, deriva y disolución"},
+        {"id": "m05l5", "slug": "egreggores-and-group-thoughtforms", "en": "Egreggores and group thoughtforms", "es": "Egreggores y formas-pensamiento de grupo"}
+      ],
+      "quiz": 10
+    },
+    {
+      "id": "m06",
+      "number": 6,
+      "title_en": "Ritual: from script to practice",
+      "title_es": "Ritual: del guion a la práctica",
+      "lessons": [
+        {"id": "m06l1", "slug": "the-architecture-of-a-ritual", "en": "The architecture of a ritual", "es": "La arquitectura de un ritual"},
+        {"id": "m06l2", "slug": "tools-altar-and-space", "en": "Tools, altar and space", "es": "Herramientas, altar y espacio"},
+        {"id": "m06l3", "slug": "time-planetary-days-hours-and-the-moon", "en": "Time: planetary days, hours and the moon", "es": "Tiempo: días, horas planetarias y luna"},
+        {"id": "m06l4", "slug": "voice-word-and-silence", "en": "Voice, word and silence", "es": "Voz, palabra y silencio"},
+        {"id": "m06l5", "slug": "your-own-system-and-group-ritual", "en": "Your own system and group ritual", "es": "Tu propio sistema y el ritual en grupo"}
+      ],
+      "quiz": 10
+    },
+    {
+      "id": "m07",
+      "number": 7,
+      "title_en": "Divination inside chaos magick",
+      "title_es": "Adivinación dentro de la magia del caos",
+      "lessons": [
+        {"id": "m07l1", "slug": "divination-as-feedback-not-prophecy", "en": "Divination as feedback, not prophecy", "es": "La adivinación como feedback, no profecía"},
+        {"id": "m07l2", "slug": "tarot-structure-and-a-chaos-reading", "en": "Tarot: structure and a chaos reading", "es": "Tarot: estructura y lectura caótica"},
+        {"id": "m07l3", "slug": "i-ching-coins-lines-and-changes", "en": "I Ching: coins, lines, changes", "es": "I Ching: monedas, líneas y cambios"},
+        {"id": "m07l4", "slug": "runes-and-the-pendulum", "en": "Runes and the pendulum", "es": "Runas y el péndulo"},
+        {"id": "m07l5", "slug": "synchronicity-bias-and-calibration", "en": "Synchronicity, bias and calibration", "es": "Sincronicidad, sesgo y calibración"}
+      ],
+      "quiz": 10
+    },
+    {
+      "id": "m08",
+      "number": 8,
+      "title_en": "Applied magick: life, work and money",
+      "title_es": "Magia aplicada: vida, obra y dinero",
+      "lessons": [
+        {"id": "m08l1", "slug": "the-intention-action-review-loop", "en": "The intention → action → review loop", "es": "El bucle intención → acción → revisión"},
+        {"id": "m08l2", "slug": "work-projects-and-money-ethics-and-limits", "en": "Work, projects and money: ethics and limits", "es": "Trabajo, proyectos y dinero: ética y límites"},
+        {"id": "m08l3", "slug": "relationships-consent-and-other-wills", "en": "Relationships, consent and other wills", "es": "Relaciones, consentimiento y voluntades ajenas"},
+        {"id": "m08l4", "slug": "habits-creativity-and-health-boundaries", "en": "Habits, creativity and health boundaries", "es": "Hábitos, creatividad y límites de salud"}
+      ],
+      "quiz": 10
+    },
+    {
+      "id": "m09",
+      "number": 9,
+      "title_en": "Experimental method and troubleshooting",
+      "title_es": "Método experimental y resolución de fallos",
+      "lessons": [
+        {"id": "m09l1", "slug": "the-journal-as-data-hypotheses-and-base-rates", "en": "The journal as data: hypotheses and base rates", "es": "El diario como dato: hipótesis y base rates"},
+        {"id": "m09l2", "slug": "replication-controls-and-honest-evaluation", "en": "Replication, controls and honest evaluation", "es": "Replicación, controles y evaluación honesta"},
+        {"id": "m09l3", "slug": "when-it-fails-diagnosis-and-crisis-protocol", "en": "When it fails: diagnosis and the crisis protocol", "es": "Cuando falla: diagnóstico y protocolo de crisis"},
+        {"id": "m09l4", "slug": "ethics-culture-and-the-limits-of-the-method", "en": "Ethics, culture and the limits of the method", "es": "Ética, cultura y límites del método"}
+      ],
+      "quiz": 10
+    },
+    {
+      "id": "m10",
+      "number": 10,
+      "title_en": "Mastery",
+      "title_es": "Maestría",
+      "lessons": [
+        {"id": "m10l1", "slug": "the-30-day-experiment", "en": "The 30-day experiment", "es": "El experimento de 30 días"},
+        {"id": "m10l2", "slug": "designing-your-own-system", "en": "Designing your own system", "es": "Diseñar tu propio sistema"},
+        {"id": "m10l3", "slug": "teaching-and-practising-with-others", "en": "Teaching and practising with others", "es": "Enseñar y practicar con otros"},
+        {"id": "m10l4", "slug": "final-exam-review-and-closing", "en": "Final exam, review and closing", "es": "Examen final, repaso y cierre"}
+      ],
+      "quiz": 10
+    }
+  ],
+  "content_status": {
+    "written_modules": 0,
+    "reviewed_modules": 0,
+    "quizzes_written": 0,
+    "workbook_pdf": false,
+    "landing_en": true,
+    "landing_es": true,
+    "waitlist_live": false
+  }
+}

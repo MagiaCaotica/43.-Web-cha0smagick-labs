@@ -17,8 +17,9 @@ salvo lo que lleva la etiqueta *(estimación)*.
 
 > **META VIGENTE (2026-12-25): US$5.000 netos/mes** — apps ~60 % (US$3.000) y Hotmart
 > ~40 % (US$2.000, con el curso bilingüe de Magia del Caos como insignia). Plan atómico:
-> `docs/plan-5000-apps-curso-2026-12-25.md` (**pendiente de aprobación**; sustituye la
-> meta 100→500 de `docs/crecimiento-100-a-500-2026-12-25.md`).
+> `docs/plan-5000-apps-curso-2026-12-25.md` (**APROBADO 2026-12-25**; sustituye la
+> meta 100→500 de `docs/crecimiento-100-a-500-2026-12-25.md`). Avance por porcentajes:
+> `docs/avance-5000.md`.
 
 ---
 
@@ -351,10 +352,12 @@ Faltan ~380 USD/mes: 4–5 ventas de curso/mes o 102 cargos más de Play.
 | S5 | Oferta en Telegram 2×/semana durante 4 semanas con UTM | CRO | 40 clics atribuidos y ≥2 ventas de curso |
 | S6 | Mantener Reach Engine (R3) y medir con la DB cada lunes | CRO/DAT | 4 semanas de registro; referidos reddit/x > 0 |
 
-### Fase $5K — Apps primero + Curso bilingüe de Magia del Caos (plan 2026-12-25, **pendiente de aprobación**)
+### Fase $5K — Apps primero + Curso bilingüe de Magia del Caos (plan 2026-12-25, **APROBADO**)
 
 Plan atómico completo, aritmética, gates y mapa de especialistas:
-`docs/plan-5000-apps-curso-2026-12-25.md`.
+`docs/plan-5000-apps-curso-2026-12-25.md`. Avance y porcentajes: `docs/avance-5000.md`.
+Tanda 1 (2026-12-25): 0.1, 0.3 selftest, 0.4 parcial, F1/F2 parciales, C1 waitlist ES/EN,
+C2 `chaos-course/outline.json` (11 módulos, 52 lecciones).
 
 **Meta:** US$5.000 netos/mes a 12 meses con gates a 30/90/180/365 días:
 Apps ~3.000 $ (577 cargos × 5,20 $ neto o 500 × 6,00 $) + Hotmart ~2.000 $ (10 curso
@@ -464,6 +467,7 @@ Revisión semanal. Un cambio sin métrica asociada no se considera hecho.
 | 2026-11-29 | v4: Fase T (cuatro salas de Telegram) y Fase M (momento de compra frente a estado de ánimo), con datos de GA4 por día de la semana |
 | 2026-12-24 | Fase N: herramientas gratuitas con lógica de las apps (motor astro, Zener, sigilo), auditoría visual y SEO de captura. Plan atómico: `docs/plan-atomic-2026-12-24.md`; informes: `docs/app-logic-to-web-tools-2026-12-24.md`, `docs/design-audit-tools-2026-12-24.md` |
 | 2026-12-24 | Fase N2: cohesión de botones de compartir (iconos SVG de marca), 5 oráculos web (lunar, I Ching, Rider-Waite, Futhark, Goetic Altar) con datos de las apps, sitemap e índice; `docs/visual-cohesion-oracles-2026-12-24.md` |
+| 2026-12-25 | Plan $5K **APROBADO**. Tanda 1: waitlist del curso EN/ES (`books/chaos-magick-course.html`, `es/curso-magia-del-caos.html`), CTA + captura MailerLite en 6 páginas top (`scripts/content/add-waitlist-cta.py`), `chaos-course/outline.json` (11 módulos/52 lecciones), tracker `docs/avance-5000.md`; webhook `--selftest` OK; GSC bloqueado (`invalid_grant`, dueño) |
 | 2026-12-25 | **Meta vigente US$5.000 netos/mes** (antes 100→500). Fase $5K — Apps primero + curso bilingüe de Magia del Caos: plan atómico en `docs/plan-5000-apps-curso-2026-12-25.md` (pendiente de aprobación); Fase S marcada como sustituida |
 | 2026-12-25 | Fase D — Datos: `data/cha0smagick.db` (SQLite) + `scripts/db/ingest.py` incremental; `docs/base-datos-2026-12-25.md`. Fase S — Escalar de 100 a 500: diagnóstico `docs/crecimiento-100-a-500-2026-12-25.md` (cuello: oferta de curso sin conectar, sin lista propia ni bucle post-compra) |
 | 2026-12-25 | Fase R — Reach Engine: desmontaje de ReachFront, versión Cha0smagick y primer barrido Reddit/X con 8 hilos verificados y borradores; `docs/reachfront-desmontaje-2026-12-25.md`, `docs/reach-cha0smagick-2026-12-25.md`, `docs/reach-leads-2026-12-25.md`. Ejecución: 4 comentarios Reddit verificados (r/GhostHunting, r/AstralProjection, r/LucidDreaming, r/chaosmagick) y 9 piezas en @Cha0smagickLABS (6 tweets + 3 respuestas), en `docs/reach-x-2026-12-25.md`. Crecimiento de marca X: perfil optimizado + banner + tweet índice fijado (R6); verificación humana resuelta por el dueño; 15 follows, 2 piezas de utilidad, 5 respuestas con like y 11 likes; 1 seguidor real (@SanpakuSoul); plan en `docs/reach-x-growth-2026-12-25.md` |
