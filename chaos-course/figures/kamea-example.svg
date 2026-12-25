@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="200" viewBox="0 0 720 200">
+<rect width="720" height="200" fill="#ffffff"/>
+<text x="20" y="30" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="16" font-weight="bold">Kamea example: Saturn 3×3, modern A=1 mapping</text>
+<text x="26" y="68" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="12" font-weight="bold">Step</text>
+<text x="206" y="68" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="12" font-weight="bold">Value</text>
+<line x1="20" y1="76" x2="700" y2="76" stroke="#8a6d2f" stroke-width="1.5"/>
+<text x="26" y="97" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Saturn square</text>
+<text x="206" y="97" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">4 9 2 / 3 5 7 / 8 1 6 (every line = 15)</text>
+<line x1="20" y1="105" x2="700" y2="105" stroke="#e2dccb" stroke-width="1"/>
+<text x="26" y="127" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">A = 1, C = 3</text>
+<text x="206" y="127" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Trace from bottom-middle cell (1) to middle-left cell (3)</text>
+<line x1="20" y1="135" x2="700" y2="135" stroke="#e2dccb" stroke-width="1"/>
+<text x="26" y="157" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Note</text>
+<text x="206" y="157" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Latin A=1 on the Hebrew kamea is a modern adaptation, not traditional Hebrew practice</text>
+<line x1="20" y1="165" x2="700" y2="165" stroke="#e2dccb" stroke-width="1"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="160" viewBox="0 0 820 160">
+<rect width="820" height="160" fill="#ffffff"/>
+<text x="20" y="28" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="16" font-weight="bold">Chaldean order of planetary hours (day and night)</text>
+<rect x="20.0" y="56" width="101.1" height="62" rx="8" fill="#f6f1e4" stroke="#8a6d2f" stroke-width="1.5"/>
+<text x="70.6" y="78" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" font-weight="bold" text-anchor="middle">Saturn</text>
+<path d="M123.1 87 l8 0 m-3 -4 l3 4 l-3 4" fill="none" stroke="#1c1c1c" stroke-width="1.4"/>
+<rect x="133.1" y="56" width="101.1" height="62" rx="8" fill="#f6f1e4" stroke="#8a6d2f" stroke-width="1.5"/>
+<text x="183.7" y="78" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" font-weight="bold" text-anchor="middle">Jupiter</text>
+<path d="M236.3 87 l8 0 m-3 -4 l3 4 l-3 4" fill="none" stroke="#1c1c1c" stroke-width="1.4"/>
+<rect x="246.3" y="56" width="101.1" height="62" rx="8" fill="#f6f1e4" stroke="#8a6d2f" stroke-width="1.5"/>
+<text x="296.9" y="78" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" font-weight="bold" text-anchor="middle">Mars</text>
+<path d="M349.4 87 l8 0 m-3 -4 l3 4 l-3 4" fill="none" stroke="#1c1c1c" stroke-width="1.4"/>
+<rect x="359.4" y="56" width="101.1" height="62" rx="8" fill="#f6f1e4" stroke="#8a6d2f" stroke-width="1.5"/>
+<text x="410.0" y="78" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" font-weight="bold" text-anchor="middle">Sun</text>
+<path d="M462.6 87 l8 0 m-3 -4 l3 4 l-3 4" fill="none" stroke="#1c1c1c" stroke-width="1.4"/>
+<rect x="472.6" y="56" width="101.1" height="62" rx="8" fill="#f6f1e4" stroke="#8a6d2f" stroke-width="1.5"/>
+<text x="523.1" y="78" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" font-weight="bold" text-anchor="middle">Venus</text>
+<path d="M575.7 87 l8 0 m-3 -4 l3 4 l-3 4" fill="none" stroke="#1c1c1c" stroke-width="1.4"/>
+<rect x="585.7" y="56" width="101.1" height="62" rx="8" fill="#f6f1e4" stroke="#8a6d2f" stroke-width="1.5"/>
+<text x="636.3" y="78" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" font-weight="bold" text-anchor="middle">Mercury</text>
+<path d="M688.9 87 l8 0 m-3 -4 l3 4 l-3 4" fill="none" stroke="#1c1c1c" stroke-width="1.4"/>
+<rect x="698.9" y="56" width="101.1" height="62" rx="8" fill="#f6f1e4" stroke="#8a6d2f" stroke-width="1.5"/>
+<text x="749.4" y="78" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11" font-weight="bold" text-anchor="middle">Moon</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="230" viewBox="0 0 720 230">
+<rect width="720" height="230" fill="#ffffff"/>
+<text x="20" y="30" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="16" font-weight="bold">Four biases that inflate a hit rate</text>
+<text x="26" y="68" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="12" font-weight="bold">Bias</text>
+<text x="206" y="68" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="12" font-weight="bold">What it does</text>
+<text x="446" y="68" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="12" font-weight="bold">Countermeasure</text>
+<line x1="20" y1="76" x2="700" y2="76" stroke="#8a6d2f" stroke-width="1.5"/>
+<text x="26" y="97" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Confirmation bias</text>
+<text x="206" y="97" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Notices hits, ignores misses</text>
+<text x="446" y="97" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Write every prediction; check every one</text>
+<line x1="20" y1="105" x2="700" y2="105" stroke="#e2dccb" stroke-width="1"/>
+<text x="26" y="127" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Hindsight bias</text>
+<text x="206" y="127" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Afterwards it looks predictable</text>
+<text x="446" y="127" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Write prediction, date and criterion first</text>
+<line x1="20" y1="135" x2="700" y2="135" stroke="#e2dccb" stroke-width="1"/>
+<text x="26" y="157" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Base-rate neglect</text>
+<text x="206" y="157" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Credits ritual for what happens anyway</text>
+<text x="446" y="157" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Record how often it happens without it</text>
+<line x1="20" y1="165" x2="700" y2="165" stroke="#e2dccb" stroke-width="1"/>
+<text x="26" y="187" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Moving goalposts</text>
+<text x="206" y="187" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Quietly redefines the prediction</text>
+<text x="446" y="187" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Fix a pass/fail criterion and keep it</text>
+<line x1="20" y1="195" x2="700" y2="195" stroke="#e2dccb" stroke-width="1"/>
+</svg>

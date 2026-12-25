@@ -19,7 +19,8 @@ salvo lo que lleva la etiqueta *(estimación)*.
 > ~40 % (US$2.000, con el curso bilingüe de Magia del Caos como insignia). Plan atómico:
 > `docs/plan-5000-apps-curso-2026-12-25.md` (**APROBADO 2026-12-25**; sustituye la
 > meta 100→500 de `docs/crecimiento-100-a-500-2026-12-25.md`). Avance por porcentajes:
-> `docs/avance-5000.md`.
+> `docs/avance-5000.md`. Lista atómica paso a paso para terminar todo:
+> `docs/ejecucion-atomica-5000-2026-12-25.md`.
 
 ---
 
@@ -467,6 +468,7 @@ Revisión semanal. Un cambio sin métrica asociada no se considera hecho.
 | 2026-11-29 | v4: Fase T (cuatro salas de Telegram) y Fase M (momento de compra frente a estado de ánimo), con datos de GA4 por día de la semana |
 | 2026-12-24 | Fase N: herramientas gratuitas con lógica de las apps (motor astro, Zener, sigilo), auditoría visual y SEO de captura. Plan atómico: `docs/plan-atomic-2026-12-24.md`; informes: `docs/app-logic-to-web-tools-2026-12-24.md`, `docs/design-audit-tools-2026-12-24.md` |
 | 2026-12-24 | Fase N2: cohesión de botones de compartir (iconos SVG de marca), 5 oráculos web (lunar, I Ching, Rider-Waite, Futhark, Goetic Altar) con datos de las apps, sitemap e índice; `docs/visual-cohesion-oracles-2026-12-24.md` |
+| 2026-12-25 | **Tanda 8 (en curso)**: 24/24 figuras SVG, CTA+captura ES en 4 herramientas top (`scripts/content/add-waitlist-cta-es.py`), lista atómica paso a paso `docs/ejecucion-atomica-5000-2026-12-25.md` |
 | 2026-12-25 | **Tanda 7**: landing de venta completa ES/EN (programa 11 módulos, 52 lecciones, 107 pp, FAQ, legales, schema), `chaos-course/hotmart-manifest.json` + guion de carga Hotmart, borrador legal y checklist QA, 7 figuras SVG y 6 plantillas; tracker global 23 % |
 | 2026-12-25 | **Tanda 6**: curso COMPLETO — módulos 8–10 ES/EN (52/52 lecciones, ~29,2k palabras EN / ~30,3k ES), quizzes m8–m10 + examen final de 20 preguntas EN/ES (120 preguntas por idioma), workbook 107 pp por idioma; tracker global 17 % |
 | 2026-12-25 | **Tanda 5**: curso — módulos 6 y 7 ES/EN (40/52 lecciones por idioma, ~23,1k palabras EN / ~24k ES), quizzes m6/m7, PDF regenerado a 84 pp, 4 figuras SVG y 3 plantillas; tracker global 16 % |

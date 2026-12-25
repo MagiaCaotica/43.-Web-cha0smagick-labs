@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="230" viewBox="0 0 720 230">
+<rect width="720" height="230" fill="#ffffff"/>
+<text x="20" y="30" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="16" font-weight="bold">Tarot deck structure (standard 78 cards)</text>
+<text x="26" y="68" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="12" font-weight="bold">Group</text>
+<text x="226" y="68" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="12" font-weight="bold">Cards</text>
+<text x="406" y="68" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="12" font-weight="bold">What it can represent</text>
+<line x1="20" y1="76" x2="700" y2="76" stroke="#8a6d2f" stroke-width="1.5"/>
+<text x="26" y="97" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Major Arcana</text>
+<text x="226" y="97" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">22</text>
+<text x="406" y="97" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Big themes, transitions, values</text>
+<line x1="20" y1="105" x2="700" y2="105" stroke="#e2dccb" stroke-width="1"/>
+<text x="26" y="127" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Minor: numbered</text>
+<text x="226" y="127" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">40 (4 suits × 10)</text>
+<text x="406" y="127" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Everyday situations, actions, frictions</text>
+<line x1="20" y1="135" x2="700" y2="135" stroke="#e2dccb" stroke-width="1"/>
+<text x="26" y="157" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Minor: court</text>
+<text x="226" y="157" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">16 (4 suits × 4)</text>
+<text x="406" y="157" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Roles, qualities, people or parts of you</text>
+<line x1="20" y1="165" x2="700" y2="165" stroke="#e2dccb" stroke-width="1"/>
+<text x="26" y="187" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">Rider-Waite-Smith</text>
+<text x="226" y="187" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">1909</text>
+<text x="406" y="187" font-family="Arial, Helvetica, sans-serif" fill="#1c1c1c" font-size="11">A. E. Waite and Pamela Colman Smith</text>
+<line x1="20" y1="195" x2="700" y2="195" stroke="#e2dccb" stroke-width="1"/>
+</svg>
