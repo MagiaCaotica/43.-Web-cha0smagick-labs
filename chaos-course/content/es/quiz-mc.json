@@ -849,6 +849,530 @@
           "answer": 3
         }
       ]
+    },
+    {
+      "m": 8,
+      "name": "Cuestionario 8 — Magia aplicada: vida, trabajo y dinero",
+      "questions": [
+        {
+          "q": "¿Cuáles son los tres movimientos del bucle central?",
+          "options": [
+            "Frase, gnosis, banishing.",
+            "Intención, acción, revisión.",
+            "Invocación, evocación, iluminación.",
+            "Preparación, centro, cierre."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué conjunto de hallazgos respalda el bucle?",
+          "options": [
+            "Telepatía, precognición y psicoquinesis.",
+            "Horas planetarias, fases lunares y kameas.",
+            "Metas específicas, intenciones de implementación y seguimiento del progreso.",
+            "Retención de aire, ayuno y privación de sueño."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuál es una práctica honesta con el dinero?",
+          "options": [
+            "Cuando me paguen, transfiero 50 dólares a ahorros ese mismo día.",
+            "Visualizo un millón de dólares y espero.",
+            "Pido dinero prestado para un altar especial.",
+            "Apuesto mis ahorros a una señal."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué conducta queda excluida explícitamente en trabajo y dinero?",
+          "options": [
+            "Escribir un número semanal.",
+            "Presupuestar.",
+            "Pedir consejo financiero a un profesional.",
+            "Atacar la voluntad de un colega o pedir prestado para herramientas."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Cuál es la forma correcta de trabajar una meta de relación?",
+          "options": [
+            "Dirigir un sigilo a la persona hasta que cambie.",
+            "Trabajar tu propia conducta, comunicación y límites; nunca atacar la voluntad ajena.",
+            "Usar un servidor para espiarla.",
+            "Preguntar al péndulo qué piensa en secreto."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué encuentra la investigación sobre hábitos al fallar un día?",
+          "options": [
+            "El hábito queda roto para siempre.",
+            "Hay que duplicar la práctica al día siguiente.",
+            "Un día fallado no descarrila el hábito; la automaticidad crece con la repetición en contexto estable a lo largo de semanas.",
+            "Los hábitos se forman en 24 horas."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué es un hipersigilo?",
+          "options": [
+            "Una obra creativa tratada como sigilo, con una intención escrita en el proyecto.",
+            "Un sigilo con más de diez letras.",
+            "Un sigilo cargado tres veces.",
+            "Un sigilo dibujado en la piel."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué afirmación es un límite de salud del curso?",
+          "options": [
+            "Un ritual puede sustituir la medicación.",
+            "Las lecturas pueden diagnosticar enfermedades.",
+            "Los síntomas son señales de progreso mágico.",
+            "Sin diagnóstico ni tratamiento; no dejar medicación ni terapia por una práctica; los problemas persistentes van a un profesional."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Cómo debe tratarse un día fallado en un experimento de hábito de 21 días?",
+          "options": [
+            "Como un fallo moral y una razón para dejarlo.",
+            "Como un dato: continúa al día siguiente.",
+            "Como señal de que el sigilo falló.",
+            "Como razón para recargar cada día."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuál es el propósito de la revisión en el bucle?",
+          "options": [
+            "Añadir más metas.",
+            "Recargar el sigilo.",
+            "Comparar el resultado con la métrica pre-registrada y escribir un veredicto.",
+            "Repetir la adivinación."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "m": 9,
+      "name": "Cuestionario 9 — Método experimental y resolución de fallos",
+      "questions": [
+        {
+          "q": "¿Qué hace falsable una hipótesis?",
+          "options": [
+            "Hay un resultado observable que contaría en su contra.",
+            "No se puede probar.",
+            "La respalda un testimonio.",
+            "Usa palabras antiguas."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué es un base rate?",
+          "options": [
+            "El precio de un curso.",
+            "El número de rituales por semana.",
+            "Con qué frecuencia ocurre el resultado sin el trabajo.",
+            "La nota más alta del cuestionario."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué prueba un sigilo de control?",
+          "options": [
+            "Si el papel es lo bastante grueso.",
+            "Si la atención sola, y no la frase, explica el resultado.",
+            "Si la luna está llena.",
+            "Si el practicante cree."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Por qué engaña «80 % de éxito en cinco ensayos»?",
+          "options": [
+            "Porque cinco es un número sagrado.",
+            "Porque los porcentajes están prohibidos.",
+            "Porque demuestra el método.",
+            "Porque con n = 5 la suerte puede producir fácilmente cinco aciertos o cinco fallos; la afirmación debe ser modesta."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Qué tiene de malo explicar un fallo por «falta de fe»?",
+          "options": [
+            "Es infalsable y lleva a presión y culpa.",
+            "Es la única explicación correcta.",
+            "Demuestra que el sigilo estaba mal.",
+            "Está respaldado por ensayos controlados."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuál es el primer paso del protocolo de crisis?",
+          "options": [
+            "Hacer un banishing más fuerte.",
+            "Empezar un servidor nuevo.",
+            "Parar toda práctica al menos una semana, después anclarte y contactar a tu persona de confianza.",
+            "Leer las cartas para pedir consejo."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Para qué sirven la aleatorización y los sobres cerrados en un experimento pequeño?",
+          "options": [
+            "Para hacer el ritual más potente.",
+            "Para reducir los efectos de expectativa y la selección interesada del sigilo «real».",
+            "Para esconderte el diario.",
+            "Para contentar a los planetas."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuál de estas es una de las cinco reglas éticas del curso?",
+          "options": [
+            "Cobrar siempre por enseñar.",
+            "No escribir nunca nada.",
+            "Convencer a otros de tu creencia.",
+            "Consentimiento, sin daño, honestidad, límites de competencia y salida."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Cuál es la actitud correcta ante las tradiciones cerradas?",
+          "options": [
+            "Tomar lo que te guste.",
+            "No tomar de ellas; usar material abierto, documentado y comprendido.",
+            "Inventar un linaje que lo justifique.",
+            "Vender sus prácticas como tuyas."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué par separa correctamente lo que el método puede y no puede hacer?",
+          "options": [
+            "Puede predecir el futuro; no puede escribir un diario.",
+            "Puede controlar a otros; no puede relajarse.",
+            "Puede apoyar atención, compromiso y reflexión; no puede cambiar acontecimientos externos por magia ni sustituir a profesionales.",
+            "Puede curar enfermedades; no puede mejorar hábitos."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "m": 10,
+      "name": "Cuestionario 10 — Maestría",
+      "questions": [
+        {
+          "q": "¿Qué lista contiene los elementos del protocolo de 30 días?",
+          "options": [
+            "Ritual, banishing, invocación, evocación, adivinación.",
+            "Coste, precio, cupón, reembolso, certificado.",
+            "Meta, hipótesis, línea base, trabajo, acción diaria, revisión semanal, auditoría final.",
+            "Título, portada, índice, glosario, bibliografía."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántas veces se hace el trabajo en el experimento de 30 días?",
+          "options": [
+            "Una vez al inicio; sin recargar.",
+            "Todos los días durante 30 días.",
+            "Tres veces por semana.",
+            "Cada vez que dudas."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué evidencia respalda registrar la acción diaria?",
+          "options": [
+            "Un meta-análisis que muestra que monitorizar el progreso favorece la consecución de metas (Harkin et al., 2016).",
+            "Un ensayo que muestra que los sigilos cambian el clima.",
+            "Una encuesta de usuarios de foros.",
+            "La ley de la atracción."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Cuáles son las seis decisiones de un sistema personal?",
+          "options": [
+            "Color, olor, música, tela, habitación, precio.",
+            "Velas, cartas, monedas, runas, péndulo, incienso.",
+            "Nombre, logo, tarifa, lista de alumnos, secreto, lealtad.",
+            "Significado, construcción, estado, tiempo, diario, ética."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Cuánto tiempo mantienes un sistema personal antes de cambiar un elemento?",
+          "options": [
+            "Al menos diez trabajos.",
+            "Un día.",
+            "No se cambia nunca nada.",
+            "Cada sesión."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cómo describir un método que has inventado?",
+          "options": [
+            "Como linaje antiguo.",
+            "Como revelado por un espíritu.",
+            "Como invención propia para tu práctica, no como tradición antigua.",
+            "Como demostrado científicamente."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué debe enseñarse antes de cualquier práctica?",
+          "options": [
+            "Solo los métodos avanzados de sigilos.",
+            "Las cuatro etiquetas, las tres pruebas, el diario y la seguridad/reglas de parada.",
+            "Solo la historia de Crowley.",
+            "Solo la lista de precios."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué debes rechazarte a enseñar?",
+          "options": [
+            "Cómo escribir una frase observable.",
+            "La rutina de cierre.",
+            "Las tres pruebas.",
+            "Coerción o «ataduras» a otros, retención de aire, promesas de resultados externos y consejo médico."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Qué haces si un participante se angustia durante una práctica de grupo?",
+          "options": [
+            "Seguir para que no caiga la energía.",
+            "Pedirle que alimente un servidor para sentirse mejor.",
+            "Parar la práctica, anclarlo, contactar a una persona de confianza, animar a buscar ayuda profesional y llamar a emergencias si hay peligro inmediato.",
+            "Diagnosticarlo."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuántas preguntas tiene el examen final y cuál es la nota mínima?",
+          "options": [
+            "10 preguntas, 50 %.",
+            "20 preguntas, 80 % (16 de 20).",
+            "50 preguntas, 90 %.",
+            "20 preguntas, 100 %."
+          ],
+          "answer": 1
+        }
+      ]
     }
-  ]
+  ],
+  "final_exam": {
+    "name": "Examen final — Magia del Caos: El Sistema Completo",
+    "pass_mark": 0.8,
+    "questions": [
+      {
+        "q": "¿Qué dos libros de 1978 son las publicaciones fundacionales de la magia del caos?",
+        "options": [
+          "The Book of Pleasure y The Book of the Law.",
+          "Liber Null y The Book of Results.",
+          "Liber Null y The Book of the Law.",
+          "The Book of Results y The Book of Pleasure."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "¿Cuáles son las tres pruebas que debe pasar una frase de intención?",
+        "options": [
+          "Longitud, rima y secreto.",
+          "Creencia, intensidad y repetición.",
+          "Precio, fecha y firma.",
+          "Observable, agencia, ética y seguridad."
+        ],
+        "answer": 3
+      },
+      {
+        "q": "En el método clásico de letras, ¿qué se quita de la frase?",
+        "options": [
+          "Espacios, puntuación y letras repetidas, conservando la primera aparición de cada letra.",
+          "Todas las consonantes.",
+          "Solo los espacios.",
+          "Todo después de la primera palabra."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "¿Qué cuadrado y constante mágica corresponden a Júpiter?",
+        "options": [
+          "3 × 3, constante 15.",
+          "5 × 5, constante 65.",
+          "4 × 4, constante 34.",
+          "9 × 9, constante 369."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "¿Cuál es la diferencia entre gnosis inhibitoria y excitatoria?",
+        "options": [
+          "La inhibitoria inunda los sentidos; la excitatoria reduce la entrada.",
+          "La inhibitoria reduce la entrada y el pensamiento; la excitatoria inunda la atención con un estímulo fuerte.",
+          "Son lo mismo con dos nombres.",
+          "La inhibitoria es solo para adultos."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "¿Cuál es un protocolo de carga razonable para un principiante?",
+        "options": [
+          "6–8 minutos, concentración 4–7/10, una marca, una liberación.",
+          "60 minutos sosteniendo la frase entera.",
+          "Tres cargas al día hasta que se sienta bien.",
+          "Hasta sentir una oleada de energía."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "¿Qué significa «olvidar» después de cargar un sigilo?",
+        "options": [
+          "Fingir que no pasó nada.",
+          "Borrar el diario.",
+          "No volver a pensar en la meta en todo el año.",
+          "Dejar de ensayar y comprobar; mirar otra vez solo en la fecha de revisión."
+        ],
+        "answer": 3
+      },
+      {
+        "q": "¿Qué afirmación sobre los servidores es correcta?",
+        "options": [
+          "Deben vivir para siempre para funcionar.",
+          "Están demostrados como seres independientes.",
+          "Necesitan nombre, propósito, caducidad, límites y retirada; son una construcción acotada, no una entidad evidenciada.",
+          "Necesitan ofrendas de sangre."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "¿Qué ocurre durante una alimentación de servidor en este curso?",
+        "options": [
+          "Una hora de canto.",
+          "20–30 segundos a hora fija: mirar la marca y decir la tarea una vez.",
+          "Un pago de dinero.",
+          "Un ritual de grupo diario."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "¿Cuál es el orden correcto de las seis partes de un ritual?",
+        "options": [
+          "Apertura, centro, preparación, liberación, entrada, cierre.",
+          "Preparación, entrada, apertura, centro, cierre, liberación.",
+          "Centro, apertura, preparación, liberación, entrada, registro.",
+          "Preparación, apertura, entrada, operación central, liberación, cierre y registro."
+        ],
+        "answer": 3
+      },
+      {
+        "q": "¿Qué planeta rige el jueves?",
+        "options": [
+          "Júpiter.",
+          "Marte.",
+          "Mercurio.",
+          "Saturno."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "¿Qué afirmación sobre una baraja estándar de tarot es correcta?",
+        "options": [
+          "64 cartas: 22 Mayores y 42 Menores.",
+          "22 cartas en total.",
+          "78 cartas: 22 Mayores y 56 Menores; Rider-Waite-Smith se publicó por primera vez en 1909.",
+          "78 cartas diseñadas por Crowley en 1909."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "En el método de tres monedas del I Ching, ¿qué significa una suma de 9 (tres caras)?",
+        "options": [
+          "Yin viejo, línea partida cambiante.",
+          "Yang viejo, línea entera cambiante.",
+          "Yin joven, línea partida estable.",
+          "Tirada inválida."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "¿Cuál es la mejor explicación del vaivén del péndulo?",
+        "options": [
+          "El efecto ideomotor: ajustes musculares inconscientes guiados por la expectativa.",
+          "Campos magnéticos.",
+          "La Luna.",
+          "Un espíritu que responde."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "¿Cuál es el uso honesto de la adivinación en este curso?",
+        "options": [
+          "Un canal garantizado al futuro.",
+          "Un sustituto del consejo médico.",
+          "Una forma de leer mentes.",
+          "Reflexión estructurada y feedback sobre tu parte en una pregunta."
+        ],
+        "answer": 3
+      },
+      {
+        "q": "¿Cuáles son los tres movimientos del bucle central?",
+        "options": [
+          "Frase, gnosis, banishing.",
+          "Intención, acción, revisión.",
+          "Invocación, evocación, iluminación.",
+          "Preparación, centro, cierre."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "¿Qué tiene de malo explicar un fallo por «falta de fe»?",
+        "options": [
+          "Es la única explicación correcta.",
+          "Demuestra que el sigilo estaba mal.",
+          "Es infalsable y lleva a presión y culpa.",
+          "Está respaldado por ensayos controlados."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "¿Cuál es el primer paso del protocolo de crisis?",
+        "options": [
+          "Parar toda práctica al menos una semana, después anclarte y contactar a tu persona de confianza.",
+          "Hacer un banishing más fuerte.",
+          "Empezar un servidor nuevo.",
+          "Leer las cartas para pedir consejo."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "¿Cuál es la regla del curso sobre atacar la voluntad de otra persona?",
+        "options": [
+          "Permitido si lo divulgas.",
+          "Permitido con un servidor.",
+          "Permitido si la persona se lo merece.",
+          "Prohibido: trabaja tu propia parte, con consentimiento y ética."
+        ],
+        "answer": 3
+      },
+      {
+        "q": "¿Cuántas preguntas tiene el examen final y cuál es la nota mínima?",
+        "options": [
+          "10 preguntas, 50 %.",
+          "20 preguntas, 80 % (16 de 20).",
+          "50 preguntas, 90 %.",
+          "20 preguntas, 100 %."
+        ],
+        "answer": 1
+      }
+    ]
+  }
 }

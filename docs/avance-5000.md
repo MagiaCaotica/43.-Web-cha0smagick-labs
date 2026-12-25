@@ -1,6 +1,6 @@
 # Avance del plan $5.000/mes — tablero de porcentajes
 
-Actualizado: **2026-12-25** (tanda 5). Plan: `docs/plan-5000-apps-curso-2026-12-25.md`
+Actualizado: **2026-12-25** (tanda 6). Plan: `docs/plan-5000-apps-curso-2026-12-25.md`
 (**aprobado**). Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con
 evidencia (archivo/commit/comprobación), no de sensaciones.
 
@@ -9,11 +9,11 @@ evidencia (archivo/commit/comprobación), no de sensaciones.
 | Línea de trabajo | Peso | Avance | Estado |
 |---|---:|---:|---|
 | F — Fugas y cimientos (Fase 0 + F1–F10) | 25 % | **18 %** | En marcha; bloqueos del dueño en GSC y webhook |
-| C — Curso insignia Magia del Caos (C1–C11) | 30 % | **33 %** | Módulos 0–7 ES/EN + quizzes + workbook 84 pp |
+| C — Curso insignia Magia del Caos (C1–C11) | 30 % | **39 %** | **Curso completo**: 52/52 lecciones, 11 quizzes + final, workbook 107 pp |
 | A — Motor de apps (A1–A8) | 25 % | **0 %** | Pendiente Play Console |
 | H — Motor Hotmart (H1–H5) | 10 % | **0 %** | Pendiente |
 | D — Datos y medición | 10 % | **13 %** | DB lista; rutina sin registrar |
-| **TOTAL ponderado** | **100 %** | **16 %** | Tanda 5 de ~12 |
+| **TOTAL ponderado** | **100 %** | **17 %** | Tanda 6 de ~12 |
 
 > Método: avance de cada línea = media simple de sus tareas atómicas; global = suma
 > ponderada. Una tarea bloqueada por el dueño cuenta 0 hasta que se desbloquea.
@@ -50,10 +50,10 @@ evidencia (archivo/commit/comprobación), no de sensaciones.
 | ID | Tarea | % | Evidencia | Siguiente paso |
 |---|---|---:|---|---|
 | C1 | Waitlist / validación barata | 70 % | `books/chaos-magick-course.html` y `es/curso-magia-del-caos.html`; **vivo 200 y en sitemap**; CTA en 6 páginas top; captura en 5 herramientas top | Publicar post en Telegram + medir 7 días (meta ≥150 o ≥10 preventas) |
-| C2 | Currículo y fuentes | 92 % | `chaos-course/outline.json` (11 módulos, 52 lecciones); `chaos-course/sources.md`: bibliografía primaria, académica y psicológica + mapa de afirmaciones (cubre m0–m7; añadidas Jung 1952 y Wegner 2002); precisión histórica anotada (I Ching, tarot 1909, Futhark, sincronicidad) | Revisión independiente de método (occult/magia-caos) y tanda de erratas |
-| C3 | Contenido ES/EN | **77 %** | **Módulos 0–7 completos en ambos idiomas: 40/52 lecciones (80 textos)**, ~23.100 palabras EN + ~24.000 ES. M6: arquitectura del ritual, herramientas/altar/espacio, días y horas planetarias y luna, voz/silencio, sistema propio y ritual de grupo. M7: adivinación como feedback, tarot, I Ching (3 monedas), runas y péndulo (efecto ideomotor), sincronicidad/sesgos/calibración. Validador OK | Módulos 8–10 (12 lecciones × 2) |
-| C4 | Quizzes y examen | **67 %** | Quizzes m0–m7 EN/ES: **8/11** (80 preguntas por idioma), 4 opciones, respuesta rotada A–D, paridad EN/ES | Quizzes m8–m10; examen final (20 preguntas) |
-| C5 | Workbook PDF, figuras, plantillas | **55 %** | **Borrador PDF regenerado**: 84 páginas por idioma (módulos 0–7), portada, índice navegable, cajas de práctica/autochequeo; verificado (84 pp, texto extraíble). **4 figuras SVG** (`chaos-course/figures/`: rueda de sigilos, cuadrado de Saturno, 7 cuadrados planetarios, arquitectura del ritual) y **3 plantillas** (`templates/`: diario 10 campos, guion de ritual, hoja de servidor) | Completar 24 figuras y 18 plantillas; maquetación final |
+| C2 | Currículo y fuentes | **95 %** | `chaos-course/outline.json` (11 módulos, 52 lecciones); `chaos-course/sources.md` cubre m0–m10; añadidas Jung 1952, Wegner 2002 y Harkin et al. 2016; precisión histórica anotada | Revisión independiente de método (occult/magia-caos) y tanda de erratas |
+| C3 | Contenido ES/EN | **100 %** | **52/52 lecciones en ambos idiomas (104 textos)**, **~29.200 palabras EN + ~30.300 ES**. M8: bucle intención→acción→revisión, trabajo/dinero, relaciones y consentimiento, hábitos/creatividad/salud. M9: hipótesis y base rates, replicación/controles, diagnóstico y protocolo de crisis, ética/cultura/límites. M10: experimento de 30 días, sistema propio, enseñar/practicar con otros, examen final y cierre. Validador OK | Revisión independiente y corrección de erratas |
+| C4 | Quizzes y examen | **100 %** | **11/11 quizzes** (m0–m10, 10 preguntas cada uno) + **examen final de 20 preguntas**, en EN y ES (120 preguntas por idioma), 4 opciones, respuesta rotada A–D, paridad EN/ES validada | — |
+| C5 | Workbook PDF, figuras, plantillas | **65 %** | **Workbook completo: 107 páginas por idioma** (módulos 0–10), portada, índice navegable, cajas de práctica/autochequeo; verificado (107 pp). 4/24 figuras SVG y 3/18 plantillas | Completar figuras/plantillas restantes y auditoría visual final |
 | C6 | Landings finales del curso | 0 % | — | Sustituir waitlist por venta cuando esté completo |
 | C7 | Producto en Hotmart | 0 % | — | Producto, 52 lecciones, quizzes, certificado, afiliados 60 % |
 | C8 | Emails (waitlist, lanzamiento, post-compra) | 0 % | — | Secuencias ES/EN en MailerLite |
@@ -83,10 +83,10 @@ evidencia (archivo/commit/comprobación), no de sensaciones.
    reseña (A2).
 5. **Hotmart**: crear el producto del curso cuando el contenido esté listo (C7).
 
-## Próxima tanda (Tanda 6)
+## Próxima tanda (Tanda 7)
 
-- C3: módulos 8–10 ES/EN (magia aplicada, método experimental, maestría; 12 lecciones × 2 idiomas) → 52/52.
-- C4: quizzes m8–m10 ES/EN + **examen final de 20 preguntas** en ambos idiomas.
-- C5: completar figuras/plantillas restantes y regenerar el PDF final (módulos 0–10).
-- C6/C7: preparar la landing de venta definitiva (copy ES/EN) y el guion de carga en Hotmart para cuando el dueño abra la sesión.
-- F3/F2/F1: secuencia post-compra, bienvenida MailerLite, CTA en páginas ES top.
+- C6: landing de venta definitiva ES/EN (copy con las 4 etiquetas, programa, precio, garantía, FAQ, schema Course/Product, checkout cuando exista) desde el borrador waitlist.
+- C7: guion de carga en Hotmart (producto, 52 lecciones, quizzes, examen, certificado, afiliados 60 %) y preparación para cuando el dueño abra la sesión.
+- C5: figuras/plantillas restantes y auditoría visual del PDF (`media/book-visual-auditor`).
+- C10/C11: páginas legales/disclaimer y checklist de QA; F1/F2: CTA en páginas ES top y bienvenida MailerLite.
+- Revisión independiente de método y erratas (C2 al 100 %).

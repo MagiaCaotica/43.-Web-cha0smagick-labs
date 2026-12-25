@@ -93,6 +93,26 @@ def main() -> int:
                     errors.append(f"{lang} quiz m{quiz.get('m')}: respuesta correcta no rotada {dist}")
                 print(f"  quiz m{quiz.get('m')}: {len(qs)} preguntas, distribucion A/B/C/D {dist}")
 
+            fe = data.get("final_exam")
+            if fe:
+                fqs = fe.get("questions", [])
+                if len(fqs) != 20:
+                    errors.append(f"{lang} examen final: {len(fqs)} preguntas != 20")
+                dist = [0, 0, 0, 0]
+                for i, q in enumerate(fqs):
+                    if len(q.get("options", [])) != 4:
+                        errors.append(f"{lang} examen final q{i + 1}: no tiene 4 opciones")
+                    a = q.get("answer")
+                    if not isinstance(a, int) or not 0 <= a <= 3:
+                        errors.append(f"{lang} examen final q{i + 1}: answer invalido {a}")
+                    else:
+                        dist[a] += 1
+                    if len(set(q.get("options", []))) != len(q.get("options", [])):
+                        errors.append(f"{lang} examen final q{i + 1}: opciones duplicadas")
+                if min(dist) == 0:
+                    errors.append(f"{lang} examen final: respuesta correcta no rotada {dist}")
+                print(f"  examen final: {len(fqs)} preguntas, distribucion A/B/C/D {dist}")
+
     # Paridad de respuestas EN/ES
     q_en = json.loads((COURSE / "content" / "en" / "quiz-mc.json").read_text(encoding="utf-8"))
     q_es = json.loads((COURSE / "content" / "es" / "quiz-mc.json").read_text(encoding="utf-8"))
@@ -102,6 +122,11 @@ def main() -> int:
         for a, b in zip(q_en["quizzes"], q_es["quizzes"]):
             if [q["answer"] for q in a["questions"]] != [q["answer"] for q in b["questions"]]:
                 errors.append(f"quiz m{a['m']}: respuestas EN/ES no coinciden")
+    fe_en, fe_es = q_en.get("final_exam"), q_es.get("final_exam")
+    if (fe_en is None) != (fe_es is None):
+        errors.append("final_exam existe en un idioma y no en el otro")
+    elif fe_en and [q["answer"] for q in fe_en["questions"]] != [q["answer"] for q in fe_es["questions"]]:
+        errors.append("final_exam: respuestas EN/ES no coinciden")
 
     # Paridad de lecciones EN/ES
     for m in modules:

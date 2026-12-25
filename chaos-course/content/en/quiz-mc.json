@@ -849,6 +849,530 @@
           "answer": 3
         }
       ]
+    },
+    {
+      "m": 8,
+      "name": "Quiz 8 — Applied magick: life, work and money",
+      "questions": [
+        {
+          "q": "What are the three moves of the core loop?",
+          "options": [
+            "Statement, gnosis, banishing.",
+            "Intention, action, review.",
+            "Invocation, evocation, illumination.",
+            "Preparation, core, closing."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which set of findings supports the loop?",
+          "options": [
+            "Telepathy, precognition and psychokinesis.",
+            "Planetary hours, moon phases and kameas.",
+            "Specific goals, implementation intentions and progress monitoring.",
+            "Breath-holding, fasting and sleep deprivation."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Which is an honest money practice?",
+          "options": [
+            "When I get paid, I transfer 50 dollars to savings the same day.",
+            "I visualise a million dollars and wait.",
+            "I borrow money for a special altar.",
+            "I bet my savings on a sign."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which behaviour is explicitly excluded in work and money?",
+          "options": [
+            "Writing a weekly number.",
+            "Budgeting.",
+            "Asking a professional for financial advice.",
+            "Targeting a colleague's will or borrowing money for tools."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What is the right way to work on a relationship goal?",
+          "options": [
+            "Aim a sigil at the person until they change.",
+            "Work on your own behaviour, communication and boundaries; never target another's will.",
+            "Use a servitor to spy on them.",
+            "Ask a pendulum what they secretly think."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does habit research find about missing one day?",
+          "options": [
+            "The habit is permanently broken.",
+            "You must double the practice next day.",
+            "One missed day does not derail the habit; automaticity grows through repetition in a stable context over weeks.",
+            "Habits form in 24 hours."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is a hypersigil?",
+          "options": [
+            "A creative work treated as a sigil, with an intention written into the project.",
+            "A sigil with more than ten letters.",
+            "A sigil charged three times.",
+            "A sigil drawn on skin."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which statement is a health boundary of the course?",
+          "options": [
+            "A ritual can replace medication.",
+            "Readings can diagnose illness.",
+            "Symptoms are signs of magical progress.",
+            "No diagnosis or treatment; do not stop medication or therapy because of a practice; persistent problems go to a professional."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "How should a missed day in a 21-day habit experiment be treated?",
+          "options": [
+            "As a moral failure and a reason to quit.",
+            "As data: continue the next day.",
+            "As a sign the sigil failed.",
+            "As a reason to re-charge every day."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the purpose of the review in the loop?",
+          "options": [
+            "To add more goals.",
+            "To re-charge the sigil.",
+            "To compare the result with the pre-registered metric and write a verdict.",
+            "To repeat the divination."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "m": 9,
+      "name": "Quiz 9 — Experimental method and troubleshooting",
+      "questions": [
+        {
+          "q": "What makes a hypothesis falsifiable?",
+          "options": [
+            "There is an observable result that would count against it.",
+            "It cannot be tested.",
+            "It is supported by a testimonial.",
+            "It uses ancient words."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is a base rate?",
+          "options": [
+            "The price of a course.",
+            "The number of rituals per week.",
+            "How often the outcome happens without the working.",
+            "The highest quiz score."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does a control sigil test?",
+          "options": [
+            "Whether the paper is thick enough.",
+            "Whether attention alone, rather than the statement, explains the result.",
+            "Whether the moon is full.",
+            "Whether the practitioner believes."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why is '80% success from five trials' misleading?",
+          "options": [
+            "Because five is a sacred number.",
+            "Because percentages are forbidden.",
+            "Because it proves the method.",
+            "Because with n = 5, luck can easily produce five hits or five misses; the claim must stay modest."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What is wrong with explaining a miss as 'lack of faith'?",
+          "options": [
+            "It is unfalsifiable and leads to pressure and guilt.",
+            "It is the only correct explanation.",
+            "It proves the sigil was wrong.",
+            "It is supported by controlled trials."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the first step of the crisis protocol?",
+          "options": [
+            "Do a stronger banishing.",
+            "Start a new servitor.",
+            "Stop all practice for at least a week, then ground and contact your trusted person.",
+            "Read the cards for advice."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why use randomisation and sealed envelopes in a small experiment?",
+          "options": [
+            "To make the ritual more powerful.",
+            "To reduce expectancy effects and motivated selection of the 'real' sigil.",
+            "To hide the log from yourself.",
+            "To satisfy the planets."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which of these is one of the five ethical rules of the course?",
+          "options": [
+            "Always charge for teaching.",
+            "Never write anything down.",
+            "Convince others of your belief.",
+            "Consent, no harm, honesty, competence boundaries and exit."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What is the correct attitude to closed traditions?",
+          "options": [
+            "Take whatever you like.",
+            "Do not take from them; use open, documented and understood material.",
+            "Invent a lineage to justify it.",
+            "Sell their practices as your own."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which pair correctly separates what the method can and cannot do?",
+          "options": [
+            "Can predict the future; cannot write a log.",
+            "Can control others; cannot relax.",
+            "Can support attention, commitment and reflection; cannot change external events by magic or replace professionals.",
+            "Can cure illness; cannot improve habits."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "m": 10,
+      "name": "Quiz 10 — Mastery",
+      "questions": [
+        {
+          "q": "Which list contains the elements of the 30-day protocol?",
+          "options": [
+            "Ritual, banishing, invocation, evocation, divination.",
+            "Cost, price, coupon, refund, certificate.",
+            "Aim, hypothesis, baseline, working, daily action, weekly review, final audit.",
+            "Title, cover, index, glossary, bibliography."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How many times is the working done in the 30-day experiment?",
+          "options": [
+            "Once at the start; no re-charge.",
+            "Every day for 30 days.",
+            "Three times a week.",
+            "Whenever you feel doubt."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which evidence supports tracking the daily action?",
+          "options": [
+            "Meta-analysis showing progress monitoring promotes goal attainment (Harkin et al., 2016).",
+            "A trial showing sigils change the weather.",
+            "A survey of forum users.",
+            "The law of attraction."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What are the six choices of a personal system?",
+          "options": [
+            "Colour, scent, music, cloth, room, price.",
+            "Candles, cards, coins, runes, pendulum, incense.",
+            "Name, logo, fee, student list, secrecy, loyalty.",
+            "Meaning, construction, state, time, log, ethics."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "How long should you keep a personal system before changing one element?",
+          "options": [
+            "At least ten workings.",
+            "One day.",
+            "Never change anything.",
+            "Every session."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How should you describe a method you invented?",
+          "options": [
+            "As ancient lineage.",
+            "As revealed by a spirit.",
+            "As your own invention for your practice, not an ancient tradition.",
+            "As scientifically proven."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What should you teach before any practice?",
+          "options": [
+            "Only the advanced sigil methods.",
+            "The four labels, the three tests, the log, and safety/stop rules.",
+            "Only the history of Crowley.",
+            "Only the price list."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which of these must you refuse to teach?",
+          "options": [
+            "How to write an observable statement.",
+            "The closing routine.",
+            "The three tests.",
+            "Coercion or 'binding' others, breath-holding, promises of external results and medical advice."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What should you do if a participant becomes distressed during a group practice?",
+          "options": [
+            "Continue so the energy doesn't drop.",
+            "Ask them to feed a servitor to feel better.",
+            "Stop the practice, ground them, contact a trusted person, encourage professional help, call emergency services if there is immediate danger.",
+            "Diagnose them."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How many questions does the final exam have and what is the pass mark?",
+          "options": [
+            "10 questions, 50%.",
+            "20 questions, 80% (16 of 20).",
+            "50 questions, 90%.",
+            "20 questions, 100%."
+          ],
+          "answer": 1
+        }
+      ]
     }
-  ]
+  ],
+  "final_exam": {
+    "name": "Final exam — Chaos Magick: The Complete System",
+    "pass_mark": 0.8,
+    "questions": [
+      {
+        "q": "Which two 1978 books are the founding publications of chaos magick?",
+        "options": [
+          "The Book of Pleasure and The Book of the Law.",
+          "Liber Null and The Book of Results.",
+          "Liber Null and The Book of the Law.",
+          "The Book of Results and The Book of Pleasure."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What are the three tests a statement of intent must pass?",
+        "options": [
+          "Length, rhyme, secrecy.",
+          "Belief, intensity, repetition.",
+          "Price, date, signature.",
+          "Observable, agency, ethics and safety."
+        ],
+        "answer": 3
+      },
+      {
+        "q": "In the classical letter method, what is removed from a statement?",
+        "options": [
+          "Spaces, punctuation and repeated letters, keeping the first occurrence of each letter.",
+          "All consonants.",
+          "Only spaces.",
+          "Everything after the first word."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which square and magic constant correspond to Jupiter?",
+        "options": [
+          "3 × 3, constant 15.",
+          "5 × 5, constant 65.",
+          "4 × 4, constant 34.",
+          "9 × 9, constant 369."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What is the difference between inhibitory and excitatory gnosis?",
+        "options": [
+          "Inhibitory floods the senses; excitatory reduces input.",
+          "Inhibitory reduces input and thought; excitatory floods attention with one strong stimulus.",
+          "They are the same with two names.",
+          "Inhibitory is for adults only."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is a reasonable beginner charge protocol?",
+        "options": [
+          "6–8 minutes, focus 4–7/10, one mark, one release.",
+          "60 minutes holding the whole sentence.",
+          "Three charges a day until it feels right.",
+          "Until you feel a surge of energy."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What does \"forget\" mean after a sigil charge?",
+        "options": [
+          "Pretend nothing happened.",
+          "Delete the log.",
+          "Never think of the goal again this year.",
+          "Stop rehearsing and checking; look again only on the review date."
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which statement about servitors is correct?",
+        "options": [
+          "They must live forever to work.",
+          "They are proven independent beings.",
+          "They need a name, purpose, expiry, boundaries and retirement; they are a bounded construct, not an evidenced entity.",
+          "They require blood offerings."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What happens during a servitor feeding in this course?",
+        "options": [
+          "One hour of chanting.",
+          "20–30 seconds at a fixed time: look at the mark and state the task once.",
+          "A payment of money.",
+          "A daily group ritual."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which is the correct order of a ritual's six parts?",
+        "options": [
+          "Opening, core, preparation, release, entry, closing.",
+          "Preparation, entry, opening, core, closing, release.",
+          "Core, opening, preparation, release, entry, record.",
+          "Preparation, opening, entry, core operation, release, closing and record."
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which planet rules Thursday?",
+        "options": [
+          "Jupiter.",
+          "Mars.",
+          "Mercury.",
+          "Saturn."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which statement about a standard tarot deck is correct?",
+        "options": [
+          "64 cards: 22 Major and 42 Minor.",
+          "22 cards total.",
+          "78 cards: 22 Major and 56 Minor; Rider-Waite-Smith first published in 1909.",
+          "78 cards designed by Crowley in 1909."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "In the three-coin I Ching method, what does a sum of 9 (three heads) mean?",
+        "options": [
+          "Old yin, changing broken line.",
+          "Old yang, changing solid line.",
+          "Young yin, stable broken line.",
+          "Invalid toss."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is the best explanation for the pendulum's swings?",
+        "options": [
+          "The ideomotor effect: unconscious muscle adjustments guided by expectation.",
+          "Magnetic fields.",
+          "The Moon.",
+          "A spirit answering."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is the honest use of divination in this course?",
+        "options": [
+          "A guaranteed channel to the future.",
+          "A replacement for medical advice.",
+          "A way to read minds.",
+          "Structured reflection and feedback on your part in a question."
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What are the three moves of the core loop?",
+        "options": [
+          "Statement, gnosis, banishing.",
+          "Intention, action, review.",
+          "Invocation, evocation, illumination.",
+          "Preparation, core, closing."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is wrong with explaining a miss as \"lack of faith\"?",
+        "options": [
+          "It is the only correct explanation.",
+          "It proves the sigil was wrong.",
+          "It is unfalsifiable and leads to pressure and guilt.",
+          "It is supported by controlled trials."
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What is the first step of the crisis protocol?",
+        "options": [
+          "Stop all practice for at least a week, then ground and contact your trusted person.",
+          "Do a stronger banishing.",
+          "Start a new servitor.",
+          "Read the cards for advice."
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is the course's rule about targeting another person's will?",
+        "options": [
+          "Allowed if you disclose it.",
+          "Allowed with a servitor.",
+          "Allowed if the person deserves it.",
+          "Prohibited: work on your own part, with consent and ethics."
+        ],
+        "answer": 3
+      },
+      {
+        "q": "How many questions does the final exam have and what is the pass mark?",
+        "options": [
+          "10 questions, 50%.",
+          "20 questions, 80% (16 of 20).",
+          "50 questions, 90%.",
+          "20 questions, 100%."
+        ],
+        "answer": 1
+      }
+    ]
+  }
 }

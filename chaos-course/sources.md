@@ -1,6 +1,6 @@
 # Fuentes y mapa de evidencia — Chaos Magick: The Complete System
 
-Actualizado: 2026-12-25 (cubre módulos 0–7). Esta es la bibliografía de referencia del
+Actualizado: 2026-12-25 (cubre módulos 0–10, curso completo). Esta es la bibliografía de referencia del
 curso y la tabla que separa lo documentado, lo operativo, la evidencia y la conjetura.
 Se amplía con cada módulo nuevo.
 
@@ -66,6 +66,7 @@ operativo, no como taxonomía cerrada.
 | Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. *European Journal of Social Psychology*, 40(6), 998–1009 | La repetición en contexto estable forma hábitos a lo largo de semanas | 5-1, 5-2, 5-3 |
 | Jung, C. G. (1952). *Synchronicity: An Acausal Connecting Principle* | Origen del término «sincronicidad» (conjetura, no mecanismo demostrado) | 7-5 |
 | Wegner, D. M. (2002). *The Illusion of Conscious Will*. MIT Press | Efecto ideomotor y sentido de agencia; el péndulo como expectativa | 7-4 |
+| Harkin, B., Webb, T. L., Chang, B. P. I., Benn, Y., Chang, S., Sheeran, P., & Keren, A. (2016). Does monitoring goal progress promote goal attainment? A meta-analysis of the experimental evidence. *Psychological Bulletin*, 142(2), 198–229 | Monitorizar el progreso favorece la consecución de metas | 8-1, 8-2, 8-4, 10-1 |
 
 ## 4. Mapa de afirmaciones
 

@@ -10,10 +10,10 @@ chaos-course/
   outline.json            # 11 módulos (0–10), 52 lecciones, títulos ES/EN, slugs y quizzes
   README.md               # este archivo
   content/
-    en/m00.html ... m10.html   # lecciones EN (m00 y m01 escritos; resto pendiente)
-    es/m00.html ... m10.html   # edición española nativa (m00 y m01 escritos)
-    en/quiz-mc.json            # quizzes EN (m0 y m1 escritos, 10 preguntas cada uno)
-    es/quiz-mc.json            # quizzes ES (m0 y m1 escritos)
+    en/m00.html ... m10.html   # 52 lecciones EN completas
+    es/m00.html ... m10.html   # 52 lecciones ES completas (edición nativa)
+    en/quiz-mc.json            # quizzes m0–m10 (10 preguntas) + final_exam (20)
+    es/quiz-mc.json            # quizzes m0–m10 (10 preguntas) + final_exam (20)
   sources.md              # bibliografia, evidencia psicologica y mapa de afirmaciones (m0-m3)
   figures/*.svg           # 24 figuras (pendiente)
   templates/              # 18 plantillas del cuaderno (pendiente)
@@ -38,10 +38,10 @@ Validación: `python scripts/content/validate-course.py` (marcadores, palabras p
 |---|---|
 | `outline.json` | 11 módulos / 52 lecciones validados |
 | Landings waitlist EN/ES | `books/chaos-magick-course.html`, `es/curso-magia-del-caos.html` (vivas 200 + sitemap) |
-| Contenido de lecciones | **40 / 52** escritas en ES y EN (módulos 0–7); 12 pendientes (m8–m10) |
-| Quizzes | **8 / 11** (m0–m7, 10 preguntas, 4 opciones, respuesta rotada A–D) + examen final pendiente |
-| Fuentes y evidencia | `chaos-course/sources.md` (bibliografía primaria, académica y psicológica + mapa de afirmaciones) |
+| Contenido de lecciones | **52 / 52** escritas en ES y EN (11 módulos, 0–10); ~29.200 palabras EN + ~30.300 ES |
+| Quizzes | **11 / 11** (m0–m10, 10 preguntas, 4 opciones, respuesta rotada A–D) + **examen final de 20 preguntas** (80 % para aprobar), EN/ES |
+| Fuentes y evidencia | `chaos-course/sources.md` (bibliografía primaria, académica y psicológica + mapa de afirmaciones; cubre m0–m10) |
 | Figuras SVG | 4 de 24 (`chaos-course/figures/`: rueda de sigilos, cuadrado de Saturno, 7 cuadrados, arquitectura del ritual; `scripts/content/gen-chaos-figures.py`) |
 | Plantillas | 3 de 18 (`chaos-course/templates/`: diario de 10 campos, guion de ritual, hoja de servidor) |
-| Workbook PDF | **borrador 84 páginas** por idioma: `chaos-course/output/CHAOS-MAGICK-WORKBOOK-EN.pdf` y `-ES.pdf`, módulos 0–7 (`scripts/build-chaos-course-pdf.py`) |
+| Workbook PDF | **borrador completo 107 páginas** por idioma: `chaos-course/output/CHAOS-MAGICK-WORKBOOK-EN.pdf` y `-ES.pdf`, módulos 0–10 (`scripts/build-chaos-course-pdf.py`) |
 | Hotmart | pendiente (producto, quizzes, certificado, afiliados 60 %) |
