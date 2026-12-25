@@ -14,13 +14,13 @@
 
 ## Bloque 0 — Verificación de lo ya hecho en la tanda 8 (repo)
 
-- [ ] **0.1** `python scripts/content/validate-course.py` → `OK: curso valido`.
-- [ ] **0.2** `python scripts/content/gen-chaos-figures.py` → 24 SVG en `chaos-course/figures/`.
-- [ ] **0.3** `python scripts/content/add-waitlist-cta-es.py` → 4 páginas ES con bloque y
-      formulario `I95d94` (idempotente: segunda pasada `changed=0`).
-- [ ] **0.4** Commit y push; comprobar en vivo
-      `https://cha0smagicklabs.com/es/tools/iching.html` contiene `cm-waitlist-cta-es:start`
-      y `ml-embedded`. Evidencia en `docs/avance-5000.md`.
+- [x] **0.1** `python scripts/content/validate-course.py` → `OK: curso valido` (25-dic).
+- [x] **0.2** `python scripts/content/gen-chaos-figures.py` → 24 SVG en `chaos-course/figures/` (25-dic).
+- [x] **0.3** `python scripts/content/add-waitlist-cta-es.py` → 4 páginas ES con bloque y
+      formulario `I95d94` (idempotente: segunda pasada `changed=0`; commit `c2851bf3`).
+- [x] **0.4** Commit y push (`c2851bf3`); verificado en vivo 25-dic:
+      `https://cha0smagicklabs.com/es/tools/iching.html` contiene `cm-waitlist-cta-es:start`,
+      `ml-embedded` y el script universal. Evidencia en `docs/avance-5000.md`.
 
 ---
 
