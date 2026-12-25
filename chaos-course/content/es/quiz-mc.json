@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "pass_mark": 0.8,
+  "quizzes": [
+    {
+      "m": 0,
+      "name": "Cuestionario 0 — Start Here",
+      "questions": [
+        {
+          "q": "¿Cuáles son las tres partes de cada lección?",
+          "options": [
+            "Lectura, práctica y pregunta de cuestionario.",
+            "Vídeo, examen y certificado.",
+            "Frase, carga y banishing.",
+            "Plegaria, ofrenda y gratitud."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué hay que escribir antes de la sesión y no después?",
+          "options": [
+            "El veredicto final.",
+            "La lista de confusores.",
+            "Las respuestas del módulo siguiente.",
+            "La fecha de revisión y el resultado observable."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Qué significa la etiqueta MODELO OPERATIVO?",
+          "options": [
+            "Una descripción que hace utilizable el procedimiento, no una afirmación sobre cómo funciona el universo.",
+            "Un hallazgo demostrado por ensayos controlados.",
+            "Una metáfora sin uso práctico.",
+            "Una creencia que no se puede cuestionar."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué es un base rate?",
+          "options": [
+            "El precio medio de un curso.",
+            "El número de rituales que haces por semana.",
+            "Con qué frecuencia ocurre el acontecimiento sin ningún ritual.",
+            "La puntuación más alta de un cuestionario."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Cuál de estos es un límite duro del curso?",
+          "options": [
+            "Solo puedes practicar los miércoles.",
+            "Debes comprar una baraja antes del módulo 2.",
+            "Debes contar tus sigilos a otras personas.",
+            "No atacar la voluntad ni el consentimiento de otra persona."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Qué haces primero si una sesión va mal y no hay riesgo inmediato?",
+          "options": [
+            "Repetir la sesión con más fuerza.",
+            "Detenerte, volver a la actividad ordinaria, escribir a tu persona de confianza y anotar lo ocurrido.",
+            "Dormir inmediatamente.",
+            "Borrar el diario."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué dice el curso sobre que un ritual cambie acontecimientos externos por medios mágicos?",
+          "options": [
+            "Está demostrado por ensayos revisados.",
+            "Es lo único que enseña el curso.",
+            "Ningún ensayo controlado lo ha mostrado, así que el curso no lo promete.",
+            "Depende de la fase de la luna."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Por qué el diario escrito es la herramienta central?",
+          "options": [
+            "Hace visible el sesgo y pre-registra la intención antes del resultado.",
+            "Garantiza que el resultado ocurra.",
+            "Sustituye la necesidad de actuar en la vida ordinaria.",
+            "Demuestra que el practicante es especial."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuál de estas es una contraindicación que pide hablar antes con un clínico?",
+          "options": [
+            "Te gusta el color negro.",
+            "Tienes un cuaderno.",
+            "Has leído tres libros.",
+            "Antecedentes de psicosis o episodios maníacos."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Cuándo puedes empezar el módulo 1?",
+          "options": [
+            "Antes de que exista la tarjeta de seguridad.",
+            "Después de comprar todas las herramientas mencionadas.",
+            "Después de escribir tu tarjeta de seguridad y la primera entrada del diario.",
+            "Solo después del examen final."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "m": 1,
+      "name": "Cuestionario 1 — Fundamentos y mapa",
+      "questions": [
+        {
+          "q": "¿Qué dos libros publicados en 1978 son las publicaciones fundacionales de la magia del caos?",
+          "options": [
+            "The Book of Pleasure y The Book of the Law.",
+            "Liber Null y The Book of the Law.",
+            "Liber Null y The Book of Results.",
+            "The Book of Results y The Book of Pleasure."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué publicó Austin Osman Spare en 1913?",
+          "options": [
+            "The Book of Pleasure (Self-Love): The Psychology of Ecstasy.",
+            "Liber Null.",
+            "The Book of Results.",
+            "The Book of the Law."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Qué significa IOT?",
+          "options": [
+            "Inner Order of Transcendence.",
+            "Illuminates of Thanateros.",
+            "Institute of Occult Technology.",
+            "Order of the Axe and Candle."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué muestra la historia de la magia del caos?",
+          "options": [
+            "Que es una tradición de miles de años.",
+            "Que la reveló un único profeta.",
+            "Que sus métodos nunca han cambiado.",
+            "Que es una corriente reciente con fundadores con nombre, publicada por primera vez en 1978."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Cuál es el estatus de atribuir «Nada es verdad, todo está permitido» a Hassan-i Sabbah?",
+          "options": [
+            "Está documentado en una fuente primaria medieval.",
+            "Es leyenda: no hay cita documentada.",
+            "Lo escribió Austin Osman Spare.",
+            "Es una cita de Liber Null analizada en el manuscrito original."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué efecto psicológico con evidencia respalda que la creencia cambia al operador?",
+          "options": [
+            "Telepatía entre miembros de la misma orden.",
+            "La ley de la atracción.",
+            "Los efectos de expectativa y placebo sobre la experiencia y el rendimiento.",
+            "El entrelazamiento cuántico de pensamientos."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "¿Qué es Kia en este curso?",
+          "options": [
+            "Una palabra funcional para la conciencia profunda detrás del yo cotidiano; no un órgano medible ni un dios.",
+            "Un dios que responde plegarias.",
+            "Un órgano del cerebro medido por resonancia.",
+            "El nombre del libro de Sherwin de 1978."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "¿Cuál es la diferencia entre gnosis inhibitoria y excitatoria?",
+          "options": [
+            "La inhibitoria inunda los sentidos; la excitatoria reduce la entrada.",
+            "La inhibitoria es solo para adultos; la excitatoria solo para principiantes.",
+            "Las dos son lo mismo con dos nombres.",
+            "La inhibitoria reduce la entrada y el pensamiento; la excitatoria inunda la atención con un estímulo fuerte."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "¿Por qué cada práctica del curso termina con una acción ordinaria?",
+          "options": [
+            "Para imitar una regla ritual antigua.",
+            "Porque las intenciones de implementación («cuando X, haré Y») mejoran de forma fiable el cumplimiento.",
+            "Para alargar la sesión.",
+            "Porque los rituales solo funcionan los miércoles."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "¿Qué fuente es mejor para fechas e influencias en la historia de la magia del caos?",
+          "options": [
+            "Publicaciones anónimas en redes sociales.",
+            "El testimonio de un practicante satisfecho.",
+            "Estudios académicos del esoterismo y textos primarios fechados.",
+            "Una página de venta de 2026."
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}

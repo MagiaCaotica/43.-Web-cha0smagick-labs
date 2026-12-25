@@ -10,13 +10,16 @@ chaos-course/
   outline.json            # 11 módulos (0–10), 52 lecciones, títulos ES/EN, slugs y quizzes
   README.md               # este archivo
   content/
-    en/m00.html ... m10.html   # una lección por bloque <section id="..."> (pendiente)
-    es/m00.html ... m10.html   # edición española nativa (pendiente)
-    en/quiz-mc.json            # 11 quizzes + examen final (pendiente)
-    es/quiz-mc.json
+    en/m00.html ... m10.html   # lecciones EN (m00 y m01 escritos; resto pendiente)
+    es/m00.html ... m10.html   # edición española nativa (m00 y m01 escritos)
+    en/quiz-mc.json            # quizzes EN (m0 y m1 escritos, 10 preguntas cada uno)
+    es/quiz-mc.json            # quizzes ES (m0 y m1 escritos)
   figures/*.svg           # 24 figuras (pendiente)
   templates/              # 18 plantillas del cuaderno (pendiente)
 ```
+
+Validación: `python scripts/content/validate-course.py` (marcadores, palabras por lección,
+10 preguntas por quiz, 4 opciones, respuesta rotada, paridad EN/ES, 0 `U+FFFD`).
 
 ## Reglas de contenido
 
@@ -33,8 +36,8 @@ chaos-course/
 | Bloque | Estado |
 |---|---|
 | `outline.json` | 11 módulos / 52 lecciones validados |
-| Landings waitlist EN/ES | `books/chaos-magick-course.html`, `es/curso-magia-del-caos.html` |
-| Contenido de lecciones | 0 / 52 (ES y EN pendientes) |
-| Quizzes | 0 / 11 + final |
+| Landings waitlist EN/ES | `books/chaos-magick-course.html`, `es/curso-magia-del-caos.html` (vivas 200 + sitemap) |
+| Contenido de lecciones | **8 / 52** escritas en ES y EN (módulos 0 y 1); 44 pendientes |
+| Quizzes | **2 / 11** (m0 y m1, 10 preguntas, 4 opciones, respuesta rotada A–D) + examen final pendiente |
 | Workbook PDF | pendiente (`scripts/build-chaos-course-pdf.py`) |
 | Hotmart | pendiente (producto, quizzes, certificado, afiliados 60 %) |

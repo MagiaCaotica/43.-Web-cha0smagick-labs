@@ -29,7 +29,7 @@
       "title_en": "Foundations and map",
       "title_es": "Fundamentos y mapa del territorio",
       "lessons": [
-        {"id": "m01l1", "slug": "before-chaos-magick-spare-occ-iot", "en": "Before chaos magick: Spare, the OCC and the IOT", "es": "Antes de la magia del caos: Spare, el OCC y el IOT"},
+        {"id": "m01l1", "slug": "before-chaos-magick-spare-70s-iot", "en": "Before chaos magick: Spare, the 1970s scene and the IOT", "es": "Antes de la magia del caos: Spare, la escena de los 70 y el IOT"},
         {"id": "m01l2", "slug": "nothing-is-true-five-generations", "en": "Nothing is true, everything is permitted: the five generations", "es": "Nada es verdad, todo está permitido: las cinco generaciones"},
         {"id": "m01l3", "slug": "kia-psyche-and-the-model-of-the-mind", "en": "Kia, psyche and the model of the mind", "es": "Kia, psique y el modelo de la mente"},
         {"id": "m01l4", "slug": "gnosis-paradigm-and-belief-as-a-tool", "en": "Gnosis, paradigm and belief as a tool", "es": "Gnosis, paradigma y la creencia como herramienta"},
@@ -164,12 +164,14 @@
     }
   ],
   "content_status": {
-    "written_modules": 0,
+    "written_modules": 2,
+    "written_modules_list": ["m00", "m01"],
     "reviewed_modules": 0,
-    "quizzes_written": 0,
+    "quizzes_written": 2,
+    "quizzes_written_list": ["m00", "m01"],
     "workbook_pdf": false,
     "landing_en": true,
     "landing_es": true,
-    "waitlist_live": false
+    "waitlist_live": true
   }
 }

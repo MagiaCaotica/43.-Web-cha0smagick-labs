@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "pass_mark": 0.8,
+  "quizzes": [
+    {
+      "m": 0,
+      "name": "Quiz 0 — Start Here",
+      "questions": [
+        {
+          "q": "What are the three parts of every lesson?",
+          "options": [
+            "Reading, practice, quiz item.",
+            "Video, exam, certificate.",
+            "Statement, charging, banishing.",
+            "Prayer, offering, gratitude."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What must be written before the session, not after?",
+          "options": [
+            "The final verdict.",
+            "The list of confounders.",
+            "The next module's answers.",
+            "The review date and the observable result."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What does the label OPERATIONAL MODEL mean?",
+          "options": [
+            "A description that makes the procedure usable, not a claim about how the universe works.",
+            "A finding proven by controlled trials.",
+            "A metaphor with no practical use.",
+            "A belief that cannot be questioned."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is a base rate?",
+          "options": [
+            "The average price of a course.",
+            "The number of rituals you do per week.",
+            "How often the event happens without any ritual.",
+            "The highest score in a quiz."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Which of these is a hard limit of the course?",
+          "options": [
+            "You may only practise on Wednesdays.",
+            "You must buy a tarot deck before module 2.",
+            "You must tell other people about your sigils.",
+            "Do not target another person's will or consent."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What is the first thing to do if a session goes wrong and there is no immediate risk?",
+          "options": [
+            "Repeat the session harder.",
+            "Stop, return to ordinary activity, contact your trusted person and write what happened.",
+            "Go to sleep immediately.",
+            "Delete the log."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does the course say about a ritual changing external events by magical means?",
+          "options": [
+            "It is proven by peer-reviewed trials.",
+            "It is the only thing the course teaches.",
+            "No controlled trial has shown it, so the course does not promise it.",
+            "It depends on the phase of the moon."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why is the written log the core tool?",
+          "options": [
+            "It makes bias visible and pre-registers the intention before the outcome.",
+            "It guarantees that the result will happen.",
+            "It replaces the need to act in ordinary life.",
+            "It proves that the practitioner is chosen."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which of these is a contraindication that calls for talking to a clinician first?",
+          "options": [
+            "You like the colour black.",
+            "You have a notebook.",
+            "You have read three books.",
+            "A history of psychosis or manic episodes."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "When should you start Module 1?",
+          "options": [
+            "Before the safety card exists.",
+            "After buying every tool mentioned.",
+            "After writing your safety card and first log entry.",
+            "Only after the final exam."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "m": 1,
+      "name": "Quiz 1 — Foundations and map",
+      "questions": [
+        {
+          "q": "Which two books published in 1978 are the founding publications of chaos magick?",
+          "options": [
+            "The Book of Pleasure and The Book of the Law.",
+            "Liber Null and The Book of the Law.",
+            "Liber Null and The Book of Results.",
+            "The Book of Results and The Book of Pleasure."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What did Austin Osman Spare publish in 1913?",
+          "options": [
+            "The Book of Pleasure (Self-Love): The Psychology of Ecstasy.",
+            "Liber Null.",
+            "The Book of Results.",
+            "The Book of the Law."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does IOT stand for?",
+          "options": [
+            "Inner Order of Transcendence.",
+            "Illuminates of Thanateros.",
+            "Institute of Occult Technology.",
+            "Order of the Axe and Candle."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does the history of chaos magick show?",
+          "options": [
+            "That it is a tradition thousands of years old.",
+            "That it was revealed by a single prophet.",
+            "That its methods have never changed.",
+            "That it is a recent current with named founders, first published in 1978."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "What is the status of attributing \"Nothing is true, everything is permitted\" to Hassan-i Sabbah?",
+          "options": [
+            "It is documented in a medieval primary source.",
+            "It is a legend: there is no documented quotation.",
+            "It was written by Austin Osman Spare.",
+            "It is a quote from Liber Null and documented in the original manuscript."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which evidenced psychological effect supports the idea that belief changes the operator?",
+          "options": [
+            "Telepathy between members of the same order.",
+            "The law of attraction.",
+            "Expectancy and placebo effects on experience and performance.",
+            "Quantum entanglement of thoughts."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is Kia in this course?",
+          "options": [
+            "A functional word for the deep awareness behind the everyday self; not a measurable organ or a god.",
+            "A god that answers prayers.",
+            "An organ in the brain measured by MRI.",
+            "The name of the 1978 book by Sherwin."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the difference between inhibitory and excitatory gnosis?",
+          "options": [
+            "Inhibitory floods the senses; excitatory reduces input.",
+            "Inhibitory is only for adults; excitatory is only for beginners.",
+            "Both are the same thing with two names.",
+            "Inhibitory reduces input and thought; excitatory floods attention with one strong stimulus."
+          ],
+          "answer": 3
+        },
+        {
+          "q": "Why does every practice in the course end with an ordinary action?",
+          "options": [
+            "To imitate an ancient ritual rule.",
+            "Because implementation intentions (\"when X, I will do Y\") reliably improve follow-through.",
+            "To make the session longer.",
+            "Because rituals only work on Wednesdays."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which source is best for dates and influences in the history of chaos magick?",
+          "options": [
+            "Anonymous social media posts.",
+            "A testimonial from one satisfied practitioner.",
+            "Academic studies of esotericism and dated primary texts.",
+            "A 2026 sales page."
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}
