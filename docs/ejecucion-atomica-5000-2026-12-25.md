@@ -169,6 +169,8 @@ Crear en `chaos-course/templates/` (EN/ES en el mismo archivo, como las existent
       top 6 apps (build fuera del repo). Medir ≥10 reseñas nuevas en 30 días.
 - [ ] **F7** CTR SEO: las 12 consultas a tiro y las 27 páginas con ≥90 impresiones y 0 clics
       (title/meta/respuesta directa); medir 14/28 días (objetivo CTR 28d ≥2,5 %).
+      (Hecho 25-dic: `docs/f7-ctr-rescue-2026-12-25.md`; 26/26 páginas con Quick answer, 15
+      añadidas; 12 consultas mapeadas. Pendiente: medir 14/28 días con GSC — dueño.)
 - [ ] **F8** Reach/Telegram: rutina semanal (lunes Reddit/X + 3–5 respuestas; viernes rank
       ASO), 2 posts/semana con UTM durante 4 semanas; registro en `docs/reach-leads-*.md`.
 - [ ] **F9** Hotmart: corregir Blueprint/categoría/order bump; 20 microafiliados invitados,
@@ -188,8 +190,12 @@ Crear en `chaos-course/templates/` (EN/ES en el mismo archivo, como las existent
 - [ ] **A4** Precio y promociones: ver F10; calendario honesto; códigos promo Play.
 - [ ] **A5** Herramientas → app: top 20 herramientas + 20 nuevas con CTA UTM a la app;
       objetivo `app_store_click` ≥200/mes.
+      (Hecho 25-dic: 76/76 herramientas con enlace directo a Play + UTM, clic trackeado en
+      `analytics-bridge.js`; falta medir el objetivo en GA4 y las 20 nuevas.)
 - [ ] **A6** Distribución: Reach semanal, 20 creadores/YouTube/TikTok contactados, ≥1 reseña
       externa/mes.
+      (Borrador 25-dic: `docs/a6-creators-outreach-2026-12-25.md`, 20 slots + mensaje EN/ES.)
+
 - [ ] **A7** Anuncios solo con gate: Google App campaign 100 $ en 1 app/1 país si CVR web >4 %
       y CAC < 30 % del neto.
 - [ ] **A8** CRO fichas de app: CTA a Play, comparativas, FAQ; tasa ficha→clic Play ≥4 %.
