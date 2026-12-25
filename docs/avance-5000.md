@@ -10,12 +10,12 @@ Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con evidencia
 
 | Línea de trabajo | Peso | Avance | Estado |
 |---|---:|---:|---|
-| F — Fugas y cimientos (Fase 0 + F1–F10) | 25 % | **20 %** | F1 ES vivo (4 tools); bloqueos del dueño en GSC y webhook |
+| F — Fugas y cimientos (Fase 0 + F1–F10) | 25 % | **24 %** | F1 completo y vivo (4 tools ES + `es/index.html`); bloqueos del dueño en GSC y webhook |
 | C — Curso insignia Magia del Caos (C1–C11) | 30 % | **75 %** | 18/18 plantillas, 24/24 figuras, PDF 107 pp revisado, erratas y método revisados (`reviewed_modules: 11`), legal revisado, emails/lanzamiento escritos; falta Hotmart |
 | A — Motor de apps (A1–A8) | 25 % | **0 %** | Pendiente Play Console |
 | H — Motor Hotmart (H1–H5) | 10 % | **0 %** | Pendiente |
 | D — Datos y medición | 10 % | **13 %** | DB lista; rutina sin registrar |
-| **TOTAL ponderado** | **100 %** | **29 %** | Tanda 8 de ~12 |
+| **TOTAL ponderado** | **100 %** | **30 %** | Tanda 8 de ~12 |
 
 > Método: avance de cada línea = media simple de sus tareas atómicas; global = suma
 > ponderada. Una tarea bloqueada por el dueño cuenta 0 hasta que se desbloquea.
@@ -36,7 +36,7 @@ Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con evidencia
 
 | ID | Fuga / tarea | % | Evidencia | Siguiente paso |
 |---|---|---:|---|---|
-| F1 | Cursos en páginas top | 60 % | Bloque CTA waitlist en 6 páginas top EN + 4 páginas ES top (`es/tools/iching.html`, `sigil-generator.html`, `rune-drawer.html`, `lunar-phase.html`, commit `c2851bf3`, vivo 25-dic); EN vivo en `how-to-charge-sigil-correctly` | CTA del curso final cuando abra checkout; valorar mención en `es/index.html` |
+| F1 | Cursos en páginas top | **100 %** | CTA waitlist en 6 páginas top EN + 4 páginas ES top (commit `c2851bf3`); bloque y enlace al curso en `es/index.html` sin tocar el formulario `I95d94`; verificado en vivo 25-dic: `es/curso-magia-del-caos.html` (reembolso ES) y `/es/` (enlace al curso) | CTA de compra cuando exista checkout (Bloque 2) |
 | F2 | Captura de correo | 60 % | Form MailerLite EN (`UOlyYH`) en 5 páginas top + **5 herramientas top** (`scripts/content/add-tools-capture.py`: astrology-sign-calculator, spell-builder, full-birth-chart, viking-runes, iching-changing-lines; **vivo verificado** en astrology-sign-calculator: bloque + ml-embedded + script universal) + waitlist EN; ES (`I95d94`) en waitlist ES. MailerLite vivo: 15 activos (12 EN + 3 ES) | Activar secuencia `quickstart-to-buyer`, SPF/DKIM, medir 30 días (meta ≥100) |
 | F3 | Bucle post-compra (reseña + upsell) | 0 % | — | Activar `post-purchase-upsell.json`, escribir a los 10 compradores |
 | F4 | Webhook vivo (compra en GA4) | 0 % | — | Depende de 0.3 |

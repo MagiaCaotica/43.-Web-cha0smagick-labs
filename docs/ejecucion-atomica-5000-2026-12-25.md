@@ -152,7 +152,7 @@ Crear en `chaos-course/templates/` (EN/ES en el mismo archivo, como las existent
 
 ## Bloque 4 — Fugas verificadas restantes (F1–F10)
 
-- [ ] **F1** CTA de curso en páginas ES top: hecho en `es/tools/iching.html`,
+- [x] **F1** CTA de curso en páginas ES top: hecho en `es/tools/iching.html`,
       `es/tools/sigil-generator.html`, `es/tools/rune-drawer.html`, `es/tools/lunar-phase.html`
       (verificar en vivo); añadir mención/enlace en `es/index.html` si cabe sin romper el form.
 - [ ] **F2** Activación de secuencia `quickstart-to-buyer` en MailerLite `[D]`; SPF/DKIM;
