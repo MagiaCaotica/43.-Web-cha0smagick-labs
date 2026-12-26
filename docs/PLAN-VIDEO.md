@@ -341,8 +341,8 @@ historia (lo que alguien hace con ella), no como oferta al final.
 - **Capturas reales:** disponibles en `D:\1. APPS ANDROID\_TikTok_Shorts\` (12 vídeos S1
   renderizados) y en `D:\arreglar todo\remotion-lab\public\<app>-s1\{raw,stills}` (scrcpy
   1080×2400). No hace falta dispositivo para el montaje.
-- **Pendiente:** S2–S4 (3 conceptos/semana), medir clics/ventas a 7/14/28 días con las
-  tablas de §4.2, y decidir día 28.
+- **Pendiente:** S2–S4 (3 conceptos/semana), medir clics/ventas a 7/14/28 días con las tablas de §4.2, y decidir día 28.
+- **S2 producida (26-dic, pendiente de publicar 3–9 ene):** `btl-goetia-registro` (Goetia, 26,2 s), `btl-noctem-registro` (NOCTEM, 28,4 s) y `btl-psi-azar` (PSI GYM, 29,7 s); b-roll reutilizado de S1 (0 créditos nuevos); captions y textos por canal en `output/s2-publish.md`; registro en `content-calendar/video-shorts-s2-2027-01.json`.
 
 ---
 

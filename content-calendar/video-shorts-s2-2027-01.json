@@ -1,0 +1,36 @@
+{
+  "campaign": "app_v1",
+  "window": "S2 · 2027-01-03 a 2027-01-09",
+  "status": "producidos y con QA; pendientes de publicar en su ventana S2",
+  "rule": "deep dive + venta BTL; 9:16 vertical; IG Recortar→Original + etiqueta de IA",
+  "broll": "reutilizado de S1 (0 créditos nuevos)",
+  "shorts": [
+    {
+      "slug": "btl-goetia-registro",
+      "app": "Arcana Goetia (Grimoire Goetia)",
+      "package": "com.cha0smagick.sigilgeneratorfinal",
+      "redirect": "/go/goetia-app",
+      "duration_s": 26.2,
+      "status": "producido",
+      "publications": {}
+    },
+    {
+      "slug": "btl-noctem-registro",
+      "app": "NOCTEM",
+      "package": "com.cha0smagicklabs.noctemapp",
+      "redirect": "/go/noctem-app",
+      "duration_s": 28.4,
+      "status": "producido",
+      "publications": {}
+    },
+    {
+      "slug": "btl-psi-azar",
+      "app": "PSI GYM",
+      "package": "com.cha0smagicklabs.zenercards",
+      "redirect": "/go/psi-app",
+      "duration_s": 29.7,
+      "status": "producido",
+      "publications": {}
+    }
+  ]
+}
