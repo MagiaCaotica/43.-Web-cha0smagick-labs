@@ -140,6 +140,9 @@ Crear en `chaos-course/templates/` (EN/ES en el mismo archivo, como las existent
 
 - [ ] **3.2.1 `[D]`** Activar secuencia waitlist en MailerLite (o crear grupo + automatización
       con API si es posible) y comprobar SPF/DKIM/DMARC del dominio de envío.
+      (25-dic: comprobado — sin SPF, sin DKIM, sin DMARC; MailerLite «No Authenticated
+      domain»; API lista grupos/automatizaciones pero no crea automatizaciones. Ver
+      `docs/mailerlite-dominio-2026-12-25.md`.)
 - [ ] **3.2.2 `[D]`** Activar secuencia post-compra y tag de comprador (webhook Hotmart o
       automatización nativa).
 - [ ] **3.2.3 `[D]`** Publicar anuncio de waitlist/lanzamiento en Telegram y X; registrar
@@ -157,6 +160,8 @@ Crear en `chaos-course/templates/` (EN/ES en el mismo archivo, como las existent
       (verificar en vivo); añadir mención/enlace en `es/index.html` si cabe sin romper el form.
 - [ ] **F2** Activación de secuencia `quickstart-to-buyer` en MailerLite `[D]`; SPF/DKIM;
       medir de 15 a ≥100 suscriptores en 30 días.
+      (25-dic: DNS sin SPF/DKIM/DMARC y «No Authenticated domain»; ver
+      `docs/mailerlite-dominio-2026-12-25.md`.)
 - [ ] **F3** Enviar texto de `email-sequences/review-request.md` + post-compra a los 10
       compradores Hotmart `[D]`; ≥5 reseñas nuevas.
 - [ ] **F4** Webhook Hotmart → GA4/MailerLite `[D]`: añadir `HOTMART_WEBHOOK_SECRET`,

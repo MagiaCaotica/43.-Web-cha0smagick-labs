@@ -117,6 +117,15 @@ Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con evidencia
 - **D1 (semana 1 de 4)**: `ingest.py --summary` ejecutado 25-dic; `data/cha0smagick.db` con
   3 filas en `ingested_runs`; ingresos netos del último mes con datos (nov-2026): Play 115,45 $
   + Hotmart 8,90 $ = 124,35 $.
+- **MailerLite / DNS (25-dic)**: comprobado con API y DNS-over-HTTPS: el dominio **no tiene
+  SPF, ni DKIM (`litesrv._domainkey` NXDOMAIN), ni DMARC**, y MailerLite marca «No
+  Authenticated domain»; solo existen los 2 grupos de lead magnet (13 EN + 3 ES) y 2
+  automatizaciones de lead magnet; no hay automatización del curso. Detalle y pasos en
+  `docs/mailerlite-dominio-2026-12-25.md`. Bloqueado en el DNS del dueño.
+- **Hotmart afiliados (reintento 25-dic)**: `/affiliation-setup/settings` sigue en «Program
+  deactivated»; «Reactivate now» no cambia el estado (sin error de consola). Order Bump:
+  el constructor `custom-checkout.hotmart.com` exige crear una página de checkout nueva; no
+  se configura para no tocar el checkout activo sin decisión del dueño.
 - **Hotmart (25-dic, sesión del dueño en BrowserOS neo)**: productos EN `9422031` y ES
   `9422942` creados, cargados (11 módulos / 52 lecciones / 11 quizzes / examen 20 /
   certificado), aprobados y en Active Sales; checkouts `pay.hotmart.com/M109191134U` y
