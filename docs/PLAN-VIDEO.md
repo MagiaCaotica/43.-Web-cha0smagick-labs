@@ -157,6 +157,12 @@ animar los ganchos. **No sustituyen las capturas reales** (regla 70% pantalla re
 los planos `[IA]`/`[TEXTO]` del guion pueden montarse con estas skills/Remotion, pero
 los 2 planos de Flow y las 6 pantallas reales siguen siendo obligatorios.
 
+**Generado 26-dic-2026 (20 créditos de Flow):** b-roll de S1 en
+`C:\Users\USER\Documents\opencode projects\video-shorts-cha0smagick\assets\`:
+`broll-01-tinta-luz.mp4` (concepto 4, Sigil Maker) y `broll-02-lluvia-ventana.mp4`
+(concepto 5, Tarot), ambos 720×1280, 8.0 s, 24 fps, QA visual en `output/qa-broll-*.png`.
+Sin texto, personas, manos, dispositivos ni interfaz.
+
 ---
 
 ## 3. Estrategia a 28 días (precio actual, 0 US$ de medios)

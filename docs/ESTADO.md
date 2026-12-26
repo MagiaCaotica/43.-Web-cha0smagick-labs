@@ -41,7 +41,7 @@
 | Reputación | 41 reseñas escritas en Play; 56 valoraciones; 9 de 12 apps con alguna | `data/play-reviews-2026-12-24.json` |
 | Canal YouTube | “Magia Caotica: Magia del Caos” (español), 4,49k subs / 597 vídeos; últimos 65–431 views; Shorts 14–248 | Público; Studio no accesible desde esta cuenta |
 | Redes | IG 169 seguidores / 25 posts; X @Cha0smagickLABS 97 posts / 1 seguidor; TikTok sin cuenta | Público |
-| Vídeo IA | Google AI Plus activo (Flow); Higgsfield 0 créditos; 10 skills `motion-skills` instaladas (26-dic) | `PLAN-VIDEO.md` |
+| Vídeo IA | Google AI Plus activo (Flow); Higgsfield 0 créditos; 10 skills `motion-skills` instaladas (26-dic); 2 b-roll S1 generados en Flow (26-dic) | `PLAN-VIDEO.md` · `video-shorts-cha0smagick\status.md` |
 
 ## 3. Decisiones vigentes
 
