@@ -1,7 +1,8 @@
 {
   "campaign": "app_v1",
   "window": "S2 · 2027-01-03 a 2027-01-09",
-  "status": "producidos y con QA; pendientes de publicar en su ventana S2",
+  "published_at": "2026-12-26",
+  "status": "publicados (adelantado al 26-dic-2026)",
   "rule": "deep dive + venta BTL; 9:16 vertical; IG Recortar→Original + etiqueta de IA",
   "broll": "reutilizado de S1 (0 créditos nuevos)",
   "shorts": [
@@ -11,8 +12,13 @@
       "package": "com.cha0smagick.sigilgeneratorfinal",
       "redirect": "/go/goetia-app",
       "duration_s": 26.2,
-      "status": "producido",
-      "publications": {}
+      "status": "publicado",
+      "publications": {
+        "youtube": "https://www.youtube.com/shorts/xTxJ-x70zPA",
+        "instagram": "https://www.instagram.com/reel/Dha7ScjMBx1/",
+        "telegram_main": "https://t.me/magiacaotica/1429",
+        "telegram_labs": "https://t.me/cha0smagicklabs/429"
+      }
     },
     {
       "slug": "btl-noctem-registro",
@@ -20,8 +26,13 @@
       "package": "com.cha0smagicklabs.noctemapp",
       "redirect": "/go/noctem-app",
       "duration_s": 28.4,
-      "status": "producido",
-      "publications": {}
+      "status": "publicado",
+      "publications": {
+        "youtube": "https://www.youtube.com/shorts/GG0OU58uc-E",
+        "instagram": "https://www.instagram.com/reel/Dha7ddusG6n/",
+        "telegram_main": "https://t.me/magiacaotica/1430",
+        "telegram_labs": "https://t.me/cha0smagicklabs/430"
+      }
     },
     {
       "slug": "btl-psi-azar",
@@ -29,8 +40,14 @@
       "package": "com.cha0smagicklabs.zenercards",
       "redirect": "/go/psi-app",
       "duration_s": 29.7,
-      "status": "producido",
-      "publications": {}
+      "status": "publicado",
+      "publications": {
+        "youtube": "https://www.youtube.com/shorts/UM36LtSqZdk",
+        "instagram": "https://www.instagram.com/reel/Dha7oYpMHrl/",
+        "telegram_main": "https://t.me/magiacaotica/1431",
+        "telegram_labs": "https://t.me/cha0smagicklabs/431"
+      }
     }
-  ]
+  ],
+  "notes": "IG: 3 reels verificados verticales 720x1280 con etiqueta Contenido de IA (Recortar→Original). YouTube canal Alekos lo juega 2.0. Los dos primeros se publicaron con 'Publicar de todas formas' mientras YouTube terminaba las comprobaciones (sin incidencias)."
 }

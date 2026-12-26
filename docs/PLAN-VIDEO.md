@@ -342,7 +342,11 @@ historia (lo que alguien hace con ella), no como oferta al final.
   renderizados) y en `D:\arreglar todo\remotion-lab\public\<app>-s1\{raw,stills}` (scrcpy
   1080×2400). No hace falta dispositivo para el montaje.
 - **Pendiente:** S2–S4 (3 conceptos/semana), medir clics/ventas a 7/14/28 días con las tablas de §4.2, y decidir día 28.
-- **S2 producida (26-dic, pendiente de publicar 3–9 ene):** `btl-goetia-registro` (Goetia, 26,2 s), `btl-noctem-registro` (NOCTEM, 28,4 s) y `btl-psi-azar` (PSI GYM, 29,7 s); b-roll reutilizado de S1 (0 créditos nuevos); captions y textos por canal en `output/s2-publish.md`; registro en `content-calendar/video-shorts-s2-2027-01.json`.
+- **S2 publicada (26-dic, adelantada a su ventana 3–9 ene):** `btl-goetia-registro` (Goetia, 26,2 s), `btl-noctem-registro` (NOCTEM, 28,4 s) y `btl-psi-azar` (PSI GYM, 29,7 s); b-roll reutilizado de S1 (0 créditos nuevos); captions y textos por canal en `output/s2-publish.md`; registro en `content-calendar/video-shorts-s2-2027-01.json`.
+  - Goetia: YouTube `youtube.com/shorts/xTxJ-x70zPA` · Instagram `instagram.com/reel/Dha7ScjMBx1/` · Telegram `t.me/magiacaotica/1429` y `t.me/cha0smagicklabs/429`.
+  - NOCTEM: YouTube `youtube.com/shorts/GG0OU58uc-E` · Instagram `instagram.com/reel/Dha7ddusG6n/` · Telegram `t.me/magiacaotica/1430` y `t.me/cha0smagicklabs/430`.
+  - PSI GYM: YouTube `youtube.com/shorts/UM36LtSqZdk` · Instagram `instagram.com/reel/Dha7oYpMHrl/` · Telegram `t.me/magiacaotica/1431` y `t.me/cha0smagicklabs/431`.
+  - IG verificado vertical 720×1280 con etiqueta de IA en los 3.
 
 ---
 
