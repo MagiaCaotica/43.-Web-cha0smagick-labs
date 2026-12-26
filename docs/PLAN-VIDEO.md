@@ -299,6 +299,23 @@ paranormal. La IA ambienta; la pantalla real prueba.
 Rotación: Sigil → Goetia → Tarot → NOCTEM → PSI → Dream Machine → I Ching → Moon →
 VÖLVA → Astral Lab → Lucid Dream → Eerie Roads.
 
+### 3.7 Regla BTL y deep dive (dueño, 26-dic-2026)
+
+**Todo vídeo lleva contenido deep dive y vende en BTL (below the line):** nada de venta
+directa, precio como gancho ni CTA duro. La venta va dentro de una **historia** con la
+que el target se identifique y que conecte con sus **sueños y esperanzas** — conseguir
+dinero es clave para muchos de ellos. El producto aparece como herramienta dentro de la
+historia (lo que alguien hace con ella), no como oferta al final.
+
+- Los guiones de §3.5 y los hooks de §3.4 se reescriben con esta regla antes de grabar;
+  el CTA pasa a ser una invitación suave (“si te pasa esto, mira cómo lo resolvió…”).
+- Deep dive = por qué funciona / cómo se hace paso a paso / qué hace distinto, con
+  prueba real (pantalla de la app, cifras propias verificadas). No basta un clip bonito.
+- Se mantiene la honestidad: sin promesas mágicas de resultados, sin testimonios falsos,
+  sin dinero fácil. La historia muestra el proceso y el producto como parte de él.
+- Aplica al canal de vídeo (YouTube Shorts, Reels, Telegram) y a los artículos que
+  acompañen la venta: también se escriben en BTL.
+
 ---
 
 ## 4. Medición, presupuesto y reglas de decisión

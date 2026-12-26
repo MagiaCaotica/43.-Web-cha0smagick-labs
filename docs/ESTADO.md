@@ -61,6 +61,10 @@
 7. **Proveedor de pago:** Hotmart para libros/cursos; Google Play para apps.
 8. **La documentación activa son los 8 docs de `docs/README.md`.** Lo demás va a
    `docs/archive/` o a la DB.
+9. **Vídeo y artículos: deep dive + venta BTL (26-dic-2026).** Todo vídeo lleva
+   contenido deep dive y vende a través de historias con las que el target se
+   identifique, conectadas con sus sueños y esperanzas (conseguir dinero es clave para
+   muchos). Nunca venta directa ni CTA duro. Detalle en `PLAN-VIDEO.md` §3.7.
 
 ## 4. Acciones abiertas
 

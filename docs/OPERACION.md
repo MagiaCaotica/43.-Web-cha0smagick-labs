@@ -71,8 +71,11 @@ Consultas de ejemplo y límites de los datos están en `docs/archive/base-datos-
 
 - **En producción:** Cloudflare Worker `hotmart-ipn` → `https://hotmart-ipn.magiacaoticapractica.workers.dev/`
   (cuenta Cloudflare `b0e0d06a121b35fc434c56d3261da4fb`; código en `deploy/cloudflare/hotmart-ipn/worker.js`).
-  Hotmart Tools → Webhook: ajuste 2.0.0 activo para todos los productos; el ajuste antiguo
-  que apuntaba a `cha0smagicklabs.com` (405) quedó desactivado el 26-dic.
+  Hotmart Tools → Webhook: ajuste 2.0.0 activo para todos los productos (16 eventos,
+  incluidos `Purchase completed` y `Purchase approved`); el ajuste antiguo que apuntaba a
+  `cha0smagicklabs.com` (405) quedó desactivado el 26-dic. Hotmart envía un email
+  automático de que ese grupo quedo desactivado: **es esperado, no reactivar** (duplicaría
+  eventos sobre los productos que tenía).
 - **Verificación:** Hotmart envía el `hottok` (header `X-HOTMART-HOTTOK` o campo `hottok` del
   JSON); el Worker lo compara con `HOTMART_HOTTOK` (si no coincide, 401). El valor está en
   `.env` (`HOTMART_HOTTOK`) y en los secrets del Worker.
