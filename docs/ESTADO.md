@@ -65,6 +65,7 @@
    contenido deep dive y vende a través de historias con las que el target se
    identifique, conectadas con sus sueños y esperanzas (conseguir dinero es clave para
    muchos). Nunca venta directa ni CTA duro. Detalle en `PLAN-VIDEO.md` §3.7.
+10. **Instagram vertical (26-dic-2026):** al subir un 9:16, en “Recortar” elegir **Original/9:16** antes de Siguiente; nunca aceptar el 1:1 por defecto. Verificar que el reel publicado sea vertical. Si sale cuadrado, borrar y resubir. Regla global en `AGENTS.md`.
 
 ## 4. Acciones abiertas
 

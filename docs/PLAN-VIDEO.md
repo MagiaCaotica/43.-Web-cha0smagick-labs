@@ -331,12 +331,13 @@ historia (lo que alguien hace con ella), no como oferta al final.
 - **Producidos y publicados 2 shorts** (27,6 s y 28,2 s, 1080×1920, 30 fps, −14 LUFS,
  VO es + b-roll Flow + capturas reales), regla BTL/deep dive aplicada:
   - `btl-sigil-trabajo` — Chaos Magick Sigil Generator: YouTube `youtube.com/shorts/qALY7KeOzT4`,
-    Instagram `instagram.com/reel/Dha2GsGMEHs/`, Telegram `t.me/magiacaotica/1427` y
+    Instagram `instagram.com/reel/Dha3cjfsrnn/`, Telegram `t.me/magiacaotica/1427` y
     `t.me/cha0smagicklabs/424`.
   - `btl-tarot-dinero` — Tarot Rider Waite: YouTube `youtube.com/shorts/M4oTLD5LHb8`,
-    Instagram `instagram.com/reel/Dha2tpJMoG2/`, Telegram `t.me/magiacaotica/1428` y
+    Instagram `instagram.com/reel/Dha3-3LsrfT/`, Telegram `t.me/magiacaotica/1428` y
     `t.me/cha0smagicklabs/425`.
 - **Etiqueta de contenido de IA** activada en ambos reels de Instagram (el b-roll viene de Flow).
+- **Incidencia corregida (26-dic):** el primer intento de Reels salió recortado 1:1 (se aceptó el recorte por defecto de Instagram y se perdía texto). Se borraron y republicaron en 9:16 eligiendo **Original** en “Recortar”; verificado 720×1280 en ambos. Regla fija añadida a `AGENTS.md` (global).
 - **Capturas reales:** disponibles en `D:\1. APPS ANDROID\_TikTok_Shorts\` (12 vídeos S1
   renderizados) y en `D:\arreglar todo\remotion-lab\public\<app>-s1\{raw,stills}` (scrcpy
   1080×2400). No hace falta dispositivo para el montaje.
