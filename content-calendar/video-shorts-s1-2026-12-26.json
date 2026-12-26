@@ -1,0 +1,40 @@
+{
+  "campaign": "app_v1",
+  "published_at": "2026-12-26",
+  "rule": "deep dive + venta BTL (historia primero; sin precio ni CTA duro)",
+  "credits_used": {"google_flow": 20, "note": "Veo 3.1 Lite 9:16 8 s x2 (10 créditos cada clip), incluidos en Google AI Plus; 0 US$"},
+  "shorts": [
+    {
+      "slug": "btl-sigil-trabajo",
+      "app": "Chaos Magick Sigil Generator",
+      "package": "com.app.goetiansealsgeneratorapp",
+      "redirect": "/go/sigil-app",
+      "utm_content": "btl-sigil-trabajo",
+      "publications": {
+        "youtube": "https://www.youtube.com/shorts/qALY7KeOzT4",
+        "instagram": "https://www.instagram.com/reel/Dha2GsGMEHs/",
+        "telegram_main": "https://t.me/magiacaotica/1427",
+        "telegram_labs": "https://t.me/cha0smagicklabs/424"
+      }
+    },
+    {
+      "slug": "btl-tarot-dinero",
+      "app": "Tarot Rider Waite",
+      "package": "com.cha0smagick.unofficialraiderwaite",
+      "redirect": "/go/tarot-app",
+      "utm_content": "btl-tarot-dinero",
+      "publications": {
+        "youtube": "https://www.youtube.com/shorts/M4oTLD5LHb8",
+        "instagram": "https://www.instagram.com/reel/Dha2tpJMoG2/",
+        "telegram_main": "https://t.me/magiacaotica/1428",
+        "telegram_labs": "https://t.me/cha0smagicklabs/425"
+      }
+    }
+  ],
+  "links_by_channel": {
+    "youtube": "https://cha0smagicklabs.com/go/<app>-app?utm_source=youtube&utm_medium=shorts&utm_campaign=app_v1&utm_content=<slug>",
+    "instagram": "https://cha0smagicklabs.com/go/<app>-app?utm_source=instagram&utm_medium=reel&utm_campaign=app_v1&utm_content=<slug>",
+    "telegram": "https://cha0smagicklabs.com/go/<app>-app?utm_source=telegram&utm_medium=channel&utm_campaign=app_v1&utm_content=<slug>"
+  },
+  "notes": "Publicado en YouTube Shorts del canal Alekos lo juega 2.0 (@alekoslojuega), Instagram @cha0smagick.labs (ambos con etiqueta de contenido de IA) y Telegram @magiacaotica / @cha0smagicklabs. Medición pendiente a 7/14/28 días."
+}

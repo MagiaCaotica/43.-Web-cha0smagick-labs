@@ -1,8 +1,12 @@
 # Plan para vender más a precio actual + prueba de vídeo corto — 26-dic-2026
 
-> **Estado: APROBADO por el dueño (26-dic-2026)**; pendiente de ejecución. El dueño
-> confirmó que el canal de YouTube correcto es “Magia Caotica: Magia del Caos”.
-> **No se ha generado ningún vídeo ni gastado un crédito.**
+> **Estado: EN EJECUCIÓN desde el 26-dic-2026.** S1 producida y publicada: 2 shorts
+> BTL/deep dive en YouTube Shorts, Instagram Reels y Telegram ES/EN (enlaces en
+> `content-calendar/video-shorts-s1-2026-12-26.json` y `...video-shorts-cha0smagick\status.md`).
+> Canal de YouTube usado: “Alekos lo juega 2.0” (`@alekoslojuega`,
+> UC9DIByXSYIoH3_l4ZnKU_dA), el Studio accesible desde la cuenta; el canal público
+> “Magia Caotica” no es accesible desde esta sesión.
+> **Créditos Flow usados:** 20 de 50 del día (2 clips Veo 3.1 Lite 9:16 8 s); 0 US$.
 > Precios congelados: no se aplican subidas ni rebajas; el estudio de precios queda como
 > referencia, no como tarea de esta fase.
 > **Aportes:** `biz/ventas`, `biz/publicista`, `media/guionista` y auditoría propia con
@@ -321,6 +325,23 @@ historia (lo que alguien hace con ella), no como oferta al final.
   sin dinero fácil. La historia muestra el proceso y el producto como parte de él.
 - Aplica al canal de vídeo (YouTube Shorts, Reels, Telegram) y a los artículos que
   acompañen la venta: también se escriben en BTL.
+
+### 3.8 Estado de ejecución S1 (26-dic-2026)
+
+- **Producidos y publicados 2 shorts** (27,6 s y 28,2 s, 1080×1920, 30 fps, −14 LUFS,
+ VO es + b-roll Flow + capturas reales), regla BTL/deep dive aplicada:
+  - `btl-sigil-trabajo` — Chaos Magick Sigil Generator: YouTube `youtube.com/shorts/qALY7KeOzT4`,
+    Instagram `instagram.com/reel/Dha2GsGMEHs/`, Telegram `t.me/magiacaotica/1427` y
+    `t.me/cha0smagicklabs/424`.
+  - `btl-tarot-dinero` — Tarot Rider Waite: YouTube `youtube.com/shorts/M4oTLD5LHb8`,
+    Instagram `instagram.com/reel/Dha2tpJMoG2/`, Telegram `t.me/magiacaotica/1428` y
+    `t.me/cha0smagicklabs/425`.
+- **Etiqueta de contenido de IA** activada en ambos reels de Instagram (el b-roll viene de Flow).
+- **Capturas reales:** disponibles en `D:\1. APPS ANDROID\_TikTok_Shorts\` (12 vídeos S1
+  renderizados) y en `D:\arreglar todo\remotion-lab\public\<app>-s1\{raw,stills}` (scrcpy
+  1080×2400). No hace falta dispositivo para el montaje.
+- **Pendiente:** S2–S4 (3 conceptos/semana), medir clics/ventas a 7/14/28 días con las
+  tablas de §4.2, y decidir día 28.
 
 ---
 
