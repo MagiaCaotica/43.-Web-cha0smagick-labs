@@ -68,8 +68,12 @@ aprobados y en venta (Active Sales).
    coordinates, JS) no cambia el estado ni da error en consola. Reintentar más tarde o abrir
    soporte de Hotmart. Objetivo: 60 %, afiliación en 1 clic, cookie 90 días, regla de último
    clic, visible en Market (como en CODEX 9255974, que ya está activo).
-2. **Compra de prueba y reembolso (2.9):** no ejecutada; requiere método de pago real o cupón
-   100 % y autorización del dueño para la compra. El checkout y el cupón sí están verificados.
+2. **Compra de prueba y reembolso (2.9):** no ejecutada. Intento 25-dic: se creó un cupón de
+   prueba y se intentó poner al 100 %; el campo enmascarado del panel no aceptó 100 (al
+   teclear 10000 quedó en 10,00 %) y sin método de pago el checkout no se puede cerrar. El
+   cupón de prueba se eliminó (`PRUEBA100`); `FUNDADOR` sigue activo. Requiere método de pago
+   real o cupón 100 % creado por soporte/Hotmart y autorización del dueño. El checkout y el
+   cupón FUNDADOR sí están verificados.
 3. Order bump/upsell (H2) y reseñas reales (H3): dependen de ventas.
 
 ## Evidencia técnica
