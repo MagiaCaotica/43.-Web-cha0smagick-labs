@@ -27,6 +27,9 @@ Invoke-RestMethod -Method Post -Uri 'https://hotmart-ipn.magiacaoticapractica.wo
 
 - GET → 405 · hottok incorrecto → 401 · `PURCHASE_APPROVED` → 200 `ignored` ·
   dry-run → 200 con `purchase` y `config`.
+- Para probar desde Hotmart (Tools → Webhook → Run test) sin efectos, añade la variable
+  `IGNORE_SIDE_EFFECTS=true` al Worker: valida el hottok y responde 200 sin escribir en
+  GA4 ni MailerLite. Quitarla después de la prueba.
 
 ## Desplegar cambios
 

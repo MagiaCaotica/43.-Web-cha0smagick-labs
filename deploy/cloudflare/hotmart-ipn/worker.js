@@ -106,6 +106,11 @@ export default {
       return new Response('Unauthorized', { status: 401 });
     }
 
+    if (env.IGNORE_SIDE_EFFECTS === 'true') {
+      console.log('hotmart-ipn ignored', JSON.stringify({ event: payload?.event, keys: Object.keys(payload || {}), hasHottok: Boolean(payload?.hottok) }));
+      return Response.json({ ok: true, ignored: 'IGNORE_SIDE_EFFECTS' });
+    }
+
     const event = String(payload?.event || '');
     if (event !== 'PURCHASE_COMPLETE') {
       return Response.json({ ok: true, ignored: event || 'no-event' });

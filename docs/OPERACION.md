@@ -86,6 +86,11 @@ Consultas de ejemplo y límites de los datos están en `docs/archive/base-datos-
 - **Prueba sin efectos:** `POST https://hotmart-ipn.magiacaoticapractica.workers.dev/?dryrun=1`
   con JSON 2.0 y `hottok` válido → devuelve el `purchase` extraído y el estado de config.
   Validado 26-dic: GET 405, hottok malo 401, dry-run 200, `PURCHASE_APPROVED` ignorado.
+- **Prueba real desde Hotmart (26-dic):** con la variable `IGNORE_SIDE_EFFECTS=true` en el
+  Worker se pulsó Hotmart Tools → Webhook → Run test; los eventos simulados (incluido
+  `Purchase completed`) devolvieron **200 - Processed** en el historial de Hotmart, lo que
+  confirma que el `hottok` real llega y valida. La variable se retiró justo después
+  (bindings actuales: solo los 5 secrets + `hotmart_secret` heredado).
 - **Evento de prueba (26-dic):** se envió un `purchase` real con `transaction_id`
   `HP-DRYRUN-0001` (147 EUR, client_id `1386150273.1386003344`) que GA4 aceptó (204) y un
   alta de prueba en MailerLite que se borró. GA4 no permite borrar ese evento; si se
@@ -95,10 +100,12 @@ Consultas de ejemplo y límites de los datos están en `docs/archive/base-datos-
 
 ### 3.3 Email / DNS
 
-- MailerLite tiene 15 activos (12 EN + 3 ES) y formularios incrustados; el dominio **no**
-  tiene SPF, DKIM ni DMARC (comprobado 25-dic). Dueño: crear los registros DNS que indique
-  MailerLite y verificar el dominio; después activar las secuencias `chaos-course-*` y
-  `quickstart-to-buyer`. Detalle en `docs/archive/mailerlite-dominio-2026-12-25.md`.
+- **NO HACER hasta que exista buzón de dominio propio (decisión dueño 26-dic):** no añadir
+  `cha0smagicklabs.com` a MailerLite (se eliminó el dominio añadido por error), no tocar
+  DNS/SPF/DKIM/DMARC ni activar secuencias de email. MailerLite queda con 15 activos
+  (12 EN + 3 ES), formularios incrustados y 2 automatizaciones de lead magnet activas.
+  Retomar solo cuando el dueño tenga `hola@`/`contact@`. Histórico en
+  `docs/archive/mailerlite-dominio-2026-12-25.md`.
 
 ### 3.4 Web, rendimiento y cabeceras
 
