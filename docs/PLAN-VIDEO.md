@@ -145,6 +145,18 @@ que puede producir 40–60 ventas/mes y monta el vídeo como canal de entrada a 
 **Decisión:** Flow para todo el plan. Nada de contratar Higgsfield ni otras herramientas
 hasta que haya un formato con clics >1% durante dos semanas.
 
+### 2.4 Skills de motion graphics instaladas (26-dic-2026)
+
+Se instalaron en `C:\Users\USER\.config\opencode\skills\` las 10 skills de
+`github.com/iart-ai/motion-skills` (MIT): `explainer-video`, `repo-launch-video`,
+`chart-animation`, `animated-infographic`, `talking-head-b-roll`, `remotion-video`,
+`javascript-animation`, `lower-thirds`, `motion-art-direction` y `animation-principles`.
+Son guías y scripts para motion graphics por código (títulos, lower thirds, contadores,
+infografías, Remotion); sirven para las piezas de texto/overlay de los cortos y para
+animar los ganchos. **No sustituyen las capturas reales** (regla 70% pantalla real):
+los planos `[IA]`/`[TEXTO]` del guion pueden montarse con estas skills/Remotion, pero
+los 2 planos de Flow y las 6 pantallas reales siguen siendo obligatorios.
+
 ---
 
 ## 3. Estrategia a 28 días (precio actual, 0 US$ de medios)

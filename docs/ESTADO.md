@@ -41,7 +41,7 @@
 | Reputación | 41 reseñas escritas en Play; 56 valoraciones; 9 de 12 apps con alguna | `data/play-reviews-2026-12-24.json` |
 | Canal YouTube | “Magia Caotica: Magia del Caos” (español), 4,49k subs / 597 vídeos; últimos 65–431 views; Shorts 14–248 | Público; Studio no accesible desde esta cuenta |
 | Redes | IG 169 seguidores / 25 posts; X @Cha0smagickLABS 97 posts / 1 seguidor; TikTok sin cuenta | Público |
-| Vídeo IA | Google AI Plus activo (Flow); Higgsfield 0 créditos | `PLAN-VIDEO.md` |
+| Vídeo IA | Google AI Plus activo (Flow); Higgsfield 0 créditos; 10 skills `motion-skills` instaladas (26-dic) | `PLAN-VIDEO.md` |
 
 ## 3. Decisiones vigentes
 
@@ -111,7 +111,7 @@ de 5.000 US$/mes va al **2,5%** (124 US$/mes) y el gate G1 (450 US$/mes) al **27
 
 | Línea (peso) | Avance | Tareas atómicas (avance) |
 |---|---:|---|
-| **F — Fugas y cimientos** (25%) | **76%** | F1 cursos en páginas top 100 · F2 captura email 100 (formularios en 14 páginas top + 5 herramientas; 2 automatizaciones MailerLite verificadas activas) · F3 post-compra/reseña: **NO HACER hasta dominio de email propio** (excluida) · F4 webhook 100 (Worker Cloudflare `hotmart-ipn` desplegado: hottok + GA4 `purchase` + MailerLite grupo Customers; webhook legacy 405 desactivado) · F5 GSC 100 (OAuth renovado con alekos20; snapshot 26-dic ingerido) · F6 ASO pack/prompt 10 · F7 rescate CTR 70 (26→22 páginas con 0 clics; Quick answer añadido a la página que faltaba; títulos/meta ajustados en 4 páginas de baja posición) · F8 Reach/Telegram 45 (valor publicado en canal ES/EN; rutina pendiente) · F9 Hotmart afiliados/bump/reseñas 60 · UTM/redirects 100 (0 enlaces Play sin UTM; 5 redirects propios) |
+| **F — Fugas y cimientos** (25%) | **76%** | F1 cursos en páginas top 100 · F2 captura email 100 (formularios en 14 páginas top + 5 herramientas; 2 automatizaciones MailerLite verificadas activas) · F3 post-compra/reseña: **NO HACER hasta dominio de email propio** (excluida) · F4 webhook 100 (Worker Cloudflare `hotmart-ipn` desplegado: hottok + GA4 `purchase` + MailerLite grupo Customers; webhook legacy 405 desactivado) · F5 GSC 100 (OAuth renovado con alekos20; snapshot 26-dic ingerido) · F6 ASO pack/prompt 10 · F7 rescate CTR 70 (26→22 páginas con 0 clics; Quick answer añadido a la página que faltaba; títulos/meta ajustados en 7 páginas de baja posición) · F8 Reach/Telegram 45 (valor publicado en canal ES/EN; rutina pendiente) · F9 Hotmart afiliados/bump/reseñas 60 · UTM/redirects 100 (0 enlaces Play sin UTM; 5 redirects propios) |
 | **C — Curso Magia del Caos** (30%) | **100%** | C1 apertura 100 · C2 currículo 100 · C3 contenido ES/EN 100 · C4 quizzes/examen 100 · C5 workbook/figuras 100 · C6 landings 100 · C7 producto Hotmart 100 · C8 emails: **NO HACER hasta dominio de email propio** (excluida por decisión del dueño) · C9 lanzamiento 100 (publicado Telegram/X/Reddit; resultados se siguen en H4/F9) · C10 legal 100 · C11 QA 100 |
 | **A — Apps y distribución** (25%) | **39%** | A1 auditoría listings 100 · A2 prompt reseña/capturas 0 · A3 pipeline 8 apps 40 · A4 estudio de precios/decisión 100 · A5 tools→Play 85 · A6 creadores 30 · A7 ads con CAC 0 · A8 CRO/ASO operativo 10 · A9 plan de vídeo 25 (aprobado + redirects `/go/<app>-app` hechos) · A10 retirar promos en Play Console 0 |
 | **H — Motor Hotmart** (10%) | **56%** | H1 escalera 100 · H2 order bump 90 · H3 reseñas Hotmart 0 · H4 afiliados 60 · H5 contenido de apoyo 30 |
