@@ -13,9 +13,9 @@ Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con evidencia
 | F — Fugas y cimientos (Fase 0 + F1–F10) | 25 % | **27 %** | F1 vivo; F7 26/26 páginas con Quick answer; bloqueos del dueño en GSC y webhook |
 | C — Curso insignia Magia del Caos (C1–C11) | 30 % | **85 %** | Productos Hotmart EN (9422031) y ES (9422942) activos con 52 lecciones, 11 quizzes, examen, certificado y cupón FUNDADOR; landings con botón de compra vivo; falta prueba de compra/reembolso y afiliados |
 | A — Motor de apps (A1–A8) | 25 % | **13 %** | A5: **76/76** herramientas con enlace directo a Play (3 añadidas) y `app_store_click` activo; A6 doc de 20 creadores; resto bloqueado por Play Console |
-| H — Motor Hotmart (H1–H5) | 10 % | **38 %** | H1 escalera enlazada EN/ES; H5 12 piezas escritas; H4 kit y 20 objetivos escritos; H2/H3 pendientes de checkout/reseñas |
+| H — Motor Hotmart (H1–H5) | 10 % | **48 %** | H1 escalera enlazada EN/ES; H2 order bump configurado en ambos checkouts (Codex 4,99 / Biblioteca 19,99); H5 12 piezas escritas; H4 kit y 20 objetivos; H3 pendiente de ventas |
 | D — Datos y medición | 10 % | **16 %** | DB lista; semana 1 de 4 registrada en `ingested_runs` (25-dic) |
-| **TOTAL ponderado** | **100 %** | **41 %** | Tanda 8 de ~12 |
+| **TOTAL ponderado** | **100 %** | **42 %** | Tanda 8 de ~12 |
 
 > Método: avance de cada línea = media simple de sus tareas atómicas; global = suma
 > ponderada. Una tarea bloqueada por el dueño cuenta 0 hasta que se desbloquea.
@@ -68,7 +68,7 @@ Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con evidencia
 | Línea | % | Estado |
 |---|---:|---|
 | Apps A1–A8 (ASO, reseñas, nuevas apps, precio, herramientas→app, distribución, ads con CAC, CRO fichas) | **13 %** | A5: **76/76** herramientas con enlace directo a Play y UTM (3 añadidas 25-dic); clic → `app_store_click` por `analytics-bridge.js`; A6: `docs/a6-creators-outreach-2026-12-25.md` (20 slots + mensaje EN/ES, 0 contactados); A1–A2/A4/A7/A8 bloqueados por Play Console; A3 pendiente |
-| Hotmart H1–H5 (escalera, bump, reseñas, afiliados, contenido) | **38 %** | H1 escalera app→libro→bundle→Sigilo→Goetia→curso en las dos landings (EN/ES, pendiente deploy); H5 12 piezas en `content-calendar/chaos-course-support-pieces-2026-12.json`; H4 doc de afiliados con 20 objetivos y kit (0 contactados); H2 bump y H3 reseñas pendientes de producto |
+| Hotmart H1–H5 (escalera, bump, reseñas, afiliados, contenido) | **48 %** | H1 escalera app→libro→bundle→Sigilo→Goetia→curso viva en las dos landings; H5 12 piezas en `content-calendar/chaos-course-support-pieces-2026-12.json`; H4 doc de afiliados con 20 objetivos y kit (0 contactados); **H2 order bump configurado**: checkout personalizado EN con CODEX CHAOTICUS 4,99 US$ (página 2031203) y ES con BIBLIOTECA EN ESPAÑOL 19,99 US$, publicados como «Default payment page»; landings apuntan a `checkoutMode=10`; H3 reseñas pendiente de ventas |
 | Datos D1 (rutina semanal `ingest.py --summary`) | **35 %** | DB viva; ejecución semanal 25-dic registrada en `ingested_runs` (1 de 4 semanas; 3 filas de auditoría en la DB) |
 
 ---
@@ -123,9 +123,11 @@ Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con evidencia
   automatizaciones de lead magnet; no hay automatización del curso. Detalle y pasos en
   `docs/mailerlite-dominio-2026-12-25.md`. Bloqueado en el DNS del dueño.
 - **Hotmart afiliados (reintento 25-dic)**: `/affiliation-setup/settings` sigue en «Program
-  deactivated»; «Reactivate now» no cambia el estado (sin error de consola). Order Bump:
-  el constructor `custom-checkout.hotmart.com` exige crear una página de checkout nueva; no
-  se configura para no tocar el checkout activo sin decisión del dueño.
+  deactivated»; «Reactivate now» no cambia el estado (sin error de consola).
+- **Hotmart Order Bump (H2)**: configurado con Checkout Builder: EN página 2031203 con Order
+  Bump CODEX CHAOTICUS 4,99 US$ y ES con BIBLIOTECA EN ESPAÑOL 19,99 US$, publicadas como
+  «Default payment page»; landings cambiadas a `checkoutMode=10`. Pendiente confirmar la
+  tarjeta del bump en la compra de prueba.
 - **Hotmart (25-dic, sesión del dueño en BrowserOS neo)**: productos EN `9422031` y ES
   `9422942` creados, cargados (11 módulos / 52 lecciones / 11 quizzes / examen 20 /
   certificado), aprobados y en Active Sales; checkouts `pay.hotmart.com/M109191134U` y
