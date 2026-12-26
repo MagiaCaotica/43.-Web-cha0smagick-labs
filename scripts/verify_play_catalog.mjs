@@ -89,17 +89,11 @@ const SCAN_EXT = /\.(html|json|js|mjs|py|md|txt|yml|yaml)$/i;
 const EXCLUSIONS = {
   'data/play-catalog.json': 'the catalog itself declares the ids',
   'scripts/verify_play_catalog.mjs': 'this file contains the id patterns',
-  'docs/PLAN-UNICO.md':
+  'docs/archive/PLAN-UNICO-2026-11-19.md':
     'historical analysis that cites the bad ids as the documented defect; ' +
-    'removing them would destroy the record that the problem was known',
-  'docs/PLAN-UNICO.md':
-    'the plan documents the wrong ids on purpose, in the wave 1 and wave 2 ' +
-    'mapping tables and in the record of the negative control. A guard that ' +
-    'cannot tell documentation from configuration will flag its own ' +
-    'post-mortem. This exclusion was added because CI caught exactly that: ' +
-    'section 11.4 was written listing the bad ids, and the guard failed on ' +
-    'the commit that documented the fix.',
-  'docs/posicionamiento-goetia-2026-11.md':
+    'removing them would destroy the record that the problem was known. ' +
+    'The current plan is docs/PLAN-UNICO.md and does not carry those ids.',
+  'docs/archive/posicionamiento-goetia-2026-11.md':
     'strategy note that names three proposed app ids (archeokit, omnidice, ' +
     'ufotoolkit) as candidates, not as published apps. Same reason as ' +
     'PLAN-UNICO.md: the guard cannot tell a roadmap from a shipped package, ' +

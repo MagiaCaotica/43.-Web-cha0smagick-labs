@@ -1,0 +1,159 @@
+# OPERACIÓN — datos, runbooks y seguridad
+
+**Corte:** 26-dic-2026 · **Detalle histórico:** `docs/archive/` (`base-datos-*`,
+`event-contract.md`, `entity-map.md`, `canonical-asset-inventory.md`,
+`analytics-credential-runbook.md`, `action-cloudflare-headers.md`, `bot-deployment.md`,
+`decision-gdpr-2026-11.md`, `mailerlite-dominio-2026-12-25.md`, `links-apps-y-libros.md`,
+`reconciliacion-catalogo.md`).
+
+## 1. Fuentes de verdad
+
+| Tema | Fuente | Nota |
+|---|---|---|
+| Catálogo de apps | `data/play-catalog.json` | Única fuente de IDs y precios de lista de las 12 apps; se verifica con `scripts/verify_play_catalog.mjs` |
+| Listados Play | `_play-listings.json` | Títulos, short y long en EN/ES (y zh-CN en Tarot) |
+| Productos, ventas, tráfico | `data/cha0smagick.db` | SQLite; se reconstruye/actualiza con `scripts/db/ingest.py` + `scripts/db/ingest_docs_data.py` |
+| Precios y canal (estructurado) | `data/pricing-study-2026-12-26.json`, `data/channel-snapshots-2026-12-26.json` | Cargan `app_pricing`, `competitor_prices`, `audience_snapshots` |
+| Ofertas/bots | `scripts/bots/data/offers.json` | Ofertas reconciliadas; no prueba publicación ni venta |
+| Documentación | `docs/README.md` | 8 docs activos + 2 generados; el resto en `docs/archive/` |
+
+**Regla:** los hechos numéricos van a la DB/JSON; las decisiones y el porqué, a los
+documentos activos. No crear un documento por cada tanda; actualizar `ESTADO.md`.
+
+## 2. Base de datos (`data/cha0smagick.db`)
+
+### 2.1 Comandos
+
+```powershell
+python scripts/db/ingest.py --summary        # reconstruye/actualiza ventas, GSC, GA4, keywords, reach, catálogo
+python scripts/db/ingest_docs_data.py        # precios, competencia y snapshots de canal (idempotente)
+```
+
+- `ingest.py` lee, entre otros: `data/play-catalog.json`, `data/catalog-extra.json`,
+  `data/reporting/quarterly-*.json`, `docs/keywords-annotated-*.csv`,
+  `docs/archive/reach-leads-*.md`, `docs/archive/reach-x-*.md`,
+  `data/reporting/play-console-snapshot-*.json`.
+- `ingest.py --summary` termina con **verificación OK** si `play_sales = Σ play_monthly.charges`
+  y `hotmart_sales = Σ hotmart_monthly.count`. La última ejecución (26-dic) quedó OK.
+- **No hay PII**: no importa compradores, correos, nombres, ciudades ni códigos postales.
+- `projects/salesreport_*.csv` existen en local (gitignored, business-sensitive); no se
+  ingieren en la DB versionada (no añadir PII ni detalle de pedidos).
+
+### 2.2 Tablas principales
+
+| Tabla | Qué guarda |
+|---|---|
+| `products` | 12 apps, 9 libros, 2 bundles, 4 cursos (con precio y URL de checkout) |
+| `app_metrics_snapshots` | Rating, rating_count, installs, precio de lista por app (snapshot 24-dic) |
+| `app_reviews` | 41 reseñas escritas de Play (sin PII de compradores) |
+| `play_sales` / `play_monthly` | 181 cargos jun–nov-2026 y resumen mensual; reembolsos = líneas `usd=0` |
+| `hotmart_sales` / `hotmart_monthly` | 10 ventas 2026 y resumen mensual |
+| `gsc_daily`, `gsc_monthly`, `gsc_query_snapshots`, `gsc_page_snapshots` | Search Console |
+| `ga4_daily`, `ga4_channels`, `ga4_countries`, `ga4_events` | GA4 hasta 13-dic-2026 |
+| `keywords` | 1.581 keywords (Keyword Planner, 26-nov-2026) |
+| `reach_leads`, `x_posts`, `outreach_posts`, `outreach_blocked` | Reach Engine / X / outreach |
+| `audience_snapshots` | Miembros por canal (incluye snapshot 26-dic de YouTube/IG/X/Higgsfield) |
+| `app_pricing`, `competitor_prices` | Estudio de precios 26-dic (referencia; precios congelados) |
+| `ingested_runs` | Auditoría de cada ejecución de `ingest.py` (última: 26-dic) |
+
+Vista útil: `v_monthly_revenue` (ingresos netos mensuales por fuente).
+Consultas de ejemplo y límites de los datos están en `docs/archive/base-datos-2026-12-25.md`.
+
+## 3. Runbooks
+
+### 3.1 GSC / GA4 / Play (accesos)
+
+- **GSC:** OAuth vencido (`invalid_grant` desde 24-dic). Reautorizar con el runbook
+  archivado (`docs/archive/analytics-credential-runbook.md`) y guardar el token; los
+  scripts `.gsc.cjs` y `data/google` no deben contener secretos en git (`.gsc*` está en
+  `.gitignore`).
+- **GA4:** propiedad/tag del sitio: `G-V6LHCPN9TK`; los datos de `data/ga4-*.json` son
+  hasta 13-dic-2026. No confundir con la propiedad BYAM; el tráfico de Singapur es
+  automatizado y se excluye del denominador (`scripts/cro-weekly.py` ya imprime ambas
+  cifras).
+- **Play Console:** sin API/token activo; precios, capturas, reseñas y avisos se revisan
+  a mano. El catálogo se verificó el 24-dic con BrowserOS neo; si se usa `--online`,
+  comprobar HTTP 200 de las 12.
+
+### 3.2 Webhook Hotmart → GA4/MailerLite
+
+- Archivo: `scripts/webhook-receiver.js`; autotest: `node scripts/webhook-receiver.js --selftest`
+  (debe imprimir PASS con firma HMAC válida).
+- Pendiente del dueño: `HOTMART_WEBHOOK_SECRET`, `GA4_MEASUREMENT_ID`,
+  `GA4_MP_API_SECRET` en `.env`, URL pública del receptor y registrar la URL en Hotmart
+  (Tools → Webhooks). Sin esto no hay evento `purchase` ni etiqueta de comprador.
+
+### 3.3 Email / DNS
+
+- MailerLite tiene 15 activos (12 EN + 3 ES) y formularios incrustados; el dominio **no**
+  tiene SPF, DKIM ni DMARC (comprobado 25-dic). Dueño: crear los registros DNS que indique
+  MailerLite y verificar el dominio; después activar las secuencias `chaos-course-*` y
+  `quickstart-to-buyer`. Detalle en `docs/archive/mailerlite-dominio-2026-12-25.md`.
+
+### 3.4 Web, rendimiento y cabeceras
+
+```powershell
+node scripts/analytics/prod-smoke.mjs --concurrency 10
+node scripts/analytics/lighthouse-audit.mjs --url https://cha0smagicklabs.com --form-factor desktop --no-field
+node scripts/analytics/consent-browser-test.mjs --url https://cha0smagicklabs.com
+```
+
+- Cloudflare: cabeceras de seguridad/cache y CSP están descritas en
+  `docs/archive/action-cloudflare-headers.md` (pendiente de aplicar en el panel).
+- `verify_play_catalog.mjs` es el primer chequeo de `npm test` y **hoy falla** por 3 IDs
+  fuera de catálogo (ver `ESTADO.md` O7); no es un fallo de esta limpieza.
+
+### 3.5 Bots
+
+- Telegram/Discord: `node scripts/bots/run-bots.js [telegram|discord|all]`; variables en
+  `.env`; despliegue descrito en `docs/archive/bot-deployment.md`. No hay secretos en git.
+
+## 4. Seguridad y privacidad
+
+- **`.env`, `.gsc*`, `.play*`, `projects/salesreport_*.csv`, `projects/cookies*`** están
+  gitignored; no commitear secretos ni datos de compradores.
+- **Decisión GDPR (nov-2026):** se retiraron de la web `projects/clientes/*`,
+  `projects/cookies*.json` y reseñas/métricas con datos personales; no se reintroducen.
+  No publicar ni usar datos personales de compradores fuera de Hotmart/Play.
+- **Analítica:** consent denied por defecto; no usar `purchase` si no existe el evento;
+  `purchase_click` no es una compra (ver `docs/archive/event-contract.md`).
+- **Contenido:** no prometer resultados mágicos, médicos, psicológicos ni financieros;
+  no reseñas falsas, no afirmaciones de eficacia no verificadas.
+- **Tokens:** si se filtran (p. ej. logs), rotarlos; no pedir credenciales por chat.
+
+## 5. Activos y reconciliación
+
+- **Catálogo:** `data/play-catalog.json` (12 apps) + `data/catalog-extra.json` (libros,
+  bundles, cursos; se añadieron Magia del Caos EN/ES el 26-dic). `products` en DB = 27
+  filas (12 apps + 9 libros + 2 bundles + 4 cursos).
+- **Entidades y superficies:** `data/entity-map.json` (máquina) y `docs/entity-map.md`
+  (humano, generado por `scripts/seo/build-entity-map.mjs`); la referencia de decisión
+  `docs/geo-surface-decision.md` no está en el repo (solo en el comentario del script).
+- **Inventario de activos:** resumen histórico en
+  `docs/archive/canonical-asset-inventory.md`; el estado actual de números y documentos
+  vive en `ESTADO.md` y la DB.
+- **Enlaces y rutas:** las rutas cortas `/go/...` actuales no son por app: `/go/sigilo`
+  redirige a la guía (`lead-magnet`), `/go/apps/` redirige al catálogo. Para la campaña
+  hay que crear `/go/<app>-app` (ver `PLAN-VIDEO.md`).
+- **Archivos de datos:** `data/` incluye JSONs de GSC/GA4/Play/catálogo y snapshots;
+  `data/reporting/` guarda las instantáneas trimestrales; no editar a mano.
+
+## 6. Comprobaciones rápidas
+
+```powershell
+# Documentación y catálogo
+node scripts/verify_play_catalog.mjs
+python scripts/aso/audit-listings.py
+
+# Base de datos
+python scripts/db/ingest.py --summary
+python scripts/db/ingest_docs_data.py
+
+# Documentos generados (cuando se toquen fuentes)
+node scripts/seo/build-entity-map.mjs
+node scripts/aso/build-aso-doc.mjs
+python scripts/thin_articles_report.py   # salida a docs/archive/thin-articles-progress.md
+```
+
+Si algo de esto falla por un ID desconocido, un dato vencido o un token, anotarlo en
+`ESTADO.md` (sección de acciones abiertas) en vez de crear un documento nuevo.

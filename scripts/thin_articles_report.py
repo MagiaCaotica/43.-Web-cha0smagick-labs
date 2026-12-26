@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BLOG_DIR = ROOT / "blog"
-REPORT_PATH = ROOT / "docs" / "thin-articles-progress.md"
+REPORT_PATH = ROOT / "docs" / "archive" / "thin-articles-progress.md"
 
 THIN_THRESHOLD = 800      # plan: thin set = articles under 800 words
 DONE_THRESHOLD = 1500     # plan verification: rewrite is done above 1500 words

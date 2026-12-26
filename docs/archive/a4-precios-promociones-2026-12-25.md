@@ -1,5 +1,11 @@
 # A4 — Precio y promociones (plan honesto, 25-dic-2026)
 
+> **Nota 26-dic-2026:** este plan calculaba el neto con 0,85 × lista. El dato medido en
+> 12 apps es 0,821 × lista (US, sin reembolsos), y 5,99 deja 4,54 netos tras el 7,7 %
+> de reembolsos, no 5,09. Los precios recomendados app por app y el cálculo corregido
+> están en `docs/estudio-precios-apps-2026-12-26.md`; ese estudio sustituye la tabla
+> de oleadas de este documento. El calendario de lectura a 14/28 días sigue vigente.
+
 Objetivo (F10): subir precios en oleadas con lectura a 14 días y buscar **neto por cargo
 ≥ 5,20 US$**. Sin suscripciones, sin descuentos falsos, sin cuentas atrás inventadas.
 Los cambios se aplican en Play Console (no automatizable desde el repo); este documento es

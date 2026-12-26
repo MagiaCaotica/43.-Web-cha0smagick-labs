@@ -21,6 +21,24 @@
       "language": "en"
     },
     {
+      "id": "course:chaos-magick-en",
+      "kind": "course",
+      "name": "Chaos Magick: The Complete System",
+      "price_usd": 147.0,
+      "url": "https://cha0smagicklabs.com/books/chaos-magick-course.html",
+      "checkout_url": "https://pay.hotmart.com/M109191134U",
+      "language": "en"
+    },
+    {
+      "id": "course:chaos-magick-es",
+      "kind": "course",
+      "name": "Magia del Caos: El Sistema Completo",
+      "price_usd": 147.0,
+      "url": "https://cha0smagicklabs.com/es/curso-magia-del-caos.html",
+      "checkout_url": "https://pay.hotmart.com/E109192267K",
+      "language": "es"
+    },
+    {
       "id": "bundle:books-en-9",
       "kind": "bundle",
       "name": "9-book English shelf",

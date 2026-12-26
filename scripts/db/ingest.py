@@ -638,7 +638,7 @@ def _md_link(cell: str) -> tuple[str | None, str | None]:
 
 
 def ingest_reach(ing: Ingestor) -> None:
-    for path in sorted((ROOT / "docs").glob("reach-leads-*.md")):
+    for path in sorted((ROOT / "docs" / "archive").glob("reach-leads-*.md")):
         ing.source()
         src_date = file_date(path)
         section = ""
@@ -697,7 +697,7 @@ def ingest_x_posts(ing: Ingestor) -> None:
     # Un solo diccionario para todos los ficheros: si la misma URL aparece en el doc del
     # dia y en el plan de crecimiento, gana la primera vista (orden alfabetico).
     rows: dict[str, dict] = {}
-    for path in sorted((ROOT / "docs").glob("reach-x-*.md")):
+    for path in sorted((ROOT / "docs" / "archive").glob("reach-x-*.md")):
         ing.source()
         src_date = file_date(path)
         section = ""

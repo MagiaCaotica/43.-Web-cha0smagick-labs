@@ -1,0 +1,13 @@
+{
+  "captured_at": "2026-12-26",
+  "source": "auditoria BrowserOS neo 26-dic-2026 (paginas publicas; YouTube Studio del canal Magia Caotica no accesible)",
+  "rows": [
+    {"channel": "youtube:canal_magia_caotica", "metric": "subscribers", "value": 4490},
+    {"channel": "youtube:canal_magia_caotica", "metric": "videos", "value": 597},
+    {"channel": "instagram", "metric": "followers", "value": 169},
+    {"channel": "instagram", "metric": "posts", "value": 25},
+    {"channel": "x", "metric": "followers", "value": 1},
+    {"channel": "x", "metric": "posts", "value": 97},
+    {"channel": "higgsfield", "metric": "credits", "value": 0}
+  ]
+}
