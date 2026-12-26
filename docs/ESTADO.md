@@ -115,10 +115,10 @@ de 5.000 US$/mes va al **2,5%** (124 US$/mes) y el gate G1 (450 US$/mes) al **27
 | **C — Curso Magia del Caos** (30%) | **100%** | C1 apertura 100 · C2 currículo 100 · C3 contenido ES/EN 100 · C4 quizzes/examen 100 · C5 workbook/figuras 100 · C6 landings 100 · C7 producto Hotmart 100 · C8 emails: **NO HACER hasta dominio de email propio** (excluida por decisión del dueño) · C9 lanzamiento 100 (publicado Telegram/X/Reddit; resultados se siguen en H4/F9) · C10 legal 100 · C11 QA 100 |
 | **A — Apps y distribución** (25%) | **39%** | A1 auditoría listings 100 · A2 prompt reseña/capturas 0 · A3 pipeline 8 apps 40 · A4 estudio de precios/decisión 100 · A5 tools→Play 85 · A6 creadores 30 · A7 ads con CAC 0 · A8 CRO/ASO operativo 10 · A9 plan de vídeo 25 (aprobado + redirects `/go/<app>-app` hechos) · A10 retirar promos en Play Console 0 |
 | **H — Motor Hotmart** (10%) | **56%** | H1 escalera 100 · H2 order bump 90 · H3 reseñas Hotmart 0 · H4 afiliados 60 · H5 contenido de apoyo 30 |
-| **D — Datos y medición** (10%) | **51%** | DB e ingesta base 100 · datos de docs/precios/canal 100 · rutina semanal 25 · eventos/webhook 0 · GSC fresco 0 · atribución UTM 30 · documentación consolidada 100 |
-| **GLOBAL ponderado** | **67%** | 0,25×67 + 0,30×100 + 0,25×39 + 0,10×56 + 0,10×51 = **66,9%** |
+| **D — Datos y medición** (10%) | **69%** | DB e ingesta base 100 · datos de docs/precios/canal 100 · rutina semanal 25 · eventos/webhook 0 · GSC fresco 100 (reauth 26-dic + snapshot ingerido) · atribución UTM 60 (0 enlaces Play sin UTM; faltan otros CTAs web) · documentación consolidada 100 |
+| **GLOBAL ponderado** | **69%** | 0,25×67 + 0,30×100 + 0,25×39 + 0,10×56 + 0,10×69 = **68,9%** |
 
-**Lectura:** curso de Magia del Caos al **100%** y fugas/cimientos al **67%**; GSC ya está operativo (snapshot 26-dic ingerido) y la captura/UTM están cerradas. Quedan webhook (secretos/URL), ASO/prompt, CTR a ≤14 páginas, rutina Reach y Hotmart (reseñas/afiliados), más el email de dominio propio parkeado. El 67% de ejecución no es el 2,5% de la meta de ingresos.
+**Lectura:** curso de Magia del Caos al **100%** y fugas/cimientos al **67%**; GSC operativo (snapshot 26-dic ingerido) y captura/UTM cerradas. Quedan webhook (secretos/URL), ASO/prompt, CTR a ≤14 páginas, rutina Reach y Hotmart (reseñas/afiliados), más el email de dominio propio parkeado. El 69% de ejecución no es el 2,5% de la meta de ingresos.
 es ejecución medida**: GSC/webhook/DNS, reseñas, lanzamiento y la campaña de vídeo (aún
 0% producida). El 55% de ejecución no debe confundirse con el 2,5% de la meta de ingresos.
 
