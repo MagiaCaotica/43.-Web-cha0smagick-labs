@@ -69,7 +69,7 @@
 | # | Acción | Dónde | Hecho cuando | Prioridad |
 |---|---|---|---|---|
 | O1 | Reordenar los módulos del curso de Sigilo (hoy 1,2,3,5,4,6) | Hotmart (ticket) | Orden 1→6 visible; el ticket está redactado en `docs/archive/PENDIENTE.md` | Alta |
-| O2 | Reautorizar GSC OAuth (`invalid_grant`) y dar URL de webhook Hotmart→GA4/MailerLite (secretos en `.env` + registrar URL) | Google / Hotmart | `node .gsc.cjs sites` responde; compra de prueba genera evento | Alta |
+| O2 | ~~Reautorizar GSC~~ **Hecho 26-dic** (cuenta alekos20; snapshot `seo-snapshot-2026-12-26.json` ingerido) · webhook Hotmart→GA4/MailerLite **pendiente** (secretos en `.env` + URL pública + registrar en Hotmart) | Google / Hotmart | GSC responde; webhook genera evento `purchase` | GSC hecho / webhook Alta |
 | O3 | ~~Activar secuencias de email y arreglar DNS~~ **NO HACER hasta tener dominio de email propio** (decisi?n due?o 26-dic) | MailerLite / DNS | Retomar solo cuando exista buz?n propio | Parqueada |
 | O4 | ~~Legal del sitio: quitar “draft”, versión ES y datos fiscales~~ **Hecho 26-dic-2026** (términos, privacidad, cookies, descargo y reembolso EN/ES; ver `CURSOS.md`) | Sitio | Páginas publicadas sin draft; solo faltan datos fiscales completos si el dueño quiere añadirlos | Hecho |
 | O5 | Reseñas y prueba social de Goetia (0 reseñas, precio 97 US$): conseguir 10 reseñas y testear precio | Hotmart / clientes | ≥10 reseñas reales; decisión de precio documentada | Media |
@@ -111,14 +111,14 @@ de 5.000 US$/mes va al **2,5%** (124 US$/mes) y el gate G1 (450 US$/mes) al **27
 
 | Línea (peso) | Avance | Tareas atómicas (avance) |
 |---|---:|---|
-| **F — Fugas y cimientos** (25%) | **38%** | F1 cursos en páginas top 100 · F2 captura email 60 · F3 post-compra/reseña 0 · F4 webhook 25 · F5 GSC 0 · F6 ASO pack/prompt 10 · F7 rescate CTR 60 · F8 Reach/Telegram 35 · F9 Hotmart afiliados/bump/reseñas 60 · UTM/redirects 30 |
+| **F — Fugas y cimientos** (25%) | **67%** | F1 cursos en páginas top 100 · F2 captura email 100 (formularios en 14 páginas top + 5 herramientas; 2 automatizaciones MailerLite verificadas activas) · F3 post-compra/reseña: **NO HACER hasta dominio de email propio** (excluida) · F4 webhook 25 (bloqueado: secretos/URL) · F5 GSC 100 (OAuth renovado con alekos20; snapshot 26-dic ingerido) · F6 ASO pack/prompt 10 · F7 rescate CTR 70 (26→22 páginas con 0 clics; Quick answer añadido a la página que faltaba) · F8 Reach/Telegram 45 (valor publicado en canal ES/EN; rutina pendiente) · F9 Hotmart afiliados/bump/reseñas 60 · UTM/redirects 100 (0 enlaces Play sin UTM; 5 redirects propios) |
 | **C — Curso Magia del Caos** (30%) | **100%** | C1 apertura 100 · C2 currículo 100 · C3 contenido ES/EN 100 · C4 quizzes/examen 100 · C5 workbook/figuras 100 · C6 landings 100 · C7 producto Hotmart 100 · C8 emails: **NO HACER hasta dominio de email propio** (excluida por decisión del dueño) · C9 lanzamiento 100 (publicado Telegram/X/Reddit; resultados se siguen en H4/F9) · C10 legal 100 · C11 QA 100 |
 | **A — Apps y distribución** (25%) | **39%** | A1 auditoría listings 100 · A2 prompt reseña/capturas 0 · A3 pipeline 8 apps 40 · A4 estudio de precios/decisión 100 · A5 tools→Play 85 · A6 creadores 30 · A7 ads con CAC 0 · A8 CRO/ASO operativo 10 · A9 plan de vídeo 25 (aprobado + redirects `/go/<app>-app` hechos) · A10 retirar promos en Play Console 0 |
 | **H — Motor Hotmart** (10%) | **56%** | H1 escalera 100 · H2 order bump 90 · H3 reseñas Hotmart 0 · H4 afiliados 60 · H5 contenido de apoyo 30 |
 | **D — Datos y medición** (10%) | **51%** | DB e ingesta base 100 · datos de docs/precios/canal 100 · rutina semanal 25 · eventos/webhook 0 · GSC fresco 0 · atribución UTM 30 · documentación consolidada 100 |
-| **GLOBAL ponderado** | **60%** | 0,25×38 + 0,30×100 + 0,25×39 + 0,10×56 + 0,10×51 = **60,0%** |
+| **GLOBAL ponderado** | **67%** | 0,25×67 + 0,30×100 + 0,25×39 + 0,10×56 + 0,10×51 = **66,9%** |
 
-**Lectura:** el curso de Magia del Caos queda al **100%** (con el email de dominio propio parkeado por decisión del dueño y los resultados de ventas/reseñas como KPIs continuos). El global ponderado sube a **60%**; lo que falta es el resto de fugas, vídeo y medición. El 60% de ejecución no debe confundirse con el 2,5% de la meta de ingresos.
+**Lectura:** curso de Magia del Caos al **100%** y fugas/cimientos al **67%**; GSC ya está operativo (snapshot 26-dic ingerido) y la captura/UTM están cerradas. Quedan webhook (secretos/URL), ASO/prompt, CTR a ≤14 páginas, rutina Reach y Hotmart (reseñas/afiliados), más el email de dominio propio parkeado. El 67% de ejecución no es el 2,5% de la meta de ingresos.
 es ejecución medida**: GSC/webhook/DNS, reseñas, lanzamiento y la campaña de vídeo (aún
 0% producida). El 55% de ejecución no debe confundirse con el 2,5% de la meta de ingresos.
 

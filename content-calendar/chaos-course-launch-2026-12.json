@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-25",
   "campaign": "chaos_course_launch",
-  "note": "Calendario de lanzamiento fundador del curso (4 toques Telegram ES/EN, 1 hilo de X y 2 borradores de Reddit). Estado: BORRADOR, sin publicar; la publicacion depende del dueno (Blocker 4 de la lista atomica). Los enlaces de checkout solo existen cuando el producto este activo en Hotmart; hasta entonces el destino es la landing (lista de espera). Todas las URLs llevan utm_campaign=chaos_course_launch. Estado 26-dic-2026: anuncio de lanzamiento publicado en Telegram (ES/EN), hilo de X y post de r/chaosmagick; ver campos status/url.",
+  "note": "Calendario de lanzamiento fundador del curso (4 toques Telegram ES/EN, 1 hilo de X y 2 borradores de Reddit). Estado: BORRADOR, sin publicar; la publicacion depende del dueno (Blocker 4 de la lista atomica). Los enlaces de checkout solo existen cuando el producto este activo en Hotmart; hasta entonces el destino es la landing (lista de espera). Todas las URLs llevan utm_campaign=chaos_course_launch. Estado 26-dic-2026: anuncio de lanzamiento publicado en Telegram (ES/EN), hilo de X y post de r/chaosmagick; ver campos status/url. tg1 value publicado 26-dic (ES en @magiacaotica; EN en @cha0smagicklabs).",
   "rules": {
     "telegram": "Canal: max 1 post de producto por semana; los otros toques son utilidad pura (ejercicio, criterio, error comun). Grupo: sin enlaces de producto; solo respuestas utiles del fundador.",
     "x": "Un hilo; cada tweet se sostiene solo; sin promesas de resultados; enlace con UTM solo en el ultimo tweet y en el primero si cabe.",
@@ -19,7 +19,13 @@
       ],
       "text_es": "Tres pruebas antes de hacer un sigilo: 1) ¿podría un desconocido decir en una fecha si ocurrió? 2) ¿depende de tu parte y no de la voluntad de otro? 3) ¿evita daño y decisiones médicas, legales o financieras? Si falla una, la frase no está lista. El sigilo no arregla una frase vaga.",
       "text_en": "Three tests before you make a sigil: 1) Could a stranger tell on a date whether it happened? 2) Is it about your part, not someone else's will? 3) Does it avoid harm and medical, legal or financial decisions? If one fails, the sentence is not ready. A sigil does not fix a vague statement.",
-      "link": "https://cha0smagicklabs.com/tools/sigil-generator.html?utm_source=telegram&utm_medium=channel&utm_campaign=chaos_course_launch&utm_content=tg1_tests"
+      "link": "https://cha0smagicklabs.com/tools/sigil-generator.html?utm_source=telegram&utm_medium=channel&utm_campaign=chaos_course_launch&utm_content=tg1_tests",
+      "status": "published",
+      "published_at": "2026-12-26",
+      "published_urls": [
+        "https://t.me/magiacaotica/1426",
+        "https://t.me/cha0smagicklabs/423"
+      ]
     },
     {
       "date": "2026-12-29",
