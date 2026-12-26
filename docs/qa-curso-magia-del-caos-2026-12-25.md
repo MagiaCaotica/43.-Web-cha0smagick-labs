@@ -63,11 +63,12 @@ Checklist de aceptación antes de abrir ventas en Hotmart. Cada punto se marca c
 - [x] Precio 147; cupón `FUNDADOR` 34 % en ambos, válido hasta 08/01/2027; probado en
       checkout EN (527.719 → 348.294 COP). El tope de 50 ventas es manual (Hotmart no lo
       automatiza en este cupón).
-- [ ] Afiliados 60 %, programa abierto, cookie 90 días, visible en Market: **bloqueado** —
-      el panel muestra «Program deactivated» y «Reactivate now» no responde.
+- [x] Afiliados 60 %, 1 clic, último clic, 90 días, Market visible: **activo** en EN y ES
+      (25-dic, ver `docs/hotmart-ejecucion-2026-12-25.md`).
 - [x] Ficha: categoría Spirituality, descripción, imagen 600×600, garantía 7 días, precio;
-      portada 1200×1600 generada (provisional).
-- [ ] Compra de prueba + acceso + certificado + reembolso (2.9): pendiente de pago/autorización.
+      portada 1200×1600 generada (provisional). Order Bump EN (Codex 4,99 US$) y ES
+      (Biblioteca 19,99 US$) publicados en checkouts `checkoutMode=10`.
+- [x] Compra de prueba + acceso + certificado + reembolso (2.9): verificada por el dueño.
 - [x] Enlaces de checkout pegados en landings (botón de compra + bloque, waitlist secundaria)
       y `books/index.html` + `llms.txt`; verificado en vivo 200 + botón + checkout. `affiliates.html`
       pendiente hasta activar el programa de afiliados.

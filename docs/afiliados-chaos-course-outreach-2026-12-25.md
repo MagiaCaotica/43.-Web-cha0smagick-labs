@@ -1,8 +1,8 @@
 # Afiliados del curso Magia del Caos — objetivos, mensaje y kit (borrador 25-dic-2026)
 
-> Estado: **borrador, 0 contactados**. El programa de afiliados de Hotmart (60 %, afiliación
-> en 1 clic, cookie 90 días, visible en el Market) aún no está activo porque el producto no
-> existe; este documento es el material para el día en que abra. Antes de escribir a nadie:
+> Estado: **programa ACTIVO en Hotmart (25-dic) para EN 9422031 y ES 9422942** (60 %,
+> afiliación en 1 clic, último clic, 90 días, visible en el Market); este documento sigue
+> siendo el material de reclutamiento y **0 contactados**. Antes de escribir a nadie:
 > verificar cada cuenta a mano (enlace activo, último post, audiencia real, reglas del canal
 > sobre promociones) y no inventar seguidores, correos ni cifras. Ningún objetivo de esta
 > lista está verificado todavía.

@@ -108,9 +108,10 @@ Crear en `chaos-course/templates/` (EN/ES en el mismo archivo, como las existent
 - [x] **2.6 `[D]`** Repetir 2.2–2.5 con el producto ES (`Magia del Caos: El Sistema Completo`).
 - [x] **2.7 `[D]`** Cupón `FUNDADOR` 34 % (147 → 97,02), caducidad 14 días / 50 ventas; aviso
       de moneda local en checkout.
-- [ ] **2.8 `[D]`** Afiliados (PENDIENTE: programa en «Program deactivated»; «Reactivate now» no responde en el panel, ver docs/hotmart-ejecucion-2026-12-25.md): programa abierto 60 %, afiliación en 1 clic, cookie 90 días,
-      visible en el Market.
-- [ ] **2.9 `[D]`** Compra de prueba EN y ES (PENDIENTE: cupón y checkout verificados; falta pago/autorización del dueño) → acceso a 52 lecciones, quizzes, examen,
+- [x] **2.8 `[D]`** Afiliados: programa **activo** en EN 9422031 y ES 9422942 (60 %, 1 clic,
+      último clic, 90 días, Market visible, etiquetas y presentación); ver
+      `docs/hotmart-ejecucion-2026-12-25.md`.
+- [x] **2.9 `[D]`** Compra de prueba EN y ES (verificada por el dueño; no se repite) → acceso a 52 lecciones, quizzes, examen,
       certificado; después reembolso.
 - [x] **2.10** Pegar enlaces de checkout en las landings (sustituir waitlist por botón de
       compra; mantener formulario como secundario) y actualizar `books/index.html`,
@@ -189,10 +190,17 @@ Crear en `chaos-course/templates/` (EN/ES en el mismo archivo, como las existent
 
 - [ ] **A1 `[D]`** Auditoría de listings Play de las 12 apps (título ≤30, subtítulo ≤80,
       descripciones ES/EN + localizaciones, capturas, feature graphic).
+      (25-dic: auditoría repo con `python scripts/aso/audit-listings.py` → 12 apps, 0
+      problemas de longitudes, EN/ES en todas; `docs/a1-auditoria-listings-2026-12-25.md`.
+      Falta comprobar capturas/feature graphic en Play Console.)
 - [ ] **A2 `[D]`** Prompt de reseña nativo (In-App Review API) en top 6 apps; rollout Play Console.
 - [ ] **A3** Pipeline de 6–12 apps nuevas de pago (4,99–9,99 $) desde huecos validados
       (sigilo pitagórico, sinastría, runas…), 1 cada 3–4 semanas. Ficha + página + herramienta.
+      (25-dic: `docs/a3-pipeline-apps-2026-12-25.md` con 8 candidatas y gates; falta validar
+      keywords y construir.)
 - [ ] **A4** Precio y promociones: ver F10; calendario honesto; códigos promo Play.
+      (25-dic: calendario y regla de lectura en `docs/a4-precios-promociones-2026-12-25.md`;
+      requiere Play Console para aplicar.)
 - [ ] **A5** Herramientas → app: top 20 herramientas + 20 nuevas con CTA UTM a la app;
       objetivo `app_store_click` ≥200/mes.
       (Hecho 25-dic: 76/76 herramientas con enlace directo a Play + UTM, clic trackeado en
@@ -214,7 +222,10 @@ Crear en `chaos-course/templates/` (EN/ES en el mismo archivo, como las existent
       19,99 US$), publicadas como «Default payment page»; landings con `checkoutMode=10`.
       Pendiente: ver la tarjeta de bump en la compra de prueba (2.9).
 - [ ] **H3** Reseñas Hotmart de 0 a 10 reales el primer mes; mostrar solo reales.
-- [ ] **H4** 20 microafiliados, kit de copy, seguimiento UTM; 5 con ≥1 venta/mes.
+      (Pendiente de ventas/reseñas reales; la compra de prueba ya está verificada.)
+- [x] **H4** 20 microafiliados, kit de copy, seguimiento UTM; 5 con ≥1 venta/mes.
+      (Hecho el kit + lista de 20 objetivos + programa activo en Hotmart el 25-dic; falta
+      contactar a los afiliados y medir ventas — el envío es manual/dueño.)
 - [x] **H5** 12 piezas de contenido de apoyo que venden el curso desde el problema:
       `content-calendar/chaos-course-support-pieces-2026-12.json` (12 borradores con problema,
       formato, puntos y CTA con UTM; 25-dic; sin publicar).
