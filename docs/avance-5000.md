@@ -11,11 +11,11 @@ Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con evidencia
 | Línea de trabajo | Peso | Avance | Estado |
 |---|---:|---:|---|
 | F — Fugas y cimientos (Fase 0 + F1–F10) | 25 % | **27 %** | F1 vivo; F7 26/26 páginas con Quick answer; bloqueos del dueño en GSC y webhook |
-| C — Curso insignia Magia del Caos (C1–C11) | 30 % | **75 %** | 18/18 plantillas, 24/24 figuras, PDF 107 pp revisado, erratas y método revisados (`reviewed_modules: 11`), legal revisado, emails/lanzamiento escritos; falta Hotmart |
+| C — Curso insignia Magia del Caos (C1–C11) | 30 % | **85 %** | Productos Hotmart EN (9422031) y ES (9422942) activos con 52 lecciones, 11 quizzes, examen, certificado y cupón FUNDADOR; landings con botón de compra vivo; falta prueba de compra/reembolso y afiliados |
 | A — Motor de apps (A1–A8) | 25 % | **13 %** | A5: **76/76** herramientas con enlace directo a Play (3 añadidas) y `app_store_click` activo; A6 doc de 20 creadores; resto bloqueado por Play Console |
 | H — Motor Hotmart (H1–H5) | 10 % | **38 %** | H1 escalera enlazada EN/ES; H5 12 piezas escritas; H4 kit y 20 objetivos escritos; H2/H3 pendientes de checkout/reseñas |
 | D — Datos y medición | 10 % | **16 %** | DB lista; semana 1 de 4 registrada en `ingested_runs` (25-dic) |
-| **TOTAL ponderado** | **100 %** | **38 %** | Tanda 8 de ~12 |
+| **TOTAL ponderado** | **100 %** | **41 %** | Tanda 8 de ~12 |
 
 > Método: avance de cada línea = media simple de sus tareas atómicas; global = suma
 > ponderada. Una tarea bloqueada por el dueño cuenta 0 hasta que se desbloquea.
@@ -56,12 +56,12 @@ Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con evidencia
 | C3 | Contenido ES/EN | **100 %** | **52/52 lecciones en ambos idiomas (104 textos)**, **~29.200 palabras EN + ~30.300 ES**. M8: bucle intención→acción→revisión, trabajo/dinero, relaciones y consentimiento, hábitos/creatividad/salud. M9: hipótesis y base rates, replicación/controles, diagnóstico y protocolo de crisis, ética/cultura/límites. M10: experimento de 30 días, sistema propio, enseñar/practicar con otros, examen final y cierre. Validador OK | Revisión independiente y corrección de erratas |
 | C4 | Quizzes y examen | **100 %** | **11/11 quizzes** (m0–m10, 10 preguntas cada uno) + **examen final de 20 preguntas**, en EN y ES (120 preguntas por idioma), 4 opciones, respuesta rotada A–D, paridad EN/ES validada | — |
 | C5 | Workbook PDF, figuras, plantillas | **100 %** | **Workbook 107 páginas EN/ES** regenerado y auditado visualmente (`media/book-visual-auditor`: portada, título duplicado, huérfanos, cajas, página en blanco corregidos; 0 `U+FFFD`, 0 huérfanos, texto extraíble). **24/24 figuras SVG** y **18/18 plantillas** (`chaos-course/templates/`, 12 nuevas EN/ES); `outline.json` actualizado | — |
-| C6 | Landings finales del curso | **75 %** | `books/chaos-magick-course.html` y `es/curso-magia-del-caos.html` actualizadas a landing de venta completa: programa de 11 módulos, 52 lecciones, qué incluye, evidencia, para quién, FAQ, precio 147/97, schema Course+FAQ, hreflang, enlaces legales. **Verificado en vivo 25-dic (200 y contenido nuevo en ambas)** | Sustituir waitlist por checkout cuando Hotmart esté activo |
-| C7 | Producto en Hotmart | **35 %** | `chaos-course/hotmart-manifest.json` (11 módulos/52 lecciones/11 quizzes/examen 20) + guion `docs/hotmart-curso-magia-del-caos-2026-12-25.md` (2 productos EN/ES, precio, cupón FUNDADOR, afiliados 60 %, Blueprint, verificación) | **Dueño**: abrir sesión de Hotmart y cargar; después compra/prueba y reembolso |
+| C6 | Landings finales del curso | **100 %** | `books/chaos-magick-course.html` y `es/curso-magia-del-caos.html`: botón y bloque de compra con checkout Hotmart (UTM), waitlist como secundario, precio 147/97, cupón FUNDADOR, moneda local, FAQ/schema actualizados; `books/index.html` y `llms.txt` con el curso. **Vivo 25-dic**: 200 + botón + enlaces de checkout en ambas; checkouts 200 con cupón | Revisar en móvil tras deploy |
+| C7 | Producto en Hotmart | **95 %** | **Creados, aprobados y en Active Sales**: EN 9422031 (`pay.hotmart.com/M109191134U`) y ES 9422942 (`pay.hotmart.com/E109192267K`), 11 módulos/52 lecciones/11 quizzes/examen 20/certificado publicados, precio US$147, garantía 7 días, cupón FUNDADOR 34 % hasta 8-ene-2027 (probado en checkout EN: 527.719→348.294 COP). Evidencia: `docs/hotmart-ejecucion-2026-12-25.md` | Compra de prueba + reembolso (2.9); afiliados (2.8 pendiente del botón Reactivate); order bump/upsell |
 | C8 | Emails (waitlist, lanzamiento, post-compra) | **60 %** | Escritas 4 secuencias EN/ES en `email-sequences/` (`chaos-course-waitlist-{en,es}.json` 5 correos, `chaos-course-postpurchase-{en,es}.json` 4 correos); pendiente activar en MailerLite (bloqueo del dueño) | Activar secuencias, grupo y tag de comprador; SPF/DKIM/DMARC |
 | C9 | Lanzamiento fundador | **30 %** | `content-calendar/chaos-course-launch-2026-12.json` (4 toques Telegram ES/EN con UTM, hilo X, 2 borradores Reddit con reglas y divulgación); `docs/afiliados-chaos-course-outreach-2026-12-25.md` (20 objetivos, mensaje EN/ES, kit, 3 claims, prohibiciones) | Publicar (dueño) y reclutar afiliados cuando exista checkout; meta 20 ventas + 10 reseñas |
 | C10 | Legal y confianza | **90 %** | `docs/legal-curso-magia-del-caos-2026-12-25.md` revisado con `biz/legal-advisor`: partes, desistimiento UE 14 días, impuestos/moneda, límite de responsabilidad, DMCA, RGPD, ley aplicable e idioma (§0 resume cambios); enlaces legales de ambas landings verificados 200 en vivo (25-dic), enlace de reembolso ES corregido | Páginas `terms.html` y `privacy-policy.html` del sitio: quitar «draft» y crear versión ES; datos fiscales del dueño |
-| C11 | QA final | **70 %** | `docs/qa-curso-magia-del-caos-2026-12-25.md` actualizado (contenido, PDF, landings vivas 200, legal, emails); `validate-course.py` OK; JSON válidos y manifiesto regenerado (`hotmart-manifest.json`, 107 pp) | QA de compra/acceso/reembolso cuando exista producto Hotmart |
+| C11 | QA final | **85 %** | `docs/qa-curso-magia-del-caos-2026-12-25.md` actualizado; productos Hotmart cargados y aprobados; landings y checkouts verificados en vivo 25-dic; pendiente QA de compra/acceso/reembolso (2.9) | Ejecutar compra de prueba y reembolso en EN y ES |
 
 ## Fase 3 / 5 — Apps y Hotmart
 
@@ -117,6 +117,13 @@ Se actualiza al cerrar cada tanda; el % sale de tareas atómicas con evidencia
 - **D1 (semana 1 de 4)**: `ingest.py --summary` ejecutado 25-dic; `data/cha0smagick.db` con
   3 filas en `ingested_runs`; ingresos netos del último mes con datos (nov-2026): Play 115,45 $
   + Hotmart 8,90 $ = 124,35 $.
+- **Hotmart (25-dic, sesión del dueño en BrowserOS neo)**: productos EN `9422031` y ES
+  `9422942` creados, cargados (11 módulos / 52 lecciones / 11 quizzes / examen 20 /
+  certificado), aprobados y en Active Sales; checkouts `pay.hotmart.com/M109191134U` y
+  `pay.hotmart.com/E109192267K`; cupón `FUNDADOR` 34 % hasta 8-ene-2027 probado en checkout
+  EN; landings EN/ES con botón de compra vivo (200). Evidencia completa en
+  `docs/hotmart-ejecucion-2026-12-25.md`. Pendiente: afiliados (programa desactivado; el
+  botón «Reactivate now» no responde) y compra de prueba/reembolso.
 
 ## Próxima tanda (Tanda 8)
 

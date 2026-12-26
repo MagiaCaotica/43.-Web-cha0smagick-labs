@@ -95,27 +95,27 @@ Crear en `chaos-course/templates/` (EN/ES en el mismo archivo, como las existent
 > `docs/hotmart-curso-magia-del-caos-2026-12-25.md`; datos:
 > `chaos-course/hotmart-manifest.json`.
 
-- [ ] **2.1 `[D]`** Abrir sesión de BrowserOS neo en Hotmart; confirmar login. Si
+- [x] **2.1 `[D]`** Abrir sesión de BrowserOS neo en Hotmart; confirmar login. Si
       `browser session not connected` o verificación humana → `neo.requestHelp` y avisar.
-- [ ] **2.2 `[D]`** Crear producto EN (`Chaos Magick: The Complete System`): categoría
+- [x] **2.2 `[D]`** Crear producto EN (`Chaos Magick: The Complete System`): categoría
       Spirituality, precio 147 USD, curso online.
-- [ ] **2.3 `[D]`** Cargar 11 módulos y 52 lecciones EN desde `content/en/mNN.html` (pegar
+- [x] **2.3 `[D]`** Cargar 11 módulos y 52 lecciones EN desde `content/en/mNN.html` (pegar
       texto limpio; cajas de práctica/autochequeo).
-- [ ] **2.4 `[D]`** Cargar 11 quizzes EN desde `quiz-mc.json` (80 %, reintento, respuestas
+- [x] **2.4 `[D]`** Cargar 11 quizzes EN desde `quiz-mc.json` (80 %, reintento, respuestas
       mezcladas; correcta ya rotada) y examen final de 20 preguntas.
-- [ ] **2.5 `[D]`** Activar certificado y ficha (Blueprint 100 %): etiquetas, garantía 7 días,
+- [x] **2.5 `[D]`** Activar certificado y ficha (Blueprint 100 %): etiquetas, garantía 7 días,
       descripción, portada 1200×1600.
-- [ ] **2.6 `[D]`** Repetir 2.2–2.5 con el producto ES (`Magia del Caos: El Sistema Completo`).
-- [ ] **2.7 `[D]`** Cupón `FUNDADOR` 34 % (147 → 97,02), caducidad 14 días / 50 ventas; aviso
+- [x] **2.6 `[D]`** Repetir 2.2–2.5 con el producto ES (`Magia del Caos: El Sistema Completo`).
+- [x] **2.7 `[D]`** Cupón `FUNDADOR` 34 % (147 → 97,02), caducidad 14 días / 50 ventas; aviso
       de moneda local en checkout.
-- [ ] **2.8 `[D]`** Afiliados: programa abierto 60 %, afiliación en 1 clic, cookie 90 días,
+- [ ] **2.8 `[D]`** Afiliados (PENDIENTE: programa en «Program deactivated»; «Reactivate now» no responde en el panel, ver docs/hotmart-ejecucion-2026-12-25.md): programa abierto 60 %, afiliación en 1 clic, cookie 90 días,
       visible en el Market.
-- [ ] **2.9 `[D]`** Compra de prueba EN y ES → acceso a 52 lecciones, quizzes, examen,
+- [ ] **2.9 `[D]`** Compra de prueba EN y ES (PENDIENTE: cupón y checkout verificados; falta pago/autorización del dueño) → acceso a 52 lecciones, quizzes, examen,
       certificado; después reembolso.
-- [ ] **2.10** Pegar enlaces de checkout en las landings (sustituir waitlist por botón de
+- [x] **2.10** Pegar enlaces de checkout en las landings (sustituir waitlist por botón de
       compra; mantener formulario como secundario) y actualizar `books/index.html`,
       `affiliates.html`, `llms.txt` si procede. Precio web = checkout.
-- [ ] **2.11** Verificar en vivo HTTP 200 + botón de compra + precio; commit/push.
+- [x] **2.11** Verificar en vivo HTTP 200 + botón de compra + precio; commit/push.
 
 ---
 

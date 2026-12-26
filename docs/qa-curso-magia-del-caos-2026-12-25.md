@@ -56,15 +56,22 @@ Checklist de aceptación antes de abrir ventas en Hotmart. Cada punto se marca c
 - [x] Revisar afirmaciones: sin promesas de resultados externos, sin testimonios inventados,
       aviso de moneda local y 18+ en ambas landings.
 
-## 4. Hotmart (cuando el dueño abra la sesión)
+## 4. Hotmart (ejecutado 25-dic con la sesión del dueño)
 
-- [ ] Productos EN y ES creados (11 módulos, 52 lecciones, 11 quizzes, examen final 20,
-      certificado) según `docs/hotmart-curso-magia-del-caos-2026-12-25.md`.
-- [ ] Precio 147; cupón `FUNDADOR` 34 % → 97,02; caducidad 14 días / 50 ventas.
-- [ ] Afiliados 60 %, programa abierto, cookie 90 días, visible en Market.
-- [ ] Ficha: categoría Spirituality, etiquetas, garantía 7 días, descripción, portada 1200×1600.
-- [ ] Compra de prueba + acceso + certificado + reembolso.
-- [ ] Enlaces de checkout pegados en landings; `affiliates.html` y `books/index.html` actualizados.
+- [x] Productos EN (9422031) y ES (9422942) creados y aprobados (Active Sales), con 11
+      módulos, 52 lecciones, 11 quizzes, examen final de 20 y certificado publicados.
+- [x] Precio 147; cupón `FUNDADOR` 34 % en ambos, válido hasta 08/01/2027; probado en
+      checkout EN (527.719 → 348.294 COP). El tope de 50 ventas es manual (Hotmart no lo
+      automatiza en este cupón).
+- [ ] Afiliados 60 %, programa abierto, cookie 90 días, visible en Market: **bloqueado** —
+      el panel muestra «Program deactivated» y «Reactivate now» no responde.
+- [x] Ficha: categoría Spirituality, descripción, imagen 600×600, garantía 7 días, precio;
+      portada 1200×1600 generada (provisional).
+- [ ] Compra de prueba + acceso + certificado + reembolso (2.9): pendiente de pago/autorización.
+- [x] Enlaces de checkout pegados en landings (botón de compra + bloque, waitlist secundaria)
+      y `books/index.html` + `llms.txt`; verificado en vivo 200 + botón + checkout. `affiliates.html`
+      pendiente hasta activar el programa de afiliados.
+- Detalle y evidencia: `docs/hotmart-ejecucion-2026-12-25.md`.
 
 ## 5. Legal y confianza
 

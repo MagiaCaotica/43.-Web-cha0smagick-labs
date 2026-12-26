@@ -1,0 +1,70 @@
+# Hotmart — ejecución del curso Magia del Caos (25-dic-2026)
+
+Sesión del dueño en BrowserOS neo (Alejandro Quintero). Productos creados, cargados,
+aprobados y en venta (Active Sales).
+
+## Productos
+
+| Edición | Producto | ID | Checkout | Estado |
+|---|---|---:|---|---|
+| EN | Chaos Magick: The Complete System | 9422031 | https://pay.hotmart.com/M109191134U | Active Sales |
+| ES | Magia del Caos: El Sistema Completo | 9422942 | https://pay.hotmart.com/E109192267K | Active Sales |
+
+- Categoría Spirituality; imagen 600×600 provisional (`assets/images/course-chaos-magick-600.png`;
+  portada 1200×1600 en `assets/images/course-chaos-magick-1200x1600.png`); descripción;
+  precio base **US$147**; pago único; garantía/reembolso **7 días**; país principal: EN=United
+  States, ES=Spain; Members Area `Cha0smagick Labs VIP`; enviados para revisión y aprobados
+  (el panel pasó a Active Sales y "Processing completed!").
+
+## Contenido cargado (ambas ediciones)
+
+- **11 módulos** y **52 lecciones** por edición, con el HTML de `chaos-course/content/<lang>`
+  pegado en el editor de texto de cada lección (HTML → pegar → HTML). Todos publicados.
+- **11 cuestionarios de módulo** (10 preguntas, 4 opciones, correcta según `answer`, nota
+  mínima 80 %, reintento activado, respuestas mezcladas activado) + **examen final de 20
+  preguntas** (80 %, reintento) en el módulo 10. Todos publicados.
+- **Certificado** activado en Members Area → Certificate (`enableStudentCertificate`).
+- Nota de nombres: el quiz del módulo 0 EN quedó como «Quiz Module 0 — Start Here» (el resto
+  «Quiz 1..10»); sin impacto funcional.
+
+## Cupones
+
+- **FUNDADOR** en cada producto: **34 %** de descuento, válido hasta **08/01/2027**.
+- Probado en el checkout EN: el cupón se aplica ("Se ha aplicado el cupón FUNDADOR", 34 %):
+  precio base 527.719 COP → total 348.294 COP (equivale a ~97 US$).
+- Límite de 50 ventas: Hotmart no ofrece un tope automático por ventas en este cupón; hay que
+  desactivarlo a mano al llegar a 50 ventas o el 8-ene-2027 (lo que ocurra antes).
+
+## Landings (2.10/2.11)
+
+- `books/chaos-magick-course.html`: botón de compra EN (checkout con UTM) + bloque de compra;
+  waitlist queda como bloque secundario («Not ready yet? Get the free Quickstart Guide»);
+  precio 147/97, cupón FUNDADOR, moneda local en checkout; FAQ y schema actualizados a
+  «abierto»; barra fija cambiada de «Waitlist» a «US$97 founding / Buy now».
+- `es/curso-magia-del-caos.html`: equivalente ES con checkout `E109192267K`.
+- `books/index.html`: botón al curso en el hero; `llms.txt`: línea del curso.
+- Verificado en vivo 25-dic (BrowserOS neo): HTTP 200 en ambas landings y botón de compra
+  con el enlace correcto; HTTP 200 en ambos checkouts con campo de cupón y moneda local.
+- `affiliates.html` no se actualizó: el programa de afiliados sigue desactivado (ver abajo).
+
+## Pendiente / bloqueado en el panel
+
+1. **Programa de afiliados:** la ruta `/products/manage/{id}/affiliation-setup/settings`
+   muestra «Program deactivated» con botón «Reactivate now»; el clic (varias vías: locator,
+   coordinates, JS) no cambia el estado ni da error en consola. Reintentar más tarde o abrir
+   soporte de Hotmart. Objetivo: 60 %, afiliación en 1 clic, cookie 90 días, regla de último
+   clic, visible en Market (como en CODEX 9255974, que ya está activo).
+2. **Compra de prueba y reembolso (2.9):** no ejecutada; requiere método de pago real o cupón
+   100 % y autorización del dueño para la compra. El checkout y el cupón sí están verificados.
+3. Order bump/upsell (H2) y reseñas reales (H3): dependen de ventas.
+
+## Evidencia técnica
+
+- Scripts de carga usados desde BrowserOS neo (`neo.run`): módulos/lecciones vía
+  `/membership/cha0smagick-labs-vip/products/edit/{id}/admin/beta/modules`; quizzes vía
+  `/quiz/new` (Quill: `li.rc-quiz-content.question` → `.ql-editor`); cupones vía
+  `/products/manage/{id}/coupons`; envío vía botón «Submit product».
+- Payloads de lecciones: `chaos-course/output/hotmart-en.json` y `hotmart-es.json`
+  (generados por script desde `chaos-course/content/`; incluidos en el repo).
+- Ajuste futuro: la portada 1200×1600 es provisional (generada con PIL); sustituir si se
+  quiere una portada de diseño.
