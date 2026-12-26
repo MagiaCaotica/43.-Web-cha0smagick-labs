@@ -151,6 +151,8 @@ hasta que haya un formato con clics >1% durante dos semanas.
 
 ### 3.1 La oferta
 
+> **Actualizaci?n 26-dic-2026:** los 5 redirects `/go/<app>-app` ya est?n creados en `go/` (ver `.opencode/plans/go-app-redirects.md`); faltan las 6 grabaciones reales y los 2 primeros b-roll.
+
 - **Puerta única:** Chaos Sigil Maker (5,0★/24 valoraciones, 73 cargos en 6 meses).
   Mensaje: **“Convierte una frase en un sigilo, sin conexión, sin cuenta, sin
   suscripción. Pago único.”**

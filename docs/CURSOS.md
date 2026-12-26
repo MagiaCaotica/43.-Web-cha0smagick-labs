@@ -44,7 +44,7 @@
 | Orden de m?dulos de Sigilo (hoy 1,2,3,5,4,6) | **Pendiente** | Due?o: ticket a Hotmart con texto listo en `docs/archive/PENDIENTE.md` (Opci?n A). No borrar/recrear m?dulos (destructivo) sin aprobaci?n |
 | Quizzes, examen, certificado, entregables | Hecho | Verificado en panel y en vivo (quiz 80%, reintento, respuestas mezcladas) |
 | Rese?as Goetia (0) y precio 97 US$ | **Pendiente de negocio** | Conseguir 10 rese?as reales y probar 47 vs 97 antes de subir tr?fico |
-| Email/DNS y secuencias | **Bloqueado en el due?o** | MailerLite/Hotmart no tienen sesi?n abierta en BrowserOS; el dominio sigue sin SPF/DKIM/DMARC. Due?o: iniciar sesi?n y a?adir registros DNS + activar secuencias (detalle en `OPERACION.md`) |
+| Email/DNS y secuencias | **NO HACER (due?o, 26-dic-2026) hasta tener dominio de email propio** | No a?adir dominio en MailerLite ni tocar DNS; las secuencias quedan escritas en `email-sequences/`. Retomar cuando exista un buz?n propio (p. ej. `hola@` o `contact@`). |
 | Legal del sitio | **Bloqueado en el due?o** | Quitar ?draft? de terms/privacy/disclaimer/cookie, versi?n ES y datos fiscales; no se toca sin aprobaci?n legal del due?o |
 | Lanzamiento | **Publicado 26-dic-2026** | Telegram ES `t.me/magiacaotica/1425`, Telegram EN `t.me/cha0smagicklabs/422`, hilo X `x.com/Cha0smagickLABS/status/2136825806211174511`, post r/chaosmagick `reddit.com/r/chaosmagick/comments/1yu18g6/` (verificado no retirado). Afiliados/creadores: 0 contactados todav?a |
 | Contenido de apoyo | 12 piezas escritas, sin publicar | Publicar por canal con UTM; no bloquea que el curso est? abierto |
