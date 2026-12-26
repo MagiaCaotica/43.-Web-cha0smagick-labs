@@ -63,25 +63,35 @@ Consultas de ejemplo y límites de los datos están en `docs/archive/base-datos-
 
 ### 3.1 GSC / GA4 / Play (accesos)
 
-- **GSC:** OAuth vencido (`invalid_grant` desde 24-dic). Reautorizar con el runbook
-  archivado (`docs/archive/analytics-credential-runbook.md`) y guardar el token; los
-  scripts `.gsc.cjs` y `data/google` no deben contener secretos en git (`.gsc*` está en
-  `.gitignore`).
-- **GA4:** propiedad/tag del sitio: `G-V6LHCPN9TK`; los datos de `data/ga4-*.json` son
-  hasta 13-dic-2026. No confundir con la propiedad BYAM; el tráfico de Singapur es
-  automatizado y se excluye del denominador (`scripts/cro-weekly.py` ya imprime ambas
-  cifras).
-- **Play Console:** sin API/token activo; precios, capturas, reseñas y avisos se revisan
-  a mano. El catálogo se verificó el 24-dic con BrowserOS neo; si se usa `--online`,
-  comprobar HTTP 200 de las 12.
+- **GSC:** OAuth activo desde 26-dic-2026 (cuenta `alekos20@gmail.com`, `sc-domain:cha0smagicklabs.com`); snapshot en `data/seo-snapshot-2026-12-26.json` (script `scripts/seo/gsc-snapshot.py`). Los tokens `.gsc*` están en `.gitignore`.
+- **GA4:** cuenta `Cha0smagick Labs` (id 382217277) → propiedad `Cha0smagick Labs` (id 521860259) → flujo web id 13379182833, medición `G-V6LHCPN9TK`. El secreto de Measurement Protocol se creó el 26-dic-2026 y vive en `.env` (`GA4_MP_API_SECRET`) y en el Worker. No confundir con la propiedad BYAM (otra cuenta); el tráfico de Singapur es automatizado y se excluye del denominador (`scripts/cro-weekly.py`).
+- **Play Console:** sin API/token activo; precios, capturas, reseñas y avisos se revisan a mano en BrowserOS neo (cuenta `alekos20@gmail.com`, desarrollador Cha0smagick `7178773232285214747`). El catálogo se verificó el 24-dic; si se usa `--online`, comprobar HTTP 200 de las 12.
 
 ### 3.2 Webhook Hotmart → GA4/MailerLite
 
-- Archivo: `scripts/webhook-receiver.js`; autotest: `node scripts/webhook-receiver.js --selftest`
-  (debe imprimir PASS con firma HMAC válida).
-- Pendiente del dueño: `HOTMART_WEBHOOK_SECRET`, `GA4_MEASUREMENT_ID`,
-  `GA4_MP_API_SECRET` en `.env`, URL pública del receptor y registrar la URL en Hotmart
-  (Tools → Webhooks). Sin esto no hay evento `purchase` ni etiqueta de comprador.
+- **En producción:** Cloudflare Worker `hotmart-ipn` → `https://hotmart-ipn.magiacaoticapractica.workers.dev/`
+  (cuenta Cloudflare `b0e0d06a121b35fc434c56d3261da4fb`; código en `deploy/cloudflare/hotmart-ipn/worker.js`).
+  Hotmart Tools → Webhook: ajuste 2.0.0 activo para todos los productos; el ajuste antiguo
+  que apuntaba a `cha0smagicklabs.com` (405) quedó desactivado el 26-dic.
+- **Verificación:** Hotmart envía el `hottok` (header `X-HOTMART-HOTTOK` o campo `hottok` del
+  JSON); el Worker lo compara con `HOTMART_HOTTOK` (si no coincide, 401). El valor está en
+  `.env` (`HOTMART_HOTTOK`) y en los secrets del Worker.
+- **Qué hace:** en `PURCHASE_COMPLETE` con estado `APPROVED`/`COMPLETE` (no en
+  `PURCHASE_APPROVED`, para no duplicar):
+  1) envía `purchase` a GA4 Measurement Protocol (`GA4_MEASUREMENT_ID`, `GA4_MP_API_SECRET`);
+  2) da de alta al comprador en MailerLite (upsert) y lo añade al grupo **Customers**
+     (id `207932628942194290`; la API v2 no permite etiquetas por API).
+- **Secrets del Worker:** `HOTMART_HOTTOK`, `GA4_MEASUREMENT_ID`, `GA4_MP_API_SECRET`,
+  `MAILERLITE_API_KEY`, `MAILERLITE_CUSTOMERS_GROUP` (+ el antiguo `hotmart_secret`, sin uso).
+- **Prueba sin efectos:** `POST https://hotmart-ipn.magiacaoticapractica.workers.dev/?dryrun=1`
+  con JSON 2.0 y `hottok` válido → devuelve el `purchase` extraído y el estado de config.
+  Validado 26-dic: GET 405, hottok malo 401, dry-run 200, `PURCHASE_APPROVED` ignorado.
+- **Evento de prueba (26-dic):** se envió un `purchase` real con `transaction_id`
+  `HP-DRYRUN-0001` (147 EUR, client_id `1386150273.1386003344`) que GA4 aceptó (204) y un
+  alta de prueba en MailerLite que se borró. GA4 no permite borrar ese evento; si se
+  revisan ingresos, excluir `HP-DRYRUN-0001`.
+- **Legado:** `scripts/webhook-receiver.js` (receptor Node autoalojado) sigue en el repo
+  solo como referencia; no es el que recibe los eventos.
 
 ### 3.3 Email / DNS
 

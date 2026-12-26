@@ -37,7 +37,7 @@
 | Cursos Hotmart | Sigilo 9134929; Goetia 9079189; Magia del Caos EN 9422031 / ES 9422942; todos activos | `CURSOS.md` |
 | Web | 76 herramientas con enlace a Play (73 directas); ~1.000 URLs; sitemap activo | `data/`, `APPS.md`, `CRECIMIENTO.md` |
 | Base de datos | `data/cha0smagick.db`: ventas, GSC, GA4, keywords, reseñas, reach, precios | `OPERACION.md` |
-| Analítica | GSC OAuth vencido (`invalid_grant`); GA4/Play sin conectar a la sesión; Play Console manual | `OPERACION.md` |
+| Analítica | GSC operativo (OAuth 26-dic, snapshot ingerido); GA4 MP/webhook operativos; Play Console se revisa a mano en BrowserOS | `OPERACION.md` |
 | Reputación | 41 reseñas escritas en Play; 56 valoraciones; 9 de 12 apps con alguna | `data/play-reviews-2026-12-24.json` |
 | Canal YouTube | “Magia Caotica: Magia del Caos” (español), 4,49k subs / 597 vídeos; últimos 65–431 views; Shorts 14–248 | Público; Studio no accesible desde esta cuenta |
 | Redes | IG 169 seguidores / 25 posts; X @Cha0smagickLABS 97 posts / 1 seguidor; TikTok sin cuenta | Público |
@@ -69,7 +69,7 @@
 | # | Acción | Dónde | Hecho cuando | Prioridad |
 |---|---|---|---|---|
 | O1 | Reordenar los módulos del curso de Sigilo (hoy 1,2,3,5,4,6) | Hotmart (ticket) | Orden 1→6 visible; el ticket está redactado en `docs/archive/PENDIENTE.md` | Alta |
-| O2 | ~~Reautorizar GSC~~ **Hecho 26-dic** (cuenta alekos20; snapshot `seo-snapshot-2026-12-26.json` ingerido) · webhook Hotmart→GA4/MailerLite **pendiente** (secretos en `.env` + URL pública + registrar en Hotmart) | Google / Hotmart | GSC responde; webhook genera evento `purchase` | GSC hecho / webhook Alta |
+| O2 | ~~Reautorizar GSC~~ **Hecho 26-dic** (cuenta alekos20; snapshot `seo-snapshot-2026-12-26.json` ingerido) · ~~webhook Hotmart→GA4/MailerLite~~ **Hecho 26-dic**: Worker `hotmart-ipn` con hottok, GA4 MP y MailerLite grupo Customers; webhook legacy 405 desactivado. Falta el primer evento real de compra para confirmar en producción | Google / Hotmart / Cloudflare | Compra real en GA4 + grupo Customers | Hecho (verificar 1ª compra) |
 | O3 | ~~Activar secuencias de email y arreglar DNS~~ **NO HACER hasta tener dominio de email propio** (decisi?n due?o 26-dic) | MailerLite / DNS | Retomar solo cuando exista buz?n propio | Parqueada |
 | O4 | ~~Legal del sitio: quitar “draft”, versión ES y datos fiscales~~ **Hecho 26-dic-2026** (términos, privacidad, cookies, descargo y reembolso EN/ES; ver `CURSOS.md`) | Sitio | Páginas publicadas sin draft; solo faltan datos fiscales completos si el dueño quiere añadirlos | Hecho |
 | O5 | Reseñas y prueba social de Goetia (0 reseñas, precio 97 US$): conseguir 10 reseñas y testear precio | Hotmart / clientes | ≥10 reseñas reales; decisión de precio documentada | Media |
@@ -95,7 +95,7 @@
   alto + expectativa mal fijada. No subir precios; aclarar fichas.
 - **Prueba social insuficiente:** apps con 0–2 valoraciones no convierten. Reseña antes
   que más tráfico.
-- **Cero atribución fiable:** GA4/Play no conectados, GSC vencido; sin redirects/UTM
+- **Atribución parcial:** GSC y webhook GA4/MailerLite operativos desde 26-dic; Play Console sigue manual y faltan UTMs en CTAs fuera de Play.
   cualquier campaña es fe ciega.
 - **Documentación vs realidad:** `PROJECT-BIBLE.md` (ago-2026) quedó desfasado y se
   archivó; la fuente operativa es este doc + `PLAN-UNICO.md` + DB.
@@ -111,14 +111,14 @@ de 5.000 US$/mes va al **2,5%** (124 US$/mes) y el gate G1 (450 US$/mes) al **27
 
 | Línea (peso) | Avance | Tareas atómicas (avance) |
 |---|---:|---|
-| **F — Fugas y cimientos** (25%) | **67%** | F1 cursos en páginas top 100 · F2 captura email 100 (formularios en 14 páginas top + 5 herramientas; 2 automatizaciones MailerLite verificadas activas) · F3 post-compra/reseña: **NO HACER hasta dominio de email propio** (excluida) · F4 webhook 25 (bloqueado: secretos/URL) · F5 GSC 100 (OAuth renovado con alekos20; snapshot 26-dic ingerido) · F6 ASO pack/prompt 10 · F7 rescate CTR 70 (26→22 páginas con 0 clics; Quick answer añadido a la página que faltaba) · F8 Reach/Telegram 45 (valor publicado en canal ES/EN; rutina pendiente) · F9 Hotmart afiliados/bump/reseñas 60 · UTM/redirects 100 (0 enlaces Play sin UTM; 5 redirects propios) |
+| **F — Fugas y cimientos** (25%) | **76%** | F1 cursos en páginas top 100 · F2 captura email 100 (formularios en 14 páginas top + 5 herramientas; 2 automatizaciones MailerLite verificadas activas) · F3 post-compra/reseña: **NO HACER hasta dominio de email propio** (excluida) · F4 webhook 100 (Worker Cloudflare `hotmart-ipn` desplegado: hottok + GA4 `purchase` + MailerLite grupo Customers; webhook legacy 405 desactivado) · F5 GSC 100 (OAuth renovado con alekos20; snapshot 26-dic ingerido) · F6 ASO pack/prompt 10 · F7 rescate CTR 70 (26→22 páginas con 0 clics; Quick answer añadido a la página que faltaba; títulos/meta ajustados en 4 páginas de baja posición) · F8 Reach/Telegram 45 (valor publicado en canal ES/EN; rutina pendiente) · F9 Hotmart afiliados/bump/reseñas 60 · UTM/redirects 100 (0 enlaces Play sin UTM; 5 redirects propios) |
 | **C — Curso Magia del Caos** (30%) | **100%** | C1 apertura 100 · C2 currículo 100 · C3 contenido ES/EN 100 · C4 quizzes/examen 100 · C5 workbook/figuras 100 · C6 landings 100 · C7 producto Hotmart 100 · C8 emails: **NO HACER hasta dominio de email propio** (excluida por decisión del dueño) · C9 lanzamiento 100 (publicado Telegram/X/Reddit; resultados se siguen en H4/F9) · C10 legal 100 · C11 QA 100 |
 | **A — Apps y distribución** (25%) | **39%** | A1 auditoría listings 100 · A2 prompt reseña/capturas 0 · A3 pipeline 8 apps 40 · A4 estudio de precios/decisión 100 · A5 tools→Play 85 · A6 creadores 30 · A7 ads con CAC 0 · A8 CRO/ASO operativo 10 · A9 plan de vídeo 25 (aprobado + redirects `/go/<app>-app` hechos) · A10 retirar promos en Play Console 0 |
 | **H — Motor Hotmart** (10%) | **56%** | H1 escalera 100 · H2 order bump 90 · H3 reseñas Hotmart 0 · H4 afiliados 60 · H5 contenido de apoyo 30 |
-| **D — Datos y medición** (10%) | **69%** | DB e ingesta base 100 · datos de docs/precios/canal 100 · rutina semanal 25 · eventos/webhook 0 · GSC fresco 100 (reauth 26-dic + snapshot ingerido) · atribución UTM 60 (0 enlaces Play sin UTM; faltan otros CTAs web) · documentación consolidada 100 |
-| **GLOBAL ponderado** | **69%** | 0,25×67 + 0,30×100 + 0,25×39 + 0,10×56 + 0,10×69 = **68,9%** |
+| **D — Datos y medición** (10%) | **84%** | DB e ingesta base 100 · datos de docs/precios/canal 100 · rutina semanal 25 · eventos/webhook 100 (Worker `hotmart-ipn`: GA4 MP 204 y alta de comprador en MailerLite verificados 26-dic) · GSC fresco 100 (reauth 26-dic + snapshot ingerido) · atribución UTM 60 (0 enlaces Play sin UTM; faltan otros CTAs web) · documentación consolidada 100 |
+| **GLOBAL ponderado** | **73%** | 0,25×76 + 0,30×100 + 0,25×39 + 0,10×56 + 0,10×84 = **72,7%** |
 
-**Lectura:** curso de Magia del Caos al **100%** y fugas/cimientos al **67%**; GSC operativo (snapshot 26-dic ingerido) y captura/UTM cerradas. Quedan webhook (secretos/URL), ASO/prompt, CTR a ≤14 páginas, rutina Reach y Hotmart (reseñas/afiliados), más el email de dominio propio parkeado. El 69% de ejecución no es el 2,5% de la meta de ingresos.
+**Lectura:** curso de Magia del Caos al **100%**, fugas/cimientos al **76%** y datos al **84%**; GSC, captura/UTM y webhook Hotmart→GA4/MailerLite operativos (26-dic). Quedan ASO/prompt (Play Console manual), CTR a ≤14 páginas, rutina Reach y Hotmart (reseñas/afiliados), más el email de dominio propio parkeado. El 73% de ejecución no es el 2,5% de la meta de ingresos.
 es ejecución medida**: GSC/webhook/DNS, reseñas, lanzamiento y la campaña de vídeo (aún
 0% producida). El 55% de ejecución no debe confundirse con el 2,5% de la meta de ingresos.
 

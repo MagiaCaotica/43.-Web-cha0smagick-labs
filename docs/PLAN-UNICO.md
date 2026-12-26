@@ -59,8 +59,9 @@ contenido de apoyo. Dueño: contactar y responder; agente: copy y seguimiento.
 
 ### D — Datos y medición (10%)
 `python scripts/db/ingest.py --summary` semanal + `python scripts/db/ingest_docs_data.py`
-cuando cambien precios/canal. GSC OAuth y webhook pendientes del dueño. Sin atribución no
-se puede optimizar: primero UTM/redirects.
+cuando cambien precios/canal. GSC y webhook Hotmart→GA4/MailerLite operativos desde el
+26-dic-2026 (Worker `hotmart-ipn`); queda verificar la primera compra real. Play Console
+sigue manual. Sin atribución no se puede optimizar: primero UTM/redirects.
 
 ### R — Reach y distribución
 Telegram (2.752), YouTube Shorts, IG Reels, Reddit (Reach Engine), X no prioritario,
@@ -73,7 +74,7 @@ Facebook grupos cuando haya capacidad. Detalle en [`CRECIMIENTO.md`](CRECIMIENTO
 | 1 | Arreglar redirects `/go/<app>-app` con UTM/`referrer` | Agente | 5 links abren Play con UTM; clic visible |
 | 2 | Capturas reales + verificar funciones de los 5 guiones | Agente | 6 capturas; checklist |
 | 3 | Producir conceptos 1–2 (Sigil, Goetia) y publicar | Agente | 2 clips en Shorts/Reels + 2 posts TG |
-| 4 | GSC OAuth + webhook + DNS MailerLite | Dueño | GSC responde; compra de prueba registrada; correos autenticados |
+| 4 | ~~GSC OAuth + webhook~~ **Hecho 26-dic-2026** (GSC activo con alekos20; Worker `hotmart-ipn` con hottok + GA4 MP + MailerLite Customers) · DNS MailerLite: **NO HACER** hasta buzón propio | Dueño/Agente | GSC responde; evento `purchase` aceptado 204 (prueba); falta primera compra real |
 | 5 | Hotmart: orden de módulos Sigilo; activar secuencias | Dueño | Orden 1→6; secuencias activas |
 | 6 | Reseñas: prompt nativo + pedido a compradores | Agente/dueño | 41 → ≥50 reseñas escritas; ≥10 apps con reseña |
 | 7 | Legal: quitar draft, versión ES, datos fiscales | Dueño | Páginas publicadas sin draft |
@@ -101,7 +102,7 @@ Facebook grupos cuando haya capacidad. Detalle en [`CRECIMIENTO.md`](CRECIMIENTO
 | Las reseñas suben instalaciones/ventas | Media | Prompt + 60 días |
 | El vídeo corto trae ventas a precio actual | Débil; techo de cuenta pequeño | 28 días, umbrales en `PLAN-VIDEO.md` |
 | 577–789 cargos/mes en 12 meses | Muy débil (hoy ~30) | Gates cada 30/90 días |
-| El webhook y MailerLite funcionan | Fuerte (API operativa) | Compra de prueba |
+| El webhook y MailerLite funcionan | Fuerte (Worker desplegado 26-dic; dry-run + prueba aceptada 204/alta y baja en MailerLite) | Primera compra real en GA4 + grupo Customers |
 
 ## 7. Documentos de trabajo
 
