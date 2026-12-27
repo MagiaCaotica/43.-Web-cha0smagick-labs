@@ -1,0 +1,53 @@
+{
+  "campaign": "app_v1",
+  "window": "S3 · 2027-01-10 a 2027-01-16",
+  "published_at": "2026-12-27",
+  "status": "publicados (adelantado al 27-dic-2026)",
+  "rule": "deep dive + venta BTL; 9:16 vertical; IG Recortar→Original + etiqueta de IA",
+  "broll": "reutilizado de S1 (0 créditos nuevos)",
+  "shorts": [
+    {
+      "slug": "btl-dream-machine",
+      "app": "Dream Machine",
+      "package": "com.cha0smagick.dreammachine",
+      "redirect": "/go/dream-app",
+      "duration_s": 27.0,
+      "status": "publicado",
+      "publications": {
+        "youtube": "https://www.youtube.com/shorts/vV4PQgveVEk",
+        "instagram": "https://www.instagram.com/reel/DhdQKSKsXnH/",
+        "telegram_main": "https://t.me/magiacaotica/1432",
+        "telegram_labs": null
+      }
+    },
+    {
+      "slug": "btl-iching-pregunta",
+      "app": "I Ching Oracle",
+      "package": "com.app.ichingoracle",
+      "redirect": "/go/iching-app",
+      "duration_s": 27.3,
+      "status": "publicado",
+      "publications": {
+        "youtube": "https://www.youtube.com/shorts/gfHIW17m6Ow",
+        "instagram": "https://www.instagram.com/reel/DhdQVXOM7vM/",
+        "telegram_main": "https://t.me/magiacaotica/1433",
+        "telegram_labs": "https://t.me/cha0smagicklabs/436"
+      }
+    },
+    {
+      "slug": "btl-moon-fases",
+      "app": "Moon Phases",
+      "package": "com.lunarapp.app",
+      "redirect": "/go/moon-app",
+      "duration_s": 27.9,
+      "status": "publicado",
+      "publications": {
+        "youtube": "https://www.youtube.com/shorts/m7ixmwVUs6Q",
+        "instagram": "https://www.instagram.com/reel/DhdQgcrsVti/",
+        "telegram_main": "https://t.me/magiacaotica/1434",
+        "telegram_labs": null
+      }
+    }
+  ],
+  "notes": "Nuevos redirects /go/dream-app, /go/iching-app y /go/moon-app (UTM→referrer). IG: los 3 reels verificados verticales 720x1280 con etiqueta Contenido de IA. YouTube: publicados con 'Publicar de todas formas' mientras procesaban comprobaciones."
+}
