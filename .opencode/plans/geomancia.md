@@ -1,6 +1,6 @@
 # Plan — App Geomancia (candidata #1 del pipeline A3)
 
-**Fecha:** 2026-12-27 · **Origen:** `docs/archive/a3-pipeline-apps-2026-12-25.md`, `docs/APPS.md` §candidatas · **Estado:** APROBADO por el dueño el 27-dic-2026; en construcción en `D:\16-Apps\GeomancerApp` (Android Compose, package `com.cha0smagicklabs.geomancerapp`). Ficha: **Geomante** — ver `D:\16-Apps\GeomancerApp\docs\NAMING.md`.
+**Fecha:** 2026-12-27 · **Origen:** `docs/archive/a3-pipeline-apps-2026-12-25.md`, `docs/APPS.md` §candidatas · **Estado:** APROBADO por el dueño el 27-dic-2026; en construcción en `D:\16-Apps\GeomancerApp` (Android Compose; el package se registra en el catálogo al publicar). Ficha: **Geomante** — ver `D:\16-Apps\GeomancerApp\docs\NAMING.md`.
 
 ## Objetivo
 App Android offline de pago único, **Geomancia** (16 figuras, escudo de 12 casas, testigos y juez), en ES/EN, con historial local. Precio objetivo **4,99 US$**.
