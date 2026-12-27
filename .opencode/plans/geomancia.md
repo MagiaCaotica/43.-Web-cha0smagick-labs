@@ -1,6 +1,6 @@
 # Plan — App Geomancia (candidata #1 del pipeline A3)
 
-**Fecha:** 2026-12-27 · **Origen:** `docs/archive/a3-pipeline-apps-2026-12-25.md`, `docs/APPS.md` §candidatas · **Estado:** propuesta (requiere OK del dueño antes de construir).
+**Fecha:** 2026-12-27 · **Origen:** `docs/archive/a3-pipeline-apps-2026-12-25.md`, `docs/APPS.md` §candidatas · **Estado:** APROBADO por el dueño el 27-dic-2026; en construcción en `D:\16-Apps\GeomancerApp` (Android Compose, package `com.cha0smagicklabs.geomancerapp`). Ficha: **Geomante** — ver `D:\16-Apps\GeomancerApp\docs\NAMING.md`.
 
 ## Objetivo
 App Android offline de pago único, **Geomancia** (16 figuras, escudo de 12 casas, testigos y juez), en ES/EN, con historial local. Precio objetivo **4,99 US$**.
@@ -41,4 +41,4 @@ App Android offline de pago único, **Geomancia** (16 figuras, escudo de 12 casa
 - Tocar precios de las 12 apps actuales.
 
 ## Próximo paso
-OK del dueño → crear repo/proyecto `D:\1. APPS ANDROID\Geomancia` con plan de build (3–4 semanas) usando Astral Lab/I Ching como plantilla de estructura, y preparar la página web + redirect en el mismo sprint que la ficha.
+Hecho (27-dic): proyecto creado en `D:\16-Apps\GeomancerApp` (plantilla Compose). Motor de escudo, 16 figuras, 12 casas, historial local y pantallas ES/EN implementados; 5 tests unitarios (incluye barrido exhaustivo de las 65.536 tiradas) y `assembleDebug` en verde. Siguiente: icono/ficha, capturas, revisión en emulador, AAB y página web + redirect.
