@@ -6,8 +6,8 @@
 > `content-calendar/video-shorts-s*.json` y `...video-shorts-cha0smagick\status.md`).
 > **Incidencia de canal (27-dic-2026):** los 12 shorts se subieron primero por error al
 > canal “Alekos lo juega 2.0” (`UC9DIByXSYIoH3_l4ZnKU_dA`); se re-subieron todos al canal
-> correcto (Magia Caotica) y las copias del canal equivocado las retira el dueño (sin
-> acceso desde esta sesión). Regla fija: solo Magia Caotica; nunca otro canal.
+> correcto (Magia Caotica) y el dueño borró las copias del canal equivocado el 27-dic.
+> Regla fija: solo Magia Caotica; nunca otro canal.
 > **Créditos Flow usados:** 20 de 50 del día (2 clips Veo 3.1 Lite 9:16 8 s); 0 US$.
 > Precios congelados: no se aplican subidas ni rebajas; el estudio de precios queda como
 > referencia, no como tarea de esta fase.
