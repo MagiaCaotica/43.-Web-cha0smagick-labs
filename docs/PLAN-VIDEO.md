@@ -353,6 +353,12 @@ historia (lo que alguien hace con ella), no como oferta al final.
   - Moon Phases: YouTube `youtube.com/shorts/m7ixmwVUs6Q` · Instagram `instagram.com/reel/DhdQgcrsVti/` · Telegram `t.me/magiacaotica/1434` y `t.me/cha0smagicklabs/438`.
   - IG verificado vertical 720×1280 con etiqueta de IA en los 3. Labs recibió Dream/Moon en versión ligera 720×1280 (la subida del MP4 completo caducó por red).
 - **GSC 27-dic:** snapshot nuevo ingerido; 21 páginas ≥90 imp y 0 clics (era 22); 345 clics / 23.551 impresiones en las 500 páginas top (eran 339 / 23.334). Sin cambios de título adicionales.
+- **S4 publicada (27-dic, adelantada a S4 · 17–23 ene):** `btl-volva-runas` (Norse Rune Oracle, 27,3 s), `btl-astral-carta` (Astral Lab, 27,3 s), `btl-lucid-ritual` (Lucid Dream, 27,1 s) y `btl-eerie-azar` (Eerie Roads, 27,8 s); b-roll reutilizado; nuevos redirects `/go/volva-app`, `/go/astral-app`, `/go/lucid-app` y `/go/eerie-app`; captions en `output/s4-publish.md`; registro en `content-calendar/video-shorts-s4-2027-01.json`.
+  - VÖLVA: YouTube `youtube.com/shorts/-j_P5Fjq7yk` · Instagram `instagram.com/reel/DhdU8CTMT11/` · Telegram `t.me/magiacaotica/1435` y `t.me/cha0smagicklabs/439`.
+  - Astral Lab: YouTube `youtube.com/shorts/qxTKJWw6U0I` · Instagram `instagram.com/reel/DhdVHIms_vV/` · Telegram `t.me/magiacaotica/1436` y `t.me/cha0smagicklabs/440`.
+  - Lucid Dream: YouTube `youtube.com/shorts/4sY9bQlTRfk` · Instagram `instagram.com/reel/DhdVSZJsD_J/` · Telegram `t.me/magiacaotica/1437` y `t.me/cha0smagicklabs/441`.
+  - Eerie Roads: YouTube `youtube.com/shorts/2PynN_oFcMM` · Instagram `instagram.com/reel/DhdVe2rs2Sc/` · Telegram `t.me/magiacaotica/1438` y `t.me/cha0smagicklabs/442`.
+  - IG verificado vertical 720×1280 con etiqueta de IA en los 4. Telegram labs recibió versiones lite 720×1280; @magiacaotica los originales. Con S4 quedan **12 shorts BTL, una por app**; el plan de vídeo de 28 días queda producido entero y solo pendiente de la lectura a 7/14/28 días.
 
 ---
 

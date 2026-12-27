@@ -1,0 +1,66 @@
+{
+  "campaign": "app_v1",
+  "window": "S4 · 2027-01-17 a 2027-01-23",
+  "published_at": "2026-12-27",
+  "status": "publicados (adelantado al 27-dic-2026)",
+  "rule": "deep dive + venta BTL; 9:16 vertical; IG Recortar→Original + etiqueta de IA",
+  "shorts": [
+    {
+      "slug": "btl-volva-runas",
+      "app": "Norse Rune Oracle",
+      "package": "com.japps.norse_oracle",
+      "redirect": "/go/volva-app",
+      "duration_s": 27.3,
+      "status": "publicado",
+      "publications": {
+        "youtube": "https://www.youtube.com/shorts/-j_P5Fjq7yk",
+        "instagram": "https://www.instagram.com/reel/DhdU8CTMT11/",
+        "telegram_main": "https://t.me/magiacaotica/1435",
+        "telegram_labs": "https://t.me/cha0smagicklabs/439"
+      }
+    },
+    {
+      "slug": "btl-astral-carta",
+      "app": "Astral Lab",
+      "package": "com.cha0smagicklabs.astralchart",
+      "redirect": "/go/astral-app",
+      "duration_s": 27.3,
+      "status": "publicado",
+      "publications": {
+        "youtube": "https://www.youtube.com/shorts/qxTKJWw6U0I",
+        "instagram": "https://www.instagram.com/reel/DhdVHIms_vV/",
+        "telegram_main": "https://t.me/magiacaotica/1436",
+        "telegram_labs": "https://t.me/cha0smagicklabs/440"
+      }
+    },
+    {
+      "slug": "btl-lucid-ritual",
+      "app": "Lucid Dream",
+      "package": "com.cha0smagicklabs.luciddreamer",
+      "redirect": "/go/lucid-app",
+      "duration_s": 27.1,
+      "status": "publicado",
+      "publications": {
+        "youtube": "https://www.youtube.com/shorts/4sY9bQlTRfk",
+        "instagram": "https://www.instagram.com/reel/DhdVSZJsD_J/",
+        "telegram_main": "https://t.me/magiacaotica/1437",
+        "telegram_labs": "https://t.me/cha0smagicklabs/441"
+      }
+    },
+    {
+      "slug": "btl-eerie-azar",
+      "app": "Eerie Roads",
+      "package": "com.cha0smagicklabs.eerieroads",
+      "redirect": "/go/eerie-app",
+      "duration_s": 27.8,
+      "status": "publicado",
+      "publications": {
+        "youtube": "https://www.youtube.com/shorts/2PynN_oFcMM",
+        "instagram": "https://www.instagram.com/reel/DhdVe2rs2Sc/",
+        "telegram_main": "https://t.me/magiacaotica/1438",
+        "telegram_labs": "https://t.me/cha0smagicklabs/442"
+      }
+    }
+  ],
+  "notes": "Con S4 quedan 12 shorts BTL (una por app). Nuevos redirects /go/volva-app, /go/astral-app, /go/lucid-app y /go/eerie-app. IG: 4 reels verticales 720x1280 con etiqueta Contenido de IA. Telegram labs recibió versiones lite 720x1280; magiacaotica los originales. Eerie Roads con disclaimer (exploración lúdica, no prueba paranormal) y sin claim de 'sin conexión' (usa entropía QRNG de ANU)."
+}
