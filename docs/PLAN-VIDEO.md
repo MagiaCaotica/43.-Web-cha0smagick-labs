@@ -347,6 +347,12 @@ historia (lo que alguien hace con ella), no como oferta al final.
   - NOCTEM: YouTube `youtube.com/shorts/GG0OU58uc-E` · Instagram `instagram.com/reel/Dha7ddusG6n/` · Telegram `t.me/magiacaotica/1430` y `t.me/cha0smagicklabs/430`.
   - PSI GYM: YouTube `youtube.com/shorts/UM36LtSqZdk` · Instagram `instagram.com/reel/Dha7oYpMHrl/` · Telegram `t.me/magiacaotica/1431` y `t.me/cha0smagicklabs/431`.
   - IG verificado vertical 720×1280 con etiqueta de IA en los 3.
+- **S3 publicada (27-dic, adelantada a S3 · 10–16 ene):** `btl-dream-machine` (27,0 s), `btl-iching-pregunta` (27,3 s) y `btl-moon-fases` (27,9 s); b-roll reutilizado (0 créditos nuevos); nuevos redirects `/go/dream-app`, `/go/iching-app` y `/go/moon-app` (UTM→referrer, 200 en vivo); captions en `output/s3-publish.md`; registro en `content-calendar/video-shorts-s3-2027-01.json`.
+  - Dream Machine: YouTube `youtube.com/shorts/vV4PQgveVEk` · Instagram `instagram.com/reel/DhdQKSKsXnH/` · Telegram `t.me/magiacaotica/1432` y `t.me/cha0smagicklabs/437`.
+  - I Ching Oracle: YouTube `youtube.com/shorts/gfHIW17m6Ow` · Instagram `instagram.com/reel/DhdQVXOM7vM/` · Telegram `t.me/magiacaotica/1433` y `t.me/cha0smagicklabs/436`.
+  - Moon Phases: YouTube `youtube.com/shorts/m7ixmwVUs6Q` · Instagram `instagram.com/reel/DhdQgcrsVti/` · Telegram `t.me/magiacaotica/1434` y `t.me/cha0smagicklabs/438`.
+  - IG verificado vertical 720×1280 con etiqueta de IA en los 3. Labs recibió Dream/Moon en versión ligera 720×1280 (la subida del MP4 completo caducó por red).
+- **GSC 27-dic:** snapshot nuevo ingerido; 21 páginas ≥90 imp y 0 clics (era 22); 345 clics / 23.551 impresiones en las 500 páginas top (eran 339 / 23.334). Sin cambios de título adicionales.
 
 ---
 
