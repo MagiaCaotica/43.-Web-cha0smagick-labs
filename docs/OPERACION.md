@@ -65,7 +65,8 @@ Consultas de ejemplo y límites de los datos están en `docs/archive/base-datos-
 
 - **GSC:** OAuth activo desde 26-dic-2026 (cuenta `alekos20@gmail.com`, `sc-domain:cha0smagicklabs.com`); snapshot en `data/seo-snapshot-2026-12-26.json` (script `scripts/seo/gsc-snapshot.py`). Los tokens `.gsc*` están en `.gitignore`.
 - **GA4:** cuenta `Cha0smagick Labs` (id 382217277) → propiedad `Cha0smagick Labs` (id 521860259) → flujo web id 13379182833, medición `G-V6LHCPN9TK`. El secreto de Measurement Protocol se creó el 26-dic-2026 y vive en `.env` (`GA4_MP_API_SECRET`) y en el Worker. No confundir con la propiedad BYAM (otra cuenta); el tráfico de Singapur es automatizado y se excluye del denominador (`scripts/cro-weekly.py`).
-- **Play Console:** sin API/token activo; precios, capturas, reseñas y avisos se revisan a mano en BrowserOS neo (cuenta `alekos20@gmail.com`, desarrollador Cha0smagick `7178773232285214747`). El catálogo se verificó el 24-dic; si se usa `--online`, comprobar HTTP 200 de las 12.
+- **Play Console:** sin API/token activo en origen; precios, capturas, reseñas y avisos se revisan a mano en BrowserOS neo (cuenta `alekos20@gmail.com`, desarrollador Cha0smagick `7178773232285214747`). El catálogo se verificó el 24-dic; si se usa `--online`, comprobar HTTP 200 de las 12.
+- **Play API (27-dic-2026):** el refresh token de `.gsc-play-token.json` caducó (`invalid_grant`); se reautorizó por OAuth con `.gsc-client.json` (redirect `http://localhost`) y se subieron 7 AAB a producción con `scripts/play-upload.mjs` (Goetia 41, Tarot 27, NOCTEM 32, PSI 13, Lucid 12, Eerie 10, Moon 14). Si vuelve a caducar, repetir el flujo OAuth con la cuenta `alekos20@gmail.com`.
 
 ### 3.2 Webhook Hotmart → GA4/MailerLite
 
