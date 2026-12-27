@@ -1,11 +1,13 @@
 # Plan para vender más a precio actual + prueba de vídeo corto — 26-dic-2026
 
-> **Estado: EN EJECUCIÓN desde el 26-dic-2026.** S1 producida y publicada: 2 shorts
-> BTL/deep dive en YouTube Shorts, Instagram Reels y Telegram ES/EN (enlaces en
-> `content-calendar/video-shorts-s1-2026-12-26.json` y `...video-shorts-cha0smagick\status.md`).
-> Canal de YouTube usado: “Alekos lo juega 2.0” (`@alekoslojuega`,
-> UC9DIByXSYIoH3_l4ZnKU_dA), el Studio accesible desde la cuenta; el canal público
-> “Magia Caotica” no es accesible desde esta sesión.
+> **Estado: EN EJECUCIÓN desde el 26-dic-2026.** S1–S4 producidas: 12 shorts BTL/deep
+> dive (una por app) publicados en **YouTube Shorts del canal Magia Caotica: Magia del
+> Caos** (`UCglU9np0SqGcnrCMLyVOqKA`), Instagram Reels y Telegram ES/EN (enlaces en
+> `content-calendar/video-shorts-s*.json` y `...video-shorts-cha0smagick\status.md`).
+> **Incidencia de canal (27-dic-2026):** los 12 shorts se subieron primero por error al
+> canal “Alekos lo juega 2.0” (`UC9DIByXSYIoH3_l4ZnKU_dA`); se re-subieron todos al canal
+> correcto (Magia Caotica) y las copias del canal equivocado las retira el dueño (sin
+> acceso desde esta sesión). Regla fija: solo Magia Caotica; nunca otro canal.
 > **Créditos Flow usados:** 20 de 50 del día (2 clips Veo 3.1 Lite 9:16 8 s); 0 US$.
 > Precios congelados: no se aplican subidas ni rebajas; el estudio de precios queda como
 > referencia, no como tarea de esta fase.
@@ -85,6 +87,10 @@ desde la cuenta de Google conectada (`no tienes permiso`); el Studio logueado es
 canal (“Alekos lo juega 2.0”). Por tanto, “muchas visitas” no lo pude comprobar en YouTube
 Studio. Si el panel que miras es otro (TikTok, otro canal, Instagram insights), dilo y lo
 reviso; la estrategia de abajo no depende de eso: cambia el *dónde*, no el *qué*.
+
+**Actualización 27-dic-2026:** el YouTube Studio de “Magia Caotica: Magia del Caos” ya es
+accesible y es el único canal donde se suben los vídeos de este proyecto; el Studio de
+“Alekos lo juega 2.0” quedó sin permiso. Los 12 shorts están re-subidos en Magia Caotica.
 
 ### 1.3 ¿Por qué no vende en masa? La aritmética
 
@@ -330,10 +336,10 @@ historia (lo que alguien hace con ella), no como oferta al final.
 
 - **Producidos y publicados 2 shorts** (27,6 s y 28,2 s, 1080×1920, 30 fps, −14 LUFS,
  VO es + b-roll Flow + capturas reales), regla BTL/deep dive aplicada:
-  - `btl-sigil-trabajo` — Chaos Magick Sigil Generator: YouTube `youtube.com/shorts/qALY7KeOzT4`,
+  - `btl-sigil-trabajo` — Chaos Magick Sigil Generator: YouTube `youtube.com/shorts/ux-wEZFiHXE`,
     Instagram `instagram.com/reel/Dha3cjfsrnn/`, Telegram `t.me/magiacaotica/1427` y
     `t.me/cha0smagicklabs/424`.
-  - `btl-tarot-dinero` — Tarot Rider Waite: YouTube `youtube.com/shorts/M4oTLD5LHb8`,
+  - `btl-tarot-dinero` — Tarot Rider Waite: YouTube `youtube.com/shorts/iWVvskYr-PA`,
     Instagram `instagram.com/reel/Dha3-3LsrfT/`, Telegram `t.me/magiacaotica/1428` y
     `t.me/cha0smagicklabs/425`.
 - **Etiqueta de contenido de IA** activada en ambos reels de Instagram (el b-roll viene de Flow).
@@ -343,21 +349,21 @@ historia (lo que alguien hace con ella), no como oferta al final.
   1080×2400). No hace falta dispositivo para el montaje.
 - **Pendiente:** S2–S4 (3 conceptos/semana), medir clics/ventas a 7/14/28 días con las tablas de §4.2, y decidir día 28.
 - **S2 publicada (26-dic, adelantada a su ventana 3–9 ene):** `btl-goetia-registro` (Goetia, 26,2 s), `btl-noctem-registro` (NOCTEM, 28,4 s) y `btl-psi-azar` (PSI GYM, 29,7 s); b-roll reutilizado de S1 (0 créditos nuevos); captions y textos por canal en `output/s2-publish.md`; registro en `content-calendar/video-shorts-s2-2027-01.json`.
-  - Goetia: YouTube `youtube.com/shorts/xTxJ-x70zPA` · Instagram `instagram.com/reel/Dha7ScjMBx1/` · Telegram `t.me/magiacaotica/1429` y `t.me/cha0smagicklabs/429`.
-  - NOCTEM: YouTube `youtube.com/shorts/GG0OU58uc-E` · Instagram `instagram.com/reel/Dha7ddusG6n/` · Telegram `t.me/magiacaotica/1430` y `t.me/cha0smagicklabs/430`.
-  - PSI GYM: YouTube `youtube.com/shorts/UM36LtSqZdk` · Instagram `instagram.com/reel/Dha7oYpMHrl/` · Telegram `t.me/magiacaotica/1431` y `t.me/cha0smagicklabs/431`.
+  - Goetia: YouTube `youtube.com/shorts/vVTKa8l-Uww` · Instagram `instagram.com/reel/Dha7ScjMBx1/` · Telegram `t.me/magiacaotica/1429` y `t.me/cha0smagicklabs/429`.
+  - NOCTEM: YouTube `youtube.com/shorts/FKxbVkFZ3no` · Instagram `instagram.com/reel/Dha7ddusG6n/` · Telegram `t.me/magiacaotica/1430` y `t.me/cha0smagicklabs/430`.
+  - PSI GYM: YouTube `youtube.com/shorts/3vb0FvP2GRM` · Instagram `instagram.com/reel/Dha7oYpMHrl/` · Telegram `t.me/magiacaotica/1431` y `t.me/cha0smagicklabs/431`.
   - IG verificado vertical 720×1280 con etiqueta de IA en los 3.
 - **S3 publicada (27-dic, adelantada a S3 · 10–16 ene):** `btl-dream-machine` (27,0 s), `btl-iching-pregunta` (27,3 s) y `btl-moon-fases` (27,9 s); b-roll reutilizado (0 créditos nuevos); nuevos redirects `/go/dream-app`, `/go/iching-app` y `/go/moon-app` (UTM→referrer, 200 en vivo); captions en `output/s3-publish.md`; registro en `content-calendar/video-shorts-s3-2027-01.json`.
-  - Dream Machine: YouTube `youtube.com/shorts/vV4PQgveVEk` · Instagram `instagram.com/reel/DhdQKSKsXnH/` · Telegram `t.me/magiacaotica/1432` y `t.me/cha0smagicklabs/437`.
-  - I Ching Oracle: YouTube `youtube.com/shorts/gfHIW17m6Ow` · Instagram `instagram.com/reel/DhdQVXOM7vM/` · Telegram `t.me/magiacaotica/1433` y `t.me/cha0smagicklabs/436`.
-  - Moon Phases: YouTube `youtube.com/shorts/m7ixmwVUs6Q` · Instagram `instagram.com/reel/DhdQgcrsVti/` · Telegram `t.me/magiacaotica/1434` y `t.me/cha0smagicklabs/438`.
+  - Dream Machine: YouTube `youtube.com/shorts/oiZZad2V5fU` · Instagram `instagram.com/reel/DhdQKSKsXnH/` · Telegram `t.me/magiacaotica/1432` y `t.me/cha0smagicklabs/437`.
+  - I Ching Oracle: YouTube `youtube.com/shorts/isQp0wEcf38` · Instagram `instagram.com/reel/DhdQVXOM7vM/` · Telegram `t.me/magiacaotica/1433` y `t.me/cha0smagicklabs/436`.
+  - Moon Phases: YouTube `youtube.com/shorts/D5xtdVDyb8U` · Instagram `instagram.com/reel/DhdQgcrsVti/` · Telegram `t.me/magiacaotica/1434` y `t.me/cha0smagicklabs/438`.
   - IG verificado vertical 720×1280 con etiqueta de IA en los 3. Labs recibió Dream/Moon en versión ligera 720×1280 (la subida del MP4 completo caducó por red).
 - **GSC 27-dic:** snapshot nuevo ingerido; 21 páginas ≥90 imp y 0 clics (era 22); 345 clics / 23.551 impresiones en las 500 páginas top (eran 339 / 23.334). Sin cambios de título adicionales.
 - **S4 publicada (27-dic, adelantada a S4 · 17–23 ene):** `btl-volva-runas` (Norse Rune Oracle, 27,3 s), `btl-astral-carta` (Astral Lab, 27,3 s), `btl-lucid-ritual` (Lucid Dream, 27,1 s) y `btl-eerie-azar` (Eerie Roads, 27,8 s); b-roll reutilizado; nuevos redirects `/go/volva-app`, `/go/astral-app`, `/go/lucid-app` y `/go/eerie-app`; captions en `output/s4-publish.md`; registro en `content-calendar/video-shorts-s4-2027-01.json`.
-  - VÖLVA: YouTube `youtube.com/shorts/-j_P5Fjq7yk` · Instagram `instagram.com/reel/DhdU8CTMT11/` · Telegram `t.me/magiacaotica/1435` y `t.me/cha0smagicklabs/439`.
-  - Astral Lab: YouTube `youtube.com/shorts/qxTKJWw6U0I` · Instagram `instagram.com/reel/DhdVHIms_vV/` · Telegram `t.me/magiacaotica/1436` y `t.me/cha0smagicklabs/440`.
-  - Lucid Dream: YouTube `youtube.com/shorts/4sY9bQlTRfk` · Instagram `instagram.com/reel/DhdVSZJsD_J/` · Telegram `t.me/magiacaotica/1437` y `t.me/cha0smagicklabs/441`.
-  - Eerie Roads: YouTube `youtube.com/shorts/2PynN_oFcMM` · Instagram `instagram.com/reel/DhdVe2rs2Sc/` · Telegram `t.me/magiacaotica/1438` y `t.me/cha0smagicklabs/442`.
+  - VÖLVA: YouTube `youtube.com/shorts/ugukWo5qZ1c` · Instagram `instagram.com/reel/DhdU8CTMT11/` · Telegram `t.me/magiacaotica/1435` y `t.me/cha0smagicklabs/439`.
+  - Astral Lab: YouTube `youtube.com/shorts/1IL7oplU5P4` · Instagram `instagram.com/reel/DhdVHIms_vV/` · Telegram `t.me/magiacaotica/1436` y `t.me/cha0smagicklabs/440`.
+  - Lucid Dream: YouTube `youtube.com/shorts/nwM02O8qVuQ` · Instagram `instagram.com/reel/DhdVSZJsD_J/` · Telegram `t.me/magiacaotica/1437` y `t.me/cha0smagicklabs/441`.
+  - Eerie Roads: YouTube `youtube.com/shorts/HG2jMSiBmzM` · Instagram `instagram.com/reel/DhdVe2rs2Sc/` · Telegram `t.me/magiacaotica/1438` y `t.me/cha0smagicklabs/442`.
   - IG verificado vertical 720×1280 con etiqueta de IA en los 4. Telegram labs recibió versiones lite 720×1280; @magiacaotica los originales. Con S4 quedan **12 shorts BTL, una por app**; el plan de vídeo de 28 días queda producido entero y solo pendiente de la lectura a 7/14/28 días.
 
 ---
@@ -437,8 +443,8 @@ historia (lo que alguien hace con ella), no como oferta al final.
 - Docs: `docs/archive/crecimiento-100-a-500-2026-12-25.md`, `docs/archive/reach-*.md`,
   `docs/PRECIOS.md`, `docs/ESTADO.md`.
 - Cuentas vistas con BrowserOS neo (sesión del dueño): YouTube público “Magia Caotica”
-  (UCglU9np0SqGcnrCMLyVOqKA; 4,49k subs, 597 vídeos), YouTube Studio logueado (otro canal:
-  “Alekos lo juega 2.0”); Instagram `@cha0smagick.labs` (169 seguidores, 25 posts);
+  (UCglU9np0SqGcnrCMLyVOqKA; 4,49k subs, 597 vídeos), YouTube Studio logueado ahora en Magia Caotica
+  (27-dic; “Alekos lo juega 2.0” quedó sin permiso); Instagram `@cha0smagick.labs` (169 seguidores, 25 posts);
   X `@Cha0smagickLABS` (97 posts, 1 seguidor); TikTok `@cha0smagicklabs` no existe.
 - Higgsfield: `higgsfield.ai` sesión @cha0smagick, 0 créditos, sin plan pago; precios del
   día (anual): Starter 15 US$/mes (200 cr.), Plus 25 US$/mes (1.000), Ultra 45 US$/mes
