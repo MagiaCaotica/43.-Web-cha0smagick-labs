@@ -144,6 +144,9 @@ WHERE coverage != 'cubierta' ORDER BY volume_month DESC LIMIT 20;
   referidos reddit.com/x.com en GA4.
 - **Estado 25-dic:** 4 respuestas publicadas y verificadas (r/GhostHunting sin link,
   r/AstralProjection, r/LucidDreaming, r/chaosmagick); 8 candidatos; 9 descartados.
+  **27-dic:** barrido repetido (11 consultas); 2 respuestas con enlace retiradas por el
+  filtro de Reddit («Removed by Reddit»), incluso un reintento sin enlace; cuenta marcada.
+  **Pausar Reddit 7–14 días**; detalle en `reach-leads-2026-12-27.md`.
   **Subs con prohibición explícita (no publicar):** r/TarotCards, r/TarotReading,
   r/goetia, r/astrologymemes, r/runes, r/IChingDivination, r/Divination, r/occult,
   r/Psychic, r/Witch, r/BabyWitch, r/realwitchcraft, r/paranormal, r/Androidapps.
