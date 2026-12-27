@@ -22,7 +22,9 @@
 - **Landings:** `/books/chaos-magick-course.html` y `/es/curso-magia-del-caos.html`
   (precio 147/97, cupón, moneda local, garantía 7 días, schema/FAQ actualizados).
 - **Order Bump:** EN Codex Chaoticus 4,99 US$; ES Biblioteca 19,99 US$. Checkouts con
-  `checkoutMode=10` y bump configurado.
+  `checkoutMode=10`. 27-dic: bloque Order Bump insertado y guardado en Checkout Builder
+  (EN página 2031203; ES página 2031209) y persiste al recargar; el checkout público
+  anónimo todavía no muestra la tarjeta: confirmar en la próxima compra/paso de pago real.
 
 ## 2. Afiliados y cupones
 
@@ -47,7 +49,7 @@
 | Email/DNS y secuencias | **NO HACER (due?o, 26-dic-2026) hasta tener dominio de email propio** | No a?adir dominio en MailerLite ni tocar DNS; las secuencias quedan escritas en `email-sequences/`. Retomar cuando exista un buz?n propio (p. ej. `hola@` o `contact@`). |
 | Legal del sitio | **Hecho 26-dic-2026** | Términos, privacidad, cookies y descargo revisados y sin “draft”; versiones ES en `/es/terminos.html`, `/es/privacidad.html`, `/es/cookies.html`, `/es/descargo.html`; landing ES enlaza a ellas; política de reembolso EN/ES incluye ahora libros + cursos + apps. Datos fiscales completos (razón social/NIF/domicilio) quedan para cuando el dueño los añada a la web; no bloquean el curso |
 | Lanzamiento | **Publicado 26-dic-2026** | Telegram ES `t.me/magiacaotica/1425`, Telegram EN `t.me/cha0smagicklabs/422`, hilo X `x.com/Cha0smagickLABS/status/2136825806211174511`, post r/chaosmagick `reddit.com/r/chaosmagick/comments/1yu18g6/` (verificado no retirado). Afiliados/creadores y 20 ventas/10 reseñas se siguen como KPIs de crecimiento (H4/F9), no como requisito de cierre del curso |
-| Contenido de apoyo | 12 piezas escritas, sin publicar | Publicar por canal con UTM; no bloquea que el curso est? abierto |
+| Contenido de apoyo | 12 piezas escritas; 1/12 publicada en @magiacaotica (27-dic, id 1439); 11 en cola automática 2/semana | Seguir la cola (`scripts/telegram-support-queue.py`, tarea Windows diaria 11:00) |
 | Compra de prueba y reembolso | Verificados por el due?o | ? |
 | QA de m?vil | **Hecho 26-dic-2026** | Landings EN/ES verificadas en 390?844 con BrowserOS: t?tulo, CTA, precio y enlaces Hotmart correctos; 4 enlaces de compra por landing |
 | Waitlist / apertura | **Hecho** | Curso abierto en Hotmart; landings con compra directa y gu?a gratuita como bloque secundario; FAQ y metadatos de ?lista de espera? corregidos |
