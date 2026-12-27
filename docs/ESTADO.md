@@ -100,14 +100,13 @@
   alto + expectativa mal fijada. No subir precios; aclarar fichas.
 - **Prueba social insuficiente:** apps con 0–2 valoraciones no convierten. Reseña antes
   que más tráfico.
-- **Atribución parcial:** GSC y webhook GA4/MailerLite operativos desde 26-dic; Play Console sigue manual y faltan UTMs en CTAs fuera de Play.
-  cualquier campaña es fe ciega.
+- **Atribución:** GSC y webhook GA4/MailerLite operativos; todos los CTAs de venta (Play y Hotmart) llevan UTM y los `/go` propagan referrer. Play Console sigue siendo manual.
 - **Documentación vs realidad:** `PROJECT-BIBLE.md` (ago-2026) quedó desfasado y se
   archivó; la fuente operativa es este doc + `PLAN-UNICO.md` + DB.
 - **Verificación de catálogo:** falla por 3 IDs no catalogados; no introduce esos IDs
   en páginas nuevas.
 
-## 6. Progreso al 26-dic-2026
+## 6. Progreso al 27-dic-2026
 
 **Método:** avance de cada línea = media simple de sus tareas atómicas; global = media
 ponderada (F 25%, C 30%, A 25%, H 10%, D 10%). Una tarea cuenta por evidencia en repo,
@@ -124,8 +123,6 @@ de 5.000 US$/mes va al **2,5%** (124 US$/mes) y el gate G1 (450 US$/mes) al **27
 | **GLOBAL ponderado** | **78%** | 0,25×81 + 0,30×100 + 0,25×51 + 0,10×56 + 0,10×89 = **77,5%** |
 
 **Lectura:** curso de Magia del Caos al **100%**; las 4 tandas de vídeo publicadas (12 shorts BTL/deep dive, una por app, en YouTube Shorts, Instagram Reels verticales con etiqueta IA y Telegram ES/EN), 12 redirects `/go` con UTM y GSC refrescado el 27-dic (21 páginas con 0 clics). Fugas/cimientos **81%**, apps **51%**, datos **89%**, global **78%** (77,5%). Quedan la medición a 7/14/28 días, CTR a ≤14 páginas, reseñas/afiliados Hotmart, prompt nativo de reseña y el email de dominio propio parkeado. El 78% de ejecución no es el 2,5% de la meta de ingresos.
-es ejecución medida**: GSC/webhook/DNS, reseñas, lanzamiento y la campaña de vídeo (aún
-0% producida). El 55% de ejecución no debe confundirse con el 2,5% de la meta de ingresos.
 
 ## 7. Dónde seguir
 
