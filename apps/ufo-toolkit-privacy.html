@@ -80,13 +80,13 @@
     </nav>
     <main class="legal-prose">
         <h1>Privacy Policy — UFO Toolkit</h1>
-        <p class="legal-meta">Last updated: 2026-12-21 · Contact: <a href="mailto:magiacaoticapractica@gmail.com">magiacaoticapractica@gmail.com</a> · <a href="/es/apps/ufo-toolkit-privacidad.html">Leer en español</a></p>
+        <p class="legal-meta">Last updated: 2026-12-28 · Contact: <a href="mailto:magiacaoticapractica@gmail.com">magiacaoticapractica@gmail.com</a> · <a href="/es/apps/ufo-toolkit-privacidad.html">Leer en español</a></p>
         <div class="legal-box"><strong>Summary:</strong> no accounts, ads, analytics or tracking. Your diary, files and notes stay on your device. Only approximate coordinates are sent to Open-Meteo, OpenSky Network and OpenStreetMap tiles for weather, aircraft and maps.</div>
 
         <p>UFO Toolkit (“the app”) is an independent tool for observing and identifying aerial objects and recording sightings. This policy explains what data the app handles.</p>
 
         <h2>Controller and contact</h2>
-        <p>The app has no accounts and no servers of its own. For privacy or support requests, email <a href="mailto:magiacaoticapractica@gmail.com">magiacaoticapractica@gmail.com</a>.</p>
+        <p>The app has no user accounts. Its optional community map uses a managed database service (Supabase, São Paulo region). For privacy or support requests, email <a href="mailto:magiacaoticapractica@gmail.com">magiacaoticapractica@gmail.com</a> with the report link or id.</p>
 
         <h2>Data stored on your device</h2>
         <ul>
@@ -113,7 +113,9 @@
         </ul>
         <p>Your diary and files are not sent to these services. They leave the device only if you export or share them yourself.</p>
 
-        <h2>Permissions</h2>
+        <h2>Public community submissions (optional)</h2>
+<p>Only when you tap "Report to the public map" the app sends to <strong>Supabase</strong> (São Paulo region, Brazil): title, description, shape, observed date/time, optional place text, optional nickname (published as "Anonymous" when empty), coordinates (rounded to ~1 km unless you choose exact location), optional photo, language and app version. Two non-public technical values are also sent: a random per-install id (rate limit: 3/hour and 8/day) and a SHA-256 hash of your IP address (network rate limit). The app does not send your name, email or contacts. Photos are resized (max 1600 px) and re-encoded as JPEG, which strips EXIF/GPS metadata. Published reports are public on the community map of the app and of the website; they are kept until you request erasure by email or moderation removes them. Submissions are anonymous: to locate yours we need the link or id.</p>
+<h2>Permissions</h2>
         <ul>
             <li><strong>Location (approximate and precise):</strong> local sky conditions, magnetic declination, heading, elevation, satellite passes and sighting location. The app works without location (guide, world database and diary, which warns “no location”).</li>
             <li><strong>Camera:</strong> evidence photos and videos, stored in the app’s own folders.</li>
@@ -121,7 +123,7 @@
         </ul>
 
         <h2>Security</h2>
-        <p>All communication uses HTTPS. No service credentials are embedded. The app does not sell or share personal data for commercial purposes. App data is excluded from cloud backup and device-to-device transfer.</p>
+        <p>All communication uses HTTPS. No privileged service credentials are embedded (the community client uses a publishable key protected by Row Level Security and rate limits). The app does not sell or share personal data for commercial purposes. App data is excluded from cloud backup and device-to-device transfer.</p>
 
         <h2>Children</h2>
         <p>The app is not directed to children.</p>
