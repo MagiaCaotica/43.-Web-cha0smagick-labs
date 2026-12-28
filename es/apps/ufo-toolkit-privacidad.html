@@ -43,7 +43,7 @@ footer a{margin-right:.9rem}
 <main>
 <h1>Política de privacidad — UFO Toolkit</h1>
 <p class="meta">Última actualización: 2026-12-28 · Contacto: <a href="mailto:magiacaoticapractica@gmail.com">magiacaoticapractica@gmail.com</a></p>
-<div class="box"><strong>Resumen:</strong> sin cuentas, anuncios, analítica ni rastreo. El diario, los archivos y las notas se quedan en tu dispositivo. Solo se envían coordenadas aproximadas a Open-Meteo, OpenSky Network y teselas de OpenStreetMap para las funciones de tiempo, aeronaves y mapas.</div>
+<div class="box"><strong>Resumen:</strong> sin cuentas, anuncios, analítica ni rastreo. El diario, los archivos y las notas se quedan en tu dispositivo. Solo se envían coordenadas aproximadas a Open-Meteo y OpenSky Network y la zona del mapa a Esri; si tú lo decides, un reporte se publica en el mapa comunitario (Supabase).</div>
 
 <p>UFO Toolkit («la app») es una aplicación independiente de observación e identificación de objetos aéreos y registro de avistamientos. Esta política explica qué datos trata la app.</p>
 
@@ -53,7 +53,7 @@ footer a{margin-right:.9rem}
 <h2>Datos que se guardan en tu dispositivo</h2>
 <ul>
 <li>Avistamientos del diario: título, descripción, notas, fecha/hora, coordenadas, altitud, azimut, elevación, tamaño angular, condiciones del cielo, valoraciones y número de testigos.</li>
-<li>Archivos de evidencia: fotos, vídeos, audios, croquis y metadatos EXIF/laterales, con su hash SHA-256.</li>
+<li>Archivos de evidencia: fotos, vídeos, audios, croquis y metadatos EXIF/sidecar, con su hash SHA-256.</li>
 <li>Preferencias de la app (escala de Bortle manual, caché de satélites y base mundial offline).</li>
 </ul>
 <p>Estos datos permanecen solo en tu dispositivo. Están excluidos de la copia de seguridad en la nube y de la transferencia entre dispositivos. Se eliminan cuando borras un avistamiento (incluidos sus archivos) o borras los datos de la app. La app no se respalda en servidores propios.</p>
@@ -69,7 +69,8 @@ footer a{margin-right:.9rem}
 <li><strong>wheretheiss.at</strong> (<code>api.wheretheiss.at</code>): consulta la posición de la ISS sin enviar datos tuyos.</li>
 <li><strong>NOAA SWPC</strong> (<code>services.swpc.noaa.gov</code>): consulta el índice Kp sin enviar datos tuyos.</li>
 <li><strong>CelesTrak</strong> (<code>celestrak.org</code>): descarga TLE sin enviar datos tuyos.</li>
-<li><strong>OpenStreetMap</strong> (teselas de mapa): los servidores de teselas reciben la zona del mapa solicitada, que puede incluir tu posición aproximada de visualización.</li>
+<li><strong>The Space Devs</strong> (<code>ll.thespacedevs.com</code>): consulta los próximos lanzamientos espaciales sin enviar datos tuyos.</li>
+<li><strong>Esri</strong> (teselas de mapa base, sobre datos de OpenStreetMap): los servidores de Esri reciben la zona del mapa solicitada, que puede incluir tu posición aproximada de visualización.</li>
 <li><strong>The UAP Atlas</strong> (<code>theuapatlas.com</code>): descarga de la base pública de avistamientos; no envía datos personales.</li>
 <li><strong>NUFORC, GEIPAN/CNES, AARO y otros enlaces</strong>: solo se abren en tu navegador si tú pulsas el enlace.</li>
 </ul>
