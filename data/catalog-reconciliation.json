@@ -228,7 +228,7 @@
       "bot_price": "3.99",
       "bot_id": "magical-servitors-manual",
       "bot_knows": true,
-      "checkout": "https://pay.hotmart.com/D104270399P?checkoutMode=2",
+      "checkout": "https://pay.hotmart.com/D104270399P?checkoutMode=10",
       "hotmart_id": "D104270399P"
     },
     {
@@ -252,7 +252,7 @@
       "bot_price": "4.99",
       "bot_id": "codex-chaoticus",
       "bot_knows": true,
-      "checkout": "https://pay.hotmart.com/W106595764X?checkoutMode=2",
+      "checkout": "https://pay.hotmart.com/W106595764X?checkoutMode=10",
       "hotmart_id": "W106595764X"
     },
     {
@@ -264,7 +264,7 @@
       "bot_price": "9.99",
       "bot_id": "tarot-chaos",
       "bot_knows": true,
-      "checkout": "https://pay.hotmart.com/J106598345U?checkoutMode=2",
+      "checkout": "https://pay.hotmart.com/J106598345U?checkoutMode=10",
       "hotmart_id": "J106598345U"
     },
     {
@@ -276,7 +276,7 @@
       "bot_price": "9.99",
       "bot_id": "catholiconomicon",
       "bot_knows": true,
-      "checkout": "https://pay.hotmart.com/A107900946S?checkoutMode=2",
+      "checkout": "https://pay.hotmart.com/A107900946S?checkoutMode=10",
       "hotmart_id": "A107900946S"
     },
     {
@@ -288,7 +288,7 @@
       "bot_price": "9.99",
       "bot_id": "complete-practical-treatise-servitors",
       "bot_knows": true,
-      "checkout": "https://pay.hotmart.com/U108075109V?checkoutMode=2",
+      "checkout": "https://pay.hotmart.com/U108075109V?checkoutMode=10",
       "hotmart_id": "U108075109V"
     }
   ],
@@ -297,7 +297,7 @@
     "price": "$24.99 USD",
     "originalPrice": "$60.91 USD",
     "discountLabel": "59% off",
-    "url": "https://pay.hotmart.com/W108855590U",
+    "url": "https://pay.hotmart.com/W108855590U?checkoutMode=10",
     "funnel": "https://cha0smagicklabs.com/landing-pages/books-bundle.html",
     "hotmartProductId": "W108855590U",
     "checkoutStatus": "external_url_observed_sale_unverified",

@@ -816,7 +816,7 @@ const booksData = [
         status: "available",
         image: "assets/images/moneymagick.webp",
         description: "26 chapters, 117 pages. Twenty-one operations on naming, pricing and collecting, six rites with their historical sources, and the mechanics nobody teaches: three prices, the silence, the invoice, the tenth.",
-        hotmartLink: "https://pay.hotmart.com/L108958004K?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_money_magick",
+        hotmartLink: "https://pay.hotmart.com/L108958004K?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_money_magick",
         seo: {
             title: "MONEY MAGICK: Pricing Is the Ritual (PDF, English Edition) | Cha0smagick Labs",
             description: "A 21-day chaos magic working on money: name the figure, say the price, hold it, invoice it, collect. 117 pages, English edition, interactive PDF with a fillable journal. $9.99.",
@@ -844,7 +844,7 @@ const booksData = [
         status: "available",
         image: "assets/images/technomancy.webp",
         description: "399 pages, 45 chapters, 7 parts: magic operated with technology and technology read as magic. Every claim carries an evidence mark; six complete projects with code that runs.",
-        hotmartLink: "https://pay.hotmart.com/S108952276W?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_technomancy",
+        hotmartLink: "https://pay.hotmart.com/S108952276W?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_technomancy",
         seo: {
             title: "TECHNOMANCY: The Complete Treatise of Magic, Code and Machine | PDF",
             description: "A 399-page treatise, 45 chapters in 7 parts, on operating magic with technology. Every factual claim carries an evidence mark. Six complete projects with working code. PDF, $9.99.",
@@ -891,7 +891,7 @@ const booksData = [
         status: "available",
         image: "assets/images/chaosmagick-beginners.webp",
         description: "The Practitioner's Manual: 176 pages, 20 chapters and a 15-minute field mission at the end of each one. Sigils, gnosis, servitors, banishing and timing.",
-        hotmartLink: "https://pay.hotmart.com/X108957839N?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_chaos_magick_absolute_beginners",
+        hotmartLink: "https://pay.hotmart.com/X108957839N?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_chaos_magick_absolute_beginners",
         seo: {
             title: "Chaos Magick for Absolute Beginners: The Practitioner's Manual | PDF",
             description: "A 176-page manual for the person who has never cast a circle: the Spare sigil method, six gates to gnosis, servitors, banishing and grounding, lunar and planetary timing, a 60+ term glossary and six ritual scripts. PDF, $9.99.",
@@ -937,7 +937,7 @@ const booksData = [
         status: "available",
         image: "assets/images/servitor-manual.png",
         description: "Ten chapters on servitors: name, body, charge, interface and limit; five ways to build one; seven days of activation; maintenance and closing; ten diagnosed failures; a fillable thirty-day journal. 74 pages, English edition.",
-        hotmartLink: "https://pay.hotmart.com/A108958155O?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_servitor_manual",
+        hotmartLink: "https://pay.hotmart.com/A108958155O?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_servitor_manual",
         seo: {
             title: "Servitor Manual: Creation, Activation and Closing (English Edition) | Cha0smagick Labs",
             description: "A working manual on servitors, 74 pages, English edition, interactive with a fillable journal. US$9.99.",
@@ -1007,7 +1007,7 @@ const booksData = [
         status: "available",
         image: "assets/images/codexchaoticus.png",
         description: "The most comprehensive digital grimoire ever written on Chaos Magick. 27,000+ words, 15 APA tables, 5 sigil methods, servitor creation, and more.",
-        hotmartLink: "https://pay.hotmart.com/J108957193S?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_codex_chaoticus",
+        hotmartLink: "https://pay.hotmart.com/J108957193S?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_codex_chaoticus",
         seo: {
             title: "CODEX CHAOTICUS — Complete Treatise on Chaos Magick | PDF",
             description: "The most comprehensive digital grimoire on Chaos Magick. 27,000+ words, 15 APA tables, 5 sigil methods, servitor creation, egregores & more. Buy the PDF now.",
@@ -1063,7 +1063,7 @@ const booksData = [
         status: "available",
         image: "images/tarotchaos.PNG",
         description: "Master the Tarot from the perspective of Chaos Magick. A digital grimoire that fuses the arcana with sigils, gnosis, and magical servitors.",
-        hotmartLink: "https://pay.hotmart.com/Q108958295Y?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_tarot_chaos",
+        hotmartLink: "https://pay.hotmart.com/Q108958295Y?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_tarot_chaos",
         seo: {
             title: "Tarot Chaos: Chaos Magick Applied to the Tarot | PDF",
             description: "Master the Tarot from the perspective of Chaos Magick. Learn to use the arcana as tools for sigilization, gnosis, and manifestation. Download the PDF now.",
@@ -1123,7 +1123,7 @@ const booksData = [
         status: "available",
         image: "assets/images/urbanmagick.png",
         description: "A complete treatise on applied and theoretical urban magic: 33 chapters, 7 appendices, 211 pages, English edition.",
-        hotmartLink: "https://pay.hotmart.com/S108957115B?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_urban_magick",
+        hotmartLink: "https://pay.hotmart.com/S108957115B?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_urban_magick",
         seo: {
             title: "URBAN MAGICK: Applied and Theoretical Urban Magic | PDF English Edition",
             description: "One city, one method. 33 chapters and 7 appendices on urban magic: psychogeography, sigils and graffiti, the Linking Sigil, servitors, rave ritual and a measurable method. English edition, $9.99.",
@@ -1175,7 +1175,7 @@ const booksData = [
       status: "available",
       image: "assets/images/catholiconomicon.png",
       description: "A digital grimoire of Catholic chaos magick: sigils built from the Roman Rite, a working table of saint correspondences, pentacle workings, servitor design, and complete rituals.",
-      hotmartLink: "https://pay.hotmart.com/G108957590O?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_catholiconomicon",
+      hotmartLink: "https://pay.hotmart.com/G108957590O?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_catholiconomicon",
       seo: {
         title: "CATHOLICONOMICON — Chaos Magick for Catholic Practitioners | PDF",
         description: "Digital grimoire of Catholic chaos magick: Roman Rite sigils, saint correspondences, pentacle workings, servitors and full rites. English edition. Buy the PDF.",
@@ -1205,7 +1205,7 @@ const booksData = [
       status: "available",
       image: "assets/images/covertps.webp",
       description: "368-page operational treatise on the creation, maintenance and banishing of magical servitors. 8 parts, 35 chapters, 211 figures, 227 verified sources. Every claim labelled.",
-      hotmartLink: "https://pay.hotmart.com/L108959155D?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_servitors_treatise",
+      hotmartLink: "https://pay.hotmart.com/L108959155D?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_servitors_treatise",
       seo: {
         title: "The Complete Practical Treatise on Magical Servitors | PDF",
         description: "A 368-page treatise on creating, maintaining and banishing magical servitors. 35 chapters, 211 figures, 227 verified sources, and every claim labelled. Buy the PDF.",

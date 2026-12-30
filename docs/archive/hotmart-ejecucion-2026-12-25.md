@@ -7,8 +7,8 @@ aprobados y en venta (Active Sales).
 
 | Edición | Producto | ID | Checkout | Estado |
 |---|---|---:|---|---|
-| EN | Chaos Magick: The Complete System | 9422031 | https://pay.hotmart.com/M109191134U | Active Sales |
-| ES | Magia del Caos: El Sistema Completo | 9422942 | https://pay.hotmart.com/E109192267K | Active Sales |
+| EN | Chaos Magick: The Complete System | 9422031 | https://pay.hotmart.com/M109191134U?checkoutMode=10 | Active Sales |
+| ES | Magia del Caos: El Sistema Completo | 9422942 | https://pay.hotmart.com/E109192267K?checkoutMode=10 | Active Sales |
 
 - Categoría Spirituality; imagen 600×600 provisional (`assets/images/course-chaos-magick-600.png`;
   portada 1200×1600 en `assets/images/course-chaos-magick-1200x1600.png`); descripción;

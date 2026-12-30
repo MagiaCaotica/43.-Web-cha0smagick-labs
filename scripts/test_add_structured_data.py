@@ -67,7 +67,7 @@ class TestModuleConstants:
 
     def test_all_books_reference_hotmart_checkout(self):
         for book in asd.BOOKS.values():
-            assert book["url"] == "https://pay.hotmart.com/D104270399P?checkoutMode=2"
+            assert book["url"] == "https://pay.hotmart.com/D104270399P?checkoutMode=10"
 
     def test_spot_check_prices(self):
         assert asd.BOOKS["codex-chaoticus-pdf.html"]["price"] == "19.99"

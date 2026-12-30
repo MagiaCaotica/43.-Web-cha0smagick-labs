@@ -236,7 +236,7 @@ describe('derived, DOM-driven events', () => {
          ${toolId ? `<div data-atomic-tool="${toolId}"></div>` : ''}
          <a id="to-app" href="https://play.google.com/store/apps/details?id=com.cha0smagicklabs.zenercards&utm_source=x">app</a>
          <a id="to-book" href="/books/tarot-chaos-pdf.html">libro</a>
-         <a id="to-hotmart" href="https://pay.hotmart.com/D104270399P?checkoutMode=2">comprar</a>
+         <a id="to-hotmart" href="https://pay.hotmart.com/D104270399P?checkoutMode=10">comprar</a>
          <a id="to-social" href="https://t.me/cha0smagicklabs">telegram</a>
          <a id="to-external" href="https://example.org/page">externo</a>
          <a id="to-internal" href="/glossary.html">interno</a>

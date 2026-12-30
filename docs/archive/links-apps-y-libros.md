@@ -29,11 +29,11 @@ Nota: el bundle de 12 apps se gestiona dentro de Google Play; no existe link de 
 
 | Libro | Precio | Link de compra |
 |---|---|---|
-| TECHNOMANCY | $9.99 | https://pay.hotmart.com/V108625258J |
-| Chaos Magick for Absolute Beginners | $9.99 | https://pay.hotmart.com/T108463145B |
-| The Complete Practical Treatise on Magical Servitors | $9.99 | https://pay.hotmart.com/U108075109V |
+| TECHNOMANCY | $9.99 | https://pay.hotmart.com/V108625258J?checkoutMode=10 |
+| Chaos Magick for Absolute Beginners | $9.99 | https://pay.hotmart.com/T108463145B?checkoutMode=10 |
+| The Complete Practical Treatise on Magical Servitors | $9.99 | https://pay.hotmart.com/U108075109V?checkoutMode=10 |
 | Catholiconomicon (edición bilingüe EN/ES) | $9.99 | https://hotmart.com/en/marketplace/products/catholiconomicon-a-rimbonic-grimoire-of-the-universal-law-bilingual-en-es-edition/A107900946S |
-| Codex Chaoticus | $4.99 | https://pay.hotmart.com/W106595764X |
+| Codex Chaoticus | $4.99 | https://pay.hotmart.com/W106595764X?checkoutMode=10 |
 | Tarot Chaos | $9.99 | https://hotmart.com/en/marketplace/products/the-chaos-tarot/J106598345U |
 | Liber Lvpinux | $3.99 | https://pay.hotmart.com/O104271155J |
 | Mind The Gap | $9.99 | https://hotmart.com/en/marketplace/products/mind-the-gap-the-0-3-seconds-that-control-your-life/V106730857R |
@@ -51,7 +51,7 @@ TECHNOMANCY, Chaos Magick for Absolute Beginners, Servitors y Catholiconomicon u
 
 | Libro | Link |
 |---|---|
-| Manual de Activación de Servidores Mágicos | https://pay.hotmart.com/U108075109V |
+| Manual de Activación de Servidores Mágicos | https://pay.hotmart.com/U108075109V?checkoutMode=10 |
 | Treatise of Chaos Hunter Runes | https://pay.hotmart.com/N108147778I |
 | Ouija Cazadora | https://pay.hotmart.com/N108147778I |
 

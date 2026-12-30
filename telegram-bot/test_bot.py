@@ -118,7 +118,7 @@ def test_rotation_advances_and_wraps():
 
 def test_utm_preserves_existing_query_string():
     url = bot.with_utm(
-        "https://pay.hotmart.com/W106595764X?checkoutMode=2", "telegram", "bot_channel", "t"
+        "https://pay.hotmart.com/W106595764X?checkoutMode=10", "telegram", "bot_channel", "t"
     )
     assert "checkoutMode=2" in url, "with_utm dropped the original query string"
     assert "utm_source=telegram" in url

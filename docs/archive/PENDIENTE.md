@@ -8,7 +8,7 @@ Estado: 3 dic 2026. Ambos cursos **activos y vendibles**, con evaluación y entr
 |---|---|
 | Curso Sigilo | producto `9134929` |
 | Curso Goetia | producto `9079189` |
-| Checkout Sigilo | `https://pay.hotmart.com/F108769804A` |
+| Checkout Sigilo | `https://pay.hotmart.com/F108769804A?checkoutMode=10` |
 | Cupón Sigilo | `SIGIL20` (–20 %, válido) |
 | Cupón Goetia | `GOETIA20` |
 | Landing Sigilo | `/books/sigil-magic-course.html` |

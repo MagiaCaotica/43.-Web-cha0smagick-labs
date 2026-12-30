@@ -14,22 +14,22 @@ END = "<!-- cm-waitlist-cta:end -->"
 PAGES = [
     ("blog/chaos-magick-beginners-complete-guide.html", "chaos-guide",
      "Or start with Sigil Magic: The Complete Method ($67)",
-     "https://pay.hotmart.com/F108769804A?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=course_sigil&utm_content=chaos-guide"),
+     "https://pay.hotmart.com/F108769804A?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=course_sigil&utm_content=chaos-guide"),
     ("blog/how-to-charge-sigil-correctly.html", "how-to-charge-sigil",
      "Or start with Sigil Magic: The Complete Method ($67)",
-     "https://pay.hotmart.com/F108769804A?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=course_sigil&utm_content=how-to-charge-sigil"),
+     "https://pay.hotmart.com/F108769804A?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=course_sigil&utm_content=how-to-charge-sigil"),
     ("blog/how-to-create-magickal-servitor.html", "servitor-guide",
      "Browse all books and courses",
      "https://cha0smagicklabs.com/books/?utm_source=blog&utm_medium=cta&utm_campaign=chaos_course_waitlist&utm_content=servitor-guide"),
     ("blog/goetic-magic-beginners-guide.html", "goetic-guide",
      "Or start with Goetia: The 72 Spirits ($97)",
-     "https://pay.hotmart.com/G108677301A?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=course_goetia&utm_content=goetic-guide"),
+     "https://pay.hotmart.com/G108677301A?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=course_goetia&utm_content=goetic-guide"),
     ("blog/planetary-magic-squares-sigil-creation.html", "planetary-squares",
      "Or start with Sigil Magic: The Complete Method ($67)",
-     "https://pay.hotmart.com/F108769804A?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=course_sigil&utm_content=planetary-squares"),
+     "https://pay.hotmart.com/F108769804A?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=course_sigil&utm_content=planetary-squares"),
     ("tools/sigil-generator.html", "sigil-generator-tool",
      "Or start with Sigil Magic: The Complete Method ($67)",
-     "https://pay.hotmart.com/F108769804A?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=course_sigil&utm_content=sigil-generator-tool"),
+     "https://pay.hotmart.com/F108769804A?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=course_sigil&utm_content=sigil-generator-tool"),
 ]
 
 

@@ -689,7 +689,7 @@
     // Website checkout (Hotmart), not Play: this is the offer every article
     // ends on, so it has to sell the product the site can actually own.
     var href = lang
-      ? 'https://pay.hotmart.com/W108855590U?utm_source=cha0smagicklabs&utm_medium=web&utm_campaign=collection_cta_es&utm_content=' + slug
+      ? 'https://pay.hotmart.com/W108855590U?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=web&utm_campaign=collection_cta_es&utm_content=' + slug
       : 'https://pay.hotmart.com/N108147778I?utm_source=cha0smagicklabs&utm_medium=web&utm_campaign=collection_cta&utm_content=' + slug;
     var headline = lang
       ? 'La biblioteca en español — US$19.99'
@@ -866,7 +866,7 @@
     </div>\
     <p class="cm-tool-price">' + (isSpanish() ? 'Solo ' : 'Just ') + appPrice + ' — ' + (isSpanish() ? 'pago único' : 'one-time payment') + '</p>\
     <p style="margin:.55rem 0 0;font-size:.88rem"><a href="' + (isSpanish()
-      ? 'https://pay.hotmart.com/W108855590U?utm_source=cha0smagicklabs&utm_medium=web&utm_campaign=tool_bundle_es&utm_content=' + encodeURIComponent(location.pathname)
+      ? 'https://pay.hotmart.com/W108855590U?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=web&utm_campaign=tool_bundle_es&utm_content=' + encodeURIComponent(location.pathname)
       : 'https://pay.hotmart.com/N108147778I?utm_source=cha0smagicklabs&utm_medium=web&utm_campaign=tool_bundle&utm_content=' + encodeURIComponent(location.pathname)) + '" target="_blank" rel="noopener nofollow" style="color:#ffd700;text-decoration:underline">' +
       (isSpanish() ? '¿Prefieres el método escrito? Biblioteca PDF — US$19.99 →' : 'Prefer the written method? 9-book PDF shelf — US$19.99 →') + '</a></p>\
   </div>\

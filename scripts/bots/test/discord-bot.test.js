@@ -387,7 +387,7 @@ describe('discord-bot — Slash Commands + Welcome (pure function tests)', () =>
       expect(bundle.name).toBe('Esoteric Books Bundle');
       expect(bundle.price).toMatch(/^\$\d+(\.\d{2})? USD$/);
       expect(bundle.originalPrice).toMatch(/^\$\d+(\.\d{2})? USD$/);
-      expect(bundle.url).toBe('https://pay.hotmart.com/W108855590U');
+      expect(bundle.url).toBe('https://pay.hotmart.com/W108855590U?checkoutMode=10');
     });
 
     it('should handle /blog command', () => {
