@@ -118,7 +118,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 
 function page(d) {
   const url = `${BASE}/es/comparativas/${d.slug}.html`;
-  const buy = `https://play.google.com/store/apps/details?id=${d.pkg}&${UTM(d.slug)}`;
+  const buy = `https://play.google.com/store/apps/details?id=${d.pkg}&referrer=${encodeURIComponent(UTM(d.slug))}`; // Play solo lee referrer
   const rows = d.rivals.map(([n, i, r, p]) => `<tr><td>${esc(n)}</td><td>${esc(i)}</td><td>${esc(r)}</td><td>${esc(p)}</td></tr>`).join('\n');
   const faq = [
     [`¿${d.app} es de pago?`, `Sí: pago único de $${d.price}, sin suscripción ni anuncios. Los competidores de esta comparativa son gratis con anuncios o compras dentro de la app.`],

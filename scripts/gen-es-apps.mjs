@@ -9,7 +9,7 @@ const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const BASE = 'https://cha0smagicklabs.com';
 const UTM = (slug) => `utm_source=cha0smagicklabs&utm_medium=web&utm_campaign=es_apps&utm_content=${slug}`;
 const playClean = (pkg) => `https://play.google.com/store/apps/details?id=${pkg}`;
-const playTagged = (pkg, slug) => `${playClean(pkg)}&${UTM(slug)}`;
+const playTagged = (pkg, slug) => `${playClean(pkg)}&referrer=${encodeURIComponent(UTM(slug))}`; // Play solo lee referrer
 
 const APPS = [
   {
