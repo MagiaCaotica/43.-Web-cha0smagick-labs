@@ -9,10 +9,10 @@
 
 | Curso | Producto Hotmart | Checkout | Precio | Idioma | Estado |
 |---|---|---|---:|---|---|
-| **Magia del Caos: El Sistema Completo** | 9422942 | `https://pay.hotmart.com/E109192267K?checkoutMode=10` | 147 US$ (97 fundador) | ES | Active Sales |
-| **Chaos Magick: The Complete System** | 9422031 | `https://pay.hotmart.com/M109191134U?checkoutMode=10` | 147 US$ (97 fundador) | EN | Active Sales |
-| **Sigil Magic: The Complete Method** | 9134929 | `https://pay.hotmart.com/F108769804A?checkoutMode=10` | 67 US$ | EN | Activo |
-| **Goetia: The 72 Spirits, Seals and Ritual Protocol** | 9079189 | `https://pay.hotmart.com/G108677301A?checkoutMode=10` | 97 US$ | EN | Activo |
+| **Magia del Caos: El Sistema Completo** | 9422942 | `https://pay.hotmart.com/E109192267K?checkoutMode=10&src=web` | 147 US$ (97 fundador) | ES | Active Sales |
+| **Chaos Magick: The Complete System** | 9422031 | `https://pay.hotmart.com/M109191134U?checkoutMode=10&src=web` | 147 US$ (97 fundador) | EN | Active Sales |
+| **Sigil Magic: The Complete Method** | 9134929 | `https://pay.hotmart.com/F108769804A?checkoutMode=10&src=web` | 67 US$ | EN | Activo |
+| **Goetia: The 72 Spirits, Seals and Ritual Protocol** | 9079189 | `https://pay.hotmart.com/G108677301A?checkoutMode=10&src=web` | 97 US$ | EN | Activo |
 
 - **Magia del Caos (EN/ES):** 11 módulos, 52 lecciones por idioma, 11 quizzes, examen
   final de 20 preguntas, certificado, workbook de 107 páginas (EN/ES), 24 figuras SVG y

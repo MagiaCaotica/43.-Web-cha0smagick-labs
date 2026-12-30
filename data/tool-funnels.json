@@ -82,7 +82,7 @@
         "name": "Magical Servitors Manual",
         "price": "$3.99",
         "page": "../books/manual-activacion-servidores-magicos-pdf.html",
-        "checkout": "https://pay.hotmart.com/D104270399P?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_manual_servidores_magicos",
+        "checkout": "https://pay.hotmart.com/D104270399P?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_manual_servidores_magicos&src=web",
         "language": "en"
       },
       {
@@ -90,7 +90,7 @@
         "name": "Liber Lvpinux: Lycanthropic Path",
         "price": "$3.99",
         "page": "../books/liber-lvpinux-pdf.html",
-        "checkout": "https://pay.hotmart.com/O104271155J?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_liber_lvpinux",
+        "checkout": "https://pay.hotmart.com/O104271155J?checkoutMode=2&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_liber_lvpinux&src=web",
         "language": "en"
       },
       {
@@ -98,7 +98,7 @@
         "name": "Codex Chaoticus: Complete Treatise on Chaos Magick",
         "price": "$4.99",
         "page": "../books/codex-chaoticus-pdf.html",
-        "checkout": "https://pay.hotmart.com/W106595764X?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_codex_chaoticus",
+        "checkout": "https://pay.hotmart.com/W106595764X?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_codex_chaoticus&src=web",
         "language": "en"
       },
       {
@@ -106,7 +106,7 @@
         "name": "Tarot Chaos: Chaos Magick Applied to the Tarot",
         "price": "$9.99",
         "page": "../books/tarot-chaos-pdf.html",
-        "checkout": "https://pay.hotmart.com/J106598345U?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_tarot_chaos",
+        "checkout": "https://pay.hotmart.com/J106598345U?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_tarot_chaos&src=web",
         "language": "en"
       },
       {
@@ -114,7 +114,7 @@
         "name": "CATHOLICONOMICON — Chaos Magick for Catholic Practitioners",
         "price": "$9.99",
         "page": "../books/catholiconomicon-pdf.html",
-        "checkout": "https://pay.hotmart.com/A107900946S?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_catholiconomicon",
+        "checkout": "https://pay.hotmart.com/A107900946S?checkoutMode=10&utm_source=cha0smagicklabs&utm_medium=website&utm_campaign=book_catholiconomicon&src=web",
         "language": "en"
       }
     ]

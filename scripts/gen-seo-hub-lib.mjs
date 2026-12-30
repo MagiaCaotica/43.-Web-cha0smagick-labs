@@ -9,7 +9,7 @@ const ROOT = path.join(__dirname, '..');
 const TPL = path.join(ROOT, 'best-occult-apps-android.html');
 const SITE = 'https://cha0smagicklabs.com';
 const PLAY = 'https://play.google.com/store/apps/developer?id=Cha0smagick+Labs';
-const BUNDLE = 'https://pay.hotmart.com/D93257466P';
+const BUNDLE = 'https://pay.hotmart.com/D93257466P?src=web';
 const BANNER = SITE + '/assets/images/Banner.png';
 
 const tpl = fs.readFileSync(TPL, 'utf8');

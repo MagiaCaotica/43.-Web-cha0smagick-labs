@@ -8,7 +8,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const R = path.join(__dirname, '..');
 const SITE = 'https://cha0smagicklabs.com';
 const PLAY = 'https://play.google.com/store/apps/developer?id=Cha0smagick+Labs';
-const BUNDLE = 'https://pay.hotmart.com/D93257466P';
+const BUNDLE = 'https://pay.hotmart.com/D93257466P?src=web';
 
 let ok = 0, fail = 0;
 const rep = (h, a, b) => { const n = h.split(a).length - 1; if (n !== 1) throw new Error('ocurrencias=' + n + ' :: ' + a.slice(0, 60)); return h.replace(a, b); };

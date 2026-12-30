@@ -168,7 +168,7 @@ describe('analytics bridge -- payload', () => {
     const emitted = [
       ['tool_funnel_view', { tool_id: 'tarot-journal', category: 'Tarot', apps: 1, has_book: true, related: 3, source: 'tool_funnel' }],
       ['tool_funnel_click', { tool_id: 'tarot-journal', product_type: 'book', product_id: 'tarot-chaos-pdf', source: 'tool_funnel' }],
-      ['purchase_click', { currency: 'USD', value: 3.99, destination: 'hotmart', link_url: 'https://pay.hotmart.com/X', page: '/tools/tarot-journal.html' }],
+      ['purchase_click', { currency: 'USD', value: 3.99, destination: 'hotmart', link_url: 'https://pay.hotmart.com/X?src=web', page: '/tools/tarot-journal.html' }],
       ['begin_checkout', { currency: 'USD', value: 3.99 }],
       ['lead_magnet_view', { form_name: 'google_forms_lead_magnet', page_type: 'tools' }],
       ['popup_view', { trigger: 'timer_30s', page_type: 'tools' }],
@@ -236,7 +236,7 @@ describe('derived, DOM-driven events', () => {
          ${toolId ? `<div data-atomic-tool="${toolId}"></div>` : ''}
          <a id="to-app" href="https://play.google.com/store/apps/details?id=com.cha0smagicklabs.zenercards&utm_source=x">app</a>
          <a id="to-book" href="/books/tarot-chaos-pdf.html">libro</a>
-         <a id="to-hotmart" href="https://pay.hotmart.com/D104270399P?checkoutMode=10">comprar</a>
+         <a id="to-hotmart" href="https://pay.hotmart.com/D104270399P?checkoutMode=10&src=web">comprar</a>
          <a id="to-social" href="https://t.me/cha0smagicklabs">telegram</a>
          <a id="to-external" href="https://example.org/page">externo</a>
          <a id="to-internal" href="/glossary.html">interno</a>

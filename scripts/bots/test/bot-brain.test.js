@@ -173,7 +173,7 @@ describe('bot-brain — Catalog Integrity', () => {
     });
 
     it('bundle URL should point to the observed Hotmart checkout', () => {
-      expect(BRAIN.bundle.url).toBe('https://pay.hotmart.com/W108855590U?checkoutMode=10');
+      expect(BRAIN.bundle.url).toBe('https://pay.hotmart.com/W108855590U?checkoutMode=10&src=web');
     });
   });
 

@@ -5,7 +5,7 @@
  * BUG
  * ---
  * Los 7 libros tienen en su JSON-LD la MISMA offers.url:
- *   https://pay.hotmart.com/D104270399P?checkoutMode=10
+ *   https://pay.hotmart.com/D104270399P?checkoutMode=10&src=web
  * que es la del BUNDLE, no la de cada libro. Google leeria que los 7 libros
  * se compran en la pagina del bundle. El boton de compra visible SI apunta a
  * la URL correcta de cada libro, asi que el site "funcionaba" para el usuario
@@ -22,18 +22,18 @@ const path = require('path');
 const DRY = process.argv.includes('--dry');
 
 // URL del bundle: es la que esta contaminando todos los libros.
-const BUNDLE = 'https://pay.hotmart.com/D104270399P?checkoutMode=10';
+const BUNDLE = 'https://pay.hotmart.com/D104270399P?checkoutMode=10&src=web';
 
 // CTA real de cada libro, leida de su propio boton de compra visible.
 const REAL_CTA = {
-  'codex-chaoticus-pdf.html': 'https://pay.hotmart.com/W106595764X?checkoutMode=10',
-  'liber-lvpinux-pdf.html': 'https://pay.hotmart.com/O104271155J?checkoutMode=2',
+  'codex-chaoticus-pdf.html': 'https://pay.hotmart.com/W106595764X?checkoutMode=10&src=web',
+  'liber-lvpinux-pdf.html': 'https://pay.hotmart.com/O104271155J?checkoutMode=2&src=web',
   // manual-activacion-servidores-magicos ES el bundle: su URL ya es correcta.
-  'manual-activacion-servidores-magicos-pdf.html': 'https://pay.hotmart.com/D104270399P?checkoutMode=10',
+  'manual-activacion-servidores-magicos-pdf.html': 'https://pay.hotmart.com/D104270399P?checkoutMode=10&src=web',
   // mind-the-gap-pdf.html esta modificado por el usuario: NO se toca.
-  'ouija-cazadora-pdf.html': 'https://pay.hotmart.com/B104271332D?checkoutMode=2',
-  'tarot-chaos-pdf.html': 'https://pay.hotmart.com/J106598345U?checkoutMode=10',
-  'tratado-runas-cazadoras-caos-pdf.html': 'https://pay.hotmart.com/F104270966V?checkoutMode=2',
+  'ouija-cazadora-pdf.html': 'https://pay.hotmart.com/B104271332D?checkoutMode=2&src=web',
+  'tarot-chaos-pdf.html': 'https://pay.hotmart.com/J106598345U?checkoutMode=10&src=web',
+  'tratado-runas-cazadoras-caos-pdf.html': 'https://pay.hotmart.com/F104270966V?checkoutMode=2&src=web',
 };
 
 const SKIP = new Set(['mind-the-gap-pdf.html']);

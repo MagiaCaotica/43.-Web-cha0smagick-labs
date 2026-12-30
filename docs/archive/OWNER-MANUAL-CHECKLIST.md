@@ -99,8 +99,8 @@ Tres defectos mios quedaron documentados porque losRevelo un control, no una ins
 **Dónde:** `hotmart.com` → panel → **Products**.
 
 1. Abre la lista de productos. Localiza los que en el repo aparecen como `Complete Access` y `Flash Sale` (en `landing-pages/complete-access.html` y `landing-pages/flash-sale.html`).
-2. En cada uno, abre **Checkout settings** o **Offers → Offer URL**. Copia **la URL de pago completa**, que tiene esta forma: `https://pay.hotmart.com/XXXXXXXXXXX` (suele acabar en una letra mayúscula seguida de 9 caracteres).
-3. Además, busca el bundle, que sí tiene una URL real en el repo: `https://pay.hotmart.com/D93257466P`. **Confírmala abriendo la URL en el navegador**: si lleva a un checkout de pago válido, déjala como está. Si no lleva o da error, es un ID muerto y hay que reemplazarlo.
+2. En cada uno, abre **Checkout settings** o **Offers → Offer URL**. Copia **la URL de pago completa**, que tiene esta forma: `https://pay.hotmart.com/XXXXXXXXXXX?src=web` (suele acabar en una letra mayúscula seguida de 9 caracteres).
+3. Además, busca el bundle, que sí tiene una URL real en el repo: `https://pay.hotmart.com/D93257466P?src=web`. **Confírmala abriendo la URL en el navegador**: si lleva a un checkout de pago válido, déjala como está. Si no lleva o da error, es un ID muerto y hay que reemplazarlo.
 4. Hay un cuarto ID mencionado en el repo como `V107097103W` que **nunca ha sido verificado**. Trátalo como suspecto: ábrelo. Si no es un checkout válido, no lo uses.
 5. Mismo procedimiento para los 7 PDF: anota la URL de checkout de cada uno.
 

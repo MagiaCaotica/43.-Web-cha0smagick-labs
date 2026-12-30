@@ -8,7 +8,7 @@
       "name": "Goetia: The 72 Spirits, Seals and Ritual Protocol",
       "price_usd": 97.0,
       "url": "https://cha0smagicklabs.com/books/goetia-72-spirits-course.html",
-      "checkout_url": "https://pay.hotmart.com/G108677301A?checkoutMode=10",
+      "checkout_url": "https://pay.hotmart.com/G108677301A?checkoutMode=10&src=web",
       "language": "en"
     },
     {
@@ -17,7 +17,7 @@
       "name": "Sigil Magic: The Complete Method",
       "price_usd": 67.0,
       "url": "https://cha0smagicklabs.com/books/sigil-magic-course.html",
-      "checkout_url": "https://pay.hotmart.com/F108769804A?checkoutMode=10",
+      "checkout_url": "https://pay.hotmart.com/F108769804A?checkoutMode=10&src=web",
       "language": "en"
     },
     {
@@ -26,7 +26,7 @@
       "name": "Chaos Magick: The Complete System",
       "price_usd": 147.0,
       "url": "https://cha0smagicklabs.com/books/chaos-magick-course.html",
-      "checkout_url": "https://pay.hotmart.com/M109191134U?checkoutMode=10",
+      "checkout_url": "https://pay.hotmart.com/M109191134U?checkoutMode=10&src=web",
       "language": "en"
     },
     {
@@ -35,7 +35,7 @@
       "name": "Magia del Caos: El Sistema Completo",
       "price_usd": 147.0,
       "url": "https://cha0smagicklabs.com/es/curso-magia-del-caos.html",
-      "checkout_url": "https://pay.hotmart.com/E109192267K?checkoutMode=10",
+      "checkout_url": "https://pay.hotmart.com/E109192267K?checkoutMode=10&src=web",
       "language": "es"
     },
     {
@@ -44,7 +44,7 @@
       "name": "9-book English shelf",
       "price_usd": 19.99,
       "url": "https://cha0smagicklabs.com/landing-pages/books-bundle-en.html",
-      "checkout_url": "https://pay.hotmart.com/N108147778I",
+      "checkout_url": "https://pay.hotmart.com/N108147778I?src=web",
       "language": "en"
     },
     {
@@ -53,7 +53,7 @@
       "name": "Spanish library (10 titles)",
       "price_usd": 19.99,
       "url": "https://cha0smagicklabs.com/landing-pages/biblioteca-espanol.html",
-      "checkout_url": "https://pay.hotmart.com/W108855590U?checkoutMode=10",
+      "checkout_url": "https://pay.hotmart.com/W108855590U?checkoutMode=10&src=web",
       "language": "es"
     }
   ]

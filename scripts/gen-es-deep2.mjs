@@ -41,7 +41,7 @@ function page(p) {
   const artLd = JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: p.title, description: p.desc, image: img, author: { '@type': 'Person', name: 'Frater Alek0s' }, datePublished: '2026-10-13', dateModified: '2026-10-13', publisher: { '@type': 'Organization', name: 'Cha0smagick Labs', url: B }, inLanguage: 'es', mainEntityOfPage: esU });
   const rel = p.rel.map(r => `<a href="${r[0]}">${r[1]}</a>`).join('');
   const btl = `<aside class="btl"><h2>Empieza hoy</h2>
-<p>📚 <a href="https://pay.hotmart.com/D93257466P" rel="noopener"><strong>8 Libros Bundle $19.99</strong></a>: los 8 tratados de la serie Cha0smagick en PDF, en español, con descarga inmediata. 51% de descuento frente a comprarlos por separado.</p>
+<p>📚 <a href="https://pay.hotmart.com/D93257466P?src=web" rel="noopener"><strong>8 Libros Bundle $19.99</strong></a>: los 8 tratados de la serie Cha0smagick en PDF, en español, con descarga inmediata. 51% de descuento frente a comprarlos por separado.</p>
 <p>📱 <a href="${p.app[0]}" rel="noopener"><strong>${p.app[1]}</strong></a>: ${p.app[2]}</p>
 <p>🔮 ¿Práctica continua? El <strong>Inner Circle</strong> ($9/mes) es la membresía del ecosistema Cha0smagick Labs: comunidad de practicantes y material exclusivo para llevar tu trabajo al siguiente nivel.</p>
 </aside>`;

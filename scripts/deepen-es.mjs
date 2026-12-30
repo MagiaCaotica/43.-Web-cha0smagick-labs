@@ -100,7 +100,7 @@ function block(cfg, h1) {
   o.push('<div class="cta" style="margin:28px 0;padding:22px;border:1px solid #2a2a44;border-radius:12px;background:#141424">');
   o.push('<h2 style="margin-top:0">Lleva esta practica al siguiente nivel</h2>');
   o.push('<p>Los 12 grimorios en PDF cubren desde la construccion de sigilos hasta la invocacion goetica, el trabajo con runas y la gestion de resultados. Un solo pago, sin suscripciones.</p>');
-  o.push('<p><a class="btn" href="https://pay.hotmart.com/D93257466P" rel="noopener">Ver los 12 libros — $19.99</a></p>');
+  o.push('<p><a class="btn" href="https://pay.hotmart.com/D93257466P?src=web" rel="noopener">Ver los 12 libros — $19.99</a></p>');
   o.push('<p>Si prefieres trabajar con la pantalla, las 12 apps de Google Play cubren sigilos, tarot, runas, I Ching, suenos lucidos y cartas astrales. Pago unico por app.</p>');
   o.push('<p><a class="btn ghost" href="https://play.google.com/store/apps/developer?id=Cha0smagick+Labs" rel="noopener">Ver las 12 apps en Google Play</a></p>');
   o.push('<p><a href="' + cfg.book + '" rel="noopener">Libro relacionado con este tema</a></p>');

@@ -28,7 +28,7 @@ const TITLE = 'Sigil Maker Online Free — Create Sigils, No Signup';
 const DESC = 'Free sigil maker online. Design a sigil from letters, numbers or symbols, download it and charge it with a timer. No signup. Android app $3.99.';
 
 const PLAY = 'https://play.google.com/store/apps/developer?id=Cha0smagick+Labs';
-const BUNDLE = 'https://pay.hotmart.com/D93257466P';
+const BUNDLE = 'https://pay.hotmart.com/D93257466P?src=web';
 
 const schema = [
   {

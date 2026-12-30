@@ -7,8 +7,8 @@ aprobados y en venta (Active Sales).
 
 | Edición | Producto | ID | Checkout | Estado |
 |---|---|---:|---|---|
-| EN | Chaos Magick: The Complete System | 9422031 | https://pay.hotmart.com/M109191134U?checkoutMode=10 | Active Sales |
-| ES | Magia del Caos: El Sistema Completo | 9422942 | https://pay.hotmart.com/E109192267K?checkoutMode=10 | Active Sales |
+| EN | Chaos Magick: The Complete System | 9422031 | https://pay.hotmart.com/M109191134U?checkoutMode=10&src=web | Active Sales |
+| ES | Magia del Caos: El Sistema Completo | 9422942 | https://pay.hotmart.com/E109192267K?checkoutMode=10&src=web | Active Sales |
 
 - Categoría Spirituality; imagen 600×600 provisional (`assets/images/course-chaos-magick-600.png`;
   portada 1200×1600 en `assets/images/course-chaos-magick-1200x1600.png`); descripción;
@@ -52,10 +52,10 @@ aprobados y en venta (Active Sales).
 - Checkout Builder (`custom-checkout.hotmart.com`):
   - EN 9422031: página **2031203** con bloque Order Bump de **CODEX CHAOTICUS — A Complete
     Treatise on Chaos Magick (US$4.99)**; publicada como **Default payment page**. Enlace
-    `https://pay.hotmart.com/M109191134U?checkoutMode=10`.
+    `https://pay.hotmart.com/M109191134U?checkoutMode=10&src=web`.
   - ES 9422942: página nueva con bloque Order Bump de **BIBLIOTECA EN ESPAÑOL — 10 títulos,
     11 PDF (US$19.99)**; publicada como **Default payment page**. Enlace
-    `https://pay.hotmart.com/E109192267K?checkoutMode=10`.
+    `https://pay.hotmart.com/E109192267K?checkoutMode=10&src=web`.
 - Las landings apuntan ahora a `checkoutMode=10` para usar estas páginas.
 - Verificado que la página publica y el checkout nuevo carga (200, campo de cupón y moneda
   local); la tarjeta del Order Bump no se ve en el primer render del checkout sin datos del

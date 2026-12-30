@@ -7,7 +7,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const R = path.join(__dirname, '..');
 const SITE = 'https://cha0smagicklabs.com';
 const PLAY = 'https://play.google.com/store/apps/developer?id=Cha0smagick+Labs';
-const BUNDLE = 'https://pay.hotmart.com/D93257466P';
+const BUNDLE = 'https://pay.hotmart.com/D93257466P?src=web';
 
 const GOETIC_Q = [
   ['Do I need an app to work with the 72 spirits?',
